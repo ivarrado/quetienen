@@ -1,0 +1,762 @@
+{
+"cataluna/rocio-garcia-perez": [
+"Cornellà de Llobregat 19,15,11"
+],
+"congreso/emilio-jesus-del-valle-rodriguez": [
+"Santander 23"
+],
+"congreso/cesar-sanchez-perez": [
+"Calp 15,11"
+],
+"congreso/david-garcia-gomis": [
+"San Vicente del Raspeig 19"
+],
+"andalucia/ramon-fernandez-pacheco-monterreal": [
+"Almería 19,15,11"
+],
+"andalucia/rodrigo-sanchez-haro": [
+"Garrucha 23",
+"Turre 11"
+],
+"andalucia/monica-morales-sanchez": [
+"Níjar 23,19,15,11"
+],
+"andalucia/angeles-martinez-martinez": [
+"Pulpí 23,19,15,11"
+],
+"andalucia/jose-nicolas-ayala-amate": [
+"Terque 19,15,11"
+],
+"andalucia/juan-jose-bosquet-arias": [
+"El Ejido 23"
+],
+"congreso/manuel-arribas-maroto": [
+"Sanchidrián 23,19"
+],
+"congreso/antonio-cavacasillas-rodriguez": [
+"Badajoz 23,19"
+],
+"canarias/manuel-dominguez-gonzalez": [
+"Los Realejos 19,15,11",
+"Cabildo de Tenerife 15"
+],
+"congreso/maria-carmen-sanchez-diaz": [
+"Jerez de la Frontera 23,19,15"
+],
+"cataluna/andrea-zapata-alfonso": [
+"Badalona 19"
+],
+"cataluna/juan-fernandez-benitez": [
+"Badalona 23,19,15,11"
+],
+"congreso/cristina-aguera-gago": [
+"Badalona 23,19,15"
+],
+"cataluna/ester-capella-i-farre": [
+"Barcelona 23"
+],
+"cataluna/josep-rius-i-alcaraz": [
+"Barcelona 23"
+],
+"cataluna/merce-esteve-i-pi": [
+"Begues 23,19,15,11"
+],
+"cataluna/alba-camps-i-roca": [
+"Puig-reig 19,15"
+],
+"cataluna/natalia-fabian-corbacho": [
+"Bigues i Riells 23,15"
+],
+"cataluna/elena-diaz-torrevejano": [
+"Caldes d'Estrac 23"
+],
+"cataluna/guillem-sanchez-prat": [
+"Canovelles 23,19"
+],
+"congreso/miriam-nogueras-i-camero": [
+"Cardedeu 15"
+],
+"andalucia/jose-ignacio-gonzalez-nieto": [
+"El Puerto de Santa María 23"
+],
+"cataluna/manuel-reyes-lopez": [
+"Castelldefels 23,19,15,11"
+],
+"cataluna/esther-niubo-cidoncha": [
+"Castelldefels 23,19"
+],
+"cataluna/cristofol-gimeno-iglesias": [
+"Castellgalí 23,19,15,11"
+],
+"andalucia/victor-manuel-gonzalez-garcia": [
+"Benalmádena 19,15",
+"Málaga 11"
+],
+"cataluna/lluisa-llop-fernandez": [
+"Gelida 23,19,15,11"
+],
+"congreso/andrea-canelo-matito": [
+"Granollers 23,19,15,11"
+],
+"cataluna/nuria-lozano-montoya": [
+"L'Hospitalet de Llobregat 23,19"
+],
+"cataluna/conchi-jimenez-cruz": [
+"La Llagosta 23,19,15,11"
+],
+"cataluna/antoni-poyato-rodriguez": [
+"Manlleu 23,19,15"
+],
+"cataluna/monica-lora-cisquer": [
+"Mataró 23,15,11"
+],
+"cataluna/cristian-escribano-ramirez": [
+"Mataró 23"
+],
+"cataluna/oriol-lopez-mayolas": [
+"Mollet del Vallès 23,19,15,11"
+],
+"cataluna/lluis-mijoler-martinez": [
+"El Prat de Llobregat 23,19,15"
+],
+"cataluna/juli-fernandez-olivares": [
+"Sabadell 19,15"
+],
+"congreso/arnau-ramirez-carner": [
+"Sant Feliu de Codines 15,11"
+],
+"cataluna/mar-besses-casanovas": [
+"Sant Joan Despí 23,19"
+],
+"cataluna/laura-martinez-portell": [
+"Vilassar de Mar 23,19,15"
+],
+"congreso/gabriel-rufian-romero": [
+"Santa Coloma de Gramenet 23"
+],
+"cataluna/david-gonzalez-chanca": [
+"Cerdanyola del Vallès 23,19"
+],
+"cataluna/eva-garcia-rodriguez": [
+"Sitges 23",
+"Montcada i Reixac 15,11"
+],
+"cataluna/monica-gallardo-montornes": [
+"Sitges 23,19"
+],
+"cataluna/eva-candela-lopez": [
+"Terrassa 23,19"
+],
+"cataluna/josep-rull-i-andreu": [
+"Terrassa 11"
+],
+"cataluna/anna-erra-i-sola": [
+"Vic 19,15,11"
+],
+"cataluna/gisela-navarro-fuster": [
+"Viladecans 23,19,15,11"
+],
+"congreso/alvaro-morales-alvarez": [
+"Briviesca 23,19"
+],
+"andalucia/maria-pilar-pintor-alonso": [
+"Algeciras 23,19,15,11"
+],
+"andalucia/rocio-arrabal-higuera": [
+"Algeciras 23,11"
+],
+"andalucia/juan-maria-cornejo-ramirez": [
+"Medina Sidonia 23,19,15"
+],
+"andalucia/maria-auxiliadora-izquierdo-paredes": [
+"Rota 23,19,15,11"
+],
+"congreso/macarena-lorente-anaya": [
+"Rota 23,19"
+],
+"andalucia/fernando-carlos-lopez-gil": [
+"San Fernando 23,11"
+],
+"congreso/enrique-belda-perez-pedrero": [
+"Ciudad Real 19"
+],
+"congreso/ricardo-chamorro-delmo": [
+"Ciudad Real 23"
+],
+"andalucia/jose-antonio-nieto-ballesteros": [
+"Córdoba 15,11"
+],
+"andalucia/silvia-mellado-ruiz": [
+"Fuente Obejuna 23,19,15"
+],
+"andalucia/rosa-maria-rodriguez-ruz": [
+"Montilla 23,19"
+],
+"andalucia/esteban-morales-sanchez": [
+"Puente Genil 23,19,15,11"
+],
+"cataluna/maite-selva-i-huertas": [
+"Begur 23,19"
+],
+"cataluna/monica-rios-garcia": [
+"Castell-Platja d'Aro 23,19,15,11"
+],
+"cataluna/nuria-navarro-hurtado": [
+"Figueres 23"
+],
+"cataluna/jaume-veray-cama": [
+"Girona 23"
+],
+"cataluna/silvia-paneque-sureda": [
+"Girona 23,19,15,11"
+],
+"cataluna/sonia-martinez-i-juli": [
+"La Jonquera 19,15"
+],
+"cataluna/silvia-orriols-serra": [
+"Ripoll 23,19"
+],
+"cataluna/jordi-munell-i-garcia": [
+"Ripoll 19,15,11"
+],
+"congreso/teresa-jorda-i-roura": [
+"Ripoll 15,11"
+],
+"cataluna/jordi-vinas-i-xifra": [
+"Salt 23,19,15"
+],
+"congreso/maria-lourdes-ramirez-martin": [
+"Churriana de la Vega 23,19,15,11"
+],
+"andalucia/maria-rocio-diaz-jimenez": [
+"Granada 15,11"
+],
+"andalucia/beatriz-sanchez-agustino": [
+"Granada 23,19"
+],
+"andalucia/francisco-cuenca-rodriguez": [
+"Granada 23,19,15,11"
+],
+"andalucia/pablo-garcia-perez": [
+"Albolote 15,11"
+],
+"andalucia/rosa-maria-fuentes-perez": [
+"Íllora 23,19,15,11"
+],
+"andalucia/celia-santiago-buendia": [
+"La Peza 19,15,11"
+],
+"congreso/jaime-eduardo-de-olano-vela": [
+"Viveiro 15,11"
+],
+"andalucia/jose-ignacio-romani-cantera": [
+"Cádiz 19,15,11"
+],
+"congreso/borja-semper-pascual": [
+"San Sebastián 19"
+],
+"congreso/ricardo-tarno-blanco": [
+"Mairena del Aljarafe 19,15,11"
+],
+"congreso/elias-bendodo-benasayag": [
+"Málaga 15,11"
+],
+"andalucia/rafael-sanchez-rufo": [
+"Aljaraque 11"
+],
+"andalucia/francisca-maria-rosa-crespo": [
+"Gibraleón 23,19,11"
+],
+"congreso/gabriel-cruz-santana": [
+"Huelva 23,19,15,11"
+],
+"andalucia/francisco-jose-balufo-avila": [
+"Huelva 23,19"
+],
+"congreso/manuel-garcia-felix": [
+"La Palma del Condado 23,19,15,11"
+],
+"andalucia/juan-antonio-marquez-lancha": [
+"Zalamea la Real 23,19,15,11"
+],
+"congreso/begona-nasarre-oliva": [
+"Alcolea de Cinca 23,19,15"
+],
+"congreso/ana-isabel-alos-lopez": [
+"Huesca 19,15,11"
+],
+"andalucia/maria-jose-carmona-moya": [
+"Begíjar 23,19"
+],
+"andalucia/angeles-diaz-de-la-torre": [
+"Jaén 23,19"
+],
+"andalucia/catalina-montserrat-garcia-carrasco": [
+"Jimena 15,11"
+],
+"andalucia/victor-manuel-torres-caballero": [
+"Martos 19,15,11"
+],
+"congreso/maria-mercedes-fernandez-gonzalez": [],
+"andalucia/maria-isabel-lozano-moral": [
+"Torredonjimeno 15,11"
+],
+"andalucia/francisco-reyes-martinez": [
+"Bedmar y Garcíez 23,19,15,11"
+],
+"cataluna/alejandro-fernandez-alvarez": [
+"Tarragona 15,11"
+],
+"congreso/fernando-de-rosa-torner": [],
+"cataluna/anna-feliu-i-moragues": [
+"L'Albi 23,19,15,11"
+],
+"cataluna/manel-ezquerra-tomas": [
+"Alcarràs 23,19,15"
+],
+"congreso/ines-granollers-cunillera": [
+"Bellpuig 23,19"
+],
+"cataluna/jeannine-abella-i-chica": [
+"Isona i Conca Dellà 23,15"
+],
+"cataluna/josep-vidal-bringue": [
+"Llavorsí 23,19,15"
+],
+"cataluna/oscar-ordeig-i-molist": [
+"La Seu d'Urgell 19,15,11"
+],
+"cataluna/jordi-fabrega-i-sabate": [
+"La Seu d'Urgell 23,19"
+],
+"cataluna/neus-comes-pon": [
+"Sort 23"
+],
+"congreso/elisa-garrido-jimenez": [
+"Calahorra 23,19,15,11"
+],
+"congreso/concepcion-gamarra-ruiz-clavijo": [
+"Logroño 15,11"
+],
+"congreso/raul-diaz-marin": [
+"Uruñuela 15,11"
+],
+"congreso/patricia-otero-rodriguez": [
+"Burela 15"
+],
+"andalucia/antonio-saldana-moreno": [
+"Jerez de la Frontera 19,15,11"
+],
+"congreso/maria-de-la-cabeza-ruiz-solas": [
+"Villaviciosa de Odón 19,15"
+],
+"andalucia/jessica-trujillo-perez": [
+"Alhaurín de la Torre 23,19"
+],
+"andalucia/patricia-alba-luque": [
+"Alhaurín de la Torre 23,19,11"
+],
+"andalucia/jose-ramon-carmona-sanchez": [
+"Antequera 19,15,11"
+],
+"andalucia/ana-villarejo-gil": [
+"Cuevas del Becerro 23"
+],
+"andalucia/daniel-perez-morales": [
+"Málaga 23,19,15"
+],
+"andalucia/manuel-miguel-cardena-gomez": [
+"Marbella 23,19,15,11"
+],
+"andalucia/sandra-jesus-extremera-lopez": [
+"Torrox 23,19,15,11"
+],
+"andalucia/antonio-sevilla-rodriguez": [
+"Torremolinos 19"
+],
+"andalucia/sandra-gonzalez-garcia": [
+"Alcalá de Guadaíra 23,19,11"
+],
+"canarias/astrid-maria-perez-batista": [
+"Arrecife 23,19,15",
+"Cabildo de Lanzarote 11,07,03"
+],
+"congreso/andres-alberto-rodriguez-almeida": [
+"Las Palmas de Gran Canaria 23"
+],
+"canarias/nicasio-jesus-galvan-sasia": [
+"Las Palmas de Gran Canaria 23"
+],
+"canarias/fernando-ensenat-bueno": [
+"Puerto del Rosario 23,19"
+],
+"canarias/marcos-antonio-bergaz-villalba": [
+"Teguise 23,19",
+"Cabildo de Lanzarote 19,15"
+],
+"canarias/carmen-rosa-hernandez-jorge": [
+"Telde 23,19,15,11"
+],
+"canarias/manuel-ramon-plasencia-barroso": [
+"Alajeró 23,19,15,11"
+],
+"canarias/jacob-anis-qadri-hijazo": [
+"Barlovento 23,19,15,11"
+],
+"canarias/jorge-tomas-gonzalez-cabrera": [
+"Breña Alta 23,11",
+"Cabildo de La Palma 15,11,07"
+],
+"canarias/jonathan-de-felipe-lorenzo": [
+"Breña Alta 23,19,15,11"
+],
+"canarias/alicia-vanoostende-simili": [
+"Los Llanos de Aridane 23,19",
+"Cabildo de La Palma 19,15"
+],
+"canarias/jose-javier-perez-llamas": [
+"Los Llanos de Aridane 23"
+],
+"canarias/francisco-linares-garcia": [
+"La Orotava 23,19,15,11"
+],
+"canarias/raquel-noemi-diaz-y-diaz": [
+"Cabildo de La Palma 19"
+],
+"congreso/cristina-valido-garcia": [
+"El Rosario 23",
+"Cabildo de Tenerife 15,11,07,03"
+],
+"canarias/melodie-mendoza-rodriguez": [
+"Cabildo de La Gomera 15"
+],
+"canarias/patricia-hernandez-gutierrez": [
+"Santa Cruz de Tenerife 23,19"
+],
+"canarias/jose-manuel-bermudez-esparza": [
+"Santa Cruz de Tenerife 23,19,15,11",
+"Cabildo de Tenerife 07,03"
+],
+"canarias/jose-alberto-diaz-estebanez-leon": [
+"Santa Cruz de Tenerife 23,15"
+],
+"canarias/miguel-yonathan-martin-fumero": [
+"Santiago del Teide 11"
+],
+"canarias/nira-fierro-diaz": [
+"Tacoronte 15"
+],
+"canarias/diana-lorenzo-brito": [
+"Tijarafe 23,19"
+],
+"canarias/jesus-ramon-ramos-chinea": [
+"Valle Gran Rey 15"
+],
+"congreso/pablo-perez-coronado": [
+"Segovia 19,11"
+],
+"andalucia/maria-marquez-romero": [
+"San Juan del Puerto o Calañas 11"
+],
+"andalucia/jose-ricardo-garcia-roman": [
+"Carmona 23,19,15"
+],
+"andalucia/alejandro-moyano-molina": [
+"Castilleja de Guzmán 23,19,15"
+],
+"andalucia/marta-alonso-lappi": [
+"Mairena del Aljarafe 23,19,15,11"
+],
+"congreso/trinidad-carmen-argota-castro": [
+"La Rinconada 23,19,15,11"
+],
+"andalucia/minerva-salas-lopez": [
+"Sevilla 23",
+"Espartinas 15"
+],
+"andalucia/maria-cristina-pelaez-izquierdo": [
+"Sevilla 23,19"
+],
+"congreso/luis-alfonso-rey-de-las-heras": [
+"Soria 23,19,15,11"
+],
+"congreso/isabel-rodriguez-garcia": [
+"Puertollano 19"
+],
+"cataluna/joaquim-calatayud-casals": [
+"Les Borges del Camp 23,19,15,11"
+],
+"cataluna/lidia-ferre-ferre": [
+"La Sénia 23,11"
+],
+"cataluna/irene-aragones-gracia": [
+"Mont-roig del Camp 23,19,15"
+],
+"congreso/andreu-martin-martinez": [
+"Reus 19,15,11"
+],
+"cataluna/albert-salvado-fernandez": [
+"La Ràpita 23,19,15,11"
+],
+"cataluna/ivana-martinez-valverde": [
+"Tarragona 15"
+],
+"cataluna/javier-ramirez-gutierrez": [
+"Torredembarra 23,19,15"
+],
+"cataluna/christian-soriano-garcia": [
+"El Vendrell 23,19"
+],
+"cataluna/irene-negre-i-estorach": [
+"L'Aldea 23,19"
+],
+"congreso/jose-alberto-herrero-bono": [
+"Calanda 23,19,15,11"
+],
+"congreso/sergio-gutierrez-prieto": [
+"Escalona 23,15,11"
+],
+"congreso/jose-manuel-velasco-retamosa": [
+"Toledo 23,15"
+],
+"congreso/milagros-tolon-jaime": [
+"Toledo 23,19,15"
+],
+"congreso/carmen-martinez-ramirez": [
+"Quart de Poblet 19,15,11"
+],
+"congreso/agueda-mico-mico": [
+"L'Olleria 11"
+],
+"congreso/jose-enrique-nunez-guijarro": [
+"Madrid 11"
+],
+"congreso/felix-de-las-cuevas-cortes": [],
+"congreso/oscar-clavell-lopez": [
+"La Vall d'Uixó 15,11"
+],
+"congreso/marta-gracia-blanco": [
+"La Almunia de Doña Godina 23,19,15"
+],
+"andalucia/manuel-guzman-de-la-roza": [
+"Almería 19,15,11"
+],
+"congreso/rafael-antonio-hernando-fraile": [],
+"congreso/juan-antonio-lorenzo-cazorla": [
+"Serón 19,15,11"
+],
+"andalucia/paula-de-los-angeles-badanelli-berriozabal": [
+"Córdoba 19"
+],
+"andalucia/mariano-garcia-castillo": [
+"Puebla de Don Fadrique 19,15,11"
+],
+"andalucia/jesus-manuel-estrella-martinez": [
+"Andújar 15,11"
+],
+"andalucia/manuel-santiago-bonilla-hidalgo": [
+"Jaén 19,15"
+],
+"andalucia/rafael-alfonso-recio-fernandez": [
+"Camas 19,15,11"
+],
+"congreso/jose-vicente-mari-boso": [
+"Eivissa 19"
+],
+"canarias/david-jesus-toledo-niz": [
+"Arrecife 19"
+],
+"canarias/oswaldo-betancort-garcia": [
+"Teguise 19,15,11",
+"Cabildo de Lanzarote 23"
+],
+"canarias/sonsoles-martin-jimenez": [
+"Telde 19,15,11"
+],
+"canarias/yaiza-lopez-landi": [
+"San Cristóbal de La Laguna 19"
+],
+"canarias/juan-manuel-garcia-casanas": [
+"Valverde 19,15,11",
+"Cabildo de El Hierro 23"
+],
+"congreso/antidio-fagundez-campo": [
+"Zamora 19,15"
+],
+"cataluna/jordi-riba-colom": [
+"Igualada 15,11"
+],
+"cataluna/lluis-puig-gordi": [
+"Terrassa 19"
+],
+"congreso/marta-madrenas-i-mir": [
+"Girona 19,15,11"
+],
+"cataluna/joaquim-paladella-curto": [
+"Batea 19,15,11"
+],
+"cataluna/albert-batet-i-canadell": [
+"Valls 15,11"
+],
+"congreso/cristina-abades-martinez": [
+"Lugo 19"
+],
+"congreso/maria-adrio-taracido": [],
+"congreso/juan-jose-aizcorbe-torra": [
+"Pozuelo de Alarcón 19"
+],
+"andalucia/juan-jose-salvador-gimenez": [
+"Pechina 11"
+],
+"andalucia/ana-mestre-garcia": [
+"Sanlúcar de Barrameda 15",
+"Cádiz 11"
+],
+"andalucia/ernesto-alba-aragon": [
+"Conil de la Frontera 15,11"
+],
+"andalucia/maria-beatriz-jurado-fernandez-de-cordoba": [
+"Córdoba 11"
+],
+"congreso/jose-antonio-rodriguez-salas": [
+"Jun 15,11"
+],
+"andalucia/olga-manzano-perez": [
+"Cuevas del Campo 11"
+],
+"andalucia/maria-dolores-lopez-gabarro": [
+"Valverde del Camino 15,11"
+],
+"canarias/poli-suarez-nuez": [
+"Moya 15"
+],
+"congreso/maria-dolores-corujo-berriel": [
+"San Bartolomé 15,11",
+"Cabildo de Lanzarote 23,19"
+],
+"canarias/rosa-bella-cabrera-noda": [
+"Pájara 15,11"
+],
+"canarias/natalia-esther-santana-santana": [
+"Telde 15"
+],
+"canarias/maria-tamara-raya-rodriguez": [
+"Puerto de la Cruz 15,11"
+],
+"canarias/nieves-lady-barreto-hernandez": [
+"Villa de Mazo 15,11",
+"Cabildo de La Palma 19"
+],
+"congreso/sergio-carlos-matos-castro": [
+"Santa Cruz de La Palma 15,11",
+"Cabildo de La Palma 23"
+],
+"canarias/manuel-jesus-abrante-brito": [
+"Santa Cruz de La Palma 15,11"
+],
+"congreso/hector-palencia-rubio": [
+"Ávila 15,11"
+],
+"congreso/esther-pena-camarero": [
+"Modúbar de la Emparedada 11"
+],
+"congreso/jose-luis-aceves-galindo": [
+"Coca 11"
+],
+"cataluna/alberto-villagrasa-gil": [
+"Barcelona 11"
+],
+"cataluna/sara-jaurrieta-guarner": [
+"Barcelona 11"
+],
+"congreso/carina-mejias-sanchez": [
+"Barcelona 15"
+],
+"cataluna/lorena-roldan-suarez": [
+"Tarragona 15"
+],
+"congreso/carlos-javier-floriano-corrales": [],
+"andalucia/pablo-jose-venzal-contreras": [
+"Almería 11"
+],
+"congreso/maria-luisa-faneca-lopez": [
+"Isla Cristina 11"
+],
+"andalucia/manuel-andres-gonzalez-rivera": [
+"Lepe 11"
+],
+"andalucia/maria-de-los-angeles-ferriz-gomez": [
+"La Carolina 11"
+],
+"andalucia/carolina-espana-reina": [
+"Málaga 11"
+],
+"andalucia/maria-angeles-prieto-rodriguez": [
+"Coripe 11"
+],
+"canarias/carlos-antonio-ester-sanchez": [
+"Las Palmas de Gran Canaria 11",
+"Cabildo de Gran Canaria 15"
+],
+"canarias/sebastian-franquis-vera": [
+"Las Palmas de Gran Canaria 11"
+],
+"canarias/luis-alberto-campos-jimenez": [
+"Santa Lucía de Tirajana 11"
+],
+"canarias/fernando-clavijo-batlle": [
+"San Cristóbal de La Laguna 11"
+],
+"canarias/gustavo-adolfo-matos-exposito": [
+"San Cristóbal de La Laguna 11"
+],
+"canarias/manuel-fumero-garcia": [
+"Vilaflor 11"
+],
+"congreso/angel-ibanez-hernando": [
+"Burgos 11"
+],
+"congreso/tomas-cabezon-casas": [
+"Soria 11"
+],
+"cataluna/guillem-mateo-sellas": [
+"Pineda de Mar 11"
+],
+"congreso/manuel-cobo-vega": [
+"Madrid 11"
+],
+"congreso/caridad-rives-arcayna": [
+"Cartagena 11"
+],
+"congreso/alberto-ibanez-mezquita": [
+"Vila-real 11"
+],
+"canarias/maria-isabel-saavedra-hierro": [
+"Cabildo (Las Palmas) 19"
+],
+"canarias/casimiro-curbelo-curbelo": [
+"Cabildo de La Gomera 23,19,15,11,07,03"
+],
+"canarias/miguel-angel-perez-del-pino": [
+"Cabildo (Las Palmas) 19"
+],
+"canarias/manuel-hernandez-cerezo": [
+"Cabildo (Las Palmas) 19"
+],
+"canarias/elena-manez-rodriguez": [
+"Cabildo (Las Palmas) 15"
+],
+"canarias/lucia-olga-tejera-rodriguez": [
+"Cabildo (Las Palmas) 15"
+],
+"canarias/natalia-del-carmen-evora-soto": [
+"Cabildo de Fuerteventura 15,11,07"
+],
+"canarias/mario-cabrera-gonzalez": [
+"Cabildo de Fuerteventura 11,07,03"
+],
+"andalucia/jose-aurelio-aguilar-roman": [],
+"congreso/obdulia-taboadela-alvarez": [],
+"congreso/carmen-funez-de-gregorio": [],
+"canarias/marcos-francisco-hernandez-guillen": []
+}
