@@ -1,0 +1,281 @@
+=Parlamento de Galicia|Parl. Galicia|https://www.parlamentodegalicia.es/sitios/web/transparencia/DeclaracionsDeBens/|https://www.parlamentodegalicia.gal/Transparencia/DeclaracionsDeBens
+@congreso/alberto-nunez-feijoo
+#2013-03-04|1|Núñez Feijoo, Alberto_090004542.pdf|Soltero||21434.24
+R s Xunta de Galicia=76765
+R d Dividendos de Telefónica=114
+R i Intereses de depósitos bancarios=3459.78
+R o Alquiler de un inmueble=10800
+I v;Madrid;2001;;compra
+I v;Pontevedra:Vigo;2001;;compra
+I g;Pontevedra:Vigo;2001;;compra
+I r;A Coruña;1992;;compra;;Finca rústica;r
+I r;Pontevedra:Moaña;2007;;compra;;Finca urbana
+C Depósito a plazo fijo y cuenta corriente=122277.96
+A 75 acciones de Telefónica=828
+V 2011;Citroën C-Crosser
+O Planes de pensiones=89604.26
+P Préstamo hipotecario de la vivienda;2001;270000;76726.56
+#2016-10-19|0|100000282.pdf|Soltero||20121.88
+R s Xunta de Galicia=75340.98
+R d Dividendos de Telefónica=31.20
+R i Intereses de depósitos bancarios=2036.75
+R o Alquiler de un inmueble=10800
+I v;Madrid;2001;;compra;;;;188067.23
+I v;Pontevedra:Vigo;2001;;compra;;;;39462.60
+I g;Pontevedra:Vigo;2001;;compra;;;;4091.02
+I v;Pontevedra:Moaña;2016;;compra;;En construcción. Valor catastral pendiente
+I r;A Coruña:Ames;1992;;compra;;Finca rústica. Valor catastral pendiente;r
+C Depósito a plazo fijo y cuenta corriente=174350
+A 75 acciones de Telefónica=664.80
+V 2011;Citroën C-Crosser
+O Planes de pensiones=143264.64
+P Préstamo hipotecario de la vivienda;2001;270000;31905.77
+#2016-10-24|2|Núñez Feijóo, Alberto_100000449.pdf|Soltero||20121.88
+=
+#2019-07-26|1|100052975.pdf|Soltero||22064.71
+R s Xunta de Galicia=81124.08
+R d Dividendos de Telefónica=33.20
+R o Alquiler de un inmueble=12300
+I v;Madrid;2001;;compra;;;;188067.23
+I v;Pontevedra:Vigo;2001;;compra;;;;39462
+I g;Pontevedra:Vigo;2001;;compra;;;;4091.02
+I v;Pontevedra:Moaña;2017;;compra;;Valor catastral pendiente
+I r;A Coruña:Ames;1992;;compra;;Finca rústica. Valor catastral pendiente;r
+C Depósitos=118735
+A 75 acciones de Telefónica=590.25
+O Planes de pensiones=165651
+P Préstamo de la vivienda;2001;270000;5007
+P Préstamo de la vivienda;2018;238000;238000
+#2020-08-04|2|110000360.pdf|Soltero||22928.73
+R s Xunta de Galicia=83381.52
+R d Dividendos de Telefónica=33.20
+R i Intereses=26.25
+R o Alquiler de un inmueble=12600
+I v;Madrid;2001;;compra;;;;188067.23
+I v;Pontevedra:Vigo;2001;;compra;;;;39462
+I g;Pontevedra:Vigo;2001;;compra;;;;4091.02
+I v;Pontevedra:Moaña;2017;;compra;;Valor catastral pendiente
+I r;A Coruña:Ames;1992;;compra;;Finca rústica. Valor catastral pendiente;r
+C Depósitos=143796
+A 75 acciones de Telefónica=325
+O Planes de pensiones=175797
+P Préstamo de la vivienda;2018;238000;238000
+#2020-08-04|0|110000361.pdf|Soltero||22928.73
+=
+#2022-06-06|2|110035645.pdf|Soltero||69231.43
+R s Xunta de Galicia=85601.86
+R i Rendimientos del capital mobiliario=705.29
+R o Alquiler de un inmueble=5119.24
+R o Ganancias patrimoniales=183861.65
+I v;Madrid;2001;;compra;;;;188067.23
+I v;Pontevedra:Vigo;2001;;compra;;;;39462
+I g;Pontevedra:Vigo;2001;;compra;;;;4091.02
+I r;A Coruña:Ames;1992;;compra;;Finca rústica. Valor catastral pendiente;r
+C Depósitos=207420
+A 97 acciones de Telefónica=455
+A 2.500 acciones de Inditex=51050
+O Planes de pensiones=190547
+O Fondo de inversión Abanca=481500
+@congreso/francisco-jose-conde-lopez
+#2016-10-19|0|100000274.pdf|Casado|Gananciales|18300.84
+R s Sueldo de conselleiro=60878.52
+R s Asistencias a Xesgalicia=5180.11
+R s Asistencias al Igape=2932.37
+R i Rendimientos del capital mobiliario=166.14
+I v;Madrid;2014;50;compra;;;;167772.40
+C Cuentas corrientes=5868.48
+V 1998;Rover 400;1160
+V 2009;Volkswagen Touran;9750
+O Plan de pensiones=13775.06
+O ~Seguro de vida=150000
+P Préstamo hipotecario;2016;260000;253870
+N Las cifras son el valor total, sin tener en cuenta el régimen de gananciales.
+#2020-08-06|2|110000396.pdf|Casado|Gananciales|22442.79
+R s Sueldo de conselleiro=66988.98
+R s Asistencias a Xesgalicia=5180.11
+R s Asistencias al Igape=5445.83
+R o Imputación de renta inmobiliaria=922.75
+I v;Madrid;2014;50;compra;;;;167772.40
+C Cuentas corrientes=5199.17
+V 1998;Rover 400;1130
+V 2009;Volkswagen Touran;2522
+P Préstamo hipotecario;2014;260000;220582.29
+N Las cifras son el valor total, sin tener en cuenta el régimen de gananciales. Tiene pendiente de repartir una herencia, con una base de 151.741,22 €.
+#2020-08-06|0|110000398.pdf|Casado|Gananciales|22442.79
+=
+@congreso/jose-ramon-gomez-besteiro
+#2024-03-08|0|120000136.pdf|Casado|Separación de bienes|12690.77
+R s Honorarios=15900
+R s Sueldos=41899
+I v;Lugo;2023;33;herencia
+I v;Lugo;2005;;compra;gananciales
+I v;Lugo;2013;;herencia;nuda propiedad
+I o;Lugo;2013;;herencia;nuda propiedad;Almacén
+I r;Lugo;2013;;herencia;nuda propiedad;Solar
+C Cuatro cuentas corrientes=265196.19
+V 2011;Vespa Piaggio 125
+O Fondo acumulado en la Mutualidad de la Abogacía=47388.89
+@congreso/manuel-lago-penas
+#2016-10-11|0|100000113.pdf|Casado|Gananciales|15825.47
+R s Rendimiento neto del trabajo=57107.05
+R i Intereses de cuentas=178.14
+I v;A Coruña;1992;;compra;gananciales;;;66077.59
+I v;Lugo;2010;;compra;gananciales;Casa;;4665.12
+C Cuentas corrientes y de ahorro=75493.41
+V 2016;BMW Serie 2 Active Tourer
+O Fondo colectivo de pensiones=1632.70
+#2020-01-27|2|100062571.pdf|Casado|Gananciales|
+R i Intereses de cuentas=125.32
+I v;A Coruña;1992;;compra;gananciales;;;66077.59
+I v;Lugo;2010;;compra;gananciales;Casa;;4665.12
+C Cuentas corrientes y de ahorro=113656
+V 2016;BMW Serie 2 Active Tourer
+@congreso/patricia-otero-rodriguez
+#2018-08-22|0|-|Soltero||582.94
+R s Dedicación parcial en el Ayuntamiento de Burela=12345.16
+R o Rendimientos netos=2092.09
+C Cuentas corrientes=2272.55
+V 2006;Volkswagen Golf FSI 1.6
+P Préstamo empresarial BBVA;2017;20000;17466.55
+#2019-06-13|1|100051456.pdf
+* Solo comunica un préstamo personal nuevo: 26.221 €, y le quedaban 23.260,14 €
+#2020-03-10|2|100063705E.pdf|Soltero||1149.66
+C Cuenta corriente BBVA=3027.15
+V 2006;Volkswagen Golf FSI 1.6
+P Préstamo BBVA;2017;20000;12444.93
+P Préstamo BBVA;2018;26221;18657.96
+#2020-08-05|0|110000392.pdf
+* No se ha podido pasar aquí: el documento oficial está mal grabado
+#2022-02-14|1|110030518.pdf
+* Solo comunica la compra de un Audi Q3 Sportback financiado (51.317,88 €) y lo que le quedaba de dos préstamos (5.982,33 € y 5.993,42 €)
+#2024-03-11|2|120000177.pdf|Soltero||9853.68
+C Cuenta corriente=4593.85
+V 2021;Audi Q3 Sportback
+N El coche lo financia con Volkswagen Bank a 4 años, con opción de futuro. No pone cuánto debe.
+@congreso/alvaro-perez-lopez
+#2016-10-19|0|100000283.pdf|Casado|Gananciales|12394.77
+R s Xunta de Galicia=52835
+R s Sogama=2805
+I v;A Coruña;2006;50;compra;;;;47127.24
+I g;A Coruña;2006;50;compra;;;;4527
+C Cuenta corriente, ganancial al 50 %=9582
+A Acciones de Telefónica y del R. C. Deportivo=6723
+V 2013;Opel Astra;9184
+P Préstamo hipotecario Santander (50 %);2006;220000;70937
+#2016-11-23|2|100001533.pdf|Casado|Gananciales|12394.77
+R s Xunta de Galicia=52835
+R s Sogama=2805
+I v;A Coruña;2006;50;compra;;;;47127.24
+I g;A Coruña;2006;50;compra;;;;4527
+C Cuenta corriente, ganancial al 50 %=7225.16
+A Acciones de Telefónica y del R. C. Deportivo=6341.22
+V 2013;Opel Astra;9184
+P Préstamo hipotecario Santander (50 %);2006;220000;70387.02
+#2021-12-21|2|110026372.pdf|Casado|Gananciales|15158.27
+R s Xunta de Galicia=58728.58
+R s Sogama=2550
+R s Xesgalicia=5180.11
+R d Dividendos de Telefónica=300.80
+I v;A Coruña;2006;50;compra;;;;47127.24
+I g;A Coruña;2006;50;compra;;;;4527
+C Cuenta corriente, ganancial al 50 %=25390
+A Acciones de Telefónica y del R. C. Deportivo=3016.73
+V 2013;Opel Astra;4592
+P Préstamo hipotecario Santander (50 %);2006;220000;57332.20
+@congreso/pedro-puy-fraga
+#2013-03-04|1|Puy Fraga, Pedro_090004550.pdf|Casado|Separación de bienes|5960.16
+R s Trienios de la Universidad de Santiago=3950.94
+R i Intereses de cuentas bancarias=407.70
+I v;A Coruña;1998;66;compra;;Vivienda unifamiliar con finca. Compra y autoconstrucción
+C Depósito a plazo y cuenta de ahorro=20763.77
+A Plan de pensiones=6543.96
+V 2006;Renault Scenic 1.9
+V 1992;Moto Sanglas 400
+P Préstamo hipotecario;1999;180303.63;53542.45
+#2016-10-19|0|100000285.pdf|Casado|Separación de bienes|14075.78
+R s Trienios de la Universidad de Santiago=4515.36
+I v;A Coruña;1998;66;compra;;Vivienda unifamiliar con finca. Compra y autoconstrucción;;133818.94
+C Cuenta de ahorro y plan de pensiones de la universidad=28250.33
+V 2015;Renault Scenic
+V 1992;Moto Sanglas 400
+P Préstamo con garantía hipotecaria Abanca;1999;180303.63;23965.29
+#2016-10-24|2|Puy Fraga, Pedro_100000450.pdf|Casado|Separación de bienes|14075.78
+=
+#2019-02-15|1|100046397.pdf
+* Solo comunica que hereda el 9,747 % de una vivienda con finca en A Coruña, con un valor catastral de 184.541,63 €
+#2020-06-01|1|100064293.pdf
+* Solo comunica que vende un Renault Scenic por 1.000 € y compra un Audi Q5 por 27.200 €, de ellos 14.000 € financiados
+#2020-07-28|0|110000156.pdf|Casado|Separación de bienes|15421.27
+R s Trienios de funcionario de la universidad=6001.71
+I v;A Coruña;1998;66;compra;;Vivienda unifamiliar con finca. Compra y autoconstrucción;;133818.94
+I v;A Coruña;2019;9.747;herencia;;Vivienda unifamiliar con finca;;184541.63
+C Cuenta de ahorro y plan de pensiones de la universidad=37982.16
+V 2020;Audi Q5 Advanced
+P Préstamo con garantía hipotecaria;1999;180303.63;10768.28
+P Financiación del coche con VW Finance;2020;14000;14000
+#2020-07-30|2|110000192.pdf|Casado|Separación de bienes|15421.27
+=
+@congreso/rosa-quintana-carballo
+#2016-10-19|0|100000286.pdf|Casado|Separación de bienes|19700.15
+R s Percepciones de tipo salarial=66605.12
+I v;A Coruña;1994;;;;Casa;;22991.30
+I v;A Coruña;2008;50;;;Apartamento;;17122.75
+I v;A Coruña;2009;50;;;Apartamento;;11863.74
+C Cuentas corrientes y de ahorro=36000
+V 2014;Volkswagen Golf
+P Préstamo hipotecario de vivienda;2008;77000;64763.54
+P Préstamo hipotecario de vivienda;2009;76972.10;61278.60
+#2019-03-07|1|100047422.pdf
+* Solo comunica una herencia en Ourense: la mitad de una vivienda y de un garaje (54.532,54 € y 10.002,63 € de valor catastral), siete fincas rústicas pequeñas en nuda propiedad y 906 acciones del Banco Popular (764,66 €)
+#2020-07-31|0|110000287.pdf|Casado|Separación de bienes|20054.98
+R s Percepciones de tipo salarial=71984.72
+I v;A Coruña;1994;;;;Casa;;22991.30
+I v;A Coruña;2008;50;;;Apartamento;;17122.75
+I v;A Coruña;2009;50;;;Apartamento;;11863.74
+C Cuentas corrientes y de ahorro=24172.28
+P Préstamo hipotecario de vivienda;2008;77000;57332.15
+P Préstamo hipotecario de vivienda;2009;76972.10;45578.36
+N Adjunta los documentos del impuesto de sucesiones de una herencia.
+@congreso/miguel-tellado-filgueira
+#2013-03-04|1|Tellado Filgueira, Miguel_090004557.pdf|Casado|Gananciales|11141.48
+R s Sueldo de la Xunta de Galicia, de enero a junio=18461
+R s Sueldo del Ayuntamiento de Ferrol, de junio a diciembre=18846
+R i Intereses de cuentas=0.52
+I v;A Coruña;;;;gananciales
+I g;A Coruña;;;;gananciales
+C Cuentas corrientes y de ahorro=6932
+V 2008;Citroën C4 Picasso
+V 2012;Peugeot 207
+P Préstamo hipotecario de la vivienda habitual, Bankia;2008;133991;120697
+#2016-10-19|0|100000290.pdf|Casado|Gananciales|
+R s Nómina del Parlamento de Galicia=52972
+R i Intereses de cuentas=47.19
+I v;A Coruña;2004;;;gananciales;;;86152.13
+I g;A Coruña;2004;;;gananciales;;;12342.23
+C Cuentas corrientes y plan de pensiones=35854
+V 2008;Citroën C4 Picasso
+V 2012;Peugeot 207
+P Préstamo hipotecario;2008;133991;105389
+#2016-10-24|2|Tellado Filgueira, Miguel Angel_100000453.pdf|Casado|Gananciales|
+=
+#2018-09-10|1|100036288.pdf
+* Solo comunica que cambia el Citroën C4 Picasso por un Citroën C4 SpaceTourer y pide un préstamo de 15.127,15 €
+#2020-07-30|2|110000210.pdf|Casado|Gananciales|
+I v;A Coruña;2004;;;gananciales;;;86152.13
+I g;A Coruña;2004;;;gananciales;;;12342.23
+C Cuentas corrientes y plan de pensiones=24200
+V 2018;Citroën C4 SpaceTourer
+V 2012;Peugeot 207
+P Préstamo hipotecario;2008;133991;88280
+P Préstamo personal;2018;15127.15;11983
+#2020-07-30|0|110000213.pdf|Casado|Gananciales|
+=
+#2022-06-20|2|110036230.pdf|Casado|Gananciales|
+I v;A Coruña;2004;50;compra;;;;86152.13
+I g;A Coruña;2004;50;compra;;;;12342.23
+I v;A Coruña;2022;7;herencia;;;;3482.14
+C Cuentas corrientes y plan de pensiones=19400
+V 2018;Citroën C4 SpaceTourer
+V 2012;Peugeot 207
+P Préstamo hipotecario;2008;133991;78000
+P Préstamo personal;2018;15127.15;10000
