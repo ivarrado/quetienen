@@ -14,6 +14,7 @@ for k,L in J.items():
 an=json.load(open(HT+'andalucia-12.json')) if os.path.exists(HT+'andalucia-12.json') else {}
 lo=json.load(open(HT+'locales.json')) if os.path.exists(HT+'locales.json') else {}
 ot=json.load(open(HT+'otros.json')) if os.path.exists(HT+'otros.json') else {}
+le=json.load(open(HT+'congreso-leidas.json')) if os.path.exists(HT+'congreso-leidas.json') else {}
 co=json.load(open(HT+'congreso.json')) if os.path.exists(HT+'congreso.json') else {}
 for V in P.values():
     for k,r in V:
@@ -29,7 +30,7 @@ for V in P.values():
         for leg,L in (co.get(f"{k}/{r['id']}") or {}).items():
             for u in L:
                 m=re.search(r'_(\d{3})_e_\d+_(\d{4})(\d\d)(\d\d)',u)
-                if m: pon(k,r,{'f':f'{m[2]}-{m[3]}-{m[4]}','t':{'000':0,'002':2}.get(m[1],1),'u':W+u,'oi':'congreso','o':f'Congreso, {leg} legislatura'})
+                if m: pon(k,r,{'f':f'{m[2]}-{m[3]}-{m[4]}','t':{'000':0,'002':2}.get(m[1],1),'u':W+u,'oi':'congreso','o':f'Congreso, {leg} legislatura',**copy.deepcopy(le.get(u,{}))})
 for v in H.values(): v['docs'].sort(key=lambda d:d['f'])
 json.dump(H,open(R+'/data/historial.json','w'),ensure_ascii=False,separators=(',',':'))
 print(len(H),'personas',sum(len(v['docs']) for v in H.values()),'documentos',sum('s' in d for v in H.values() for d in v['docs']),'leídos',os.path.getsize(R+'/data/historial.json')//1024,'KB')

@@ -61,5 +61,20 @@ for q,legs in L.items():
             if d.get('falta'): e['falta']=1
             if not full: e['par']=1
             OUT[u]=e; n['leídas']+=1
+LU={'Asturlas':('Asturias',None),'Ripoll':('Girona','Ripoll'),'Viveiro':('Lugo','Viveiro'),'Madrd':('Madrid',None),'Motilla del Palancar':('Cuenca','Motilla del Palancar'),'Motilla del P.':('Cuenca','Motilla del Palancar'),"Lal Vall D'Uixó":('Castellón',"La Vall d'Uixó"),"La Vall D'Uixó":('Castellón',"La Vall d'Uixó"),"La Vall D'Uixo":('Castellón',"La Vall d'Uixó"),
+'Valtadolid':('Valladolid',None),'Gunuuda':('Granada',None),'Puerto de Santa Maria':('Cádiz','El Puerto de Santa María'),'Diabougou-Senagal':('Extranjero','Senegal'),'Diabougou-Senegal':('Extranjero','Senegal'),'Joal':('Extranjero','Senegal'),'Isla Cristina':('Huelva','Isla Cristina'),'Bellpuig':('Lleida','Bellpuig'),'Juin':('Granada','Jun'),'Calpe':('Alicante','Calpe'),
+'Lucena del Cid':('Castellón','Lucena del Cid'),'Gerona':('Girona',None),'Lérida':('Lleida',None),'Quart':('Valencia','Quart de Poblet'),'Villareal':('Castellón','Vila-real'),'Villarreal':('Castellón','Vila-real'),'Padron':('A Coruña','Padrón'),'Abenojar':('Ciudad Real','Abenójar')}
+VE=[(r'(?i)audi (as|46)\b','Audi A6'),(r'(?i)audi (44|4)\b','Audi A4'),(r'(?i)qashqa!','Qashqai'),(r'(?i)td!|ts!|cd\]',lambda m:{'td!':'TDI','ts!':'TSI','cd]':'CDI'}[m[0].lower()]),(r'^W Golf','VW Golf'),(r'Zá4','Z4'),(r'1x35','ix35'),(r'(?i)volvo x90','Volvo XC90'),(r'XC860','XC60'),(r'(?i)citro[eéó]n','Citroën'),(r'Cllo','Clio'),(r'\bSl\b','SL'),(r'(?i)^veh[ií]culo:? (modelo |marca |de km o marca )?(?=\S)',''),(r'(?i)^(marca|modelo) ',''),(r'(?i)jaguar f ?page','Jaguar F-Pace'),(r'VT125c','VT 125 C'),(r'125€','125 C')]
+for e in OUT.values():
+    if 's' not in e: continue
+    for y in e['s']['inm']:
+        if y.get('l') in LU: q,w=LU[y['l']]; y['p']=q; y.pop('l'); y.update({'l':w} if w else {})
+    e['s']['veh']=[y for y in e['s']['veh'] if not re.search(r'no existen|se remite|^50% veh',y['d'],re.I)]
+    for y in e['s']['veh']:
+        for r1,r3 in VE: y['d']=re.sub(r1,r3,y['d'])
+        y['d']=y['d'][:1].upper()+y['d'][1:]
+    for k in('pre','val','otros'):
+        for y in e['s'][k]: y['d']=re.sub(r'\s*\b\d{9,}\b','',y['d'])
+    e['m']=x['metr'](e['s'])
 json.dump(OUT,open(HI+'congreso-leidas.json','w'),ensure_ascii=False,separators=(',',':')); json.dump(g['DUD'],open(W+'dudosas.json','w'),ensure_ascii=False); json.dump(OBS,open(W+'obs.json','w'),ensure_ascii=False,indent=0)
 print(dict(n),'cifras dudosas',len(g['DUD']),'observaciones',len(OBS)); [print(a) for a in AV]
