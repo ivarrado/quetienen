@@ -5,7 +5,8 @@ window.DOCS = window.DOCS || {};
 window.PD1 = async u => {
   if (DOCS[u]) return DOCS[u];
   if (!window.PJS) { window.PJS = await import('https://cdnjs.cloudflare.com/ajax/libs/pdf.js/4.10.38/pdf.min.mjs'); PJS.GlobalWorkerOptions.workerSrc = URL.createObjectURL(new Blob([await (await fetch('https://cdnjs.cloudflare.com/ajax/libs/pdf.js/4.10.38/pdf.worker.min.mjs')).text()], { type: 'text/javascript' })) }
-  const r = await fetch(u), b = new Uint8Array(await r.arrayBuffer()); if (b[0] !== 37) throw Error('no es PDF ' + r.status + ' ' + r.headers.get('content-type'));
+  let r = await fetch(u); if (/html/.test(r.headers.get('content-type'))) { const v = (await r.text()).match(/\/preview\/pdf\/[^"']+/); if (v) r = await fetch(v[0]) }
+  const b = new Uint8Array(await r.arrayBuffer()); if (b[0] !== 37) throw Error('no es PDF ' + r.status + ' ' + r.headers.get('content-type'));
   return DOCS[u] = await PJS.getDocument({ data: b }).promise;
 };
 window.LT = async (u, a = 1, z = 99) => {
@@ -43,3 +44,6 @@ window.DI = async (G, corta = 230) => {
   }
   return o.join('\n');
 };
+// sedes de Gestiona (sedelectronica.es): pulsa los apartados del portal de transparencia uno tras otro
+window.GE = async rx => { const a = [...document.querySelectorAll('a')].find(x => new RegExp(rx, 'i').test(x.textContent.replace(/\s+/g, ' '))); if (!a) return 'no está: ' + LI('\\(\\s*\\d+'); setTimeout(() => a.click(), 60); return 1 };
+window.LI = (rx = '\\(\\s*\\d+', n = 40) => JSON.stringify([location.href, [...document.querySelectorAll('a')].map(x => [x.textContent.replace(/\s+/g, ' ').trim().slice(0, 110), x.href.endsWith('#') ? '' : x.href]).filter(x => new RegExp(rx, 'i').test(x[0])).slice(0, n)]);
