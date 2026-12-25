@@ -31,5 +31,5 @@ for k,(h,r,b,bd,he,hi,fr,al) in T.items():
             if con(v[a],v[c])<m: print('POCO CONTRASTE',k,q,a,c,round(con(v[a],v[c]),2))
     if con(he,hi)<5.5: print('CABECERA',k,round(con(he,hi),2))
     J=lambda v:';'.join(f'--{a}:{c}' for a,c in v.items())
-    o.append(f'html[data-inst={k}]{{{J(cl)}}}\n@media (prefers-color-scheme:dark){{html[data-inst={k}]{{{J(os)}}}}}')
+    o.append(f'[data-inst={k}]{{{J(cl)}}}\n@media (prefers-color-scheme:dark){{[data-inst={k}]{{{J(os)}}}}}')
 s=open('css/app.css').read(); s=s.split('/* temas:')[0].rstrip()+'\n/* temas: los escribe herramientas/temas.py */\n'+'\n'.join(o)+'\n'; open('css/app.css','w').write(s); print(len(T),'temas')

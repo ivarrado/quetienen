@@ -19,14 +19,15 @@
 <link rel="preload" href="fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/onest.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="data/congreso-15.json" as="fetch" crossorigin>
-<link rel="stylesheet" href="css/app.css?v=e72d1129">
+<link rel="stylesheet" href="css/app.css?v=471a2a84">
 </head>
 <body>
 <a class="skip" href="#main">Saltar al contenido</a>
 <header class="top">
   <a class="brand" href="#/" aria-label="Qué tienen, inicio"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 15 16 5l11 10v11a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2z" fill="var(--brand)"/><path d="M13.2 14.2a2.9 2.9 0 1 1 4.3 2.5c-1 .6-1.5 1.1-1.5 2.2" fill="none" stroke="#fff" stroke-width="2.3" stroke-linecap="round"/><circle cx="16" cy="22.8" r="1.5" fill="#fff"/></svg><span>quetienen</span></a>
-  <label class="scope"><span class="vh">Institución</span><select id="inst"><option value="congreso">Congreso</option><option value="andalucia">Parlamento andaluz</option><option value="cataluna">Parlamento catalán</option><option value="casareal">Casa Real</option></select></label>
+  <button class="cambia" id="inst" type="button" aria-haspopup="dialog" aria-label="Cambiar de institución"><i></i><span><small>Cortes Generales</small><b>Congreso</b></span><em>Cambiar<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></em></button>
 </header>
+<dialog id="elige" aria-label="Elegir institución"><header><h2>¿Qué quieres ver?</h2><button type="button" aria-label="Cerrar">Cerrar</button></header><div></div></dialog>
 <main id="main" tabindex="-1"><div class="loading" role="status">Cargando las declaraciones…</div></main>
 <nav class="tabs" aria-label="Apartados">
   <a href="#/" data-t="inicio"><i data-i="lista"></i><span>Rankings</span></a>
@@ -37,6 +38,6 @@
 </nav>
 <div class="sheet" id="sheet" hidden></div>
 <noscript><p style="padding:20px">Esta web necesita JavaScript. Las declaraciones originales están en <a href="https://www.congreso.es/es/busqueda-de-diputados">congreso.es</a>.</p></noscript>
-<script src="js/app.js?v=e72d1129" type="module"></script>
+<script src="js/app.js?v=471a2a84" type="module"></script>
 </body>
 </html>

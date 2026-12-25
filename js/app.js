@@ -1,20 +1,20 @@
 // quetienen, por ivarrado. Datos: declaraciones de bienes publicadas por cada institución.
 const INST = [
-  { id: 'congreso', n: 'Congreso de los Diputados', c: 'Congreso', an: '2023 a 2026', archivo: 'data/congreso-15.json', fuente: 'https://www.congreso.es', plano: 'Es el asiento que tenía cada diputado al acabar la legislatura, según las votaciones oficiales del Congreso. La forma del salón sale de un <a href="https://commons.wikimedia.org/wiki/File:Congreso_de_los_Diputados_de_la_XV_Legislatura_de_Espa%C3%B1a.svg" target="_blank" rel="noopener">dibujo libre de Wikimedia Commons</a>, porque el Congreso ha retirado su plano. Los vacíos no tenían diputado.', fotos: 'fotos/', filtros: true,
+  { id: 'congreso', gr: 'Cortes Generales', l: 'Congreso', n: 'Congreso de los Diputados', c: 'Congreso', an: '2023 a 2026', archivo: 'data/congreso-15.json', fuente: 'https://www.congreso.es', plano: 'Es el asiento que tenía cada diputado al acabar la legislatura, según las votaciones oficiales del Congreso. La forma del salón sale de un <a href="https://commons.wikimedia.org/wiki/File:Congreso_de_los_Diputados_de_la_XV_Legislatura_de_Espa%C3%B1a.svg" target="_blank" rel="noopener">dibujo libre de Wikimedia Commons</a>, porque el Congreso ha retirado su plano. Los vacíos no tenían diputado.', fotos: 'fotos/', filtros: true,
     lead: n => `Casas, ahorros, inversiones y préstamos que los ${n} diputados de 2023 a 2026 declararon al Congreso.`,
     hemi: 'Los 350 diputados que terminaron la legislatura. Toca un escaño para ver de quién es.',
     sueldo: 'Lo que le corresponde cobrar al año antes de impuestos: sueldo base, complementos por sus cargos e indemnización para gastos, con las cuantías oficiales de 2026 y 14 pagas. Quien está en el Gobierno cobra el sueldo de su cargo en vez del de diputado.' },
-  { id: 'andalucia', n: 'Parlamento de Andalucía', c: 'Parlamento andaluz', an: 'desde 2026', archivo: 'data/andalucia-13.json', fuente: 'https://www.parlamentodeandalucia.es', fotos: 'fotos/andalucia/', plano: true, catastral: true,
+  { id: 'andalucia', gr: 'Parlamentos autonómicos', l: 'Andalucía', n: 'Parlamento de Andalucía', c: 'Parlamento andaluz', an: 'desde 2026', archivo: 'data/andalucia-13.json', fuente: 'https://www.parlamentodeandalucia.es', fotos: 'fotos/andalucia/', plano: true, catastral: true,
     lead: n => `Casas, ahorros, inversiones y préstamos que ${n} diputados andaluces han declarado al Parlamento de Andalucía desde las elecciones de mayo de 2026.`,
     hemi: 'Los diputados que ya tienen su declaración publicada. Toca un escaño para ver de quién es.',
     sueldo: 'Lo que cobra al año antes de impuestos según su última nómina publicada, con dos pagas extra. Quien está en el Gobierno andaluz cobra el sueldo de su cargo en vez del de diputado. No incluye las dietas por desplazamiento.' },
-  { id: 'cataluna', n: 'Parlament de Catalunya', c: 'Parlamento catalán', an: 'desde 2024', archivo: 'data/cataluna-15.json', fuente: 'https://www.parlament.cat', plano: true, catastral: true, web: true, tv: 'Valor catastral o de compra', nada: 'Sin dato del año',
+  { id: 'cataluna', gr: 'Parlamentos autonómicos', l: 'Cataluña', n: 'Parlament de Catalunya', c: 'Parlamento catalán', an: 'desde 2024', archivo: 'data/cataluna-15.json', fuente: 'https://www.parlament.cat', plano: true, catastral: true, web: true, tv: 'Valor catastral o de compra', nada: 'Sin dato del año',
     lead: n => `Casas, ahorros, inversiones y préstamos que ${n} diputados catalanes declararon al Parlament al llegar al escaño, casi todos en 2024.`,
     hemi: 'Los diputados que tienen ahora el escaño y su declaración publicada. Toca un escaño para ver de quién es.',
     sueldo: 'Lo que cobró del Parlament en todo 2025, antes de impuestos: sueldo e indemnización para gastos.',
     sin: n => `${n} no salen: están en el Govern y los paga la Generalitat, entraron con 2025 ya empezado o no tienen el dato publicado.`,
     que_cat: 'Suma del valor de todos sus inmuebles. El formulario pide el valor catastral o el precio de compra, el que sea más alto, así que no se puede comparar con el de otros parlamentos.' },
-  { id: 'casareal', n: 'Casa Real', c: 'Casa Real', an: '2026', fuente: 'https://www.casareal.es', pagina: () => casaReal() },
+  { id: 'casareal', gr: 'Corona', l: 'Casa Real', n: 'Casa Real', c: 'Casa Real', an: '2026', fuente: 'https://www.casareal.es', pagina: () => casaReal() },
 ];
 let PL = null; // plano oficial de escaños de la institución, si lo publica
 let K = INST[0], FUENTE = K.fuente;
@@ -408,6 +408,16 @@ function datosAndalucia() {
 
 /* ---------- navegación ---------- */
 let prev = false, ultimo = '';
+const GR = [['Corona', 'Corona'], ['Cortes Generales', 'Cortes Generales'], ['Parlamentos autonómicos', 'Parlamento autonómico'], ['Ciudades autónomas', 'Ciudad autónoma']];
+function marca(k) { // botón central con la institución que se está viendo
+  $('#inst').dataset.inst = k.id; $('#inst small').textContent = (GR.find(g => g[0] === k.gr) || [, k.gr])[1]; $('#inst b').textContent = k.l;
+  $$('#elige a').forEach(a => a.dataset.inst === k.id ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current'));
+}
+{ const d = $('#elige');
+  $('#elige div').innerHTML = GR.map(([g]) => [g, INST.filter(k => k.gr === g)]).filter(x => x[1].length).map(([g, L]) => `<section><h3>${g}</h3><ul>${L.map(k => `<li><a href="${k.id === 'congreso' ? '#/' : '#/' + k.id}" data-inst="${k.id}"><b>${k.l}</b><small>${k.an}</small></a></li>`).join('')}</ul></section>`).join('');
+  $('#inst').onclick = () => { d.showModal(); d.querySelector('[aria-current]')?.focus({ preventScroll: true }); };
+  d.onclick = e => { if (e.target === d || e.target.closest('a,button')) d.close(); };
+}
 function pinta(tab, titulo, html, quieto) {
   const y = scrollY; $('#main').innerHTML = html + `<footer>Hecho por <a href="https://ivarrado.me/">ivarrado</a> con los datos publicados por ${K.pagina ? "la" : "el"} ${K.n}. No es una web oficial.</footer>`;
   const h1 = $('#main').firstElementChild; if (h1.tagName === 'H1') { const he = document.createElement('div'), l = h1.nextElementSibling; he.className = 'hero'; h1.before(he); he.append(h1); if (l?.className === 'lead') he.append(l); }
@@ -420,8 +430,8 @@ async function ruta() {
   cierra(); if (ultimo) prev = true; const hh = decodeURIComponent(location.hash.slice(1)) || '/', p = hh.split('/').filter(Boolean);
   const k = INST.find((x, i) => i && x.id === p[0]) || INST[0]; if (k !== INST[0]) p.shift();
   document.documentElement.dataset.inst = k.id; const tc = getComputedStyle(document.documentElement).getPropertyValue('--bg'); $$('meta[name=theme-color]').forEach(x => { x.content = tc; });
-  document.body.classList.toggle('solo', !!k.pagina); if (k.pagina) { K = k; FUENTE = k.fuente; D = []; $('#inst').value = k.id; $('.brand').href = h(); k.pagina(); ultimo = hh; return; }
-  if (k !== K || !D.length) { $('#inst').value = k.id; $('#main').ariaBusy = 'true'; try { await carga(k); } catch (e) { console.error(e); $('#main').innerHTML = '<div class="loading">No se han podido cargar los datos. Comprueba la conexión.<br><button class="btn" id="otra">Volver a intentarlo</button></div>'; $('#otra').onclick = ruta; D = []; return; } finally { $('#main').ariaBusy = null; } if ((decodeURIComponent(location.hash.slice(1)) || '/') !== hh) return; }
+  document.body.classList.toggle('solo', !!k.pagina); if (k.pagina) { K = k; FUENTE = k.fuente; D = []; marca(k); $('.brand').href = h(); k.pagina(); ultimo = hh; return; }
+  if (k !== K || !D.length) { marca(k); $('#main').ariaBusy = 'true'; try { await carga(k); } catch (e) { console.error(e); $('#main').innerHTML = '<div class="loading">No se han podido cargar los datos. Comprueba la conexión.<br><button class="btn" id="otra">Volver a intentarlo</button></div>'; $('#otra').onclick = ruta; D = []; return; } finally { $('#main').ariaBusy = null; } if ((decodeURIComponent(location.hash.slice(1)) || '/') !== hh) return; }
   ({ hemiciclo, partidos, inmuebles, datos }[p[0]] || (p[0] === 'd' ? () => ficha(p[1]) : inicio))();
   if (pos[hh] && volviendo) scrollTo(0, pos[hh]); volviendo = false; ultimo = hh;
 }
@@ -432,12 +442,11 @@ async function carga(k) {
   K = k; FUENTE = k.fuente; D = L; PL = planos[k.id] || null; porId = new Map(); ORDEN = Object.keys(PART).filter(p => D.some(r => r.pt === p)); M = TM.filter(m => !m.solo_en || m.solo_en.split(' ').includes(k.id)); TM.find(m => m.id === 'sueldo').nada = k.nada || 'No cobra'; TM.find(m => m.id === 'catastral').t = k.tv ? 'Valor de inmuebles' : 'Valor catastral';
   D.forEach(r => { porId.set(r.id, r); r.busca ||= [...plano(`${r.n} ${r.pt} ${r.pr} ${r.g}`).split(/[^a-z0-9]+/), plano(r.pr)]; const e = r.docs.filter(d => d.m && !d.h?.includes('dep') && d.m.dep != null); r.dif = e.length > 1 ? e.at(-1).m.dep - e[0].m.dep : null; });
   Object.assign(est, { p: '', q: '', n: 15 }); if (!M.includes(medida(est.m)) || !M.some(m => m.id === est.m)) est.m = 'cuentas'; if (hm !== 'partido' && !M.some(m => m.id === hm)) hm = 'partido'; if (!M.some(m => m.id === pm)) pm = 'cuentas';
-  $$('.tabs a').forEach(a => a.href = h(a.dataset.t === 'inicio' ? '' : a.dataset.t)); $('.brand').href = h(); $('#inst').value = k.id;
+  $$('.tabs a').forEach(a => a.href = h(a.dataset.t === 'inicio' ? '' : a.dataset.t)); $('.brand').href = h(); marca(k); 
 }
 let volviendo = false; addEventListener('popstate', () => volviendo = true);
 addEventListener('scroll', () => { if (ultimo) pos[ultimo] = scrollY; }, { passive: true });
 document.addEventListener('click', e => { if (e.target.closest('a[href^="#/"]')) volviendo = false; });
 history.scrollRestoration = 'manual';
 $$('[data-i]').forEach(e => e.innerHTML = ico(e.dataset.i));
-$('#inst').onchange = e => { location.hash = '#/' + (e.target.value === INST[0].id ? '' : e.target.value); };
 addEventListener('hashchange', ruta); ruta();
