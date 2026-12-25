@@ -43,7 +43,7 @@ const M = [
   { id: 'inmuebles', t: 'Todos los inmuebles', i: 'otro', c: 'inm', g: r => r.m.inm, u: ['inmueble', 'inmuebles'], eje: 'cuenta', cortes: [0, 2, 4, 9], que: 'Viviendas, garajes, trasteros, locales y fincas, también cuando solo tiene una parte o son de una sociedad suya. Una herencia repartida entre hermanos puede sumar muchas fincas pequeñas.' },
   { id: 'deudas', t: 'Préstamos pendientes', i: 'deuda', c: 'deu', g: r => r.m.deu, eje: 'dinero', cortes: [25e3, 75e3, 150e3, 300e3], que: 'Lo que falta por pagar de hipotecas y otros préstamos.' },
   { id: 'irpf', t: 'IRPF pagado', i: 'irpf', c: 'veh', g: r => r.m.irpf, eje: 'dinero', cortes: [8e3, 15e3, 20e3, 30e3], que: 'Cuota del IRPF del año anterior a la declaración. Si es negativa, le devolvieron dinero.' },
-  { id: 'sueldo', t: 'Sueldo al mes', i: 'ingreso', c: 'cta', g: r => r.su.t, eje: 'dinero', ex: true, cortes: [5000, 6500, 7000, 8500], que: 'Lo que le corresponde cobrar al mes antes de impuestos: sueldo base, complementos por sus cargos e indemnización para gastos, con las cuantías oficiales de 2026. Quien está en el Gobierno cobra el sueldo de su cargo en vez del de diputado.' },
+  { id: 'sueldo', t: 'Sueldo al año', i: 'ingreso', c: 'cta', g: r => r.su.a, eje: 'dinero', ex: true, cortes: [65e3, 90e3, 100e3, 125e3], que: 'Lo que le corresponde cobrar al año antes de impuestos: sueldo base, complementos por sus cargos e indemnización para gastos, con las cuantías oficiales de 2026 y 14 pagas. Quien está en el Gobierno cobra el sueldo de su cargo en vez del de diputado.' },
   { id: 'crece', t: 'Más ahorro que en 2023', i: 'sube', c: 'cta', g: r => r.dif, eje: 'dinero', solo: true, signo: true, que: 'Diferencia entre el saldo de cuentas de su primera y su última declaración. Puede deberse a una herencia, una venta o un cambio en lo que incluye.' },
 ];
 const medida = id => M.find(m => m.id === id) || M[0];
@@ -237,11 +237,11 @@ const eur2 = v => v.toLocaleString('es-ES', { minimumFractionDigits: 2, maximumF
 function sueldo(r) {
   const s = r.su, P = [...(s.g ? [[s.g[0], s.g[1], 'cta', 'Lo paga el Gobierno, en vez del sueldo de diputado']] : [['Sueldo base', s.b, 'cta', 'Igual para todos los diputados']]), ...(s.c || []).map(([t, v]) => [t, v, 'inv', 'Complemento por el cargo']), ['Indemnización para gastos', s.i, 'veh', `${r.pr === 'Madrid' ? 'Menor por tener el escaño por Madrid' : 'Mayor por tener el escaño fuera de Madrid'}. No paga impuestos`]];
   const antes = s.f < '2026';
-  return `<section class="sue"><div class="hd"><h2>Lo que cobra</h2><span class="sum">${eur(s.t)} al mes</span></div>
-  <div class="panel"><div class="track">${P.map(([, v, c]) => `<span style="width:${v / s.t * 100}%;background:var(--${c})"></span>`).join('')}</div>
+  return `<section class="sue"><div class="hd"><h2>Lo que cobra</h2><span class="sum">${eur(s.a)} al año</span></div>
+  <div class="panel"><div class="l"><span>${s.g ? 'Cada mes' : 'En cada una de las 14 pagas'}</span><b>${eur(s.t)}</b></div><div class="track">${P.map(([, v, c]) => `<span style="width:${v / s.t * 100}%;background:var(--${c})"></span>`).join('')}</div>
   <ul class="nom">${P.map(([t, v, c, q]) => `<li><i style="background:var(--${c})"></i><span><b>${esc(t)}</b><small>${q}</small></span><span class="v">${eur2(v)}</span></li>`).join('')}</ul>
   ${s.h ? `<details><summary>${plural(s.h.length, 'cargo con complemento', 'cargos con complemento')} en la legislatura</summary><ul>${s.h.map(([t, a, b]) => `<li>${esc(t)}<small>${mesAnio(a)} a ${mesAnio(b).toLowerCase()}</small></li>`).join('')}</ul></details>` : ''}</div>
-  <p class="note">Al mes y antes de impuestos, con los cargos que tenía el ${fecha(s.f)}${antes ? ', al dejar el escaño, y las cuantías de 2026 (entonces eran algo menores)' : ' y las cuantías de 2026'}. Es un cálculo con las <a href="${FUENTE}/cem/regecodip" target="_blank" rel="noopener">cantidades oficiales</a>, no su nómina.</p></section>`;
+  <p class="note">Antes de impuestos, con los cargos que tenía el ${fecha(s.f)}${antes ? ', al dejar el escaño, y las cuantías de 2026 (entonces eran algo menores)' : ' y las cuantías de 2026'}. Es un cálculo con las <a href="${FUENTE}/cem/regecodip" target="_blank" rel="noopener">cantidades oficiales</a>, no su nómina.${s.g ? ' El sueldo del Gobierno son 12 pagas al año; la indemnización se cuenta en 14.' : ''}</p></section>`;
 }
 function evolucion(r) {
   const P = r.docs.filter(d => d.m); if (P.length < 2) return r.pend ? '' : `<section><div class="hd"><h2>Cómo ha cambiado</h2></div><p class="none">Solo hay una declaración publicada, así que todavía no se puede comparar.</p></section>`;
@@ -274,7 +274,7 @@ function datos() {
   <li>El Congreso dice que los complementos «de cada grupo no son acumulables». Aquí se suma como mucho uno por cargo en la Cámara y otro por comisión, el más alto de cada uno. A la Mesa no se le suman las comisiones en las que está por ser la Mesa.</li>
   <li>La portavocía sustituta no sale en la tabla oficial, así que no lleva complemento.</li>
   <li>Una persona no puede cobrar dos sueldos públicos. Quien está en el Gobierno cobra el de su cargo, según las <a href="https://www.sepg.pap.hacienda.gob.es/sitios/sepg/es-ES/CostesPersonal/EstadisticasInformes/Paginas/RetribucionesPersonalFuncionario.aspx" target="_blank" rel="noopener">tablas de Hacienda</a>, sin contar la antigüedad. La indemnización para gastos sí es compatible, y se suma sin saber si alguien ha renunciado a ella.</li>
-  <li>No se calcula el total del año porque el Congreso no dice cuántas pagas son.</li>
+  <li>El Congreso publica cantidades mensuales y no dice cuántas pagas son. Para el total del año se cuentan 14, que es lo que dan por hecho los medios que publican estos sueldos. El Gobierno cobra en 12.</li>
   <li>Tampoco se cuentan los viajes, el taxi (hasta 3.000 € al año) ni lo que cobren de su partido.</li></ul>
   <h2>Qué falta</h2><p>La XVI Legislatura empezó el 23 de diciembre de 2026 y sus declaraciones aún no estaban publicadas al hacer esta web. ${p} diputados que repiten dejaron como declaración final esa misma, así que se añadirá cuando salga.</p>
   <h2>Qué no se muestra</h2><p>No se muestran direcciones ni nombres de familiares, aunque aparezcan en algún documento: son personas que no tienen un cargo público.</p>
@@ -283,7 +283,7 @@ function datos() {
   <h2>¿Ves un error?</h2><p>Escribe a <a href="mailto:yo@ivarrado.me?subject=Error%20en%20quetienen">yo@ivarrado.me</a> con el nombre del diputado y lo que no cuadra.</p></div>`);
   $('#csv').onclick = () => {
     const c = v => v == null ? '' : typeof v === 'number' ? String(v).replace('.', ',') : `"${String(v).replace(/"/g, '""')}"`;
-    const f = [['Diputado', 'Partido', 'Grupo', 'Provincia', 'Fecha', 'Tipo', 'Cuentas', 'Inversiones', 'Préstamos pendientes', 'Inmuebles', 'Viviendas', 'Vehículos', 'IRPF', 'Cobra al mes (cálculo)', 'PDF'], ...D.flatMap(r => r.docs.filter(d => d.m).map(d => [r.n, r.pt, r.g, r.pr, d.f, T_DOC[d.t], d.m.dep, d.m.inv, d.m.deu, d.m.inm, d.m.viv, d.m.veh, d.m.irpf, r.su.t, FUENTE + d.u]))];
+    const f = [['Diputado', 'Partido', 'Grupo', 'Provincia', 'Fecha', 'Tipo', 'Cuentas', 'Inversiones', 'Préstamos pendientes', 'Inmuebles', 'Viviendas', 'Vehículos', 'IRPF', 'Cobra al mes (cálculo)', 'Cobra al año (cálculo)', 'PDF'], ...D.flatMap(r => r.docs.filter(d => d.m).map(d => [r.n, r.pt, r.g, r.pr, d.f, T_DOC[d.t], d.m.dep, d.m.inv, d.m.deu, d.m.inm, d.m.viv, d.m.veh, d.m.irpf, r.su.t, r.su.a, FUENTE + d.u]))];
     const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob(['\ufeff' + f.map(l => l.map(c).join(';')).join('\r\n')], { type: 'text/csv' })); a.download = 'quetienen-congreso-2023-2026.csv'; a.click();
   };
 }
