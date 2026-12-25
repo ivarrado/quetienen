@@ -1,7 +1,7 @@
 # Las cifras de cada persona (rankings, comparativas, buscador) salen siempre de su declaración más reciente, aunque la presentara en otra institución (salvo las que no preguntan por los préstamos, marcadas con nd).
 import json,os
 R=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','data'); H=json.load(open(f'{R}/historial.json')); N=('dep','inv','deu','inm','viv','veh','irpf')
-for i,a in(('congreso','congreso-15'),('andalucia','andalucia-13'),('cataluna','cataluna-15'),('canarias','canarias-11')):
+for i,a in(('congreso','congreso-15'),('andalucia','andalucia-13'),('cataluna','cataluna-15'),('canarias','canarias-11'),('larioja','larioja-11')):
     J=json.load(open(f'{R}/{a}.json')); L=[]
     for r in J:
         r.pop('mr',None); T=[d for d in r['docs'] if d.get('m')]
