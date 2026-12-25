@@ -1,0 +1,1363 @@
+{
+"andalucia/francisco-cuenca-rodriguez": [
+{
+"f": "2019-06-07",
+"t": 0,
+"u": "https://transparencia.granada.org//images/gallerys/pages/files/5_psoe_DECL_BIENES_ACTIV_NOMBRAMIENTO%202019_Francisco%20Cuenca%20Rodr%c3%adguez.pdf",
+"oi": "local",
+"o": "Ayuntamiento de Granada",
+"oc": "Ayto. Granada",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"terreno": 1
+},
+"p": "Granada",
+"l": "Ogíjares",
+"vc": 10000,
+"y": 2009
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Seguro de vida ING Direct",
+"v": 50000,
+"n": "seguro"
+}
+],
+"veh": [
+{
+"d": "Nissan Qashqai",
+"y": 2010,
+"v": 8000
+}
+],
+"pre": [],
+"dep": {
+"d": "Saldo total de cuentas bancarias",
+"v": 40500
+},
+"irpf": -2039.37
+},
+"m": {
+"dep": 40500,
+"inv": null,
+"deu": null,
+"inm": 1,
+"viv": 0,
+"veh": 1,
+"irpf": -2039.37
+}
+},
+{
+"f": "2023-06-14",
+"t": 0,
+"u": "https://transparencia.granada.org//images/gallerys/pages/files/PSOE%201%20REGISTRO%20INTERESES%20BIENES_ACTIVIDADES%20Francisco%20Cuenca(1).pdf",
+"oi": "local",
+"o": "Ayuntamiento de Granada",
+"oc": "Ayto. Granada",
+"ren": [],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Granada",
+"vc": 200000,
+"h": "compra",
+"d": "nuda propiedad",
+"y": 2000
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Granada",
+"l": "Polopos",
+"vc": 75000,
+"h": "compra",
+"d": "nuda propiedad",
+"y": 2019
+},
+{
+"t": {
+"terreno": 1
+},
+"p": "Granada",
+"l": "Ogíjares",
+"vc": 30000,
+"pc": 33.33,
+"h": "herencia",
+"d": "nuda propiedad"
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Seguro Nationale-Nederlanden",
+"v": 60000,
+"n": "seguro"
+}
+],
+"veh": [
+{
+"d": "Nissan Qashqai",
+"y": 2009,
+"v": 8000
+}
+],
+"pre": [
+{
+"d": "Hipoteca del piso",
+"y": 2000,
+"p": 150000
+},
+{
+"d": "Hipoteca del piso",
+"y": 2019,
+"p": 60000
+}
+],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 210000,
+"inm": 3,
+"viv": 2,
+"veh": 1,
+"irpf": null
+}
+},
+{
+"f": "2023-07-11",
+"t": 0,
+"u": "https://www.dipgra.es/diputacion/organizacion-provincial/presidencia/secretaria-general/declaracion-de-actividades-bienes-e-intereses-corporacion/corporacion-2023-2027/diputados/Cuenca-Rodriguez-Francisco/",
+"oi": "local",
+"o": "Diputación de Granada",
+"oc": "Dip. Granada",
+"ren": [],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Granada",
+"vc": 200000,
+"h": "compra"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Granada",
+"l": "Polopos",
+"vc": 60000,
+"h": "compra"
+},
+{
+"t": {
+"terreno": 1
+},
+"p": "Granada",
+"l": "Ogíjares",
+"vc": 30000,
+"pc": 33.33,
+"h": "herencia",
+"d": "nuda propiedad"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Nissan Qashqai",
+"y": 2008,
+"v": 5000
+}
+],
+"pre": [
+{
+"d": "Hipoteca de la vivienda habitual",
+"p": 80000
+},
+{
+"d": "Hipoteca de la segunda vivienda",
+"p": 40000
+}
+],
+"dep": {
+"d": "Saldo total de cuentas bancarias",
+"v": 40000
+},
+"irpf": null
+},
+"m": {
+"dep": 40000,
+"inv": null,
+"deu": 120000,
+"inm": 3,
+"viv": 2,
+"veh": 1,
+"irpf": null
+}
+},
+{
+"f": "2023-09-14",
+"t": 1,
+"u": "https://transparencia.granada.org//images/gallerys/pages/files/14-09-2023%20ACTUALIZACION-REGISTRO%20INTERESES%20BIENES%20Francisco%20Cuenca%20Rodriguez_-.pdf",
+"oi": "local",
+"o": "Ayuntamiento de Granada",
+"oc": "Ayto. Granada",
+"ren": [],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Granada",
+"vc": 200000,
+"h": "compra",
+"d": "nuda propiedad",
+"y": 2000
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Granada",
+"l": "Polopos",
+"vc": 75000,
+"h": "compra",
+"d": "nuda propiedad",
+"y": 2019
+},
+{
+"t": {
+"terreno": 1
+},
+"p": "Granada",
+"l": "Ogíjares",
+"vc": 30000,
+"pc": 33.33,
+"h": "herencia",
+"d": "nuda propiedad"
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Seguro Nationale-Nederlanden",
+"v": 60000,
+"n": "seguro"
+}
+],
+"veh": [
+{
+"d": "Nissan Qashqai",
+"y": 2009,
+"v": 8000
+}
+],
+"pre": [
+{
+"d": "Hipoteca del piso",
+"y": 2000,
+"p": 150000
+},
+{
+"d": "Hipoteca del piso",
+"y": 2019,
+"p": 60000
+}
+],
+"dep": {
+"d": "Saldo total de cuentas bancarias",
+"v": 30000
+},
+"irpf": -91.69
+},
+"m": {
+"dep": 30000,
+"inv": null,
+"deu": 210000,
+"inm": 3,
+"viv": 2,
+"veh": 1,
+"irpf": -91.69
+}
+},
+{
+"f": "2026-06-24",
+"t": 2,
+"u": "https://transparencia.granada.org//images/gallerys/pages/files/DECLARACION%20BIENES%20Y%20ACTIVI-%20FCO_%20CUENCA_%20por%20renuncia%2021%20mayo%202026-(1).pdf",
+"oi": "local",
+"o": "Ayuntamiento de Granada",
+"oc": "Ayto. Granada",
+"ren": [],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Granada",
+"vc": 200000,
+"h": "compra",
+"d": "nuda propiedad",
+"y": 2002
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Granada",
+"l": "Polopos",
+"vc": 80000,
+"h": "compra",
+"d": "nuda propiedad",
+"y": 2019
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Omoda 7",
+"y": 2026,
+"v": 25000
+},
+{
+"d": "Nissan Qashqai",
+"y": 2006,
+"v": 5000
+},
+{
+"d": "Moto Daelim 125",
+"y": 2026,
+"v": 400
+}
+],
+"pre": [
+{
+"d": "Hipoteca",
+"y": 2019,
+"p": 60000
+}
+],
+"dep": {
+"d": "Saldo total de cuentas bancarias",
+"v": 90000
+},
+"irpf": 441
+},
+"m": {
+"dep": 90000,
+"inv": null,
+"deu": 60000,
+"inm": 2,
+"viv": 2,
+"veh": 3,
+"irpf": 441
+}
+},
+{
+"f": "2026-07-22",
+"t": 2,
+"u": "https://www.dipgra.es/diputacion/organizacion-provincial/presidencia/secretaria-general/declaracion-de-actividades-bienes-e-intereses-corporacion/corporacion-2023-2027/diputados/Cuenca-Rodriguez-Francisco/",
+"oi": "local",
+"o": "Diputación de Granada",
+"oc": "Dip. Granada",
+"ren": [],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Granada",
+"vc": 250000,
+"h": "compra",
+"d": "nuda propiedad"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Granada",
+"l": "Polopos",
+"vc": 70000,
+"h": "compra",
+"d": "nuda propiedad",
+"y": 2019
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Seguro de vida",
+"v": 60000,
+"n": "seguro"
+}
+],
+"veh": [
+{
+"d": "Omoda 7",
+"v": 31000
+},
+{
+"d": "Nissan Qashqai",
+"v": 5000
+}
+],
+"pre": [
+{
+"d": "Hipoteca de la vivienda",
+"p": 30000
+}
+],
+"dep": {
+"d": "Saldo total de cuentas bancarias",
+"v": 80000
+},
+"irpf": null
+},
+"m": {
+"dep": 80000,
+"inv": null,
+"deu": 30000,
+"inm": 2,
+"viv": 2,
+"veh": 2,
+"irpf": null
+}
+}
+],
+"andalucia/beatriz-sanchez-agustino": [
+{
+"f": "2019-06-14",
+"t": 0,
+"u": "https://transparencia.granada.org//images/gallerys/pages/files/29_vox_DECL_BIENES_ACTIV_NOMBRAMIENTO%202019_%20Beatriz%20Sanchez%20Agustino.pdf",
+"oi": "local",
+"o": "Ayuntamiento de Granada",
+"oc": "Ayto. Granada",
+"ren": [],
+"s": {
+"inm": [],
+"val": [
+{
+"d": "Plan de pensiones Caja Rural/RGA",
+"v": 14954
+},
+{
+"d": "Seguro de ahorro Aviva",
+"v": 34919
+}
+],
+"otros": [
+{
+"d": "Seguro de vida El Corte Inglés",
+"v": 67500,
+"n": "seguro"
+},
+{
+"d": "Seguro de vida del Colegio de Ingenieros de Caminos",
+"v": 268000,
+"n": "seguro"
+},
+{
+"d": "Seguro de vida Allianz Popular",
+"v": 160000,
+"n": "seguro"
+}
+],
+"veh": [
+{
+"d": "Volvo XC90 (50%)",
+"y": 2018,
+"v": 12096
+},
+{
+"d": "Moto Kymco People 125 (50%)",
+"y": 2018,
+"v": 600
+}
+],
+"pre": [],
+"dep": {
+"d": "Saldo total de cuentas bancarias",
+"v": 26480
+},
+"irpf": null
+},
+"m": {
+"dep": 26480,
+"inv": 49873,
+"deu": null,
+"inm": 0,
+"viv": 0,
+"veh": 2,
+"irpf": null
+}
+},
+{
+"f": "2021-06-11",
+"t": 1,
+"u": "https://transparencia.granada.org//images/gallerys/pages/files/29_vox_DECL_BIENES_ACTIV_MODIFICACION%20JUNIO%202021_Beatriz%20Sanchez%20Agustino.pdf",
+"oi": "local",
+"o": "Ayuntamiento de Granada",
+"oc": "Ayto. Granada",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Jaén",
+"vc": 8568.41,
+"y": 2020,
+"d": "nuda propiedad",
+"q": "Su parte, el 10 %"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Jaén",
+"vc": 2812.85,
+"y": 2020,
+"d": "nuda propiedad",
+"q": "Su parte, el 6,67 %"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Granada",
+"l": "Almuñécar",
+"vc": 1865.11,
+"y": 2020,
+"d": "nuda propiedad",
+"q": "Su parte, el 10 %"
+},
+{
+"t": {
+"otro": 1
+},
+"p": "Granada",
+"l": "Almuñécar",
+"vc": 735.16,
+"y": 2020,
+"d": "nuda propiedad",
+"q": "Su parte, el 10 %"
+},
+{
+"t": {
+"otro": 1
+},
+"p": "Jaén",
+"vc": 211.67,
+"y": 2020,
+"d": "nuda propiedad",
+"q": "Su parte, el 10 %"
+}
+],
+"val": [
+{
+"d": "Plan de pensiones Caja Rural/RGA",
+"v": 17298.04
+},
+{
+"d": "Seguro de ahorro Aviva",
+"v": 35197.9
+}
+],
+"otros": [
+{
+"d": "Seguro de vida El Corte Inglés",
+"v": 67500,
+"n": "seguro"
+},
+{
+"d": "Seguro de vida del Colegio de Ingenieros de Caminos",
+"v": 268000,
+"n": "seguro"
+}
+],
+"veh": [
+{
+"d": "Volvo XC90 (50%)",
+"y": 2018,
+"v": 4104
+},
+{
+"d": "Moto Kymco People 125 (50%)",
+"y": 2018,
+"v": 462
+}
+],
+"pre": [],
+"dep": {
+"d": "Saldo total de cuentas bancarias",
+"v": 28322.47
+},
+"irpf": null
+},
+"m": {
+"dep": 28322.47,
+"inv": 52495.94,
+"deu": null,
+"inm": 5,
+"viv": 3,
+"veh": 2,
+"irpf": null
+}
+},
+{
+"f": "2023-06-12",
+"t": 2,
+"u": "https://transparencia.granada.org//images/gallerys/pages/files/29_vox_DECL_BIENES_ACTIV_CESE%202023_Beatriz%20Sanchez%20Agustino.pdf",
+"oi": "local",
+"o": "Ayuntamiento de Granada",
+"oc": "Ayto. Granada",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Jaén",
+"vc": 8568.41,
+"y": 2020,
+"d": "nuda propiedad",
+"q": "Su parte, el 10 %"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Jaén",
+"vc": 2812.85,
+"y": 2020,
+"d": "nuda propiedad",
+"q": "Su parte, el 6,67 %"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Granada",
+"l": "Almuñécar",
+"vc": 1865.11,
+"y": 2020,
+"d": "nuda propiedad",
+"q": "Su parte, el 10 %"
+},
+{
+"t": {
+"otro": 1
+},
+"p": "Granada",
+"l": "Almuñécar",
+"vc": 735.16,
+"y": 2020,
+"d": "nuda propiedad",
+"q": "Su parte, el 10 %"
+},
+{
+"t": {
+"otro": 1
+},
+"p": "Jaén",
+"vc": 211.67,
+"y": 2020,
+"d": "nuda propiedad",
+"q": "Su parte, el 10 %"
+}
+],
+"val": [
+{
+"d": "Plan de pensiones Caja Rural/RGA",
+"v": 17824.67
+},
+{
+"d": "Seguro de ahorro Aviva",
+"v": 35197.9
+},
+{
+"d": "Pharol",
+"v": 666.66
+}
+],
+"otros": [
+{
+"d": "Seguro de vida El Corte Inglés",
+"v": 67500,
+"n": "seguro"
+},
+{
+"d": "Seguro de vida del Colegio de Ingenieros de Caminos",
+"v": 268000,
+"n": "seguro"
+}
+],
+"veh": [],
+"pre": [
+{
+"d": "Hipoteca, su parte del 6,67 por ciento",
+"p": 508.24
+}
+],
+"dep": {
+"d": "Saldo total de cuentas bancarias",
+"v": 15652.61
+},
+"irpf": null
+},
+"m": {
+"dep": 15652.61,
+"inv": 53689.23,
+"deu": 508.24,
+"inm": 5,
+"viv": 3,
+"veh": 0,
+"irpf": null
+}
+},
+{
+"f": "2023-06-16",
+"t": 0,
+"u": "https://transparencia.granada.org//images/gallerys/pages/files/VOX%201%20REGISTRO%20INTERERESES_BIENES_ACTIVIDADES%20Beatriz%20Schez%20Agustino.pdf",
+"oi": "local",
+"o": "Ayuntamiento de Granada",
+"oc": "Ayto. Granada",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Jaén",
+"vc": 8568.41,
+"y": 2020,
+"d": "nuda propiedad",
+"q": "Su parte, el 10 %"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Jaén",
+"vc": 2812.85,
+"y": 2020,
+"d": "nuda propiedad",
+"q": "Su parte, el 6,67 %"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Granada",
+"l": "Almuñécar",
+"vc": 1865.11,
+"y": 2020,
+"d": "nuda propiedad",
+"q": "Su parte, el 10 %"
+},
+{
+"t": {
+"otro": 1
+},
+"p": "Granada",
+"l": "Almuñécar",
+"vc": 735.16,
+"y": 2020,
+"d": "nuda propiedad",
+"q": "Su parte, el 10 %"
+},
+{
+"t": {
+"otro": 1
+},
+"p": "Jaén",
+"vc": 211.67,
+"y": 2020,
+"d": "nuda propiedad",
+"q": "Su parte, el 10 %"
+}
+],
+"val": [
+{
+"d": "Plan de pensiones Caja Rural/RGA",
+"v": 17904
+},
+{
+"d": "Seguro de ahorro Aviva",
+"v": 35197.9
+},
+{
+"d": "Pharol",
+"v": 666.66
+}
+],
+"otros": [
+{
+"d": "Seguro de vida El Corte Inglés",
+"v": 67500,
+"n": "seguro"
+},
+{
+"d": "Seguro de vida del Colegio de Ingenieros de Caminos",
+"v": 268000,
+"n": "seguro"
+}
+],
+"veh": [],
+"pre": [
+{
+"d": "Hipoteca, su parte del 6,67 por ciento",
+"p": 508.24
+}
+],
+"dep": {
+"d": "Saldo total de cuentas bancarias",
+"v": 15652
+},
+"irpf": null
+},
+"m": {
+"dep": 15652,
+"inv": 53768.56,
+"deu": 508.24,
+"inm": 5,
+"viv": 3,
+"veh": 0,
+"irpf": null
+}
+},
+{
+"f": "2026-08-12",
+"t": 2,
+"u": "https://transparencia.granada.org//images/gallerys/pages/files/Beatriz%20Sanchez%20Agustino_DECLARACION%20BIENES%20Y%20ACTIV_-RENUNCIA%2031%20JULIO%202026-(1).pdf",
+"oi": "local",
+"o": "Ayuntamiento de Granada",
+"oc": "Ayto. Granada",
+"ren": [],
+"s": {
+"inm": [],
+"val": [
+{
+"d": "Plan de pensiones Caja Rural/RGA",
+"v": 23557.69
+},
+{
+"d": "Seguro de ahorro Aviva",
+"v": 35197.9
+},
+{
+"d": "Aportaciones a Caja Rural",
+"v": 75
+}
+],
+"otros": [
+{
+"d": "Seguro de vida El Corte Inglés",
+"v": 67500,
+"n": "seguro"
+},
+{
+"d": "Seguro de vida del Colegio de Ingenieros de Caminos",
+"v": 268000,
+"n": "seguro"
+}
+],
+"veh": [
+{
+"d": "Volkswagen Golf",
+"y": 2024,
+"v": 1970
+}
+],
+"pre": [],
+"dep": {
+"d": "Saldo total de cuentas bancarias",
+"v": 89198.11
+},
+"irpf": -1141.61
+},
+"m": {
+"dep": 89198.11,
+"inv": 58830.59,
+"deu": null,
+"inm": 0,
+"viv": 0,
+"veh": 1,
+"irpf": -1141.61
+}
+}
+],
+"congreso/olvido-de-la-rosa-baena": [
+{
+"f": "2019-06-25",
+"t": 0,
+"u": "https://www.dipgra.es/diputacion/organizacion-provincial/presidencia/secretaria-general/declaracion-de-actividades-bienes-e-intereses-corporacion/corporacion-temp/diputados-as-temp/",
+"oi": "local",
+"o": "Diputación de Granada",
+"oc": "Dip. Granada",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Granada",
+"l": "Cúllar Vega",
+"vc": 95530.5,
+"d": "multipropiedad"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Granada",
+"l": "Cúllar Vega",
+"pc": 50.0
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Granada",
+"l": "Cúllar Vega",
+"vc": 25849.84
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Granada",
+"l": "Cúllar Vega",
+"vc": 32524.22,
+"pc": 16.67
+},
+{
+"t": {
+"local": 1
+},
+"p": "Granada",
+"l": "Cúllar Vega",
+"vc": 28591.86,
+"pc": 16.67
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Granada",
+"l": "Cúllar Vega",
+"vc": 22764.67,
+"pc": 16.67
+},
+{
+"t": {
+"terreno": 1
+},
+"p": "Granada",
+"l": "Cúllar Vega",
+"vc": 1181.77,
+"pc": 16.67
+},
+{
+"t": {
+"terreno": 1
+},
+"p": "Granada",
+"l": "Cúllar Vega",
+"vc": 4923.06
+},
+{
+"t": {
+"terreno": 1
+},
+"p": "Granada",
+"l": "Cúllar Vega",
+"vc": 3167.37,
+"pc": 16.67
+},
+{
+"t": {
+"terreno": 1
+},
+"p": "Granada",
+"vc": 29829.48,
+"pc": 16.67
+},
+{
+"t": {
+"terreno": 1
+},
+"p": "Granada",
+"l": "Cúllar Vega",
+"q": "1/6 parte. No pone el valor",
+"pc": 16.67
+}
+],
+"val": [
+{
+"d": "Bankia Small and Mid",
+"v": 2726.05
+}
+],
+"otros": [
+{
+"d": "Seguro de vida de la Diputación (AXA)",
+"v": 36060.63,
+"n": "seguro"
+}
+],
+"veh": [
+{
+"d": "Toyota Verso 130 Advance 7P",
+"v": 17900
+}
+],
+"pre": [
+{
+"d": "Hipoteca Bankia",
+"p": 69718
+},
+{
+"d": "Hipoteca Bankia",
+"p": 37345.5
+},
+{
+"d": "Préstamo Bankia",
+"p": 5636.17
+},
+{
+"d": "Préstamo del concesionario Toyota",
+"p": 4266
+}
+],
+"dep": {
+"d": "Saldo total de cuentas bancarias",
+"v": 10074.51
+},
+"irpf": null
+},
+"m": {
+"dep": 10074.51,
+"inv": 2726.05,
+"deu": 116965.67,
+"inm": 11,
+"viv": 5,
+"veh": 1,
+"irpf": null
+}
+},
+{
+"f": "2020-02-03",
+"t": 1,
+"u": "https://www.dipgra.es/diputacion/organizacion-provincial/presidencia/secretaria-general/declaracion-de-actividades-bienes-e-intereses-corporacion/corporacion-temp/diputados-as-temp/",
+"oi": "local",
+"o": "Diputación de Granada",
+"oc": "Dip. Granada",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Granada",
+"l": "Cúllar Vega",
+"vc": 95530.5,
+"d": "multipropiedad"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Granada",
+"l": "Cúllar Vega",
+"vc": 35368.06,
+"pc": 50.0
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Granada",
+"l": "Cúllar Vega",
+"vc": 25849.84
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Granada",
+"l": "Cúllar Vega",
+"vc": 32524.22,
+"pc": 16.67
+},
+{
+"t": {
+"local": 1
+},
+"p": "Granada",
+"l": "Cúllar Vega",
+"vc": 28591.86,
+"pc": 16.67
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Granada",
+"l": "Cúllar Vega",
+"vc": 22764.67,
+"pc": 16.67
+},
+{
+"t": {
+"terreno": 1
+},
+"p": "Granada",
+"l": "Cúllar Vega",
+"vc": 1181.77,
+"pc": 16.67
+},
+{
+"t": {
+"terreno": 1
+},
+"p": "Granada",
+"l": "Cúllar Vega",
+"vc": 4923.06
+},
+{
+"t": {
+"terreno": 1
+},
+"p": "Granada",
+"l": "Cúllar Vega",
+"vc": 3167.37,
+"pc": 16.67
+},
+{
+"t": {
+"terreno": 1
+},
+"p": "Granada",
+"vc": 29829.48,
+"pc": 16.67
+},
+{
+"t": {
+"terreno": 1
+},
+"p": "Granada",
+"l": "Cúllar Vega",
+"q": "1/6 parte. No pone el valor",
+"pc": 16.67
+}
+],
+"val": [
+{
+"d": "Bankia Small and Mid",
+"v": 1515.27
+}
+],
+"otros": [
+{
+"d": "Seguro de vida de la Diputación (AXA)",
+"v": 36060.63,
+"n": "seguro"
+}
+],
+"veh": [
+{
+"d": "Toyota Verso 130 Advance 7P",
+"v": 17900
+}
+],
+"pre": [
+{
+"d": "Hipoteca Bankia",
+"p": 68634.99
+},
+{
+"d": "Hipoteca Bankia",
+"p": 36224.45
+},
+{
+"d": "Préstamo del concesionario Toyota",
+"p": 3160
+}
+],
+"dep": {
+"d": "Saldo total de cuentas bancarias",
+"v": 6710.64
+},
+"irpf": null
+},
+"m": {
+"dep": 6710.64,
+"inv": 1515.27,
+"deu": 108019.44,
+"inm": 11,
+"viv": 5,
+"veh": 1,
+"irpf": null
+}
+},
+{
+"f": "2023-06-13",
+"t": 2,
+"u": "https://www.dipgra.es/diputacion/organizacion-provincial/presidencia/secretaria-general/declaracion-de-actividades-bienes-e-intereses-corporacion/corporacion-temp/diputados-as-temp/",
+"oi": "local",
+"o": "Diputación de Granada",
+"oc": "Dip. Granada",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Granada",
+"l": "Cúllar Vega",
+"vc": 95530.5,
+"d": "multipropiedad"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Granada",
+"l": "Cúllar Vega",
+"vc": 35368.06,
+"pc": 50.0
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Granada",
+"l": "Cúllar Vega",
+"vc": 25849.84
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Granada",
+"l": "Cúllar Vega",
+"vc": 22764.67,
+"pc": 16.67
+},
+{
+"t": {
+"terreno": 1
+},
+"p": "Granada",
+"l": "Cúllar Vega",
+"vc": 4923.06,
+"pc": 16.67
+},
+{
+"t": {
+"terreno": 1
+},
+"p": "Granada",
+"l": "Cúllar Vega",
+"vc": 3167.37,
+"pc": 16.67
+},
+{
+"t": {
+"terreno": 1
+},
+"p": "Granada",
+"l": "Cúllar Vega",
+"q": "1/6 parte. No pone el valor",
+"pc": 16.67
+}
+],
+"val": [
+{
+"d": "Mapfre",
+"v": 4000
+},
+{
+"d": "Nationale-Nederlanden Contigo Familia",
+"v": 3099.37
+},
+{
+"d": "Nationale-Nederlanden Creciente SIALP",
+"v": 4869.86
+}
+],
+"otros": [
+{
+"d": "Seguro de vida de la Diputación (AXA)",
+"v": 36060.63,
+"n": "seguro"
+}
+],
+"veh": [
+{
+"d": "Toyota Verso 130 Advance 7P",
+"v": 8413
+}
+],
+"pre": [
+{
+"d": "Hipoteca Caixa",
+"p": 57080.5
+},
+{
+"d": "Hipoteca Caixa",
+"p": 29871.27
+}
+],
+"dep": {
+"d": "Saldo total de cuentas bancarias",
+"v": 33733.1
+},
+"irpf": null
+},
+"m": {
+"dep": 33733.1,
+"inv": 11969.23,
+"deu": 86951.77,
+"inm": 7,
+"viv": 4,
+"veh": 1,
+"irpf": null
+}
+}
+]
+}

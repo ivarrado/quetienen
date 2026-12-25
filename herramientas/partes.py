@@ -45,7 +45,7 @@ for a in('congreso-15','andalucia-13','cataluna-15','historial'):
                 elif z: pon(x,'v',z[0],None,'dep'); N[0]+=1
                 else:
                     q=(x.get('k') if not x.get('g') else None) or pct(t)
-                    if q is None and gd and not SUYO.search(t) and 'total' not in t.lower(): pon(x,'v',ent(x,'v')/2,'g','dep'); N[0]+=1
+                    if q is None and gd and not SUYO.search(t) and 'total' not in t.lower().replace('saldo total',''): pon(x,'v',ent(x,'v')/2,'g','dep'); N[0]+=1
                     elif q and q<100 and 'total' not in t.lower().replace('saldo total',''): pon(x,'v',ent(x,'v')*q/100,q,'dep'); N[0]+=1; x['d']=t.replace(' (pone «50 %»)','')
             for x in s.get('pre') or []:
                 q=pct(x.get('d') or ''); mk=q

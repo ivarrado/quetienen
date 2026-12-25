@@ -13,7 +13,7 @@ def entero(x):
     if x.get('vc'): return x['vc'],1
     q=(x.get('q') or '')+' '+(x.get('d') or ''); d=re.findall(ESCRITO,q,re.I)
     if d: return sum(map(n,d)),1
-    if x.get('p')=='Extranjero': return None,0
+    if x.get('p')=='Extranjero' or 'No pone el valor' in q: return None,0
     c=C.get(x.get('p'),ES); v=0
     for t,k in x['t'].items():
         if t=='vivienda': v+=k*float(c['vivienda'])
@@ -24,14 +24,14 @@ def entero(x):
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__))); from regimen import regimen
 def parte(x,gan): # de lo ganancial, la mitad; lo heredado, lo donado y lo de una sociedad no se reparte
     if x.get('pc') is not None: return x['pc']/100
-    return .5 if x.get('d')=='gananciales' or gan and x.get('s')!='s' and x.get('h') not in('herencia','donación') and x.get('d') not in('nuda propiedad','usufructo') and not re.search('privativ',x.get('q') or '',re.I) else 1
+    return .5 if x.get('d')=='gananciales' or gan and x.get('s')!='s' and x.get('h') not in('herencia','donación') and (x.get('d') not in('nuda propiedad','usufructo') or x.get('h')=='compra') and not re.search('privativ',x.get('q') or '',re.I) else 1
 for a in('congreso-15','andalucia-13','cataluna-15','historial'):
     f=R+f'/data/{a}.json'; J=json.load(open(f)); N=[0,0,0]; H=J if a=='historial' else None
     if H is not None: J=[{'n':v['n'],'docs':v['docs'],'m':{}} for v in H.values()]
     for r in J:
         for k in('cae','caf','cas','can'): r['m'].pop(k,None)
         for ix,d in enumerate(r['docs']):
-            gan=regimen(r['docs'],ix) and not any(x.get('pc') is not None and x['pc']<100 for x in (d.get('s') or {}).get('inm') or []) # si en otros pone su %, lo que no marca es solo suyo
+            gan=regimen(r['docs'],ix) and not any(x.get('pc')==50 and x.get('h')!='herencia' for x in (d.get('s') or {}).get('inm') or []) # si en otros marca su 50 %, lo que no marca es solo suyo
             for x in (d.get('s') or {}).get('inm') or []:
                 for k in('va','vt','vr'): x.pop(k,None)
                 v,real=entero(x)

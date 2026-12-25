@@ -12,9 +12,12 @@ P={}
 for k,L in J.items():
     for r in L: P.setdefault(IGUAL.get(nz(r['n']),nz(r['n'])),[]).append((k,r))
 an=json.load(open(HT+'andalucia-12.json')) if os.path.exists(HT+'andalucia-12.json') else {}
+lo=json.load(open(HT+'locales.json')) if os.path.exists(HT+'locales.json') else {}
 co=json.load(open(HT+'congreso.json')) if os.path.exists(HT+'congreso.json') else {}
 for V in P.values():
     for k,r in V:
+        for k2,r2 in V: # ayuntamientos y diputaciones
+            for d in lo.get(f"{k2}/{r2['id']}",[]): pon(k,r,copy.deepcopy(d))
         for k2,r2 in V: # lo que declaró en la otra institución
             if k2!=k:
                 for d in r2['docs']: e=copy.deepcopy(d); e['u']=F[k2][1]+e['u']; e['oi'],e['o']=k2,F[k2][2]; pon(k,r,e)
