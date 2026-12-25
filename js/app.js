@@ -14,9 +14,9 @@ const INST = [
     sueldo: 'Lo que cobró del Parlament en todo 2025, antes de impuestos: sueldo e indemnización para gastos.',
     sin: n => `${n} no salen: están en el Govern y los paga la Generalitat, entraron con 2025 ya empezado o no tienen el dato publicado.`,
     que_cat: 'Suma del valor de sus inmuebles. Si solo tienen una parte, cuenta esa parte. El formulario pide el valor catastral o el precio de compra, el que sea más alto, así que no se puede comparar con el de otros parlamentos.' },
-  { id: 'canarias', gr: 'Parlamentos autonómicos', l: 'Canarias', n: 'Parlamento de Canarias', c: 'Parlamento canario', an: 'desde 2023', archivo: 'data/canarias-11.json', fuente: 'https://www.parcan.es', aprox: 'el Parlamento de Canarias', nada: 'Sin sueldo fijo',
+  { id: 'canarias', gr: 'Parlamentos autonómicos', l: 'Canarias', n: 'Parlamento de Canarias', c: 'Parlamento canario', an: 'desde 2023', archivo: 'data/canarias-11.json', fuente: 'https://www.parcan.es', aprox: 'el Parlamento de Canarias', faltan: [['José Bruno Ramírez Cubas', 'CCa']], sinplano: ', porque el Parlamento de Canarias no publica dónde se sienta cada diputado', nada: 'Sin sueldo fijo',
     lead: n => `Casas, ahorros, inversiones y préstamos que ${n} diputados canarios declararon al Parlamento de Canarias, casi todos en 2023.`,
-    hemi: 'Los diputados que tienen ahora el escaño y su declaración publicada. Toca un escaño para ver de quién es.',
+    hemi: 'Los 70 diputados que tienen ahora el escaño. Toca uno para ver de quién es.',
     sueldo: 'Lo que cobra al año antes de impuestos quien se dedica solo al Parlamento, según las cantidades oficiales y su cargo.',
     sin: n => `${n} no salen: no tienen dedicación exclusiva y cobran por sesión, o están en el Gobierno de Canarias.` },
   { id: 'casareal', gr: 'Corona', l: 'Casa Real', n: 'Casa Real', c: 'Casa Real', an: '2026', fuente: 'https://www.casareal.es', pagina: () => casaReal() },
@@ -68,10 +68,10 @@ const vale = x => x.va == null ? `<b class="val no">Sin valor</b><small>${x.p ==
 const VH = () => K.id === 'andalucia' ? 'Los vehículos cuentan por lo que declaran.' : 'Los coches y las motos cuentan por lo que valían el año de la declaración, según las tablas de Hacienda.';
 const patri = r => { const m = { ...r.m, cat: r.m.cat ?? r.m.cae }; return (m.inm > 0 && m.cat == null) || (m.dep == null && m.inv == null && m.cat == null && m.deu == null) ? null : Math.round(((m.dep || 0) + (m.inv || 0) + (m.cat || 0) + (m.vh || 0) - (m.deu || 0)) * 100) / 100; };
 const TM = [
+  { id: 'patrimonio', t: 'Patrimonio total', i: 'edif', c: 'inm', g: r => patri(r), solo_en: 'congreso andalucia cataluna canarias', cortes: [50e3, 150e3, 300e3, 600e3], que: () => 'Dinero en cuentas, inversiones, inmuebles y vehículos, menos lo que deben en préstamos. ' + (K.aprox ? APROX() : 'Los inmuebles cuentan por el valor que declaran, que suele ser menor que el de mercado, y solo por la parte que es suya.') + ' ' + VH() },
   { id: 'cuentas', t: 'Dinero en cuentas', i: 'cuenta', c: 'cta', g: r => r.m.dep, eje: 'dinero', cortes: [10e3, 30e3, 60e3, 150e3], que: 'Saldo de cuentas y depósitos según su última declaración con ese dato.' },
   { id: 'sueldo', t: 'Sueldo al año', i: 'ingreso', c: 'cta', g: r => r.su?.p ? null : r.su?.a || null, eje: 'dinero', ex: true, nada: 'No cobra', cortes: { congreso: [65e3, 90e3, 100e3, 125e3], andalucia: [57e3, 60e3, 70e3, 85e3], cataluna: [80e3, 82e3, 85e3, 100e3], canarias: [57e3, 60e3, 70e3, 80e3] }, que: () => K.sueldo },
-  { id: 'patrimonio', t: 'Patrimonio total', i: 'edif', c: 'inm', g: r => patri(r), solo_en: 'congreso andalucia cataluna canarias', cortes: [50e3, 150e3, 300e3, 600e3], que: () => 'Dinero en cuentas, inversiones, inmuebles y vehículos, menos lo que deben en préstamos. ' + (K.aprox ? APROX() : 'Los inmuebles cuentan por el valor que declaran, que suele ser menor que el de mercado, y solo por la parte que es suya.') + ' ' + VH() },
-  { id: 'liquido', t: 'Dinero e inversiones', i: 'inv', c: 'cta', g: r => r.m.dep == null && r.m.inv == null ? null : (r.m.dep || 0) + (r.m.inv || 0), cortes: [20e3, 60e3, 150e3, 400e3], que: () => 'Lo que declaran en cuentas más acciones, fondos, seguros y planes de pensiones.' },
+  { id: 'liquido', t: 'Dinero e inversiones', i: 'inv', c: 'cta', g: r => r.m.dep == null && r.m.inv == null ? null : (r.m.dep || 0) + (r.m.inv || 0), eje: 'dinero', cortes: [20e3, 60e3, 150e3, 400e3], que: () => 'Lo que declaran en cuentas más acciones, fondos, seguros y planes de pensiones.' },
   { id: 'inversiones', t: 'Inversiones', i: 'inversion', c: 'inv', g: r => r.m.inv, eje: 'dinero', cortes: [10e3, 40e3, 100e3, 300e3], que: 'Acciones, fondos, planes de pensiones, participaciones en empresas y otros bienes con valor. No incluye rentas ni seguros de vida.' },
   { id: 'viviendas', t: 'Viviendas', i: 'vivienda', c: 'inm', g: r => r.m.viv, u: ['vivienda', 'viviendas'], eje: 'cuenta', cortes: [0, 1, 2, 4], que: 'Casas y pisos declarados, también cuando solo tiene una parte.' },
   { id: 'inmuebles', t: 'Todos los inmuebles', i: 'otro', c: 'inm', g: r => r.m.inm, u: ['inmueble', 'inmuebles'], eje: 'cuenta', cortes: [0, 2, 4, 9], que: 'Viviendas, garajes, trasteros, locales y fincas, también cuando solo tiene una parte o son de una sociedad suya. Una herencia repartida entre hermanos puede sumar muchas fincas pequeñas.' },
@@ -87,7 +87,7 @@ const valor = (m, v, largo) => v == null ? m.nada || 'No declara' : m.u ? plural
 const ini = r => { const n = r.n.split(' '), a = r.ap.replace(/^(de |del |la |las |los )+/i, ''); return (n[0][0] + a[0]).toUpperCase(); };
 const av = r => `<span class="av" style="background:${PART[r.pt]}" aria-hidden="true">${ini(r)}${K.fotos ? `<img src="${K.fotos}${r.co}.jpg" alt="" loading="lazy" decoding="async" onerror="this.remove()">` : ''}</span>`;
 const sub = r => `${esc(r.pt)}, ${esc(r.pr)}`;
-const est = { m: 'cuentas', p: '', q: '', asc: false, n: 15 };
+const est = { m: 'patrimonio', p: '', q: '', asc: false, n: 15 };
 
 /* ---------- inicio: buscador y rankings ---------- */
 function inicio() {
@@ -146,7 +146,7 @@ function escanos(n) {
   return R.flatMap((r, i) => [...Array(c[i])].map((_, j) => { const a = Math.PI * (1 - j / (c[i] - 1)); return { x: 420 + r * Math.cos(a), y: 415 - r * Math.sin(a), a, r }; })).sort((p, q) => q.a - p.a || p.r - q.r);
 }
 function dibujo(S, col, dice, num, txt, que, P, rad) { // con plano oficial, cada uno en su asiento; sin él, repartidos en arcos
-  const t = (x, y, f, g) => `<text x="${x}" y="${y}" text-anchor="middle" font-size="${f}" font-weight="700">${num}</text><text x="${x}" y="${y + g * 1.5}" text-anchor="middle" font-size="${g}">${txt}</text>`, at = i => `style="fill:${col(S[i])}" data-id="${S[i].id}" tabindex="${i % 50 ? -1 : 0}" role="button" aria-label="${dice(i)}"`;
+  const t = (x, y, f, g) => `<text x="${x}" y="${y}" text-anchor="middle" font-size="${f}" font-weight="700">${num}</text><text x="${x}" y="${y + g * 1.5}" text-anchor="middle" font-size="${g}">${txt}</text>`, at = i => S[i].falta ? `style="fill:${col(S[i])}" role="img" aria-label="${esc(S[i].n)}, ${esc(S[i].pt)}, sin declaración publicada"` : `style="fill:${col(S[i])}" data-id="${S[i].id}" tabindex="${i % 50 ? -1 : 0}" role="button" aria-label="${dice(i)}"`;
   if (!PL) return `<svg class="hemi" viewBox="0 -8 840 448" role="group" aria-label="Escaños coloreados por ${esc(que)}">${P.map((p, i) => `<circle cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="${rad.toFixed(1)}" ${at(i)}/>`).join('')}${t(420, 386, 52, 19)}</svg>`;
   const [w, hh, rx] = PL.s, en = new Set(S.map(r => PL.d[r.co])), caja = ([x, y], ex) => `<rect x="${(x - w / 2).toFixed(1)}" y="${(y - hh / 2).toFixed(1)}" width="${w}" height="${hh}" rx="${rx}" ${ex}/>`;
   return `<svg class="hemi plano" style="max-width:${PL.v[2] > PL.v[3] * 1.2 ? 820 : 520}px" viewBox="${PL.v.join(' ')}" role="group" aria-label="Asientos reales coloreados por ${esc(que)}">${PL.a.map((p, i) => en.has(i) ? '' : caja(p, 'class="vac"')).join('')}${S.map((r, i) => PL.d[r.co] == null ? '' : caja(PL.a[PL.d[r.co]], at(i))).join('')}${t(...PL.t)}</svg>`;
@@ -155,7 +155,7 @@ function cerca(e) { // en el móvil los asientos son pequeños: vale tocar al la
   let m = 16, c = null; $$('.hemi [data-id]').forEach(x => { const b = x.getBoundingClientRect(), d = Math.hypot(b.x + b.width / 2 - e.clientX, b.y + b.height / 2 - e.clientY); if (d < m) { m = d; c = x; } }); return c;
 }
 function hemiciclo() {
-  const L = D.filter(r => r.fin).sort((a, b) => ORDEN.indexOf(a.pt) - ORDEN.indexOf(b.pt)), P = escanos(L.length), med = [{ id: 'partido', t: 'Partido', i: 'part' }, ...M.filter(m => !m.solo)];
+  const L = [...D.filter(r => r.fin), ...(PL ? [] : K.faltan || []).map(([n, pt]) => ({ n, pt, m: {}, falta: 1 }))].sort((a, b) => ORDEN.indexOf(a.pt) - ORDEN.indexOf(b.pt)), P = escanos(L.length), med = [{ id: 'partido', t: 'Partido', i: 'part' }, ...M.filter(m => !m.solo)];
   // dentro de cada partido se ordena por la medida para que se vea el reparto
   const dib = () => {
     const m = med.find(x => x.id === hm), S = [...L], cor = m.cortes?.[K.id] || m.cortes, rad = Math.min(20, 248 / (Math.max(3, Math.round(Math.sqrt(L.length / 4.3))) - 1) * .371); if (hm !== 'partido') S.sort((a, b) => ORDEN.indexOf(a.pt) - ORDEN.indexOf(b.pt) || (m.g(b) ?? -1) - (m.g(a) ?? -1));
@@ -170,7 +170,7 @@ function hemiciclo() {
     <div id="hc" style="margin-top:14px">${selMedida(med, hm)}</div>
     <div class="panel">${dibujo(S, col, i => `${esc(S[i].n)}, ${esc(S[i].pt)}${hm === 'partido' ? '' : ', ' + valor(m, m.g(S[i]))}`, hm === 'partido' ? L.length : con, hm === 'partido' ? 'escaños' : m.u ? 'declaran alguno' : m.nada ? 'lo cobran' : 'lo declaran', m.t.toLowerCase(), P, rad)}
     <div class="legend">${ley.map(([c, t]) => `<span><i style="background:${c}"></i>${t}</span>`).join('')}</div></div>
-    <p class="note">${PL && K.plano !== true ? K.plano : PL ? 'Es el asiento real de cada diputado, según el plano que publica el parlamento. Los que están vacíos no tienen a nadie o son de alguien sin declaración publicada.' : 'Los escaños van de izquierda a derecha por partido y, dentro de cada partido, de más a menos. No es el asiento real de cada uno.'} ${que(m)}</p>`, true);
+    <p class="note">${PL && K.plano !== true ? K.plano : PL ? 'Es el asiento real de cada diputado, según el plano que publica el parlamento. Los que están vacíos no tienen a nadie o son de alguien sin declaración publicada.' : 'Los escaños van de izquierda a derecha por partido y, dentro de cada partido, de más a menos. No es el asiento real de cada uno' + (K.sinplano || '') + '.'} ${que(m)}</p>`, true);
     escuchaMedida($('#hc'), id => { hm = id; cierra(); dib(); });
     $('.hemi').onclick = e => { const c = e.target.closest('[data-id]') || cerca(e); if (c) abre(porId.get(c.dataset.id), hm === 'partido' ? M[0] : m, c); };
     $('.hemi').onkeydown = e => { const c = e.target.closest('[data-id]'); if (!c) return; const n = e.key === 'ArrowRight' ? c.nextElementSibling : e.key === 'ArrowLeft' ? c.previousElementSibling : null; if (n?.dataset.id) { e.preventDefault(); n.focus(); } if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); c.dispatchEvent(new MouseEvent('click', { bubbles: true })); } };
@@ -185,21 +185,21 @@ function abre(r, m, el) {
 const cierra = () => { $('#sheet').hidden = true; $$('.on').forEach(x => x.classList.remove('on')); };
 
 /* ---------- partidos ---------- */
-let pm = 'cuentas';
+let pm = 'patrimonio';
 function partidos() {
   const A = D.filter(r => r.fin), med = M.filter(m => !m.solo), dib = () => { // A: solo quien tenía el escaño al acabar la legislatura (o lo tiene hoy)
-    const m = medida(pm), W = 680, din = m.eje === 'dinero', X0 = 8, X1 = W - 12;
+    const m = medida(pm), W = 680, sig = m.id === 'patrimonio', din = m.eje === 'dinero', X0 = 8, X1 = W - 12;
     const conMed = ['patrimonio', 'liquido', 'cuentas', 'deuda', 'deudas', 'prestamos', 'catastral', 'irpf'].includes(m.id);
-    const top = Math.max(...A.map(r => m.g(r) ?? 0)), f = din ? v => Math.log10(1 + Math.max(0, v) / 1000) : v => Math.sqrt(v), max = f(top), x = v => X0 + f(v) / max * (X1 - X0);
-    const marcas = (din ? [0, 1e4, 1e5, 1e6] : [0, 1, 5, 10, 20, 50]).filter(v => v <= top);
-    const eje = `<svg class="axis" viewBox="0 0 ${W} 20" aria-hidden="true">${marcas.map((v, i) => `<text x="${x(v)}" y="13" style="font-size:18px" text-anchor="${i ? 'middle' : 'start'}">${din ? corto(v) : v}</text>`).join('')}</svg>`;
+    const top = Math.max(...A.map(r => m.g(r) ?? 0)), bajo = sig ? Math.min(0, ...A.map(r => m.g(r) ?? 0)) : 0, f = din ? v => Math.log10(1 + Math.max(0, v) / 1000) : v => Math.sign(v) * Math.sqrt(Math.abs(v)), min = f(bajo), max = f(top), x = v => X0 + (f(v) - min) / (max - min || 1) * (X1 - X0);
+    let marcas = (sig ? [-3e5, -1e5, 0, 1e5, 5e5, 1e6, 2e6] : din ? [0, 1e4, 1e5, 1e6] : [0, 1, 5, 10, 20, 50]).filter(v => v <= top && v >= bajo); if (sig || din) { const L = [0]; for (const v of [...marcas.filter(v => v > 0), ...marcas.filter(v => v < 0).reverse()]) if (L.every(q => Math.abs(x(v) - x(q)) > 122)) L.push(v); marcas = L.sort((a, b) => a - b); }
+    const eje = `<svg class="axis" viewBox="0 0 ${W} 30" aria-hidden="true">${marcas.map((v, i) => `<text x="${x(v)}" y="21" style="font-size:25px" text-anchor="${x(v) < 50 ? 'start' : x(v) > W - 58 ? 'end' : 'middle'}">${din || sig ? corto(v) : v}</text>`).join('')}</svg>`;
     const G = ORDEN.map(p => ({ p, L: A.filter(r => r.pt === p) })).filter(g => g.L.length).sort((a, b) => b.L.length - a.L.length);
     pinta('partidos', 'Partidos', `<h1>Partido a partido</h1><p class="lead">Cada punto es un diputado y la raya marca ${conMed ? 'al que queda justo en medio de su partido' : 'la media de su partido'}. ${K.filtros ? `Solo entran los ${A.length} que tenían el escaño al acabar la legislatura.` : 'Solo entran los que tienen el escaño ahora.'}</p>
     <div id="pc" style="margin-top:14px">${selMedida(med, pm)}</div><div class="panel">${eje}${G.map(({ p, L }) => {
-      const V = L.map(r => [r, m.g(r) ?? (m.nada ? null : 0)]).filter(v => v[1] != null).sort((a, b) => a[1] - b[1]), md = conMed ? mediana(V.map(v => v[1])) ?? 0 : V.reduce((a, v) => a + v[1], 0) / (V.length || 1), cub = {}, H = L.length > 60 ? 110 : L.length > 20 ? 72 : 40;
+      const V = L.map(r => [r, m.g(r) ?? (m.nada || sig ? null : 0)]).filter(v => v[1] != null).sort((a, b) => a[1] - b[1]), md = conMed ? mediana(V.map(v => v[1])) ?? 0 : V.reduce((a, v) => a + v[1], 0) / (V.length || 1), cub = {}, H = L.length > 60 ? 110 : L.length > 20 ? 72 : 40;
       const ptos = V.map(([r, v]) => { const cx = x(v), b = Math.round(cx / 9), n = cub[b] = (cub[b] || 0) + 1, lado = (n % 2 ? 1 : -1) * Math.floor(n / 2) * 8; return `<circle cx="${cx.toFixed(1)}" cy="${(H / 2 + Math.max(-H / 2 + 6, Math.min(H / 2 - 6, lado))).toFixed(1)}" r="5" fill="${PART[p]}" fill-opacity=".62" data-id="${r.id}"><title>${esc(r.n)}: ${valor(m, m.g(r))}</title></circle>`; }).join('');
       return `<div class="prow"><div class="t"><i style="background:${PART[p]}"></i><b>${p}</b><small>${plural(L.length, 'diputado', 'diputados')}</small><em>${m.u ? md.toLocaleString('es-ES', { maximumFractionDigits: 1 }) : corto(md)}</em></div><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${p}: ${m.u ? md.toLocaleString('es-ES', { maximumFractionDigits: 1 }) : corto(md)} ${conMed ? 'de mediana' : 'de media'}">${marcas.map(v => `<line x1="${x(v)}" x2="${x(v)}" y1="0" y2="${H}" stroke="var(--line)"/>`).join('')}${ptos}<line x1="${x(md)}" x2="${x(md)}" y1="2" y2="${H - 2}" stroke="var(--ink)" stroke-width="3.500" stroke-linecap="round"/></svg></div>`; }).join('')}${eje}</div>
-    <p class="note">${conMed ? 'El número de la derecha es la mediana: la mitad del partido declara menos y la otra mitad, más. Aquí se usa en vez de la media porque unos pocos con mucho dinero la subirían y no diría cómo es un diputado normal.' : 'El número de la derecha es la media del partido.'} ${m.nada ? 'No cuenta a quien no cobra de la cámara o no tiene el dato.' : 'Quien no declara nada cuenta como cero.'}${conMed ? '' : ' Un solo diputado con mucho más que el resto la sube bastante, sobre todo en los partidos pequeños.'}${din ? ' La escala va de diez en diez veces para que se vean tanto los saldos pequeños como los grandes.' : ''} ${que(m)}</p>`, true);
+    <p class="note">${conMed ? 'El número de la derecha es la mediana: la mitad del partido declara menos y la otra mitad, más. Aquí se usa en vez de la media porque unos pocos con mucho dinero la subirían y no diría cómo es un diputado normal.' : 'El número de la derecha es la media del partido.'} ${m.nada ? 'No cuenta a quien no cobra de la cámara o no tiene el dato.' : sig ? 'Está por debajo de cero quien debe más de lo que tiene.' : 'Quien no declara nada cuenta como cero.'}${conMed ? '' : ' Un solo diputado con mucho más que el resto la sube bastante, sobre todo en los partidos pequeños.'}${din ? ' La escala va de diez en diez veces para que se vean tanto los saldos pequeños como los grandes.' : ''} ${que(m)}</p>`, true);
     escuchaMedida($('#pc'), id => { pm = id; cierra(); dib(); });
     $$('.prow svg').forEach(s => s.onclick = e => { const c = e.target.closest('circle'); if (c) abre(porId.get(c.dataset.id), m, c); });
   }; dib();
@@ -268,7 +268,7 @@ function ficha(id, i) {
 ${sec('Inmuebles', m.inm ? sumI ? realI ? eur(sumI) : unos(sumI) : plural(m.inm, 'inmueble', 'inmuebles') : '', s.inm.filter(x => x.s !== 's').map(inmueble).join('') || (s.inm.length ? '<li class="it solo"><span>A su nombre no declara ninguno.</span></li>' : ''), 'No declara ningún inmueble.', 'two')}
   ${s.inm.some(x => x.s === 's') ? `<h3 class="soc">A nombre de una sociedad suya</h3><ul class="items two">${s.inm.filter(x => x.s === 's').map(inmueble).join('')}</ul>` : ''}
   ${s.inm.length ? `<p class="note">${KD.aprox ? 'El precio es aproximado: el valor catastral medio de ese tipo de inmueble en su provincia, según el Catastro. Se fija en torno a la mitad del precio de mercado. Si la declaración pone el valor, se usa ese.' : KD.id === 'cataluna' ? 'Es el valor que declara: el catastral o el de compra, el que sea más alto.' : KD.id === 'local' ? 'Es el valor que declara, que puede ser el catastral o el de mercado.' : 'Es el valor catastral que declara. Se fija en torno a la mitad del precio de mercado.'}</p>` : ''}
-  ${sec('Dinero en cuentas', eur(m.dep), s.dep ? it('cuenta', s.dep.d || 'Cuentas y depósitos', comparado(M[0], m.dep) + suya(s.dep), null, 'cta') : '', 'No declara dinero en cuentas.')}
+  ${sec('Dinero en cuentas', eur(m.dep), s.dep ? it('cuenta', s.dep.d || 'Cuentas y depósitos', comparado(TM.find(x => x.id === 'cuentas'), m.dep) + suya(s.dep), null, 'cta') : '', 'No declara dinero en cuentas.')}
   ${sec('Inversiones y otros bienes', m.inv ? eur(m.inv) : '', inv.map(x => it('inversion', x.d || 'Sin descripción', suya(x).slice(4), x.v != null ? eur(x.v) : 'Sin valor', 'inv')).join(''), 'No declara acciones, fondos ni planes de pensiones.', 'two')}
   ${s.part ? `<p class="note">Sociedades participadas por las suyas: ${esc(s.part)}</p>` : ''}
   ${sec('Vehículos', m.vh ? (s.veh.some(x => x.va && !x.vr) ? unos(m.vh) : eur(m.vh)) : '', s.veh.map(x => it('coche', x.d || 'Vehículo', [x.y ? `Desde ${x.y}` : '', x.vt ? `Su ${x.va * 2 - x.vt < 2 && x.va * 2 - x.vt > -2 ? 'mitad' : 'parte'}, de ${(x.vr ? eur(x.vt) : unos(x.vt)).replace(/ €/, '\u00a0€')}` : ''].filter(Boolean).join('<br>'), x.va ? (x.vr ? eur(x.va) : unos(x.va)) : x.v != null ? eur(x.v) : null, 'veh')).join(''), KD.id === 'andalucia' ? 'No declara ninguno que valga más de 6.000 €.' : 'No declara ningún vehículo.', 'two')}
@@ -548,7 +548,7 @@ async function carga(k) {
   const planos = k.plano ? await (cache.planos ||= fetch('data/escanos.json' + V).then(r => r.json()).catch(() => ({}))) : {};
   K = k; FUENTE = k.fuente; D = L; PL = planos[k.id] || null; porId = new Map(); ORDEN = Object.keys(PART).filter(p => D.some(r => r.pt === p)); M = TM.filter(m => !m.solo_en || m.solo_en.split(' ').includes(k.id)); TM.find(m => m.id === 'sueldo').nada = k.nada || 'No cobra'; TM.find(m => m.id === 'catastral').t = k.tv ? 'Valor de inmuebles' : 'Valor catastral';
   D.forEach(r => { porId.set(r.id, r); r.todo ||= [...(his[k.id + '/' + r.id]?.docs || []), ...r.docs].sort((a, b) => a.f < b.f ? -1 : a.f > b.f ? 1 : 0); r.busca ||= [...plano(`${r.n} ${r.pt} ${r.pr} ${r.g}`).split(/[^a-z0-9]+/), plano(r.pr)]; const e = r.docs.filter(d => d.m && !d.h?.includes('dep') && d.m.dep != null); r.dif = e.length > 1 ? e.at(-1).m.dep - e[0].m.dep : null; });
-  Object.assign(est, { p: '', q: '', n: 15 }); if (!M.includes(medida(est.m)) || !M.some(m => m.id === est.m)) est.m = 'cuentas'; if (hm !== 'partido' && !M.some(m => m.id === hm)) hm = 'partido'; if (!M.some(m => m.id === pm)) pm = 'cuentas';
+  Object.assign(est, { p: '', q: '', n: 15 }); if (!M.includes(medida(est.m)) || !M.some(m => m.id === est.m)) est.m = 'patrimonio'; if (hm !== 'partido' && !M.some(m => m.id === hm)) hm = 'partido'; if (!M.some(m => m.id === pm)) pm = 'patrimonio';
   $$('.tabs a').forEach(a => a.href = h(a.dataset.t === 'inicio' ? '' : a.dataset.t)); marca(k); 
 }
 let volviendo = false; addEventListener('popstate', () => volviendo = true);
