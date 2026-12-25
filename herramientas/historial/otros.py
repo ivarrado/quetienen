@@ -1,7 +1,7 @@
 # Declaraciones en otras instituciones, leídas a mano -> otros.json. Los textos están en otros/*.txt:
 #   =institución|nombre corto|dirección base     @institución de la web/id de la persona     #fecha|0 inicial, 1 cambio, 2 final|documento («-» si lleva datos personales)|estado civil|régimen|irpf
 #   «=» copia la declaración anterior (y «-PO» vacía después sus préstamos y sus otros bienes). «*» documento sin datos, con una nota. «+» solo da las sumas: inmuebles|otros bienes|deudas
-#   R renta · I inmueble (tipo;provincia:lugar;año;%;cómo;derecho;nota;s sociedad, r rústica;valor) · C cuentas · A inversiones · O otros (~ seguro) · V vehículo (año;cuál;valor) · P préstamo (cuál;año;concedido;pendiente) · N aviso nuestro sobre ese documento · ! el formulario no dice cuánto debe · !! ni cuánto debe ni cuánto tiene en cuentas · fecha~texto cuando el día no se sabe
+#   R renta · I inmueble (tipo;provincia:lugar;año;%;cómo;derecho;nota;s sociedad, r rústica;valor) · C cuentas · A inversiones · O otros (~ seguro) · V vehículo (año;cuál;valor) · P préstamo (cuál;año;concedido;pendiente) · N aviso nuestro sobre ese documento · ! el formulario no dice cuánto debe · !! ni cuánto debe ni cuánto tiene en cuentas · !cuentas no pregunta por las cuentas · fecha~texto cuando el día no se sabe
 import json,os,re,glob,copy,urllib.parse
 A=os.path.dirname(os.path.abspath(__file__)); O={}; TI={'v':'vivienda','g':'garaje','t':'trastero','l':'local','r':'terreno','o':'otro'}; n=lambda s:float(s) if s.strip() else None
 def med(s):
@@ -27,7 +27,7 @@ for F in sorted(glob.glob(A+'/otros/*.txt')):
                 continue
             if l=='=': d['ren'],d['s']=copy.deepcopy(ant['ren']),copy.deepcopy(ant['s']); continue
             k,r=l[0],l[2:]
-            if k=='!': d['nd']=2 if l=='!!' else 1
+            if k=='!': d['nd']=len(l) if l!='!cuentas' else 3
             elif k=='*': d['no']=r; del d['s']; d['ren']=[]
             elif k=='+': a,b,c=r.split('|'); d['sum']=[n(a),n(b),n(c)]; del d['s']
             elif k=='R': c,x=r.split(' ',1); e,v=x.rsplit('=',1); d['ren'].append({'k':{'s':'salario','d':'dividendos','i':'intereses','o':'otras'}[c],'d':e,'v':float(v)})

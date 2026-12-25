@@ -14007,6 +14007,2458 @@
 }
 }
 ],
+"andalucia/daniel-perez-morales": [
+{
+"f": "2022-11-23",
+"t": 1,
+"u": "https://www.malaga.eu/export/sites/malagaeu/gobierno-abierto/.galleries/Otra-informacion-de-Transparencia/DOCUMENTOS-Historico-de-declaraciones-bienes-y-actividades/Bienes-2022/1-Daniel-Perez-Anual-2022.pdf",
+"oi": "local",
+"o": "Ayuntamiento de Málaga",
+"oc": "Ayto. Málaga",
+"ren": [],
+"sum": [
+84081.19,
+107329.85,
+106222.22
+]
+},
+{
+"f": "2023-05-26",
+"t": 2,
+"u": "https://www.malaga.eu/export/sites/malagaeu/gobierno-abierto/.galleries/Otra-informacion-de-Transparencia/DOCUMENTOS-Historico-de-declaraciones-bienes-y-actividades/Bienes-2023/1-Daniel-Perez-Fin-de-mandato.pdf",
+"oi": "local",
+"o": "Ayuntamiento de Málaga",
+"oc": "Ayto. Málaga",
+"ren": [],
+"sum": [
+84081.19,
+101615.46,
+100832.89
+]
+},
+{
+"f": "2023-06-13",
+"t": 0,
+"u": "https://www.malaga.eu/export/sites/malagaeu/gobierno-abierto/.galleries/Otra-informacion-de-Transparencia/Declaraciones-de-Bienes-y-Actividades/Mandato-2023_2027/2023/Corporacion/Perez-Morales-Daniel.pdf",
+"oi": "local",
+"o": "Ayuntamiento de Málaga",
+"oc": "Ayto. Málaga",
+"ren": [],
+"sum": [
+84081.19,
+102483.13,
+97956.61
+]
+},
+{
+"f": "2026-06-01",
+"t": 2,
+"u": "https://www.malaga.eu/export/sites/malagaeu/gobierno-abierto/.galleries/Otra-informacion-de-Transparencia/Declaraciones-de-Bienes-y-Actividades/Mandato-2023_2027/2026/Otras/Perez-Morales-Daniel-Cese.pdf",
+"oi": "local",
+"o": "Ayuntamiento de Málaga",
+"oc": "Ayto. Málaga",
+"ren": [],
+"sum": [
+110655.22,
+84853.03,
+58680.82
+]
+}
+],
+"andalucia/maria-cristina-pelaez-izquierdo": [
+{
+"f": "2023-06-14",
+"t": 0,
+"u": "https://www.sevilla.org/transparencia/informacion-sobre-la-corporacion-municipal/declaracion-de-bienes-y-actividades/alcalde-y-concejales/grupo-vox/cristina-pelaez",
+"oi": "local",
+"o": "Ayuntamiento de Sevilla",
+"oc": "Ayto. Sevilla",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Sevilla",
+"y": 2004,
+"pc": 50.0,
+"d": "Pleno dominio",
+"vc": 45783.74
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Sevilla",
+"y": 2010,
+"pc": 25.0,
+"d": "Nuda propiedad",
+"vc": 73124.19
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Sevilla",
+"y": 2022,
+"pc": 50.0,
+"d": "Pleno dominio",
+"vc": 77313.09
+}
+],
+"val": [
+{
+"d": "54 % de Crisur Gestión, S.L., sin actividad",
+"v": 28886.4
+}
+],
+"otros": [],
+"veh": [],
+"pre": [
+{
+"d": "Banco Santander",
+"p": 318579.59
+}
+],
+"dep": null,
+"irpf": null
+},
+"nd": 3,
+"m": {
+"dep": null,
+"inv": 28886.4,
+"deu": 318579.59,
+"inm": 3,
+"viv": 3,
+"veh": 0,
+"irpf": null
+}
+},
+{
+"f": "2024-07-15",
+"t": 1,
+"u": "https://www.sevilla.org/transparencia/informacion-sobre-la-corporacion-municipal/declaracion-de-bienes-y-actividades/alcalde-y-concejales/grupo-vox/cristina-pelaez/declaracion-anual/m-cristina-pelaez-bienes.pdf",
+"oi": "local",
+"o": "Ayuntamiento de Sevilla",
+"oc": "Ayto. Sevilla",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Sevilla",
+"y": 2004,
+"pc": 50.0,
+"d": "Pleno dominio",
+"vc": 45783.74
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Sevilla",
+"y": 2010,
+"pc": 25.0,
+"d": "Nuda propiedad",
+"vc": 73124.19
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Sevilla",
+"y": 2022,
+"pc": 50.0,
+"d": "Pleno dominio",
+"vc": 77313.09
+}
+],
+"val": [
+{
+"d": "54 % de Crisur Gestión, S.L., sin actividad",
+"v": 28886.4
+}
+],
+"otros": [
+{
+"d": "Seguro de vida de Banco Santander",
+"v": 53045.0,
+"n": "seguro"
+}
+],
+"veh": [],
+"pre": [
+{
+"d": "Banco Santander",
+"p": 308529.44
+}
+],
+"dep": null,
+"irpf": null
+},
+"nd": 3,
+"m": {
+"dep": null,
+"inv": 28886.4,
+"deu": 308529.44,
+"inm": 3,
+"viv": 3,
+"veh": 0,
+"irpf": null
+}
+},
+{
+"f": "2025-09-30",
+"t": 1,
+"u": "https://www.sevilla.org/transparencia/informacion-sobre-la-corporacion-municipal/declaracion-de-bienes-y-actividades/alcalde-y-concejales/grupo-vox/cristina-pelaez/declaracion-anual-2025/m-cristina-pelaez-bienes.pdf",
+"oi": "local",
+"o": "Ayuntamiento de Sevilla",
+"oc": "Ayto. Sevilla",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Sevilla",
+"y": 2004,
+"pc": 50.0,
+"d": "Pleno dominio",
+"vc": 45783.74
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Sevilla",
+"y": 2010,
+"pc": 25.0,
+"d": "Nuda propiedad",
+"vc": 73124.19
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Sevilla",
+"y": 2022,
+"pc": 50.0,
+"d": "Pleno dominio",
+"vc": 77313.09
+}
+],
+"val": [
+{
+"d": "54 % de Crisur Gestión, S.L., sin actividad",
+"v": 28886.4
+}
+],
+"otros": [
+{
+"d": "Seguro de vida de Banco Santander",
+"v": 54636.35,
+"n": "seguro"
+}
+],
+"veh": [],
+"pre": [
+{
+"d": "Banco Santander",
+"p": 299135.75
+}
+],
+"dep": null,
+"irpf": null
+},
+"nd": 3,
+"m": {
+"dep": null,
+"inv": 28886.4,
+"deu": 299135.75,
+"inm": 3,
+"viv": 3,
+"veh": 0,
+"irpf": null
+}
+},
+{
+"f": "2026-06-26",
+"t": 2,
+"u": "https://www.sevilla.org/transparencia/informacion-sobre-la-corporacion-municipal/declaracion-de-bienes-y-actividades/alcalde-y-concejales/grupo-vox/cristina-pelaez/copy_of_declaracion-anual-2025/m-cristina-pelaez-bienes.pdf",
+"oi": "local",
+"o": "Ayuntamiento de Sevilla",
+"oc": "Ayto. Sevilla",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Sevilla",
+"y": 2004,
+"pc": 50.0,
+"d": "Pleno dominio",
+"vc": 45783.74
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Sevilla",
+"y": 2010,
+"pc": 25.0,
+"d": "Nuda propiedad",
+"vc": 73124.19
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Sevilla",
+"y": 2022,
+"pc": 50.0,
+"d": "Pleno dominio",
+"vc": 77313.09
+}
+],
+"val": [
+{
+"d": "54 % de Crisur Gestión, S.L., sin actividad",
+"v": 28886.4
+}
+],
+"otros": [
+{
+"d": "Seguro de vida de Banco Santander",
+"v": 56275.44,
+"n": "seguro"
+}
+],
+"veh": [],
+"pre": [
+{
+"d": "Banco Santander",
+"p": 290425.35
+}
+],
+"dep": null,
+"irpf": null
+},
+"nd": 3,
+"m": {
+"dep": null,
+"inv": 28886.4,
+"deu": 290425.35,
+"inm": 3,
+"viv": 3,
+"veh": 0,
+"irpf": null
+}
+}
+],
+"andalucia/jose-ramon-carmona-sanchez": [
+{
+"f": "2015-06-04",
+"t": 0,
+"u": "https://www.antequera.es/ayuntamiento/transparencia/registro-de-declaraciones-de-actividades-y-bienes/Bienes-2015-2019/",
+"oi": "local",
+"o": "Ayuntamiento de Antequera",
+"oc": "Ayto. Antequera",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1,
+"garaje": 1
+},
+"pc": 50.0,
+"vc": 55053.46
+},
+{
+"t": {
+"garaje": 1
+},
+"pc": 50.0,
+"vc": 2944.12
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Volkswagen Passat de segunda mano (50 %)",
+"v": 4000.0
+},
+{
+"d": "Volkswagen Golf (50 %)",
+"v": 11000.0
+}
+],
+"pre": [
+{
+"d": "Su parte de la hipoteca, del coche y de la deuda de una sociedad de restauración",
+"p": 111300.0
+}
+],
+"dep": {
+"d": "Cuentas en Caja Granada y Unicaja",
+"v": 5762.0
+},
+"irpf": null
+},
+"m": {
+"dep": 5762.0,
+"inv": null,
+"deu": 111300.0,
+"inm": 3,
+"viv": 1,
+"veh": 2,
+"irpf": null
+}
+},
+{
+"f": "2019-06-07",
+"t": 2,
+"u": "https://www.antequera.es/export/sites/ayto-antequera/ayuntamiento/.galleries/DOCUMENTOS-Transparencia/RegistroDeclaracActivi-Bienes/Bienes-2019/05_2019_Fin_de_Mandato_Bienes_JR_Carmona_Sanchez.pdf",
+"oi": "local",
+"o": "Ayuntamiento de Antequera",
+"oc": "Ayto. Antequera",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Granada",
+"y": 2008,
+"pc": 50.0,
+"d": "Pleno dominio",
+"q": "Con hipoteca"
+}
+],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [
+{
+"d": "Hipoteca de Bankia (50 %)",
+"y": 2008,
+"c": 165000.0,
+"p": null
+}
+],
+"dep": {
+"d": "Cuentas en Unicaja y Bankia",
+"v": 6000.0
+},
+"irpf": null
+},
+"nt": "Declara también una sociedad limitada, sin decir cuál ni cuánto vale. De la hipoteca no dice cuánto le queda.",
+"m": {
+"dep": 6000.0,
+"inv": null,
+"deu": null,
+"inm": 1,
+"viv": 1,
+"veh": 0,
+"irpf": null
+}
+},
+{
+"f": "2019-06-07",
+"t": 0,
+"u": "https://www.antequera.es/export/sites/ayto-antequera/ayuntamiento/.galleries/DOCUMENTOS-Transparencia/RegistroDeclaracActivi-Bienes/Bienes-2019Inicio/13_2019_Bienes_JR_Carmona_Sxnchez.pdf",
+"oi": "local",
+"o": "Ayuntamiento de Antequera",
+"oc": "Ayto. Antequera",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Granada",
+"y": 2008,
+"pc": 50.0,
+"d": "Pleno dominio",
+"vc": 56000.0
+}
+],
+"val": [
+{
+"d": "Participación en Prorestaura, S.L.",
+"v": 24000.0
+},
+{
+"d": "Participación en otra S.L.",
+"v": 750.0
+}
+],
+"otros": [],
+"veh": [],
+"pre": [
+{
+"d": "Hipoteca de Bankia (50 %)",
+"y": 2008,
+"c": 165000.0,
+"p": null
+}
+],
+"dep": {
+"d": "Cuentas en Unicaja y Bankia",
+"v": 6000.0
+},
+"irpf": null
+},
+"nt": "De la hipoteca no dice cuánto le queda.",
+"m": {
+"dep": 6000.0,
+"inv": 24750.0,
+"deu": null,
+"inm": 1,
+"viv": 1,
+"veh": 0,
+"irpf": null
+}
+},
+{
+"f": "2023-01-13",
+"t": 2,
+"u": "https://www.antequera.es/export/sites/ayto-antequera/ayuntamiento/.galleries/DOCUMENTOS-Transparencia/RegistroDeclaracActivi-Bienes/Bienes-2022/Bienes_JRCarmona_Cese.pdf",
+"oi": "local",
+"o": "Ayuntamiento de Antequera",
+"oc": "Ayto. Antequera",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Granada",
+"y": 2008,
+"pc": 50.0,
+"d": "Pleno dominio",
+"vc": 56000.0
+}
+],
+"val": [
+{
+"d": "Participación en Prorestaura, S.L.",
+"v": 24000.0
+},
+{
+"d": "Participación en otra S.L.",
+"v": 750.0
+}
+],
+"otros": [],
+"veh": [],
+"pre": [
+{
+"d": "Hipoteca de Bankia (50 %)",
+"y": 2008,
+"c": 185000.0,
+"p": null
+}
+],
+"dep": {
+"d": "Cuentas en Unicaja y Bankia",
+"v": 9947.0
+},
+"irpf": null
+},
+"nt": "De la hipoteca no dice cuánto le queda.",
+"m": {
+"dep": 9947.0,
+"inv": 24750.0,
+"deu": null,
+"inm": 1,
+"viv": 1,
+"veh": 0,
+"irpf": null
+}
+}
+],
+"congreso/maria-carmen-sanchez-diaz": [
+{
+"f": "2019-06-15",
+"ft": "junio de 2019",
+"t": 0,
+"u": "https://transparencia.jerez.es/fileadmin/Documentos/Transparencia/a-infopublica/a01-institucional/c-corporacion/2019-2023/concejales/MamenSanchez/MamenSanchez-Declarac-2019Inic.pdf",
+"oi": "local",
+"o": "Ayuntamiento de Jerez de la Frontera",
+"oc": "Ayto. Jerez",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Cádiz",
+"l": "Jerez de la Frontera",
+"y": 2010
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Nissan Qashqai",
+"y": 2012
+}
+],
+"pre": [
+{
+"d": "Hipotecario de BBVA",
+"y": 2010,
+"p": 162043.02
+}
+],
+"dep": {
+"d": "BBVA",
+"v": 17492.32
+},
+"irpf": null
+},
+"m": {
+"dep": 17492.32,
+"inv": null,
+"deu": 162043.02,
+"inm": 1,
+"viv": 1,
+"veh": 1,
+"irpf": null
+}
+},
+{
+"f": "2023-06-16",
+"ft": "junio de 2023",
+"t": 2,
+"u": "https://transparencia.jerez.es/fileadmin/Documentos/Transparencia/a-infopublica/a01-institucional/c-corporacion/2019-2023/concejales/MamenSanchez/Sanchez_Diaz__Maria_Carmen-Final.pdf",
+"oi": "local",
+"o": "Ayuntamiento de Jerez de la Frontera",
+"oc": "Ayto. Jerez",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Cádiz",
+"l": "Jerez de la Frontera",
+"y": 2010,
+"pc": 50.0
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Nissan Qashqai",
+"y": 2012
+}
+],
+"pre": [
+{
+"d": "Hipotecario de BBVA",
+"y": 2010,
+"p": 123420.24
+}
+],
+"dep": {
+"d": "BBVA (50 %)",
+"v": 10445.06
+},
+"irpf": null
+},
+"m": {
+"dep": 10445.06,
+"inv": null,
+"deu": 123420.24,
+"inm": 1,
+"viv": 1,
+"veh": 1,
+"irpf": null
+}
+},
+{
+"f": "2023-06-17",
+"ft": "junio de 2023",
+"t": 0,
+"u": "https://transparencia.jerez.es/fileadmin/Documentos/Transparencia/a-infopublica/a01-institucional/c-corporacion/2023-2027/concejales/Mamen_Sanchez/Sanchez_Diaz_M._Carmen-Inicial.pdf",
+"oi": "local",
+"o": "Ayuntamiento de Jerez de la Frontera",
+"oc": "Ayto. Jerez",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Cádiz",
+"l": "Jerez de la Frontera",
+"y": 2010,
+"pc": 50.0
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Nissan Qashqai",
+"y": 2012
+}
+],
+"pre": [
+{
+"d": "Hipotecario de BBVA",
+"y": 2010,
+"p": 123420.24
+}
+],
+"dep": {
+"d": "BBVA (50 %)",
+"v": 10445.06
+},
+"irpf": null
+},
+"m": {
+"dep": 10445.06,
+"inv": null,
+"deu": 123420.24,
+"inm": 1,
+"viv": 1,
+"veh": 1,
+"irpf": null
+}
+}
+],
+"andalucia/antonio-saldana-moreno": [
+{
+"f": "2019-06-15",
+"ft": "junio de 2019",
+"t": 0,
+"u": "https://transparencia.jerez.es/fileadmin/Documentos/Transparencia/a-infopublica/a01-institucional/c-corporacion/2019-2023/concejales/AntonioSaldana/AntonioSaldana-Declarac-2019-inic.pdf",
+"oi": "local",
+"o": "Ayuntamiento de Jerez de la Frontera",
+"oc": "Ayto. Jerez",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1,
+"trastero": 1
+},
+"p": "Cádiz",
+"l": "Jerez de la Frontera",
+"y": 2004,
+"pc": 50.0
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Cádiz",
+"l": "Jerez de la Frontera",
+"y": 2004,
+"pc": 50.0
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Cádiz",
+"l": "Jerez de la Frontera",
+"y": 2008,
+"pc": 50.0
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Opel Astra",
+"y": 2018
+}
+],
+"pre": [
+{
+"d": "Hipotecario de CaixaBank",
+"y": 2004,
+"p": 25989.0
+},
+{
+"d": "Hipotecario de CaixaBank",
+"y": 2004,
+"p": 127919.0
+}
+],
+"dep": {
+"d": "ING",
+"v": 8242.12
+},
+"irpf": null
+},
+"nt": "Declara también un plan de pensiones, sin decir cuánto tiene.",
+"m": {
+"dep": 8242.12,
+"inv": null,
+"deu": 153908.0,
+"inm": 4,
+"viv": 2,
+"veh": 1,
+"irpf": null
+}
+},
+{
+"f": "2021-01-15",
+"ft": "enero de 2021",
+"t": 1,
+"u": "https://transparencia.jerez.es/fileadmin/Documentos/Transparencia/a-infopublica/a01-institucional/c-corporacion/2019-2023/concejales/AntonioSaldana/AntonioSaldana-Declarac-2019-modif01.pdf",
+"oi": "local",
+"o": "Ayuntamiento de Jerez de la Frontera",
+"oc": "Ayto. Jerez",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1,
+"trastero": 1
+},
+"p": "Cádiz",
+"l": "Jerez de la Frontera",
+"y": 2004,
+"pc": 50.0
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Cádiz",
+"l": "Jerez de la Frontera",
+"y": 2004,
+"pc": 50.0
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Cádiz",
+"l": "Jerez de la Frontera",
+"y": 2008,
+"pc": 50.0
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Opel Astra",
+"y": 2018
+}
+],
+"pre": [
+{
+"d": "Hipotecario de CaixaBank",
+"y": 2004,
+"p": 25989.0
+},
+{
+"d": "Hipotecario de CaixaBank",
+"y": 2004,
+"p": 127919.0
+}
+],
+"dep": {
+"d": "ING",
+"v": 8242.12
+},
+"irpf": null
+},
+"nt": "Solo cuenta lo que cambió. El resto es de la declaración de 2019.",
+"m": {
+"dep": 8242.12,
+"inv": null,
+"deu": 153908.0,
+"inm": 4,
+"viv": 2,
+"veh": 1,
+"irpf": null
+}
+},
+{
+"f": "2023-06-16",
+"ft": "junio de 2023",
+"t": 2,
+"u": "https://transparencia.jerez.es/fileadmin/Documentos/Transparencia/a-infopublica/a01-institucional/c-corporacion/2019-2023/concejales/AntonioSaldana/Antonio_Saldana_Moreno.Final.pdf",
+"oi": "local",
+"o": "Ayuntamiento de Jerez de la Frontera",
+"oc": "Ayto. Jerez",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1,
+"trastero": 1
+},
+"p": "Cádiz",
+"l": "Jerez de la Frontera",
+"y": 2004,
+"pc": 50.0
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Cádiz",
+"l": "Jerez de la Frontera",
+"y": 2004,
+"pc": 50.0
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Cádiz",
+"l": "Jerez de la Frontera",
+"y": 2008,
+"pc": 50.0
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Cádiz",
+"l": "Jerez de la Frontera",
+"y": 2021,
+"pc": 100.0
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Opel Astra",
+"y": 2018
+},
+{
+"d": "Moto Yamaha YS 125",
+"y": 2019
+}
+],
+"pre": [
+{
+"d": "Hipoteca de Banco Santander (50 %)",
+"p": 108000.0
+},
+{
+"d": "Hipoteca de CaixaBank (50 %)",
+"p": 18000.0
+},
+{
+"d": "Hipoteca de ING",
+"p": 62000.0
+},
+{
+"d": "Préstamos personales de ING",
+"p": 30000.0
+}
+],
+"dep": {
+"d": "ING",
+"v": 4200.0
+},
+"irpf": null
+},
+"nt": "Declara también un plan de pensiones, sin decir cuánto tiene.",
+"m": {
+"dep": 4200.0,
+"inv": null,
+"deu": 218000.0,
+"inm": 5,
+"viv": 3,
+"veh": 2,
+"irpf": null
+}
+}
+],
+"andalucia/marta-alonso-lappi": [
+{
+"f": "2023-06-17",
+"ft": "mandato 2023-2027",
+"t": 0,
+"u": "https://transparencia.mairenadelaljarafe.es/export/sites/mairenadelaljarafe/es/transparencia/.galleries/IND-76-/Registro-intereses-inicial-2023-2027-Marta-Alonso.pdf",
+"oi": "local",
+"o": "Ayuntamiento de Mairena del Aljarafe",
+"oc": "Ayto. Mairena",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"otro": 1
+},
+"p": "Sevilla",
+"l": "Mairena del Aljarafe",
+"y": 2016,
+"pc": 100.0,
+"d": "Pleno dominio",
+"q": "No dice de qué tipo",
+"vc": 85133.95
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Seguro de vida o plan de pensiones de Abanca",
+"v": 179795.32,
+"n": "seguro"
+}
+],
+"veh": [],
+"pre": [
+{
+"d": "Abanca",
+"p": 144567.33
+}
+],
+"dep": null,
+"irpf": null
+},
+"nd": 3,
+"m": {
+"dep": null,
+"inv": null,
+"deu": 144567.33,
+"inm": 1,
+"viv": 0,
+"veh": 0,
+"irpf": null
+}
+},
+{
+"f": "2023-06-27",
+"ft": "junio de 2023",
+"t": 0,
+"u": "https://transparencia.dipusevilla.es/export/sites/diputacion/es/publicidad-activa/.galleries/DOC-PA-I-A-12-/mandato-2019-2023/2023/firmado-1695855618728-final-6418db19-1.pdf",
+"oi": "local",
+"o": "Diputación de Sevilla",
+"oc": "Dip. Sevilla",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Sevilla",
+"y": 2016,
+"h": "compraventa",
+"d": "Pleno dominio",
+"q": "Casa"
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Seguro de vida",
+"v": 179000.0,
+"n": "seguro"
+}
+],
+"veh": [],
+"pre": [
+{
+"d": "Hipoteca",
+"c": 232370.0,
+"p": 144567.0
+}
+],
+"dep": {
+"d": "Cuentas bancarias",
+"v": 30500.0
+},
+"irpf": null
+},
+"m": {
+"dep": 30500.0,
+"inv": null,
+"deu": 144567.0,
+"inm": 1,
+"viv": 1,
+"veh": 0,
+"irpf": null
+}
+}
+],
+"andalucia/juan-jose-bosquet-arias": [
+{
+"f": "2023-06-16",
+"t": 0,
+"u": "https://transparencia.elejido.es/wp-content/uploads/2026/09/JUAN-JOSE-BOSQUET-ARIAS.pdf",
+"oi": "local",
+"o": "Ayuntamiento de El Ejido",
+"oc": "Ayto. El Ejido",
+"ren": [
+{
+"k": "salario",
+"d": "Rendimiento del trabajo, 2022",
+"v": 38255.0
+},
+{
+"k": "intereses",
+"d": "Rendimientos del capital mobiliario, 2022",
+"v": 3.41
+}
+],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Almería",
+"l": "El Ejido",
+"y": 2011,
+"pc": 100.0,
+"d": "Pleno dominio",
+"q": "Dúplex, con hipoteca",
+"vc": 97000.0
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Seguro de vida de Cajamar",
+"v": 73000.0,
+"n": "seguro"
+},
+{
+"d": "Seguro de vida de Allianz",
+"v": 31000.0,
+"n": "seguro"
+}
+],
+"veh": [
+{
+"d": "Fiat Tipo",
+"y": 2016
+}
+],
+"pre": [
+{
+"d": "Hipoteca de Cajamar",
+"p": 66300.0
+}
+],
+"dep": null,
+"irpf": null
+},
+"nd": 3,
+"m": {
+"dep": null,
+"inv": null,
+"deu": 66300.0,
+"inm": 1,
+"viv": 1,
+"veh": 1,
+"irpf": null
+}
+}
+],
+"andalucia/victor-manuel-gonzalez-garcia": [
+{
+"f": "2022-06-19",
+"ft": "mandato 2019-2023",
+"t": 2,
+"u": "https://www.benalmadena.es/docs/transparencia/declaraciones-ceses/declaracion-bienes-victor-manuel-gonzalez-garcia.pdf",
+"oi": "local",
+"o": "Ayuntamiento de Benalmádena",
+"oc": "Ayto. Benalmádena",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"pc": 50.0,
+"vc": 29332.94
+},
+{
+"t": {
+"vivienda": 1
+},
+"vc": 16578.71
+},
+{
+"t": {
+"vivienda": 1
+},
+"pc": 50.0,
+"vc": 64658.72
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Mercedes ML",
+"y": 2008,
+"v": 11000.0
+}
+],
+"pre": [],
+"dep": {
+"d": "Cuenta corriente de Cajamar",
+"v": 24300.0
+},
+"irpf": 13178.7
+},
+"nd": 1,
+"m": {
+"dep": 24300.0,
+"inv": null,
+"deu": null,
+"inm": 3,
+"viv": 3,
+"veh": 1,
+"irpf": 13178.7
+}
+}
+],
+"congreso/trinidad-carmen-argota-castro": [
+{
+"f": "2015-06-13",
+"ft": "mandato 2015-2019",
+"t": 0,
+"u": "https://transparencia.larinconada.es/export/sites/larinconada/es/transparencia/.galleries/IND-76-/20-declaracion-de-bienes.pdf",
+"oi": "local",
+"o": "Ayuntamiento de La Rinconada",
+"oc": "Ayto. La Rinconada",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Sevilla",
+"l": "La Rinconada",
+"y": 2004,
+"q": "Unifamiliar",
+"vc": 54609.07
+}
+],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [
+{
+"d": "Hipoteca",
+"p": 32286.0
+}
+],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 32286.0,
+"inm": 1,
+"viv": 1,
+"veh": 0,
+"irpf": null
+}
+},
+{
+"f": "2019-06-15",
+"ft": "mandato 2019-2023",
+"t": 0,
+"u": "https://transparencia.larinconada.es/export/sites/larinconada/es/transparencia/.galleries/IND-76-/declaracion-intereses-corporacion-2019-2023.pdf",
+"oi": "local",
+"o": "Ayuntamiento de La Rinconada",
+"oc": "Ayto. La Rinconada",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Sevilla",
+"l": "La Rinconada",
+"y": 2004,
+"q": "Unifamiliar",
+"vc": 66227.13
+}
+],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [
+{
+"d": "Hipoteca",
+"p": 18005.4
+}
+],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 18005.4,
+"inm": 1,
+"viv": 1,
+"veh": 0,
+"irpf": null
+}
+},
+{
+"f": "2023-06-30",
+"t": 0,
+"u": "https://transparencia.larinconada.es/export/sites/larinconada/es/transparencia/.galleries/IND-76-/registro-de-intereses-corporacion-2023-2027.pdf",
+"oi": "local",
+"o": "Ayuntamiento de La Rinconada",
+"oc": "Ayto. La Rinconada",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Sevilla",
+"l": "La Rinconada",
+"y": 2004,
+"q": "Unifamiliar",
+"vc": 70176.55
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Plan de pensiones de CaixaBank",
+"v": 11752.31
+}
+],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": 11752.31,
+"deu": null,
+"inm": 1,
+"viv": 1,
+"veh": 0,
+"irpf": null
+}
+}
+],
+"congreso/enrique-belda-perez-pedrero": [
+{
+"f": "2023-09-28",
+"ft": "septiembre de 2023",
+"t": 0,
+"u": "https://www.ciudadreal.es/documentos/bienes/GMP/Enrique_Belda_Perez-Pedrero.pdf",
+"oi": "local",
+"o": "Ayuntamiento de Ciudad Real",
+"oc": "Ayto. Ciudad Real",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Ciudad Real",
+"y": 2013,
+"pc": 16.0,
+"h": "herencia",
+"d": "8 % en pleno dominio y 8 % en nuda propiedad"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Ciudad Real",
+"y": 2004,
+"q": "Unifamiliar. Vivienda habitual, con hipoteca"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "BMW X1",
+"y": 2019
+}
+],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"nd": 2,
+"nt": "Declara también cuentas en cuatro bancos, un fondo de inversión y un seguro de vida con ahorro, sin decir cuánto tiene.",
+"m": {
+"dep": null,
+"inv": null,
+"deu": null,
+"inm": 2,
+"viv": 2,
+"veh": 1,
+"irpf": null
+}
+}
+],
+"congreso/jose-manuel-velasco-retamosa": [
+{
+"f": "2015-06-10",
+"t": 0,
+"u": "https://www.toledo.es/wp-content/uploads/declarabienes/2015-Mayo/Corporaci%C3%B3n%20entrante/Jos%C3%A9%20Manuel%20Velasco%20Retamosa.pdf",
+"oi": "local",
+"o": "Ayuntamiento de Toledo",
+"oc": "Ayto. Toledo",
+"ren": [
+{
+"k": "salario",
+"d": "Junta de Castilla-La Mancha",
+"v": 61250.28
+},
+{
+"k": "otras",
+"d": "Editorial Aranzadi",
+"v": 159.67
+}
+],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Toledo",
+"y": 2010,
+"pc": 100.0,
+"h": "compraventa"
+}
+],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [
+{
+"d": "Préstamo hipotecario",
+"p": 150000.0
+}
+],
+"dep": {
+"d": "Cuenta en CCM",
+"v": 17200.0
+},
+"irpf": 15675.15
+},
+"m": {
+"dep": 17200.0,
+"inv": null,
+"deu": 150000.0,
+"inm": 1,
+"viv": 1,
+"veh": 0,
+"irpf": 15675.15
+}
+},
+{
+"f": "2019-06-14",
+"t": 2,
+"u": "https://www.toledo.es/wp-content/uploads/declarabienes/2019-Junio/Corporaci%C3%B3n%20saliente/Jos%C3%A9%20Manuel%20Velasco%20Retamosa.pdf",
+"oi": "local",
+"o": "Ayuntamiento de Toledo",
+"oc": "Ayto. Toledo",
+"ren": [
+{
+"k": "salario",
+"d": "Universidad de Castilla-La Mancha",
+"v": 52295.5
+}
+],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Toledo",
+"y": 2010,
+"pc": 100.0,
+"h": "compraventa"
+}
+],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [
+{
+"d": "Préstamo hipotecario",
+"p": 128404.41
+}
+],
+"dep": {
+"d": "Cuentas en Liberbank y Bankia",
+"v": 19400.0
+},
+"irpf": 10723.6
+},
+"m": {
+"dep": 19400.0,
+"inv": null,
+"deu": 128404.41,
+"inm": 1,
+"viv": 1,
+"veh": 0,
+"irpf": 10723.6
+}
+},
+{
+"f": "2023-06-16",
+"t": 0,
+"u": "https://www.toledo.es/wp-content/uploads/declarabienes/2023-junio/Corporaci%C3%B3n%20entrante/PP.%20Rgtro.%20Intereses.%20Bienes%20Patrimoniales.%20Jos%C3%A9%20Manuel%20Velasco%20Retamosa..pdf",
+"oi": "local",
+"o": "Ayuntamiento de Toledo",
+"oc": "Ayto. Toledo",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Toledo",
+"y": 2010,
+"h": "compraventa"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Toledo",
+"l": "Layos",
+"y": 2022,
+"h": "compraventa",
+"q": "Casa"
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Fondo, seguro o plan de pensiones de Santander",
+"v": 3216.0
+}
+],
+"veh": [],
+"pre": [
+{
+"d": "Préstamo hipotecario de Unicaja",
+"p": 92566.72
+}
+],
+"dep": {
+"d": "Cuenta en Unicaja",
+"v": 11236.0
+},
+"irpf": 6780.39
+},
+"m": {
+"dep": 11236.0,
+"inv": 3216.0,
+"deu": 92566.72,
+"inm": 2,
+"viv": 2,
+"veh": 0,
+"irpf": 6780.39
+}
+}
+],
+"congreso/milagros-tolon-jaime": [
+{
+"f": "2015-06-02",
+"t": 0,
+"u": "https://www.toledo.es/wp-content/uploads/declarabienes/2015-Mayo/Corporaci%C3%B3n%20entrante/Milagros%20Tol%C3%B3n%20Jaime.pdf",
+"oi": "local",
+"o": "Ayuntamiento de Toledo",
+"oc": "Ayto. Toledo",
+"ren": [],
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Toledo",
+"y": 1998,
+"pc": 100.0,
+"h": "compraventa",
+"q": "Finca urbana de 84 m²"
+},
+{
+"t": {
+"garaje": 1,
+"trastero": 1
+},
+"p": "Toledo",
+"y": 1998,
+"pc": 100.0,
+"h": "compraventa"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Toyota Corolla 1.4 VVT-i",
+"y": 2003,
+"v": 10500.0
+}
+],
+"pre": [
+{
+"d": "Préstamo hipotecario de BBVA",
+"p": 8830.66
+}
+],
+"dep": {
+"d": "Cuentas en BBVA y CCM",
+"v": 47853.31
+},
+"irpf": null
+},
+"m": {
+"dep": 47853.31,
+"inv": null,
+"deu": 8830.66,
+"inm": 3,
+"viv": 1,
+"veh": 1,
+"irpf": null
+}
+},
+{
+"f": "2019-06-10",
+"t": 2,
+"u": "https://www.toledo.es/wp-content/uploads/declarabienes/2019-Junio/Corporaci%C3%B3n%20saliente/Milagros%20Tol%C3%B3n%20Jaime.pdf",
+"oi": "local",
+"o": "Ayuntamiento de Toledo",
+"oc": "Ayto. Toledo",
+"ren": [
+{
+"k": "salario",
+"d": "Ayuntamiento de Toledo",
+"v": 57999.61
+},
+{
+"k": "otras",
+"d": "Alquiler de una vivienda",
+"v": 5486.4
+}
+],
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Toledo",
+"y": 1998,
+"pc": 100.0,
+"h": "compraventa",
+"q": "Finca urbana de 84 m²"
+},
+{
+"t": {
+"garaje": 1,
+"trastero": 1
+},
+"p": "Toledo",
+"y": 1998,
+"pc": 100.0,
+"h": "compraventa"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Toyota Corolla 1.4 VVT-i",
+"y": 2003,
+"v": 10500.0
+}
+],
+"pre": [],
+"dep": {
+"d": "Cuentas en BBVA y Liberbank",
+"v": 94283.0
+},
+"irpf": 14337.26
+},
+"m": {
+"dep": 94283.0,
+"inv": null,
+"deu": null,
+"inm": 3,
+"viv": 1,
+"veh": 1,
+"irpf": 14337.26
+}
+},
+{
+"f": "2022-12-31",
+"t": 1,
+"u": "https://www.toledo.es/wp-content/uploads/declarabienes/2023-junio/Corporaci%C3%B3n%20saliente/Milagros%20Tol%C3%B3n%20Jaime.pdf",
+"oi": "local",
+"o": "Ayuntamiento de Toledo",
+"oc": "Ayto. Toledo",
+"ren": [
+{
+"k": "salario",
+"d": "Alcaldesa de Toledo",
+"v": 65943.22
+}
+],
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Toledo",
+"y": 1998,
+"pc": 100.0,
+"h": "compraventa",
+"q": "Finca urbana de 84 m²"
+},
+{
+"t": {
+"garaje": 1,
+"trastero": 1
+},
+"p": "Toledo",
+"y": 1998,
+"pc": 100.0,
+"h": "compraventa"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Toyota Corolla 1.4 VVT-i",
+"y": 2003,
+"v": 10500.0
+}
+],
+"pre": [],
+"dep": {
+"d": "Cuentas en BBVA y Unicaja",
+"v": 147250.75
+},
+"irpf": 14337.26
+},
+"m": {
+"dep": 147250.75,
+"inv": null,
+"deu": null,
+"inm": 3,
+"viv": 1,
+"veh": 1,
+"irpf": 14337.26
+}
+},
+{
+"f": "2023-06-12",
+"t": 0,
+"u": "https://www.toledo.es/?p=37572",
+"oi": "local",
+"o": "Ayuntamiento de Toledo",
+"oc": "Ayto. Toledo",
+"ren": [
+{
+"k": "salario",
+"d": "Alcaldesa de Toledo",
+"v": 68251.15
+},
+{
+"k": "otras",
+"d": "Alquiler de una vivienda",
+"v": 7542.6
+}
+],
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Toledo",
+"y": 1998,
+"pc": 100.0,
+"h": "compraventa",
+"q": "Finca urbana de 84 m²"
+},
+{
+"t": {
+"garaje": 1,
+"trastero": 1
+},
+"p": "Toledo",
+"y": 1998,
+"pc": 100.0,
+"h": "compraventa"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Toyota Corolla 1.4 VVT-i",
+"y": 2003,
+"v": 10500.0
+}
+],
+"pre": [],
+"dep": {
+"d": "Cuentas en BBVA y Unicaja",
+"v": 150114.2
+},
+"irpf": 14337.26
+},
+"nt": "Avisa de que alquila desde 2020 un Peugeot 508 con opción a compra.",
+"m": {
+"dep": 150114.2,
+"inv": null,
+"deu": null,
+"inm": 3,
+"viv": 1,
+"veh": 1,
+"irpf": 14337.26
+}
+}
+],
+"congreso/emilio-jesus-del-valle-rodriguez": [
+{
+"f": "2023-06-17",
+"ft": "mandato 2023-2027",
+"t": 0,
+"u": "https://www.santander.es/system/files/declaracion_de_bienes_emilio_del_valle.pdf",
+"oi": "local",
+"o": "Ayuntamiento de Santander",
+"oc": "Ayto. Santander",
+"ren": [],
+"sum": [
+112974.79,
+37000.0,
+18205.49
+]
+}
+],
+"andalucia/jose-ignacio-gonzalez-nieto": [
+{
+"f": "2023-06-17",
+"ft": "junio de 2023",
+"t": 0,
+"u": "https://www.elpuertodesantamaria.es/uploads/2023/ele_23650_Jose-Ignacio-Gonzalez-Nieto.pdf",
+"oi": "local",
+"o": "Ayuntamiento de El Puerto de Santa María",
+"oc": "Ayto. El Puerto",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"otro": 1
+},
+"p": "Cádiz",
+"pc": 50.0,
+"q": "Urbano. No dice de qué tipo",
+"vc": 39956.43
+},
+{
+"t": {
+"otro": 1
+},
+"p": "Cádiz",
+"pc": 50.0,
+"q": "Urbano. No dice de qué tipo",
+"vc": 53337.69
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Plan de pensiones",
+"v": 9619.52
+},
+{
+"d": "Plan de ahorro",
+"v": 5440.67
+},
+{
+"d": "Seguro de vida Ibervida",
+"v": 54000.0,
+"n": "seguro"
+},
+{
+"d": "Seguro de vida de amortización",
+"v": 44500.0,
+"n": "seguro"
+}
+],
+"veh": [
+{
+"d": "Peugeot 3008 1.6 HDi",
+"y": 2012,
+"v": 9000.0
+}
+],
+"pre": [
+{
+"d": "Hipoteca (50 %)",
+"p": 75114.45
+},
+{
+"d": "Hipoteca (50 %)",
+"p": 102230.63
+}
+],
+"dep": {
+"d": "Todas las cuentas",
+"v": 19723.96
+},
+"irpf": null
+},
+"m": {
+"dep": 19723.96,
+"inv": 15060.19,
+"deu": 177345.08,
+"inm": 2,
+"viv": 0,
+"veh": 1,
+"irpf": null
+}
+},
+{
+"f": "2023-12-13",
+"t": 1,
+"u": "https://www.elpuertodesantamaria.es/uploads/2024/ele_23650_REG_INTERESES_IGNACIO_GONZALEZ_NIETO_09082024.pdf",
+"oi": "local",
+"o": "Ayuntamiento de El Puerto de Santa María",
+"oc": "Ayto. El Puerto",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"otro": 1
+},
+"p": "Cádiz",
+"pc": 50.0,
+"q": "Urbano. No dice de qué tipo",
+"vc": 39956.43
+},
+{
+"t": {
+"otro": 1
+},
+"p": "Cádiz",
+"pc": 50.0,
+"q": "Urbano. No dice de qué tipo",
+"vc": 53337.69
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Plan de pensiones",
+"v": 10684.2
+},
+{
+"d": "Plan de ahorro",
+"v": 6168.94
+},
+{
+"d": "Seguro de vida Ibervida",
+"v": 54000.0,
+"n": "seguro"
+},
+{
+"d": "Seguro de vida de amortización",
+"v": 44500.0,
+"n": "seguro"
+}
+],
+"veh": [
+{
+"d": "Jeep Compass",
+"y": 2018,
+"v": 18500.0
+}
+],
+"pre": [
+{
+"d": "Hipoteca (50 %)",
+"p": 74102.28
+},
+{
+"d": "Hipoteca (50 %)",
+"p": 99739.08
+}
+],
+"dep": {
+"d": "Todas las cuentas",
+"v": 16376.68
+},
+"irpf": null
+},
+"m": {
+"dep": 16376.68,
+"inv": 16853.14,
+"deu": 173841.36,
+"inm": 2,
+"viv": 0,
+"veh": 1,
+"irpf": null
+}
+}
+],
+"andalucia/maria-auxiliadora-izquierdo-paredes": [
+{
+"f": "2023-06-12",
+"t": 0,
+"u": "https://www.aytorota.es/images/transparencia/institucional/altos_cargos/declaracion_bienes/Declaracion_bienes_Maria_Auxiliadora_Izquierdo_Paredes_Portal_Transparencia_05_07_2023.pdf",
+"oi": "local",
+"o": "Ayuntamiento de Rota",
+"oc": "Ayto. Rota",
+"ren": [],
+"civ": "Casada",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Cádiz",
+"l": "Rota",
+"y": 2010,
+"pc": 50.0,
+"h": "compra",
+"q": "Piso de 65 m²"
+},
+{
+"t": {
+"garaje": 1,
+"trastero": 1
+},
+"p": "Cádiz",
+"l": "Rota",
+"y": 2011,
+"pc": 100.0,
+"h": "compra"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Cádiz",
+"l": "Rota",
+"y": 2011,
+"pc": 50.0,
+"h": "compra",
+"q": "Piso de 65 m²"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Cádiz",
+"l": "Rota",
+"y": 2013,
+"pc": 50.0,
+"h": "autopromoción",
+"q": "Viviendas de una promotora suya, unos 400 m²",
+"s": "s"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Audi A1 de renting",
+"y": 2023
+}
+],
+"pre": [
+{
+"d": "Hipoteca (50 %)",
+"p": 88649.0
+},
+{
+"d": "Hipoteca",
+"p": 7106.0
+},
+{
+"d": "Hipoteca de su promotora (50 %)",
+"p": 264802.0
+}
+],
+"dep": {
+"d": "Cuentas corrientes y plazo fijo",
+"v": 76395.0
+},
+"irpf": null
+},
+"nt": "Tiene el 50 % de una sociedad de promoción y construcción, sin decir cuánto vale. Las cifras de cuentas y de deudas son aproximadas, según ella misma.",
+"m": {
+"dep": 76395.0,
+"inv": null,
+"deu": 360557.0,
+"inm": 5,
+"viv": 3,
+"veh": 1,
+"irpf": null
+}
+}
+],
+"congreso/macarena-lorente-anaya": [
+{
+"f": "2023-06-12",
+"t": 0,
+"u": "https://www.aytorota.es/images/transparencia/institucional/altos_cargos/declaracion_bienes/Declaracion_bienes_Maria_Macarena_Lorente_Anaya_Portal_transparencia_05_07_2023.pdf",
+"oi": "local",
+"o": "Ayuntamiento de Rota",
+"oc": "Ayto. Rota",
+"ren": [],
+"civ": "Casada",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Cádiz",
+"l": "Rota",
+"y": 2022,
+"pc": 50.0,
+"h": "obra nueva",
+"q": "Unifamiliar de 135 m² en Costa Ballena. Su parte vale 200.000 €"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Cádiz",
+"l": "Jerez de la Frontera",
+"pc": 50.0,
+"h": "compraventa",
+"q": "Apartamento de 55 m². Su parte vale 35.000 €"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Cádiz",
+"l": "Jerez de la Frontera",
+"pc": 50.0,
+"h": "compraventa",
+"q": "De moto, 8 m². Su parte vale 2.500 €"
+},
+{
+"t": {
+"local": 1
+},
+"p": "Cádiz",
+"l": "Rota",
+"y": 2003,
+"pc": 50.0,
+"h": "compraventa",
+"q": "Local y oficina de 50 m². Su parte vale 25.000 €",
+"s": "s"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Honda Civic",
+"y": 2005,
+"v": 1500.0
+}
+],
+"pre": [
+{
+"d": "Hipoteca de Banco Santander",
+"p": 125000.0
+},
+{
+"d": "Retenciones de obra",
+"p": 4500.0
+},
+{
+"d": "Crédito personal para la cocina",
+"p": 4610.0
+}
+],
+"dep": {
+"d": "Cuentas corrientes",
+"v": 14842.0
+},
+"irpf": null
+},
+"m": {
+"dep": 14842.0,
+"inv": null,
+"deu": 134110.0,
+"inm": 4,
+"viv": 2,
+"veh": 1,
+"irpf": null
+}
+}
+],
+"andalucia/alejandro-moyano-molina": [
+{
+"f": "2023-06-13",
+"t": 0,
+"u": "https://transparencia.castillejadeguzman.es/export/sites/castillejadeguzman/es/transparencia/.galleries/IND-76-/Alejandro-Moyano.-Bienes_001644.pdf",
+"oi": "local",
+"o": "Ayuntamiento de Castilleja de Guzmán",
+"oc": "Ayto. Castilleja",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Sevilla",
+"l": "Castilleja de Guzmán",
+"y": 2020,
+"pc": 50.0,
+"h": "compraventa",
+"vc": 113233.47
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Seguro de vida de Mapfre",
+"v": 166000.0,
+"n": "seguro"
+}
+],
+"veh": [
+{
+"d": "Kia Sportage 1.7 CRDi",
+"y": 2017
+}
+],
+"pre": [
+{
+"d": "CaixaBank",
+"y": 2020,
+"c": 166000.0,
+"p": 154682.79
+}
+],
+"dep": {
+"d": "Cuatro cuentas, una de ellas al 50 %",
+"v": 39836.0
+},
+"irpf": null
+},
+"m": {
+"dep": 39836.0,
+"inv": null,
+"deu": 154682.79,
+"inm": 1,
+"viv": 1,
+"veh": 1,
+"irpf": null
+}
+},
+{
+"f": "2019-07-01",
+"ft": "julio de 2019",
+"t": 0,
+"u": "https://transparencia.dipusevilla.es/export/sites/diputacion/es/publicidad-activa/.galleries/DOC-PA-I-A-12-/mandato-2015-2019/2019/BOP-257_DP_Presidencia.pdf",
+"oi": "local",
+"o": "Diputación de Sevilla",
+"oc": "Dip. Sevilla",
+"ren": [],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Kia Sportage",
+"y": 2017,
+"v": 20000.0
+}
+],
+"pre": [],
+"dep": {
+"d": "Cuentas en Bankia y Evo Banco",
+"v": 17997.46
+},
+"irpf": null
+},
+"m": {
+"dep": 17997.46,
+"inv": null,
+"deu": null,
+"inm": 0,
+"viv": 0,
+"veh": 1,
+"irpf": null
+}
+}
+],
+"andalucia/rafael-alfonso-recio-fernandez": [
+{
+"f": "2015-06-29",
+"t": 0,
+"u": "https://transparencia.dipusevilla.es/es/publicidad-activa/publicidad-activa/item-de-publicidad-activa/12-Declaraciones-anuales-de-bienes-y-actividades/",
+"oi": "local",
+"o": "Diputación de Sevilla",
+"oc": "Dip. Sevilla",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Sevilla",
+"l": "Umbrete",
+"y": 2003,
+"q": "Urbano, con hipoteca",
+"vc": 60584.04
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Citroën C3 diésel",
+"y": 2002,
+"v": 12000.0
+},
+{
+"d": "Hyundai ix35 diésel",
+"y": 2011,
+"v": 20000.0
+}
+],
+"pre": [],
+"dep": {
+"d": "Cuenta en BBVA",
+"v": 1200.0
+},
+"irpf": null
+},
+"nt": "Dice que el inmueble tiene hipoteca, pero no cuánto le queda.",
+"m": {
+"dep": 1200.0,
+"inv": null,
+"deu": null,
+"inm": 1,
+"viv": 1,
+"veh": 2,
+"irpf": null
+}
+}
+],
+"andalucia/sandra-gonzalez-garcia": [
+{
+"f": "2023-07-04",
+"t": 0,
+"u": "https://transparencia.dipusevilla.es/export/sites/diputacion/es/publicidad-activa/.galleries/DOC-PA-I-A-12-/mandato-2019-2023/2023/firmado-1695855618728-final-6418db19-1.pdf",
+"oi": "local",
+"o": "Diputación de Sevilla",
+"oc": "Dip. Sevilla",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Sevilla",
+"y": 2002,
+"pc": 50.0,
+"h": "compraventa",
+"d": "Ganancial",
+"q": "Casa"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Toyota Avensis",
+"y": 2016,
+"v": 3000.0
+}
+],
+"pre": [
+{
+"d": "Préstamo hipotecario de Unicaja (50 %)",
+"c": 75000.0,
+"p": 45000.0
+}
+],
+"dep": {
+"d": "Cuentas bancarias",
+"v": 3500.0
+},
+"irpf": null
+},
+"m": {
+"dep": 3500.0,
+"inv": null,
+"deu": 45000.0,
+"inm": 1,
+"viv": 1,
+"veh": 1,
+"irpf": null
+}
+}
+],
 "andalucia/fernando-carlos-lopez-gil": [
 {
 "f": "2019-09-12",

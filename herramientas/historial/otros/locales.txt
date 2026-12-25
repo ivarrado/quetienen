@@ -1,0 +1,284 @@
+// Ayuntamientos y diputaciones de toda España, menos Cataluña. Si el PDF lleva una dirección, un DNI o datos de otras personas, se enlaza la página oficial donde está.
+=Ayuntamiento de Málaga|Ayto. Málaga|https://www.malaga.eu/export/sites/malagaeu/gobierno-abierto/.galleries/Otra-informacion-de-Transparencia/
+@andalucia/daniel-perez-morales
+#2022-11-23|1|DOCUMENTOS-Historico-de-declaraciones-bienes-y-actividades/Bienes-2022/1-Daniel-Perez-Anual-2022.pdf
++ 84081.19|107329.85|106222.22
+#2023-05-26|2|DOCUMENTOS-Historico-de-declaraciones-bienes-y-actividades/Bienes-2023/1-Daniel-Perez-Fin-de-mandato.pdf
++ 84081.19|101615.46|100832.89
+#2023-06-13|0|Declaraciones-de-Bienes-y-Actividades/Mandato-2023_2027/2023/Corporacion/Perez-Morales-Daniel.pdf
++ 84081.19|102483.13|97956.61
+#2026-06-01|2|Declaraciones-de-Bienes-y-Actividades/Mandato-2023_2027/2026/Otras/Perez-Morales-Daniel-Cese.pdf
++ 110655.22|84853.03|58680.82
+=Ayuntamiento de Sevilla|Ayto. Sevilla|https://www.sevilla.org/transparencia/informacion-sobre-la-corporacion-municipal/declaracion-de-bienes-y-actividades/alcalde-y-concejales/grupo-vox/cristina-pelaez/|https://www.sevilla.org/transparencia/informacion-sobre-la-corporacion-municipal/declaracion-de-bienes-y-actividades/alcalde-y-concejales/grupo-vox/cristina-pelaez
+@andalucia/maria-cristina-pelaez-izquierdo
+#2023-06-14|0|-
+!cuentas
+I v;Sevilla;2004;50;;Pleno dominio;;;45783.74
+I v;Sevilla;2010;25;;Nuda propiedad;;;73124.19
+I v;Sevilla;2022;50;;Pleno dominio;;;77313.09
+A 54 % de Crisur Gestión, S.L., sin actividad=28886.40
+P Banco Santander;;;318579.59
+#2024-07-15|1|declaracion-anual/m-cristina-pelaez-bienes.pdf
+!cuentas
+=
+-P
+O ~Seguro de vida de Banco Santander=53045
+P Banco Santander;;;308529.44
+#2025-09-30|1|declaracion-anual-2025/m-cristina-pelaez-bienes.pdf
+!cuentas
+=
+-OP
+O ~Seguro de vida de Banco Santander=54636.35
+P Banco Santander;;;299135.75
+#2026-06-26|2|copy_of_declaracion-anual-2025/m-cristina-pelaez-bienes.pdf
+!cuentas
+=
+-OP
+O ~Seguro de vida de Banco Santander=56275.44
+P Banco Santander;;;290425.35
+=Ayuntamiento de Antequera|Ayto. Antequera|https://www.antequera.es/export/sites/ayto-antequera/ayuntamiento/.galleries/DOCUMENTOS-Transparencia/RegistroDeclaracActivi-Bienes/|https://www.antequera.es/ayuntamiento/transparencia/registro-de-declaraciones-de-actividades-y-bienes/Bienes-2015-2019/
+@andalucia/jose-ramon-carmona-sanchez
+#2015-06-04|0|-
+I v+g;;;50;;;;;55053.46
+I g;;;50;;;;;2944.12
+C Cuentas en Caja Granada y Unicaja=5762
+V ;Volkswagen Passat de segunda mano (50 %);4000
+V ;Volkswagen Golf (50 %);11000
+P Su parte de la hipoteca, del coche y de la deuda de una sociedad de restauración;;;111300
+#2019-06-07|2|Bienes-2019/05_2019_Fin_de_Mandato_Bienes_JR_Carmona_Sanchez.pdf
+I v;Granada;2008;50;;Pleno dominio;Con hipoteca
+C Cuentas en Unicaja y Bankia=6000
+P Hipoteca de Bankia (50 %);2008;165000;
+N Declara también una sociedad limitada, sin decir cuál ni cuánto vale. De la hipoteca no dice cuánto le queda.
+#2019-06-07|0|Bienes-2019Inicio/13_2019_Bienes_JR_Carmona_Sxnchez.pdf
+=
+-I
+I v;Granada;2008;50;;Pleno dominio;;;56000
+A Participación en Prorestaura, S.L.=24000
+A Participación en otra S.L.=750
+N De la hipoteca no dice cuánto le queda.
+#2023-01-13|2|Bienes-2022/Bienes_JRCarmona_Cese.pdf
+=
+-CP
+C Cuentas en Unicaja y Bankia=9947
+P Hipoteca de Bankia (50 %);2008;185000;
+N De la hipoteca no dice cuánto le queda.
+=Ayuntamiento de Jerez de la Frontera|Ayto. Jerez|https://transparencia.jerez.es/fileadmin/Documentos/Transparencia/a-infopublica/a01-institucional/c-corporacion/
+@congreso/maria-carmen-sanchez-diaz
+#2019-06-15~junio de 2019|0|2019-2023/concejales/MamenSanchez/MamenSanchez-Declarac-2019Inic.pdf
+I v;Cádiz:Jerez de la Frontera;2010
+C BBVA=17492.32
+V 2012;Nissan Qashqai
+P Hipotecario de BBVA;2010;;162043.02
+#2023-06-16~junio de 2023|2|2019-2023/concejales/MamenSanchez/Sanchez_Diaz__Maria_Carmen-Final.pdf
+I v;Cádiz:Jerez de la Frontera;2010;50
+C BBVA (50 %)=10445.06
+V 2012;Nissan Qashqai
+P Hipotecario de BBVA;2010;;123420.24
+#2023-06-17~junio de 2023|0|2023-2027/concejales/Mamen_Sanchez/Sanchez_Diaz_M._Carmen-Inicial.pdf
+=
+@andalucia/antonio-saldana-moreno
+#2019-06-15~junio de 2019|0|2019-2023/concejales/AntonioSaldana/AntonioSaldana-Declarac-2019-inic.pdf
+I v+t;Cádiz:Jerez de la Frontera;2004;50
+I g;Cádiz:Jerez de la Frontera;2004;50
+I v;Cádiz:Jerez de la Frontera;2008;50
+C ING=8242.12
+V 2018;Opel Astra
+P Hipotecario de CaixaBank;2004;;25989
+P Hipotecario de CaixaBank;2004;;127919
+N Declara también un plan de pensiones, sin decir cuánto tiene.
+#2021-01-15~enero de 2021|1|2019-2023/concejales/AntonioSaldana/AntonioSaldana-Declarac-2019-modif01.pdf
+=
+I l;Cádiz:Jerez de la Frontera;2020;;;;Apartamento u oficina
+V 2019;Moto Yamaha YS 125
+P Hipotecario de ING;2020;;66900
+P Préstamo de ING;2020;;24000
+N Solo cuenta lo que cambió. El resto es de la declaración de 2019.
+#2023-06-16~junio de 2023|2|2019-2023/concejales/AntonioSaldana/Antonio_Saldana_Moreno.Final.pdf
+I v+t;Cádiz:Jerez de la Frontera;2004;50
+I g;Cádiz:Jerez de la Frontera;2004;50
+I v;Cádiz:Jerez de la Frontera;2008;50
+I v;Cádiz:Jerez de la Frontera;2021;100
+C ING=4200
+V 2018;Opel Astra
+V 2019;Moto Yamaha YS 125
+P Hipoteca de Banco Santander (50 %);;;108000
+P Hipoteca de CaixaBank (50 %);;;18000
+P Hipoteca de ING;;;62000
+P Préstamos personales de ING;;;30000
+N Declara también un plan de pensiones, sin decir cuánto tiene.
+=Ayuntamiento de Mairena del Aljarafe|Ayto. Mairena|https://transparencia.mairenadelaljarafe.es/export/sites/mairenadelaljarafe/es/transparencia/.galleries/IND-76-/
+@andalucia/marta-alonso-lappi
+#2023-06-17~mandato 2023-2027|0|Registro-intereses-inicial-2023-2027-Marta-Alonso.pdf
+!cuentas
+I o;Sevilla:Mairena del Aljarafe;2016;100;;Pleno dominio;No dice de qué tipo;;85133.95
+O ~Seguro de vida o plan de pensiones de Abanca=179795.32
+P Abanca;;;144567.33
+=Ayuntamiento de El Ejido|Ayto. El Ejido|https://transparencia.elejido.es/wp-content/uploads/2026/09/
+@andalucia/juan-jose-bosquet-arias
+#2023-06-16|0|JUAN-JOSE-BOSQUET-ARIAS.pdf
+!cuentas
+R s Rendimiento del trabajo, 2022=38255
+R i Rendimientos del capital mobiliario, 2022=3.41
+I v;Almería:El Ejido;2011;100;;Pleno dominio;Dúplex, con hipoteca;;97000
+O ~Seguro de vida de Cajamar=73000
+O ~Seguro de vida de Allianz=31000
+V 2016;Fiat Tipo
+P Hipoteca de Cajamar;;;66300
+=Ayuntamiento de Benalmádena|Ayto. Benalmádena|https://www.benalmadena.es/docs/transparencia/declaraciones-ceses/
+@andalucia/victor-manuel-gonzalez-garcia
+#2022-06-19~mandato 2019-2023|2|declaracion-bienes-victor-manuel-gonzalez-garcia.pdf|||13178.70
+!
+I v;;;50;;;;;29332.94
+I v;;;;;;;;16578.71
+I v;;;50;;;;;64658.72
+C Cuenta corriente de Cajamar=24300
+V 2008;Mercedes ML;11000
+=Ayuntamiento de La Rinconada|Ayto. La Rinconada|https://transparencia.larinconada.es/export/sites/larinconada/es/transparencia/.galleries/IND-76-/
+@congreso/trinidad-carmen-argota-castro
+#2015-06-13~mandato 2015-2019|0|20-declaracion-de-bienes.pdf
+I v;Sevilla:La Rinconada;2004;;;;Unifamiliar;;54609.07
+P Hipoteca;;;32286
+#2019-06-15~mandato 2019-2023|0|declaracion-intereses-corporacion-2019-2023.pdf
+I v;Sevilla:La Rinconada;2004;;;;Unifamiliar;;66227.13
+P Hipoteca;;;18005.40
+#2023-06-30|0|registro-de-intereses-corporacion-2023-2027.pdf
+I v;Sevilla:La Rinconada;2004;;;;Unifamiliar;;70176.55
+O Plan de pensiones de CaixaBank=11752.31
+=Ayuntamiento de Ciudad Real|Ayto. Ciudad Real|https://www.ciudadreal.es/documentos/bienes/GMP/
+@congreso/enrique-belda-perez-pedrero
+#2023-09-28~septiembre de 2023|0|Enrique_Belda_Perez-Pedrero.pdf
+!!
+I v;Ciudad Real;2013;16;herencia;8 % en pleno dominio y 8 % en nuda propiedad
+I v;Ciudad Real;2004;;;;Unifamiliar. Vivienda habitual, con hipoteca
+V 2019;BMW X1
+N Declara también cuentas en cuatro bancos, un fondo de inversión y un seguro de vida con ahorro, sin decir cuánto tiene.
+=Ayuntamiento de Toledo|Ayto. Toledo|https://www.toledo.es/wp-content/uploads/declarabienes/|https://www.toledo.es/?p=37572
+@congreso/jose-manuel-velasco-retamosa
+#2015-06-10|0|2015-Mayo/Corporación entrante/José Manuel Velasco Retamosa.pdf|||15675.15
+R s Junta de Castilla-La Mancha=61250.28
+R o Editorial Aranzadi=159.67
+I v;Toledo;2010;100;compraventa
+C Cuenta en CCM=17200
+P Préstamo hipotecario;;;150000
+#2019-06-14|2|2019-Junio/Corporación saliente/José Manuel Velasco Retamosa.pdf|||10723.60
+R s Universidad de Castilla-La Mancha=52295.50
+I v;Toledo;2010;100;compraventa
+C Cuentas en Liberbank y Bankia=19400
+P Préstamo hipotecario;;;128404.41
+#2023-06-16|0|2023-junio/Corporación entrante/PP. Rgtro. Intereses. Bienes Patrimoniales. José Manuel Velasco Retamosa..pdf|||6780.39
+I v;Toledo;2010;;compraventa
+I v;Toledo:Layos;2022;;compraventa;;Casa
+C Cuenta en Unicaja=11236
+O Fondo, seguro o plan de pensiones de Santander=3216
+P Préstamo hipotecario de Unicaja;;;92566.72
+@congreso/milagros-tolon-jaime
+#2015-06-02|0|2015-Mayo/Corporación entrante/Milagros Tolón Jaime.pdf||Gananciales|
+I v;Toledo;1998;100;compraventa;;Finca urbana de 84 m²
+I g+t;Toledo;1998;100;compraventa
+C Cuentas en BBVA y CCM=47853.31
+V 2003;Toyota Corolla 1.4 VVT-i;10500
+P Préstamo hipotecario de BBVA;;;8830.66
+#2019-06-10|2|2019-Junio/Corporación saliente/Milagros Tolón Jaime.pdf||Gananciales|14337.26
+R s Ayuntamiento de Toledo=57999.61
+R o Alquiler de una vivienda=5486.40
+I v;Toledo;1998;100;compraventa;;Finca urbana de 84 m²
+I g+t;Toledo;1998;100;compraventa
+C Cuentas en BBVA y Liberbank=94283
+V 2003;Toyota Corolla 1.4 VVT-i;10500
+#2022-12-31|1|2023-junio/Corporación saliente/Milagros Tolón Jaime.pdf||Gananciales|17381.62
+=
+-RC
+R s Alcaldesa de Toledo=65943.22
+C Cuentas en BBVA y Unicaja=147250.75
+#2023-06-12|0|-||Gananciales|18490.74
+=
+-RC
+R s Alcaldesa de Toledo=68251.15
+R o Alquiler de una vivienda=7542.60
+C Cuentas en BBVA y Unicaja=150114.20
+N Avisa de que alquila desde 2020 un Peugeot 508 con opción a compra.
+=Ayuntamiento de Santander|Ayto. Santander|https://www.santander.es/system/files/
+@congreso/emilio-jesus-del-valle-rodriguez
+#2023-06-17~mandato 2023-2027|0|declaracion_de_bienes_emilio_del_valle.pdf
++ 112974.79|37000|18205.49
+=Ayuntamiento de El Puerto de Santa María|Ayto. El Puerto|https://www.elpuertodesantamaria.es/uploads/
+@andalucia/jose-ignacio-gonzalez-nieto
+#2023-06-17~junio de 2023|0|2023/ele_23650_Jose-Ignacio-Gonzalez-Nieto.pdf
+I o;Cádiz;;50;;;Urbano. No dice de qué tipo;;39956.43
+I o;Cádiz;;50;;;Urbano. No dice de qué tipo;;53337.69
+C Todas las cuentas=19723.96
+O Plan de pensiones=9619.52
+O Plan de ahorro=5440.67
+O ~Seguro de vida Ibervida=54000
+O ~Seguro de vida de amortización=44500
+V 2012;Peugeot 3008 1.6 HDi;9000
+P Hipoteca (50 %);;;75114.45
+P Hipoteca (50 %);;;102230.63
+#2023-12-13|1|2024/ele_23650_REG_INTERESES_IGNACIO_GONZALEZ_NIETO_09082024.pdf
+=
+-COVP
+C Todas las cuentas=16376.68
+O Plan de pensiones=10684.20
+O Plan de ahorro=6168.94
+O ~Seguro de vida Ibervida=54000
+O ~Seguro de vida de amortización=44500
+V 2018;Jeep Compass;18500
+P Hipoteca (50 %);;;74102.28
+P Hipoteca (50 %);;;99739.08
+=Ayuntamiento de Rota|Ayto. Rota|https://www.aytorota.es/images/transparencia/institucional/altos_cargos/declaracion_bienes/
+@andalucia/maria-auxiliadora-izquierdo-paredes
+#2023-06-12|0|Declaracion_bienes_Maria_Auxiliadora_Izquierdo_Paredes_Portal_Transparencia_05_07_2023.pdf|Casada|Separación de bienes|
+I v;Cádiz:Rota;2010;50;compra;;Piso de 65 m²
+I g+t;Cádiz:Rota;2011;100;compra
+I v;Cádiz:Rota;2011;50;compra;;Piso de 65 m²
+I v;Cádiz:Rota;2013;50;autopromoción;;Viviendas de una promotora suya, unos 400 m²;s
+C Cuentas corrientes y plazo fijo=76395
+V 2023;Audi A1 de renting
+P Hipoteca (50 %);;;88649
+P Hipoteca;;;7106
+P Hipoteca de su promotora (50 %);;;264802
+N Tiene el 50 % de una sociedad de promoción y construcción, sin decir cuánto vale. Las cifras de cuentas y de deudas son aproximadas, según ella misma.
+@congreso/macarena-lorente-anaya
+#2023-06-12|0|Declaracion_bienes_Maria_Macarena_Lorente_Anaya_Portal_transparencia_05_07_2023.pdf|Casada|Gananciales|
+I v;Cádiz:Rota;2022;50;obra nueva;;Unifamiliar de 135 m² en Costa Ballena. Su parte vale 200.000 €
+I v;Cádiz:Jerez de la Frontera;;50;compraventa;;Apartamento de 55 m². Su parte vale 35.000 €
+I g;Cádiz:Jerez de la Frontera;;50;compraventa;;De moto, 8 m². Su parte vale 2.500 €
+I l;Cádiz:Rota;2003;50;compraventa;;Local y oficina de 50 m². Su parte vale 25.000 €;s
+C Cuentas corrientes=14842
+V 2005;Honda Civic;1500
+P Hipoteca de Banco Santander;;;125000
+P Retenciones de obra;;;4500
+P Crédito personal para la cocina;;;4610
+=Ayuntamiento de Castilleja de Guzmán|Ayto. Castilleja|https://transparencia.castillejadeguzman.es/export/sites/castillejadeguzman/es/transparencia/.galleries/IND-76-/
+@andalucia/alejandro-moyano-molina
+#2023-06-13|0|Alejandro-Moyano.-Bienes_001644.pdf
+I v;Sevilla:Castilleja de Guzmán;2020;50;compraventa;;;;113233.47
+C Cuatro cuentas, una de ellas al 50 %=39836
+O ~Seguro de vida de Mapfre=166000
+V 2017;Kia Sportage 1.7 CRDi
+P CaixaBank;2020;166000;154682.79
+=Diputación de Sevilla|Dip. Sevilla|https://transparencia.dipusevilla.es/export/sites/diputacion/es/publicidad-activa/.galleries/DOC-PA-I-A-12-/|https://transparencia.dipusevilla.es/es/publicidad-activa/publicidad-activa/item-de-publicidad-activa/12-Declaraciones-anuales-de-bienes-y-actividades/
+@andalucia/alejandro-moyano-molina
+#2019-07-01~julio de 2019|0|mandato-2015-2019/2019/BOP-257_DP_Presidencia.pdf
+C Cuentas en Bankia y Evo Banco=17997.46
+V 2017;Kia Sportage;20000
+@andalucia/rafael-alfonso-recio-fernandez
+#2015-06-29|0|-
+I v;Sevilla:Umbrete;2003;;;;Urbano, con hipoteca;;60584.04
+C Cuenta en BBVA=1200
+V 2002;Citroën C3 diésel;12000
+V 2011;Hyundai ix35 diésel;20000
+N Dice que el inmueble tiene hipoteca, pero no cuánto le queda.
+@andalucia/marta-alonso-lappi
+#2023-06-27~junio de 2023|0|mandato-2019-2023/2023/firmado-1695855618728-final-6418db19-1.pdf
+I v;Sevilla;2016;;compraventa;Pleno dominio;Casa
+C Cuentas bancarias=30500
+O ~Seguro de vida=179000
+P Hipoteca;;232370;144567
+@andalucia/sandra-gonzalez-garcia
+#2023-07-04|0|mandato-2019-2023/2023/firmado-1695855618728-final-6418db19-1.pdf
+I v;Sevilla;2002;50;compraventa;Ganancial;Casa
+C Cuentas bancarias=3500
+V 2016;Toyota Avensis;3000
+P Préstamo hipotecario de Unicaja (50 %);;75000;45000
