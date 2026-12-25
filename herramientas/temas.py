@@ -1,0 +1,35 @@
+# Genera los colores de cada institución al final de css/app.css. Uso: python3 herramientas/temas.py
+import math,re
+def oklch(L,C,h):
+    def lin(L,C):
+        a,b=C*math.cos(math.radians(h)),C*math.sin(math.radians(h)); l,m,s=(L+.3963377774*a+.2158037573*b)**3,(L-.1055613458*a-.0638541728*b)**3,(L-.0894841775*a-1.291485548*b)**3
+        return 4.0767416621*l-3.3077115913*m+.2309699292*s,-1.2684380046*l+2.6097574011*m-.3413193965*s,-.0041960863*l-.7034186147*m+1.707614701*s
+    while C>0 and not all(-1e-4<=x<=1.0001 for x in lin(L,C)): C-=.004
+    return '#'+''.join(f'{round(255*max(0,min(1,(12.92*x if x<=.0031308 else 1.055*x**(1/2.4)-.055) if x>0 else 0))):02x}' for x in lin(L,max(C,0)))
+def lum(c): 
+    v=[int(c[i:i+2],16)/255 for i in(1,3,5)]; v=[x/12.92 if x<=.04045 else ((x+.055)/1.055)**2.4 for x in v]; return .2126*v[0]+.7152*v[1]+.0722*v[2]
+def con(a,b): a,b=sorted((lum(a),lum(b)),reverse=True); return (a+.05)/(b+.05)
+def franja(*t): # (color, partes)
+    s=sum(p for _,p in t); o=[]; x=0
+    for c,p in t: o.append(f'{c} {x/s*100:.4g}% {(x+p)/s*100:.4g}%'); x+=p
+    return f'linear-gradient({",".join(o)})'
+ESP=franja(('#c60b1e',1),('#ffc400',2),('#c60b1e',1)); W='#ffffff'
+# id: tono de los fondos, tono de la escala, marca clara, marca oscura, cabecera, texto de cabecera, franja, alto
+T={
+ 'congreso':(262,258,'#123e8c','#8fb4ff','#12336b',W,ESP,12),
+ 'senado':(12,12,'#8c1d33','#f8a0b0','#6f1428',W,ESP,12),
+ 'casareal':(308,308,'#64288c','#d5abf5','#4b1d6d',W,franja(('#e0b43c',1),('#a87a12',1)),8),
+ 'andalucia':(152,152,'#00703a','#5fd696','#00723b',W,franja(('#00723b',1),(W,1),('#00723b',1)),24),
+ 'cataluna':(88,28,'#b0101a','#ffcf45','#ffd02e','#3a0a0c',franja(*[(c,1) for c in ['#ffd02e','#d4121c']*4]),32),
+}
+o=[]
+for k,(h,r,b,bd,he,hi,fr,al) in T.items():
+    cl=dict(bg=oklch(.972,.014 if h!=88 else .024,h),card='#ffffff',ink=oklch(.22,.04,h),mut=oklch(.46,.035,h),line=oklch(.9,.024,h),soft=oklch(.943,.022 if h!=88 else .035,h),brand=b,**{'brand-ink':W,'brand-soft':oklch(.915,.05,h)},**{f'r{i+1}':oklch(L,C,r) for i,(L,C) in enumerate(((.9,.045),(.79,.095),(.66,.15),(.51,.155),(.34,.105)))},hero=he,**{'hero-ink':hi},bandera=fr,alto=f'{al}px',r0=oklch(.875,.012,h))
+    os=dict(bg=oklch(.19,.035,h),card=oklch(.245,.04,h),ink=oklch(.95,.012,h),mut=oklch(.74,.03,h),line=oklch(.36,.045,h),soft=oklch(.3,.045,h),brand=bd,**{'brand-ink':oklch(.19,.035,h),'brand-soft':oklch(.35,.07,h)},**{f'r{i+1}':oklch(L,C,r) for i,(L,C) in enumerate(((.36,.08),(.48,.12),(.63,.15),(.77,.11),(.92,.045)))},r0=oklch(.35,.02,h))
+    for q,v in(('claro',cl),('oscuro',os)):
+        for a,c,m in(('ink','bg',7),('mut','bg',4.5),('mut','card',4.5),('brand','bg',4.5),('brand','card',4.5),('brand-ink','brand',4.5),('ink','brand-soft',4.5),('mut','soft',4.5)):
+            if con(v[a],v[c])<m: print('POCO CONTRASTE',k,q,a,c,round(con(v[a],v[c]),2))
+    if con(he,hi)<5.5: print('CABECERA',k,round(con(he,hi),2))
+    J=lambda v:';'.join(f'--{a}:{c}' for a,c in v.items())
+    o.append(f'html[data-inst={k}]{{{J(cl)}}}\n@media (prefers-color-scheme:dark){{html[data-inst={k}]{{{J(os)}}}}}')
+s=open('css/app.css').read(); s=s.split('/* temas:')[0].rstrip()+'\n/* temas: los escribe herramientas/temas.py */\n'+'\n'.join(o)+'\n'; open('css/app.css','w').write(s); print(len(T),'temas')

@@ -409,6 +409,7 @@ function datosAndalucia() {
 let prev = false, ultimo = '';
 function pinta(tab, titulo, html, quieto) {
   const y = scrollY; $('#main').innerHTML = html + `<footer>Hecho por <a href="https://ivarrado.me/">ivarrado</a> con los datos publicados por ${K.pagina ? "la" : "el"} ${K.n}. No es una web oficial.</footer>`;
+  const h1 = $('#main').firstElementChild; if (h1.tagName === 'H1') { const he = document.createElement('div'), l = h1.nextElementSibling; he.className = 'hero'; h1.before(he); he.append(h1); if (l?.className === 'lead') he.append(l); }
   document.title = tab === 'inicio' && titulo.startsWith('Qué') ? 'Qué tienen los diputados' : `${titulo} | quetienen`;
   $$('.tabs a').forEach(a => a.dataset.t === tab ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
   scrollTo(0, quieto ? y : 0);
@@ -417,6 +418,7 @@ const pos = {};
 async function ruta() {
   cierra(); if (ultimo) prev = true; const hh = decodeURIComponent(location.hash.slice(1)) || '/', p = hh.split('/').filter(Boolean);
   const k = INST.find((x, i) => i && x.id === p[0]) || INST[0]; if (k !== INST[0]) p.shift();
+  document.documentElement.dataset.inst = k.id; const tc = getComputedStyle(document.documentElement).getPropertyValue('--bg'); $$('meta[name=theme-color]').forEach(x => { x.content = tc; });
   document.body.classList.toggle('solo', !!k.pagina); if (k.pagina) { K = k; FUENTE = k.fuente; D = []; $('#inst').value = k.id; $('.brand').href = h(); k.pagina(); ultimo = hh; return; }
   if (k !== K || !D.length) { $('#inst').value = k.id; $('#main').ariaBusy = 'true'; try { await carga(k); } catch (e) { console.error(e); $('#main').innerHTML = '<div class="loading">No se han podido cargar los datos. Comprueba la conexión.<br><button class="btn" id="otra">Volver a intentarlo</button></div>'; $('#otra').onclick = ruta; D = []; return; } finally { $('#main').ariaBusy = null; } if ((decodeURIComponent(location.hash.slice(1)) || '/') !== hh) return; }
   ({ hemiciclo, partidos, inmuebles, datos }[p[0]] || (p[0] === 'd' ? () => ficha(p[1]) : inicio))();
