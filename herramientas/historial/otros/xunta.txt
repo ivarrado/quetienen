@@ -1,0 +1,45 @@
+=Xunta de Galicia|Xunta|
+@congreso/francisco-jose-conde-lopez
+#2013-02-22|1|https://www.xunta.gal/dog/Publicados/2013/20130222/AnuncioCA01-210213-0002_gl.html
++ 72746.41|28066.16|3250
+#2016-02-12|0|https://www.xunta.gal/dog/Publicados/2016/20160212/AnuncioCA01-030216-0002_gl.html
++ 83886.20|26130.85|126935.00
+#2017-03-31|0|https://www.xunta.gal/dog/Publicados/2017/20170331/AnuncioCA01-290317-0001_gl.html
++ 83886.20|24552.99|123805.12
+#2021-05-14|0|https://www.xunta.gal/dog/Publicados/2021/20210514/AnuncioG0597-070521-0001_gl.html
++ 83886.20|23625.54|109977.41
+@congreso/rosa-quintana-carballo
+#2016-02-12|0|https://www.xunta.gal/dog/Publicados/2016/20160212/AnuncioCA01-030216-0002_gl.html
++ 37484.54|17255.25|66089.31
+#2017-03-31|0|https://www.xunta.gal/dog/Publicados/2017/20170331/AnuncioCA01-290317-0001_gl.html
++ 37484.54|47859.00|63021.07
+#2021-05-14|0|https://www.xunta.gal/dog/Publicados/2021/20210514/AnuncioG0597-070521-0001_gl.html
++ 51977.79|26172.28|50865.96
+@congreso/alvaro-perez-lopez
+#2016-12-05|2|https://www.xunta.gal/dog/Publicados/2016/20161205/AnuncioCA01-231116-0002_gl.html
++ 25827.12|17481.86|35606.67
+#2016-12-23|0|https://www.xunta.gal/dog/Publicados/2016/20161223/AnuncioCA01-151216-0001_gl.html
++ 25827.12|14829.97|35193.51
+#2020-08-21|2|https://www.xunta.gal/dog/Publicados/2020/20200821/AnuncioCA01-310720-0001_gl.html
++ 25827.12|19207.65|28954.34
+#2021-01-29|0|https://www.xunta.gal/dog/Publicados/2021/20210129/AnuncioG0597-140121-0006_gl.html
++ 25827.12|18007.70|28666.10
+#2024-10-31|2|https://www.xunta.gal/dog/Publicados/2024/20241031/AnuncioG0597-251024-0003_gl.html
++ 26534.02|23080.87|20244.03
+@congreso/marta-varela-pazos
+#2017-03-24|0|https://www.xunta.gal/dog/Publicados/2017/20170324/AnuncioCA01-140317-0002_gl.html
++ 130952.00|41866.50|132500.00
+#2020-07-31|0|https://www.xunta.gal/dog/Publicados/2020/20200731/AnuncioCA01-170720-0004_gl.html
++ 157097.80|92924.91|86064.96
+#2024-10-31|2|https://www.xunta.gal/dog/Publicados/2024/20241031/AnuncioG0597-251024-0001_gl.html
++ 158819.14|27192.07|196804.43
+@congreso/alberto-nunez-feijoo
+#2013-02-22|1|https://www.xunta.gal/dog/Publicados/2013/20130222/AnuncioCA01-210213-0002_gl.html
++ 151223.39|426157.85|76727
+#2017-03-31|0|https://www.xunta.gal/dog/Publicados/2017/20170331/AnuncioCA01-290317-0001_gl.html
++ 231620.85|330720.44|31905.77
+#2021-05-14|0|https://www.xunta.gal/dog/Publicados/2021/20210514/AnuncioG0597-070521-0001_gl.html
++ 232092.25|319841.70|238000.00
+@congreso/maria-del-mar-sanchez-sierra
+#2024-10-31|2|https://www.xunta.gal/dog/Publicados/2024/20241031/AnuncioG0597-251024-0002_gl.html
++ 458650.02|1288500.00|18186.36

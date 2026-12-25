@@ -842,6 +842,48 @@
 "veh": 0,
 "irpf": 69231.43
 }
+},
+{
+"f": "2013-02-22",
+"t": 1,
+"u": "https://www.xunta.gal/dog/Publicados/2013/20130222/AnuncioCA01-210213-0002_gl.html",
+"oi": "local",
+"o": "Xunta de Galicia",
+"oc": "Xunta",
+"ren": [],
+"sum": [
+151223.39,
+426157.85,
+76727.0
+]
+},
+{
+"f": "2017-03-31",
+"t": 0,
+"u": "https://www.xunta.gal/dog/Publicados/2017/20170331/AnuncioCA01-290317-0001_gl.html",
+"oi": "local",
+"o": "Xunta de Galicia",
+"oc": "Xunta",
+"ren": [],
+"sum": [
+231620.85,
+330720.44,
+31905.77
+]
+},
+{
+"f": "2021-05-14",
+"t": 0,
+"u": "https://www.xunta.gal/dog/Publicados/2021/20210514/AnuncioG0597-070521-0001_gl.html",
+"oi": "local",
+"o": "Xunta de Galicia",
+"oc": "Xunta",
+"ren": [],
+"sum": [
+232092.25,
+319841.7,
+238000.0
+]
 }
 ],
 "congreso/francisco-jose-conde-lopez": [
@@ -1102,6 +1144,62 @@
 "veh": 2,
 "irpf": 22442.79
 }
+},
+{
+"f": "2013-02-22",
+"t": 1,
+"u": "https://www.xunta.gal/dog/Publicados/2013/20130222/AnuncioCA01-210213-0002_gl.html",
+"oi": "local",
+"o": "Xunta de Galicia",
+"oc": "Xunta",
+"ren": [],
+"sum": [
+72746.41,
+28066.16,
+3250.0
+]
+},
+{
+"f": "2016-02-12",
+"t": 0,
+"u": "https://www.xunta.gal/dog/Publicados/2016/20160212/AnuncioCA01-030216-0002_gl.html",
+"oi": "local",
+"o": "Xunta de Galicia",
+"oc": "Xunta",
+"ren": [],
+"sum": [
+83886.2,
+26130.85,
+126935.0
+]
+},
+{
+"f": "2017-03-31",
+"t": 0,
+"u": "https://www.xunta.gal/dog/Publicados/2017/20170331/AnuncioCA01-290317-0001_gl.html",
+"oi": "local",
+"o": "Xunta de Galicia",
+"oc": "Xunta",
+"ren": [],
+"sum": [
+83886.2,
+24552.99,
+123805.12
+]
+},
+{
+"f": "2021-05-14",
+"t": 0,
+"u": "https://www.xunta.gal/dog/Publicados/2021/20210514/AnuncioG0597-070521-0001_gl.html",
+"oi": "local",
+"o": "Xunta de Galicia",
+"oc": "Xunta",
+"ren": [],
+"sum": [
+83886.2,
+23625.54,
+109977.41
+]
 }
 ],
 "congreso/jose-ramon-gomez-besteiro": [
@@ -1777,6 +1875,76 @@
 "veh": 1,
 "irpf": 15158.27
 }
+},
+{
+"f": "2016-12-05",
+"t": 2,
+"u": "https://www.xunta.gal/dog/Publicados/2016/20161205/AnuncioCA01-231116-0002_gl.html",
+"oi": "local",
+"o": "Xunta de Galicia",
+"oc": "Xunta",
+"ren": [],
+"sum": [
+25827.12,
+17481.86,
+35606.67
+]
+},
+{
+"f": "2016-12-23",
+"t": 0,
+"u": "https://www.xunta.gal/dog/Publicados/2016/20161223/AnuncioCA01-151216-0001_gl.html",
+"oi": "local",
+"o": "Xunta de Galicia",
+"oc": "Xunta",
+"ren": [],
+"sum": [
+25827.12,
+14829.97,
+35193.51
+]
+},
+{
+"f": "2020-08-21",
+"t": 2,
+"u": "https://www.xunta.gal/dog/Publicados/2020/20200821/AnuncioCA01-310720-0001_gl.html",
+"oi": "local",
+"o": "Xunta de Galicia",
+"oc": "Xunta",
+"ren": [],
+"sum": [
+25827.12,
+19207.65,
+28954.34
+]
+},
+{
+"f": "2021-01-29",
+"t": 0,
+"u": "https://www.xunta.gal/dog/Publicados/2021/20210129/AnuncioG0597-140121-0006_gl.html",
+"oi": "local",
+"o": "Xunta de Galicia",
+"oc": "Xunta",
+"ren": [],
+"sum": [
+25827.12,
+18007.7,
+28666.1
+]
+},
+{
+"f": "2024-10-31",
+"t": 2,
+"u": "https://www.xunta.gal/dog/Publicados/2024/20241031/AnuncioG0597-251024-0003_gl.html",
+"oi": "local",
+"o": "Xunta de Galicia",
+"oc": "Xunta",
+"ren": [],
+"sum": [
+26534.02,
+23080.87,
+20244.03
+]
 }
 ],
 "congreso/pedro-puy-fraga": [
@@ -2344,6 +2512,48 @@
 "veh": 0,
 "irpf": 20054.98
 }
+},
+{
+"f": "2016-02-12",
+"t": 0,
+"u": "https://www.xunta.gal/dog/Publicados/2016/20160212/AnuncioCA01-030216-0002_gl.html",
+"oi": "local",
+"o": "Xunta de Galicia",
+"oc": "Xunta",
+"ren": [],
+"sum": [
+37484.54,
+17255.25,
+66089.31
+]
+},
+{
+"f": "2017-03-31",
+"t": 0,
+"u": "https://www.xunta.gal/dog/Publicados/2017/20170331/AnuncioCA01-290317-0001_gl.html",
+"oi": "local",
+"o": "Xunta de Galicia",
+"oc": "Xunta",
+"ren": [],
+"sum": [
+37484.54,
+47859.0,
+63021.07
+]
+},
+{
+"f": "2021-05-14",
+"t": 0,
+"u": "https://www.xunta.gal/dog/Publicados/2021/20210514/AnuncioG0597-070521-0001_gl.html",
+"oi": "local",
+"o": "Xunta de Galicia",
+"oc": "Xunta",
+"ren": [],
+"sum": [
+51977.79,
+26172.28,
+50865.96
+]
 }
 ],
 "congreso/miguel-tellado-filgueira": [
@@ -2822,6 +3032,66 @@
 "veh": 2,
 "irpf": null
 }
+}
+],
+"congreso/marta-varela-pazos": [
+{
+"f": "2017-03-24",
+"t": 0,
+"u": "https://www.xunta.gal/dog/Publicados/2017/20170324/AnuncioCA01-140317-0002_gl.html",
+"oi": "local",
+"o": "Xunta de Galicia",
+"oc": "Xunta",
+"ren": [],
+"sum": [
+130952.0,
+41866.5,
+132500.0
+]
+},
+{
+"f": "2020-07-31",
+"t": 0,
+"u": "https://www.xunta.gal/dog/Publicados/2020/20200731/AnuncioCA01-170720-0004_gl.html",
+"oi": "local",
+"o": "Xunta de Galicia",
+"oc": "Xunta",
+"ren": [],
+"sum": [
+157097.8,
+92924.91,
+86064.96
+]
+},
+{
+"f": "2024-10-31",
+"t": 2,
+"u": "https://www.xunta.gal/dog/Publicados/2024/20241031/AnuncioG0597-251024-0001_gl.html",
+"oi": "local",
+"o": "Xunta de Galicia",
+"oc": "Xunta",
+"ren": [],
+"sum": [
+158819.14,
+27192.07,
+196804.43
+]
+}
+],
+"congreso/maria-del-mar-sanchez-sierra": [
+{
+"f": "2024-10-31",
+"t": 2,
+"u": "https://www.xunta.gal/dog/Publicados/2024/20241031/AnuncioG0597-251024-0002_gl.html",
+"oi": "local",
+"o": "Xunta de Galicia",
+"oc": "Xunta",
+"ren": [],
+"sum": [
+458650.02,
+1288500.0,
+18186.36
+]
 }
 ]
 }
