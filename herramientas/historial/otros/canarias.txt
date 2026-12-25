@@ -1,0 +1,174 @@
+// Parlamento de Canarias, IX y X legislaturas. Los PDF con números de cuenta o matrículas no se enlazan: se enlaza la página de la persona.
+=Parlamento de Canarias, IX legislatura|Legislatura IX|https://www.parcan.es|
+@canarias/casimiro-curbelo-curbelo
+#2015-06-23|0|https://www.parcan.es/composicion/diputados/diputado/09032/declaracion_bienes/|Casado|Gananciales|35373.54
+R s Cabildo Insular de La Gomera=54877.09
+R s Comunidad Autónoma de Canarias=4211.46
+R s Consejero de la Autoridad Portuaria de Santa Cruz de Tenerife=3521.33
+R s Consejero de la Federación Canaria de Islas=1899.22
+R s Consejero de GuaguaGomera SA=720
+R s Consejero del Consejo Insular de Aguas de La Gomera=427.32
+R o Alquileres=1038.16
+I v*2;Santa Cruz de Tenerife:San Sebastián de La Gomera;2002;;;;Dos viviendas en el mismo edificio
+I v;Santa Cruz de Tenerife:San Sebastián de La Gomera;1988;;herencia;;Arrendada
+I v+g;Madrid;2004;;;;Arrendados
+I l;Santa Cruz de Tenerife:San Sebastián de La Gomera;1998;;;;Local comercial arrendado
+I g*2;Santa Cruz de Tenerife:San Sebastián de La Gomera;1998;;;;Arrendados
+I r;Santa Cruz de Tenerife:San Sebastián de La Gomera;1988;;herencia;;Terreno;r
+I r;Santa Cruz de Tenerife:San Sebastián de La Gomera;2006;;;;Terreno, por permuta;r
+I v*2;Santa Cruz de Tenerife:San Sebastián de La Gomera;2004;50;;;De Chewy West SL;s
+I l*3;Santa Cruz de Tenerife:San Sebastián de La Gomera;2004;50;;;De Chewy West SL, arrendados;s
+I v+g;Santa Cruz de Tenerife:La Laguna;1990;50;;;De Argamul Gomera SL, arrendados;s
+I r;Santa Cruz de Tenerife:San Sebastián de La Gomera;2006;50;;;De Argamul Gomera SL;s
+I r;Santa Cruz de Tenerife:Vallehermoso;2004;50;;;De Caculago Gomera SL;s
+I g*4;Santa Cruz de Tenerife:San Sebastián de La Gomera;2002
+I t*3;Santa Cruz de Tenerife:San Sebastián de La Gomera;2002
+I t;Santa Cruz de Tenerife:San Sebastián de La Gomera;1998
+C Dos cuentas en el Santander=19384.51
+A Chewy West SL (50 %)=465068.96
+A Argamul Gomera SL (50 %)=90151.81
+A Caculago Gomera SL (50 %)=1723.69
+V 2000;BMW
+=Parlamento de Canarias, IX legislatura|Legislatura IX|https://www.parcan.es|
+@canarias/casimiro-curbelo-curbelo
+#2019-05-29|2|https://www.parcan.es/composicion/diputados/diputado/09032/declaracion_bienes/|Casado|Gananciales|32799.99
+I v*2;Santa Cruz de Tenerife:San Sebastián de La Gomera;2002;;;;Dos viviendas en el mismo edificio
+I v;Santa Cruz de Tenerife:San Sebastián de La Gomera;1988;;herencia;;Arrendada
+I v+g;Madrid;2004;;;;Arrendados
+I l;Santa Cruz de Tenerife:San Sebastián de La Gomera;1998;;;;Local comercial arrendado
+I g*2;Santa Cruz de Tenerife:San Sebastián de La Gomera;1998;;;;Arrendados
+I r;Santa Cruz de Tenerife:San Sebastián de La Gomera;1988;;herencia;;Terreno;r
+I r;Santa Cruz de Tenerife:San Sebastián de La Gomera;2006;;;;Terreno, por permuta;r
+I v*2;Santa Cruz de Tenerife:San Sebastián de La Gomera;2004;50;;;De Chewy West SL;s
+I l*3;Santa Cruz de Tenerife:San Sebastián de La Gomera;2004;50;;;De Chewy West SL, arrendados;s
+I v+g;Santa Cruz de Tenerife:La Laguna;1990;50;;;De Argamul Gomera SL, arrendados;s
+I r;Santa Cruz de Tenerife:San Sebastián de La Gomera;2006;50;;;De Argamul Gomera SL;s
+I r;Santa Cruz de Tenerife:Vallehermoso;2004;50;;;De Caculago Gomera SL;s
+R s Parlamento de Canarias=64178.52
+R s Cabildo Insular de La Gomera=17760
+R s Grupo Mixto, IX legislatura=7200
+R s Consejero de la Autoridad Portuaria de Santa Cruz de Tenerife=6853.95
+R s Comunidad Autónoma de Canarias=4775
+R s Consejero de la Federación Canaria de Islas=2404.08
+R s Consejero de GuaguaGomera SAU=1200
+R s Consejero del Consejo Insular de Aguas de La Gomera=360.60
+R o Alquiler de inmuebles=7200
+I g*4;Santa Cruz de Tenerife:San Sebastián de La Gomera;2002
+I t*4;Santa Cruz de Tenerife:San Sebastián de La Gomera;2002
+A Chewy West SL (50 %)=517987.15
+A Argamul Gomera SL (50 %)=90151.81
+A Caculago Gomera SL (50 %)=1723.69
+V 2000;BMW
+C Dos cuentas en el Santander=71486.32
+=Parlamento de Canarias, X legislatura|Legislatura X|https://www.parcan.es|
+@canarias/casimiro-curbelo-curbelo
+#2019-07-02|0|https://www.parcan.es/composicion/diputados/diputado/10008/declaracion_bienes/|Casado|Gananciales|32799.99
+I v*2;Santa Cruz de Tenerife:San Sebastián de La Gomera;2002;;;;Dos viviendas en el mismo edificio
+I v;Santa Cruz de Tenerife:San Sebastián de La Gomera;1988;;herencia;;Arrendada
+I v+g;Madrid;2004;;;;Arrendados
+I l;Santa Cruz de Tenerife:San Sebastián de La Gomera;1998;;;;Local comercial arrendado
+I g*2;Santa Cruz de Tenerife:San Sebastián de La Gomera;1998;;;;Arrendados
+I r;Santa Cruz de Tenerife:San Sebastián de La Gomera;1988;;herencia;;Terreno;r
+I r;Santa Cruz de Tenerife:San Sebastián de La Gomera;2006;;;;Terreno, por permuta;r
+I v*2;Santa Cruz de Tenerife:San Sebastián de La Gomera;2004;50;;;De Chewy West SL;s
+I l*3;Santa Cruz de Tenerife:San Sebastián de La Gomera;2004;50;;;De Chewy West SL, arrendados;s
+I v+g;Santa Cruz de Tenerife:La Laguna;1990;50;;;De Argamul Gomera SL, arrendados;s
+I r;Santa Cruz de Tenerife:San Sebastián de La Gomera;2006;50;;;De Argamul Gomera SL;s
+I r;Santa Cruz de Tenerife:Vallehermoso;2004;50;;;De Caculago Gomera SL;s
+R s Parlamento de Canarias=64178.52
+R s Cabildo Insular de La Gomera=17760
+R s Grupo Mixto, IX legislatura=7200
+R s Consejero de la Autoridad Portuaria de Santa Cruz de Tenerife=6853.95
+R s Comunidad Autónoma de Canarias=4775
+R s Consejero de la Federación Canaria de Islas=2404.08
+R s Consejero de GuaguaGomera SAU=1200
+R s Consejero del Consejo Insular de Aguas de La Gomera=360.60
+R o Alquiler de inmuebles=7200
+I g*4;Santa Cruz de Tenerife:San Sebastián de La Gomera;2002
+I t*4;Santa Cruz de Tenerife:San Sebastián de La Gomera;2002
+A Chewy West SL (50 %)=517987.15
+A Argamul Gomera SL (50 %)=90151.81
+A Caculago Gomera SL (50 %)=1723.69
+V 2000;BMW
+C Dos cuentas en el Santander=67627.19
+N El documento pone 62.627,19 € como total de las cuentas, pero las dos que detalla suman 67.627,19 €, que es lo que se cuenta aquí.
+=Parlamento de Canarias, X legislatura|Legislatura X|https://www.parcan.es|
+@canarias/casimiro-curbelo-curbelo
+#2023-04-14|2|https://www.parcan.es/files/diputados/10L/008/10008declabienes-2.pdf|Casado|Gananciales|37098.52
+R s Parlamento de Canarias=65301.70
+R s Cabildo Insular de La Gomera=15410
+R s Grupo parlamentario ASG=10150
+R s Consejero de la Autoridad Portuaria de Santa Cruz de Tenerife=6853.95
+R s Consejero de la Federación Canaria de Islas=3305.61
+R s Consejero de GuaguaGomera SAU=1500
+R s Consejero del Consejo Insular de Aguas de La Gomera=390.15
+R o Alquiler de inmuebles=4079
+I v*2;Santa Cruz de Tenerife:San Sebastián de La Gomera;2002;;;;Dos viviendas en el mismo edificio
+I v;Santa Cruz de Tenerife:San Sebastián de La Gomera;1988;;herencia;;Arrendada
+I v+g;Madrid;2004;;;;Arrendados
+I l;Santa Cruz de Tenerife:San Sebastián de La Gomera;1998;;;;Local comercial arrendado
+I g*2;Santa Cruz de Tenerife:San Sebastián de La Gomera;1998;;;;Arrendados
+I r;Santa Cruz de Tenerife:San Sebastián de La Gomera;1988;;herencia;;Terreno;r
+I r;Santa Cruz de Tenerife:San Sebastián de La Gomera;2006;;;;Terreno, por permuta;r
+I v*2;Santa Cruz de Tenerife:San Sebastián de La Gomera;2004;50;;;De Chewy West SL;s
+I l*3;Santa Cruz de Tenerife:San Sebastián de La Gomera;2004;50;;;De Chewy West SL, arrendados;s
+I v+g;Santa Cruz de Tenerife:La Laguna;1990;50;;;De Argamul Gomera SL, arrendados;s
+I r;Santa Cruz de Tenerife:San Sebastián de La Gomera;2006;50;;;De Argamul Gomera SL;s
+I r;Santa Cruz de Tenerife:Vallehermoso;2004;50;;;De Caculago Gomera SL;s
+I g*4;Santa Cruz de Tenerife:San Sebastián de La Gomera;2002
+I t*4;Santa Cruz de Tenerife:San Sebastián de La Gomera;2002
+C Dos cuentas corrientes=91030.80
+N Declara también el 50 % de Chewy West SL, Argamul Gomera SL y Caculago Gomera SL, sin decir cuánto valen.
+=Parlamento de Canarias, IX legislatura|Legislatura IX|https://www.parcan.es|
+@canarias/melodie-mendoza-rodriguez
+#2015-06-23|0|https://www.parcan.es/files/diputados/9L/034/09034declabienes-1.pdf|Soltera||522.19
+R s Empresa Enfoque de Marketing=8221.54
+C Cuenta corriente=1446.16
+V 2014;Seat Ibiza
+=Parlamento de Canarias, IX legislatura|Legislatura IX|https://www.parcan.es|
+@canarias/melodie-mendoza-rodriguez
+#2019-05-29|2|https://www.parcan.es/files/diputados/9L/034/09034declabienes-2.pdf|Soltera||2130.28
+R s Parlamento de Canarias=67593.37
+C Cuenta corriente=21715.30
+V 2014;Seat Ibiza
+=Parlamento de Canarias, X legislatura|Legislatura X|https://www.parcan.es|
+@canarias/melodie-mendoza-rodriguez
+#2019-07-02|0|https://www.parcan.es/files/diputados/10L/049/10049declabienes-1.pdf|Soltera||21315.29
+R s Parlamento de Canarias=49299.50
+C Cuenta corriente en La Caixa=20369
+V 2014;Seat Ibiza
+=Parlamento de Canarias, X legislatura|Legislatura X|https://www.parcan.es|
+@canarias/melodie-mendoza-rodriguez
+#2023-04-04|2|https://www.parcan.es/files/diputados/10L/049/10049declabienes-2.pdf|Soltera||19866.86
+R s Parlamento de Canarias=68003.60
+C Cuenta corriente en ING=17621
+V 2019;Audi A1
+=Parlamento de Canarias, IX legislatura|Legislatura IX|https://www.parcan.es|
+@canarias/jesus-ramon-ramos-chinea
+#2015-06-23|0|https://www.parcan.es/composicion/diputados/diputado/09033/declaracion_bienes/|Soltero||-547.16
+R s Rendimiento neto reducido=27474.98
+R i Rendimiento neto del capital mobiliario=494.81
+V 1992;Mitsubishi Montero 2.500 GLX
+V 1995;Honda CBR 600 F (moto)
+P Préstamo de La Caixa;2015;4500;4075.84
+=Parlamento de Canarias, IX legislatura|Legislatura IX|https://www.parcan.es|
+@canarias/jesus-ramon-ramos-chinea
+#2019-05-29|2|https://www.parcan.es/composicion/diputados/diputado/09033/declaracion_bienes/|Soltero||883.49
+R s Salario=57987.34
+C Cuenta corriente=26150.31
+V 2018;Fiat 500
+P Préstamo de La Caixa. No pone cuánto queda;2016;12250;
+=Parlamento de Canarias, X legislatura|Legislatura X|https://www.parcan.es|
+@canarias/jesus-ramon-ramos-chinea
+#2019-07-02|0|https://www.parcan.es/composicion/diputados/diputado/10047/declaracion_bienes/|Soltero||883.49
+R s Salario=57987.34
+C Cuenta corriente en La Caixa=26032.34
+V 2018;Fiat 500
+P Préstamo de La Caixa. No pone cuánto queda;2016;12250;
+=Parlamento de Canarias, X legislatura|Legislatura X|https://www.parcan.es|
+@canarias/jesus-ramon-ramos-chinea
+#2023-04-20|2|https://www.parcan.es/files/diputados/10L/047/10047declabienes-2.pdf|Soltero||21216.97
+R s Diputado en el Parlamento de Canarias=73178.03
+I v;Santa Cruz de Tenerife:Vallehermoso;;;;;Casa en El Cercado
+C Cuenta en La Caixa=21503.12
+V 2022;Honda CB 1000R (moto)

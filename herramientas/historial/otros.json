@@ -1,4 +1,1303 @@
 {
+"canarias/casimiro-curbelo-curbelo": [
+{
+"f": "2015-06-23",
+"t": 0,
+"u": "https://www.parcan.es/composicion/diputados/diputado/09032/declaracion_bienes/",
+"oi": "local",
+"o": "Parlamento de Canarias, IX legislatura",
+"oc": "Legislatura IX",
+"ren": [
+{
+"k": "salario",
+"d": "Cabildo Insular de La Gomera",
+"v": 54877.09
+},
+{
+"k": "salario",
+"d": "Comunidad Autónoma de Canarias",
+"v": 4211.46
+},
+{
+"k": "salario",
+"d": "Consejero de la Autoridad Portuaria de Santa Cruz de Tenerife",
+"v": 3521.33
+},
+{
+"k": "salario",
+"d": "Consejero de la Federación Canaria de Islas",
+"v": 1899.22
+},
+{
+"k": "salario",
+"d": "Consejero de GuaguaGomera SA",
+"v": 720.0
+},
+{
+"k": "salario",
+"d": "Consejero del Consejo Insular de Aguas de La Gomera",
+"v": 427.32
+},
+{
+"k": "otras",
+"d": "Alquileres",
+"v": 1038.16
+}
+],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 2
+},
+"p": "Santa Cruz de Tenerife",
+"l": "San Sebastián de La Gomera",
+"y": 2002,
+"q": "Dos viviendas en el mismo edificio"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Santa Cruz de Tenerife",
+"l": "San Sebastián de La Gomera",
+"y": 1988,
+"h": "herencia",
+"q": "Arrendada"
+},
+{
+"t": {
+"vivienda": 1,
+"garaje": 1
+},
+"p": "Madrid",
+"y": 2004,
+"q": "Arrendados"
+},
+{
+"t": {
+"local": 1
+},
+"p": "Santa Cruz de Tenerife",
+"l": "San Sebastián de La Gomera",
+"y": 1998,
+"q": "Local comercial arrendado"
+},
+{
+"t": {
+"garaje": 2
+},
+"p": "Santa Cruz de Tenerife",
+"l": "San Sebastián de La Gomera",
+"y": 1998,
+"q": "Arrendados"
+},
+{
+"t": {
+"terreno": 1
+},
+"p": "Santa Cruz de Tenerife",
+"l": "San Sebastián de La Gomera",
+"y": 1988,
+"h": "herencia",
+"q": "Terreno",
+"s": "r"
+},
+{
+"t": {
+"terreno": 1
+},
+"p": "Santa Cruz de Tenerife",
+"l": "San Sebastián de La Gomera",
+"y": 2006,
+"q": "Terreno, por permuta",
+"s": "r"
+},
+{
+"t": {
+"vivienda": 2
+},
+"p": "Santa Cruz de Tenerife",
+"l": "San Sebastián de La Gomera",
+"y": 2004,
+"pc": 50.0,
+"q": "De Chewy West SL",
+"s": "s"
+},
+{
+"t": {
+"local": 3
+},
+"p": "Santa Cruz de Tenerife",
+"l": "San Sebastián de La Gomera",
+"y": 2004,
+"pc": 50.0,
+"q": "De Chewy West SL, arrendados",
+"s": "s"
+},
+{
+"t": {
+"vivienda": 1,
+"garaje": 1
+},
+"p": "Santa Cruz de Tenerife",
+"l": "La Laguna",
+"y": 1990,
+"pc": 50.0,
+"q": "De Argamul Gomera SL, arrendados",
+"s": "s"
+},
+{
+"t": {
+"terreno": 1
+},
+"p": "Santa Cruz de Tenerife",
+"l": "San Sebastián de La Gomera",
+"y": 2006,
+"pc": 50.0,
+"q": "De Argamul Gomera SL",
+"s": "s"
+},
+{
+"t": {
+"terreno": 1
+},
+"p": "Santa Cruz de Tenerife",
+"l": "Vallehermoso",
+"y": 2004,
+"pc": 50.0,
+"q": "De Caculago Gomera SL",
+"s": "s"
+},
+{
+"t": {
+"garaje": 4
+},
+"p": "Santa Cruz de Tenerife",
+"l": "San Sebastián de La Gomera",
+"y": 2002
+},
+{
+"t": {
+"trastero": 3
+},
+"p": "Santa Cruz de Tenerife",
+"l": "San Sebastián de La Gomera",
+"y": 2002
+},
+{
+"t": {
+"trastero": 1
+},
+"p": "Santa Cruz de Tenerife",
+"l": "San Sebastián de La Gomera",
+"y": 1998
+}
+],
+"val": [
+{
+"d": "Chewy West SL (50 %)",
+"v": 465068.96
+},
+{
+"d": "Argamul Gomera SL (50 %)",
+"v": 90151.81
+},
+{
+"d": "Caculago Gomera SL (50 %)",
+"v": 1723.69
+}
+],
+"otros": [],
+"veh": [
+{
+"d": "BMW",
+"y": 2000
+}
+],
+"pre": [],
+"dep": {
+"d": "Dos cuentas en el Santander",
+"v": 19384.51
+},
+"irpf": 35373.54
+},
+"m": {
+"dep": 19384.51,
+"inv": 556944.46,
+"deu": null,
+"inm": 27,
+"viv": 7,
+"veh": 1,
+"irpf": 35373.54
+}
+},
+{
+"f": "2019-05-29",
+"t": 2,
+"u": "https://www.parcan.es/composicion/diputados/diputado/09032/declaracion_bienes/",
+"oi": "local",
+"o": "Parlamento de Canarias, IX legislatura",
+"oc": "Legislatura IX",
+"ren": [
+{
+"k": "salario",
+"d": "Parlamento de Canarias",
+"v": 64178.52
+},
+{
+"k": "salario",
+"d": "Cabildo Insular de La Gomera",
+"v": 17760.0
+},
+{
+"k": "salario",
+"d": "Grupo Mixto, IX legislatura",
+"v": 7200.0
+},
+{
+"k": "salario",
+"d": "Consejero de la Autoridad Portuaria de Santa Cruz de Tenerife",
+"v": 6853.95
+},
+{
+"k": "salario",
+"d": "Comunidad Autónoma de Canarias",
+"v": 4775.0
+},
+{
+"k": "salario",
+"d": "Consejero de la Federación Canaria de Islas",
+"v": 2404.08
+},
+{
+"k": "salario",
+"d": "Consejero de GuaguaGomera SAU",
+"v": 1200.0
+},
+{
+"k": "salario",
+"d": "Consejero del Consejo Insular de Aguas de La Gomera",
+"v": 360.6
+},
+{
+"k": "otras",
+"d": "Alquiler de inmuebles",
+"v": 7200.0
+}
+],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 2
+},
+"p": "Santa Cruz de Tenerife",
+"l": "San Sebastián de La Gomera",
+"y": 2002,
+"q": "Dos viviendas en el mismo edificio"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Santa Cruz de Tenerife",
+"l": "San Sebastián de La Gomera",
+"y": 1988,
+"h": "herencia",
+"q": "Arrendada"
+},
+{
+"t": {
+"vivienda": 1,
+"garaje": 1
+},
+"p": "Madrid",
+"y": 2004,
+"q": "Arrendados"
+},
+{
+"t": {
+"local": 1
+},
+"p": "Santa Cruz de Tenerife",
+"l": "San Sebastián de La Gomera",
+"y": 1998,
+"q": "Local comercial arrendado"
+},
+{
+"t": {
+"garaje": 2
+},
+"p": "Santa Cruz de Tenerife",
+"l": "San Sebastián de La Gomera",
+"y": 1998,
+"q": "Arrendados"
+},
+{
+"t": {
+"terreno": 1
+},
+"p": "Santa Cruz de Tenerife",
+"l": "San Sebastián de La Gomera",
+"y": 1988,
+"h": "herencia",
+"q": "Terreno",
+"s": "r"
+},
+{
+"t": {
+"terreno": 1
+},
+"p": "Santa Cruz de Tenerife",
+"l": "San Sebastián de La Gomera",
+"y": 2006,
+"q": "Terreno, por permuta",
+"s": "r"
+},
+{
+"t": {
+"vivienda": 2
+},
+"p": "Santa Cruz de Tenerife",
+"l": "San Sebastián de La Gomera",
+"y": 2004,
+"pc": 50.0,
+"q": "De Chewy West SL",
+"s": "s"
+},
+{
+"t": {
+"local": 3
+},
+"p": "Santa Cruz de Tenerife",
+"l": "San Sebastián de La Gomera",
+"y": 2004,
+"pc": 50.0,
+"q": "De Chewy West SL, arrendados",
+"s": "s"
+},
+{
+"t": {
+"vivienda": 1,
+"garaje": 1
+},
+"p": "Santa Cruz de Tenerife",
+"l": "La Laguna",
+"y": 1990,
+"pc": 50.0,
+"q": "De Argamul Gomera SL, arrendados",
+"s": "s"
+},
+{
+"t": {
+"terreno": 1
+},
+"p": "Santa Cruz de Tenerife",
+"l": "San Sebastián de La Gomera",
+"y": 2006,
+"pc": 50.0,
+"q": "De Argamul Gomera SL",
+"s": "s"
+},
+{
+"t": {
+"terreno": 1
+},
+"p": "Santa Cruz de Tenerife",
+"l": "Vallehermoso",
+"y": 2004,
+"pc": 50.0,
+"q": "De Caculago Gomera SL",
+"s": "s"
+},
+{
+"t": {
+"garaje": 4
+},
+"p": "Santa Cruz de Tenerife",
+"l": "San Sebastián de La Gomera",
+"y": 2002
+},
+{
+"t": {
+"trastero": 4
+},
+"p": "Santa Cruz de Tenerife",
+"l": "San Sebastián de La Gomera",
+"y": 2002
+}
+],
+"val": [
+{
+"d": "Chewy West SL (50 %)",
+"v": 517987.15
+},
+{
+"d": "Argamul Gomera SL (50 %)",
+"v": 90151.81
+},
+{
+"d": "Caculago Gomera SL (50 %)",
+"v": 1723.69
+}
+],
+"otros": [],
+"veh": [
+{
+"d": "BMW",
+"y": 2000
+}
+],
+"pre": [],
+"dep": {
+"d": "Dos cuentas en el Santander",
+"v": 71486.32
+},
+"irpf": 32799.99
+},
+"m": {
+"dep": 71486.32,
+"inv": 609862.65,
+"deu": null,
+"inm": 27,
+"viv": 7,
+"veh": 1,
+"irpf": 32799.99
+}
+},
+{
+"f": "2019-07-02",
+"t": 0,
+"u": "https://www.parcan.es/composicion/diputados/diputado/10008/declaracion_bienes/",
+"oi": "local",
+"o": "Parlamento de Canarias, X legislatura",
+"oc": "Legislatura X",
+"ren": [
+{
+"k": "salario",
+"d": "Parlamento de Canarias",
+"v": 64178.52
+},
+{
+"k": "salario",
+"d": "Cabildo Insular de La Gomera",
+"v": 17760.0
+},
+{
+"k": "salario",
+"d": "Grupo Mixto, IX legislatura",
+"v": 7200.0
+},
+{
+"k": "salario",
+"d": "Consejero de la Autoridad Portuaria de Santa Cruz de Tenerife",
+"v": 6853.95
+},
+{
+"k": "salario",
+"d": "Comunidad Autónoma de Canarias",
+"v": 4775.0
+},
+{
+"k": "salario",
+"d": "Consejero de la Federación Canaria de Islas",
+"v": 2404.08
+},
+{
+"k": "salario",
+"d": "Consejero de GuaguaGomera SAU",
+"v": 1200.0
+},
+{
+"k": "salario",
+"d": "Consejero del Consejo Insular de Aguas de La Gomera",
+"v": 360.6
+},
+{
+"k": "otras",
+"d": "Alquiler de inmuebles",
+"v": 7200.0
+}
+],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 2
+},
+"p": "Santa Cruz de Tenerife",
+"l": "San Sebastián de La Gomera",
+"y": 2002,
+"q": "Dos viviendas en el mismo edificio"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Santa Cruz de Tenerife",
+"l": "San Sebastián de La Gomera",
+"y": 1988,
+"h": "herencia",
+"q": "Arrendada"
+},
+{
+"t": {
+"vivienda": 1,
+"garaje": 1
+},
+"p": "Madrid",
+"y": 2004,
+"q": "Arrendados"
+},
+{
+"t": {
+"local": 1
+},
+"p": "Santa Cruz de Tenerife",
+"l": "San Sebastián de La Gomera",
+"y": 1998,
+"q": "Local comercial arrendado"
+},
+{
+"t": {
+"garaje": 2
+},
+"p": "Santa Cruz de Tenerife",
+"l": "San Sebastián de La Gomera",
+"y": 1998,
+"q": "Arrendados"
+},
+{
+"t": {
+"terreno": 1
+},
+"p": "Santa Cruz de Tenerife",
+"l": "San Sebastián de La Gomera",
+"y": 1988,
+"h": "herencia",
+"q": "Terreno",
+"s": "r"
+},
+{
+"t": {
+"terreno": 1
+},
+"p": "Santa Cruz de Tenerife",
+"l": "San Sebastián de La Gomera",
+"y": 2006,
+"q": "Terreno, por permuta",
+"s": "r"
+},
+{
+"t": {
+"vivienda": 2
+},
+"p": "Santa Cruz de Tenerife",
+"l": "San Sebastián de La Gomera",
+"y": 2004,
+"pc": 50.0,
+"q": "De Chewy West SL",
+"s": "s"
+},
+{
+"t": {
+"local": 3
+},
+"p": "Santa Cruz de Tenerife",
+"l": "San Sebastián de La Gomera",
+"y": 2004,
+"pc": 50.0,
+"q": "De Chewy West SL, arrendados",
+"s": "s"
+},
+{
+"t": {
+"vivienda": 1,
+"garaje": 1
+},
+"p": "Santa Cruz de Tenerife",
+"l": "La Laguna",
+"y": 1990,
+"pc": 50.0,
+"q": "De Argamul Gomera SL, arrendados",
+"s": "s"
+},
+{
+"t": {
+"terreno": 1
+},
+"p": "Santa Cruz de Tenerife",
+"l": "San Sebastián de La Gomera",
+"y": 2006,
+"pc": 50.0,
+"q": "De Argamul Gomera SL",
+"s": "s"
+},
+{
+"t": {
+"terreno": 1
+},
+"p": "Santa Cruz de Tenerife",
+"l": "Vallehermoso",
+"y": 2004,
+"pc": 50.0,
+"q": "De Caculago Gomera SL",
+"s": "s"
+},
+{
+"t": {
+"garaje": 4
+},
+"p": "Santa Cruz de Tenerife",
+"l": "San Sebastián de La Gomera",
+"y": 2002
+},
+{
+"t": {
+"trastero": 4
+},
+"p": "Santa Cruz de Tenerife",
+"l": "San Sebastián de La Gomera",
+"y": 2002
+}
+],
+"val": [
+{
+"d": "Chewy West SL (50 %)",
+"v": 517987.15
+},
+{
+"d": "Argamul Gomera SL (50 %)",
+"v": 90151.81
+},
+{
+"d": "Caculago Gomera SL (50 %)",
+"v": 1723.69
+}
+],
+"otros": [],
+"veh": [
+{
+"d": "BMW",
+"y": 2000
+}
+],
+"pre": [],
+"dep": {
+"d": "Dos cuentas en el Santander",
+"v": 67627.19
+},
+"irpf": 32799.99
+},
+"ob": "El documento pone 62.627,19 € como total de las cuentas, pero las dos que detalla suman 67.627,19 €, que es lo que se cuenta aquí.",
+"m": {
+"dep": 67627.19,
+"inv": 609862.65,
+"deu": null,
+"inm": 27,
+"viv": 7,
+"veh": 1,
+"irpf": 32799.99
+}
+},
+{
+"f": "2023-04-14",
+"t": 2,
+"u": "https://www.parcan.es/files/diputados/10L/008/10008declabienes-2.pdf",
+"oi": "local",
+"o": "Parlamento de Canarias, X legislatura",
+"oc": "Legislatura X",
+"ren": [
+{
+"k": "salario",
+"d": "Parlamento de Canarias",
+"v": 65301.7
+},
+{
+"k": "salario",
+"d": "Cabildo Insular de La Gomera",
+"v": 15410.0
+},
+{
+"k": "salario",
+"d": "Grupo parlamentario ASG",
+"v": 10150.0
+},
+{
+"k": "salario",
+"d": "Consejero de la Autoridad Portuaria de Santa Cruz de Tenerife",
+"v": 6853.95
+},
+{
+"k": "salario",
+"d": "Consejero de la Federación Canaria de Islas",
+"v": 3305.61
+},
+{
+"k": "salario",
+"d": "Consejero de GuaguaGomera SAU",
+"v": 1500.0
+},
+{
+"k": "salario",
+"d": "Consejero del Consejo Insular de Aguas de La Gomera",
+"v": 390.15
+},
+{
+"k": "otras",
+"d": "Alquiler de inmuebles",
+"v": 4079.0
+}
+],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 2
+},
+"p": "Santa Cruz de Tenerife",
+"l": "San Sebastián de La Gomera",
+"y": 2002,
+"q": "Dos viviendas en el mismo edificio"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Santa Cruz de Tenerife",
+"l": "San Sebastián de La Gomera",
+"y": 1988,
+"h": "herencia",
+"q": "Arrendada"
+},
+{
+"t": {
+"vivienda": 1,
+"garaje": 1
+},
+"p": "Madrid",
+"y": 2004,
+"q": "Arrendados"
+},
+{
+"t": {
+"local": 1
+},
+"p": "Santa Cruz de Tenerife",
+"l": "San Sebastián de La Gomera",
+"y": 1998,
+"q": "Local comercial arrendado"
+},
+{
+"t": {
+"garaje": 2
+},
+"p": "Santa Cruz de Tenerife",
+"l": "San Sebastián de La Gomera",
+"y": 1998,
+"q": "Arrendados"
+},
+{
+"t": {
+"terreno": 1
+},
+"p": "Santa Cruz de Tenerife",
+"l": "San Sebastián de La Gomera",
+"y": 1988,
+"h": "herencia",
+"q": "Terreno",
+"s": "r"
+},
+{
+"t": {
+"terreno": 1
+},
+"p": "Santa Cruz de Tenerife",
+"l": "San Sebastián de La Gomera",
+"y": 2006,
+"q": "Terreno, por permuta",
+"s": "r"
+},
+{
+"t": {
+"vivienda": 2
+},
+"p": "Santa Cruz de Tenerife",
+"l": "San Sebastián de La Gomera",
+"y": 2004,
+"pc": 50.0,
+"q": "De Chewy West SL",
+"s": "s"
+},
+{
+"t": {
+"local": 3
+},
+"p": "Santa Cruz de Tenerife",
+"l": "San Sebastián de La Gomera",
+"y": 2004,
+"pc": 50.0,
+"q": "De Chewy West SL, arrendados",
+"s": "s"
+},
+{
+"t": {
+"vivienda": 1,
+"garaje": 1
+},
+"p": "Santa Cruz de Tenerife",
+"l": "La Laguna",
+"y": 1990,
+"pc": 50.0,
+"q": "De Argamul Gomera SL, arrendados",
+"s": "s"
+},
+{
+"t": {
+"terreno": 1
+},
+"p": "Santa Cruz de Tenerife",
+"l": "San Sebastián de La Gomera",
+"y": 2006,
+"pc": 50.0,
+"q": "De Argamul Gomera SL",
+"s": "s"
+},
+{
+"t": {
+"terreno": 1
+},
+"p": "Santa Cruz de Tenerife",
+"l": "Vallehermoso",
+"y": 2004,
+"pc": 50.0,
+"q": "De Caculago Gomera SL",
+"s": "s"
+},
+{
+"t": {
+"garaje": 4
+},
+"p": "Santa Cruz de Tenerife",
+"l": "San Sebastián de La Gomera",
+"y": 2002
+},
+{
+"t": {
+"trastero": 4
+},
+"p": "Santa Cruz de Tenerife",
+"l": "San Sebastián de La Gomera",
+"y": 2002
+}
+],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": {
+"d": "Dos cuentas corrientes",
+"v": 91030.8
+},
+"irpf": 37098.52
+},
+"ob": "Declara también el 50 % de Chewy West SL, Argamul Gomera SL y Caculago Gomera SL, sin decir cuánto valen.",
+"m": {
+"dep": 91030.8,
+"inv": null,
+"deu": null,
+"inm": 27,
+"viv": 7,
+"veh": 0,
+"irpf": 37098.52
+}
+}
+],
+"canarias/melodie-mendoza-rodriguez": [
+{
+"f": "2015-06-23",
+"t": 0,
+"u": "https://www.parcan.es/files/diputados/9L/034/09034declabienes-1.pdf",
+"oi": "local",
+"o": "Parlamento de Canarias, IX legislatura",
+"oc": "Legislatura IX",
+"ren": [
+{
+"k": "salario",
+"d": "Empresa Enfoque de Marketing",
+"v": 8221.54
+}
+],
+"civ": "Soltera",
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Seat Ibiza",
+"y": 2014
+}
+],
+"pre": [],
+"dep": {
+"d": "Cuenta corriente",
+"v": 1446.16
+},
+"irpf": 522.19
+},
+"m": {
+"dep": 1446.16,
+"inv": null,
+"deu": null,
+"inm": 0,
+"viv": 0,
+"veh": 1,
+"irpf": 522.19
+}
+},
+{
+"f": "2019-05-29",
+"t": 2,
+"u": "https://www.parcan.es/files/diputados/9L/034/09034declabienes-2.pdf",
+"oi": "local",
+"o": "Parlamento de Canarias, IX legislatura",
+"oc": "Legislatura IX",
+"ren": [
+{
+"k": "salario",
+"d": "Parlamento de Canarias",
+"v": 67593.37
+}
+],
+"civ": "Soltera",
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Seat Ibiza",
+"y": 2014
+}
+],
+"pre": [],
+"dep": {
+"d": "Cuenta corriente",
+"v": 21715.3
+},
+"irpf": 2130.28
+},
+"m": {
+"dep": 21715.3,
+"inv": null,
+"deu": null,
+"inm": 0,
+"viv": 0,
+"veh": 1,
+"irpf": 2130.28
+}
+},
+{
+"f": "2019-07-02",
+"t": 0,
+"u": "https://www.parcan.es/files/diputados/10L/049/10049declabienes-1.pdf",
+"oi": "local",
+"o": "Parlamento de Canarias, X legislatura",
+"oc": "Legislatura X",
+"ren": [
+{
+"k": "salario",
+"d": "Parlamento de Canarias",
+"v": 49299.5
+}
+],
+"civ": "Soltera",
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Seat Ibiza",
+"y": 2014
+}
+],
+"pre": [],
+"dep": {
+"d": "Cuenta corriente en La Caixa",
+"v": 20369.0
+},
+"irpf": 21315.29
+},
+"m": {
+"dep": 20369.0,
+"inv": null,
+"deu": null,
+"inm": 0,
+"viv": 0,
+"veh": 1,
+"irpf": 21315.29
+}
+},
+{
+"f": "2023-04-04",
+"t": 2,
+"u": "https://www.parcan.es/files/diputados/10L/049/10049declabienes-2.pdf",
+"oi": "local",
+"o": "Parlamento de Canarias, X legislatura",
+"oc": "Legislatura X",
+"ren": [
+{
+"k": "salario",
+"d": "Parlamento de Canarias",
+"v": 68003.6
+}
+],
+"civ": "Soltera",
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Audi A1",
+"y": 2019
+}
+],
+"pre": [],
+"dep": {
+"d": "Cuenta corriente en ING",
+"v": 17621.0
+},
+"irpf": 19866.86
+},
+"m": {
+"dep": 17621.0,
+"inv": null,
+"deu": null,
+"inm": 0,
+"viv": 0,
+"veh": 1,
+"irpf": 19866.86
+}
+}
+],
+"canarias/jesus-ramon-ramos-chinea": [
+{
+"f": "2015-06-23",
+"t": 0,
+"u": "https://www.parcan.es/composicion/diputados/diputado/09033/declaracion_bienes/",
+"oi": "local",
+"o": "Parlamento de Canarias, IX legislatura",
+"oc": "Legislatura IX",
+"ren": [
+{
+"k": "salario",
+"d": "Rendimiento neto reducido",
+"v": 27474.98
+},
+{
+"k": "intereses",
+"d": "Rendimiento neto del capital mobiliario",
+"v": 494.81
+}
+],
+"civ": "Soltero",
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Mitsubishi Montero 2.500 GLX",
+"y": 1992
+},
+{
+"d": "Honda CBR 600 F (moto)",
+"y": 1995
+}
+],
+"pre": [
+{
+"d": "Préstamo de La Caixa",
+"y": 2015,
+"c": 4500.0,
+"p": 4075.84
+}
+],
+"dep": null,
+"irpf": -547.16
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 4075.84,
+"inm": 0,
+"viv": 0,
+"veh": 2,
+"irpf": -547.16
+}
+},
+{
+"f": "2019-05-29",
+"t": 2,
+"u": "https://www.parcan.es/composicion/diputados/diputado/09033/declaracion_bienes/",
+"oi": "local",
+"o": "Parlamento de Canarias, IX legislatura",
+"oc": "Legislatura IX",
+"ren": [
+{
+"k": "salario",
+"d": "Salario",
+"v": 57987.34
+}
+],
+"civ": "Soltero",
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Fiat 500",
+"y": 2018
+}
+],
+"pre": [
+{
+"d": "Préstamo de La Caixa. No pone cuánto queda",
+"y": 2016,
+"c": 12250.0,
+"p": null
+}
+],
+"dep": {
+"d": "Cuenta corriente",
+"v": 26150.31
+},
+"irpf": 883.49
+},
+"m": {
+"dep": 26150.31,
+"inv": null,
+"deu": null,
+"inm": 0,
+"viv": 0,
+"veh": 1,
+"irpf": 883.49
+}
+},
+{
+"f": "2019-07-02",
+"t": 0,
+"u": "https://www.parcan.es/composicion/diputados/diputado/10047/declaracion_bienes/",
+"oi": "local",
+"o": "Parlamento de Canarias, X legislatura",
+"oc": "Legislatura X",
+"ren": [
+{
+"k": "salario",
+"d": "Salario",
+"v": 57987.34
+}
+],
+"civ": "Soltero",
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Fiat 500",
+"y": 2018
+}
+],
+"pre": [
+{
+"d": "Préstamo de La Caixa. No pone cuánto queda",
+"y": 2016,
+"c": 12250.0,
+"p": null
+}
+],
+"dep": {
+"d": "Cuenta corriente en La Caixa",
+"v": 26032.34
+},
+"irpf": 883.49
+},
+"m": {
+"dep": 26032.34,
+"inv": null,
+"deu": null,
+"inm": 0,
+"viv": 0,
+"veh": 1,
+"irpf": 883.49
+}
+},
+{
+"f": "2023-04-20",
+"t": 2,
+"u": "https://www.parcan.es/files/diputados/10L/047/10047declabienes-2.pdf",
+"oi": "local",
+"o": "Parlamento de Canarias, X legislatura",
+"oc": "Legislatura X",
+"ren": [
+{
+"k": "salario",
+"d": "Diputado en el Parlamento de Canarias",
+"v": 73178.03
+}
+],
+"civ": "Soltero",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Santa Cruz de Tenerife",
+"l": "Vallehermoso",
+"q": "Casa en El Cercado"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Honda CB 1000R (moto)",
+"y": 2022
+}
+],
+"pre": [],
+"dep": {
+"d": "Cuenta en La Caixa",
+"v": 21503.12
+},
+"irpf": 21216.97
+},
+"m": {
+"dep": 21503.12,
+"inv": null,
+"deu": null,
+"inm": 1,
+"viv": 1,
+"veh": 1,
+"irpf": 21216.97
+}
+}
+],
 "cataluna/francesc-jesus-becerra-ramirez": [
 {
 "f": "2026-07-15",
