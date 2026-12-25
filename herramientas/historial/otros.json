@@ -696,7 +696,7 @@
 },
 "irpf": 32799.99
 },
-"ob": "El documento pone 62.627,19 € como total de las cuentas, pero las dos que detalla suman 67.627,19 €, que es lo que se cuenta aquí.",
+"nt": "El documento pone 62.627,19 € como total de las cuentas, pero las dos que detalla suman 67.627,19 €, que es lo que se cuenta aquí.",
 "m": {
 "dep": 67627.19,
 "inv": 609862.65,
@@ -910,7 +910,7 @@
 },
 "irpf": 37098.52
 },
-"ob": "Declara también el 50 % de Chewy West SL, Argamul Gomera SL y Caculago Gomera SL, sin decir cuánto valen.",
+"nt": "Declara también el 50 % de Chewy West SL, Argamul Gomera SL y Caculago Gomera SL, sin decir cuánto valen.",
 "m": {
 "dep": 91030.8,
 "inv": null,
@@ -1298,6 +1298,6590 @@
 }
 }
 ],
+"canarias/jose-miguel-barragan-cabrera": [
+{
+"f": "2019-07-02",
+"t": 0,
+"u": "https://www.parcan.es/files/diputados/10L/014/10014declabienes-1.pdf",
+"oi": "local",
+"o": "Parlamento de Canarias, X legislatura",
+"oc": "Legislatura X",
+"ren": [
+{
+"k": "salario",
+"d": "Consejero de Presidencia, Justicia e Igualdad",
+"v": 63672.65
+},
+{
+"k": "otras",
+"d": "Seguro de vida y operaciones de capitalización",
+"v": 1420.15
+}
+],
+"civ": "Divorciado",
+"reg": "Separación de bienes",
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [
+{
+"d": "Tarjeta Visa",
+"p": 1217.81
+},
+{
+"d": "Crédito para la compra del Volkswagen Polo, Sabadell Consumer",
+"y": 2018,
+"c": 15155.64,
+"p": 10426.76
+}
+],
+"dep": null,
+"irpf": 18824.21
+},
+"nt": "El documento publicado no incluye la hoja de inmuebles, cuentas y vehículos.",
+"m": {
+"dep": null,
+"inv": null,
+"deu": 11644.57,
+"inm": 0,
+"viv": 0,
+"veh": 0,
+"irpf": 18824.21
+}
+},
+{
+"f": "2023-03-29",
+"t": 2,
+"u": "https://www.parcan.es/files/diputados/10L/014/10014declabienes-2.pdf",
+"oi": "local",
+"o": "Parlamento de Canarias, X legislatura",
+"oc": "Legislatura X",
+"ren": [
+{
+"k": "salario",
+"d": "Diputado y portavoz del Grupo Nacionalista Canario",
+"v": 65301.7
+}
+],
+"civ": "Pareja de hecho",
+"reg": "Separación de bienes",
+"s": {
+"inm": [],
+"val": [],
+"otros": [
+{
+"d": "Póliza de ahorro Generali Equilibrio Protección",
+"v": 13279.38
+}
+],
+"veh": [
+{
+"d": "Volkswagen Polo",
+"y": 2018
+}
+],
+"pre": [
+{
+"d": "Crédito para la compra del Volkswagen Polo, Sabadell Consumer",
+"y": 2018,
+"c": 15155.64,
+"p": 1019.72
+}
+],
+"dep": {
+"d": "Cuenta corriente",
+"v": 5900.0
+},
+"irpf": 19590.48
+},
+"m": {
+"dep": 5900.0,
+"inv": 13279.38,
+"deu": 1019.72,
+"inm": 0,
+"viv": 0,
+"veh": 1,
+"irpf": 19590.48
+}
+}
+],
+"canarias/nieves-lady-barreto-hernandez": [
+{
+"f": "2019-07-02",
+"t": 0,
+"u": "https://www.parcan.es/files/diputados/10L/058/10058declabienes-1.pdf",
+"oi": "local",
+"o": "Parlamento de Canarias, X legislatura",
+"oc": "Legislatura X",
+"ren": [
+{
+"k": "salario",
+"d": "Consejera de Política Territorial, Sostenibilidad y Seguridad",
+"v": 66736.4
+}
+],
+"civ": "Casada",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Santa Cruz de Tenerife",
+"y": 2017,
+"pc": 50.0,
+"q": "Apartamento"
+},
+{
+"t": {
+"vivienda": 2
+},
+"p": "Santa Cruz de Tenerife",
+"y": 2016,
+"pc": 100.0,
+"h": "herencia"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Santa Cruz de Tenerife",
+"y": 2016,
+"pc": 33.0,
+"h": "herencia"
+},
+{
+"t": {
+"terreno": 1
+},
+"p": "Santa Cruz de Tenerife",
+"y": 2016,
+"pc": 33.0,
+"h": "herencia",
+"q": "Terrenos. No dice cuántos",
+"s": "r"
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Plan de pensiones Zurich",
+"v": 7180.78
+},
+{
+"d": "Plan de jubilación BBVA",
+"v": 1290.74
+}
+],
+"veh": [
+{
+"d": "Volkswagen Tiguan"
+}
+],
+"pre": [
+{
+"d": "Préstamo vivienda",
+"y": 2018,
+"c": 20000.0,
+"p": 18300.0
+}
+],
+"dep": {
+"d": "Tres cuentas en BBVA y Caja 7",
+"v": 5300.0
+},
+"irpf": -662.75
+},
+"m": {
+"dep": 5300.0,
+"inv": 8471.52,
+"deu": 18300.0,
+"inm": 5,
+"viv": 4,
+"veh": 1,
+"irpf": -662.75
+}
+},
+{
+"f": "2023-04-26",
+"t": 2,
+"u": "https://www.parcan.es/files/diputados/10L/058/10058declabienes-2.pdf",
+"oi": "local",
+"o": "Parlamento de Canarias, X legislatura",
+"oc": "Legislatura X",
+"ren": [
+{
+"k": "salario",
+"d": "Diputada en el Parlamento de Canarias",
+"v": 44122.64
+}
+],
+"civ": "Casada",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Santa Cruz de Tenerife",
+"y": 2017,
+"pc": 50.0,
+"q": "Apartamento"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Santa Cruz de Tenerife",
+"y": 2023,
+"pc": 64.0,
+"q": "Apartamento"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Santa Cruz de Tenerife",
+"y": 2016,
+"pc": 100.0,
+"h": "herencia"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Santa Cruz de Tenerife",
+"y": 2016,
+"pc": 33.0,
+"h": "herencia"
+},
+{
+"t": {
+"terreno": 1
+},
+"p": "Santa Cruz de Tenerife",
+"y": 2016,
+"pc": 33.0,
+"h": "herencia",
+"q": "Terrenos. No dice cuántos",
+"s": "r"
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Plan de pensiones Zurich",
+"v": 10000.0
+},
+{
+"d": "Plan de jubilación BBVA",
+"v": 2674.0
+}
+],
+"veh": [],
+"pre": [
+{
+"d": "Préstamo vivienda",
+"y": 2018,
+"c": 20000.0,
+"p": 10651.0
+},
+{
+"d": "Hipoteca",
+"y": 2023,
+"c": 138000.0,
+"p": 136000.0
+}
+],
+"dep": {
+"d": "Cuentas en BBVA y Caja 7",
+"v": 5200.0
+},
+"irpf": 12236.94
+},
+"m": {
+"dep": 5200.0,
+"inv": 12674.0,
+"deu": 146651.0,
+"inm": 5,
+"viv": 4,
+"veh": 0,
+"irpf": 12236.94
+}
+}
+],
+"canarias/socorro-beato-castellano": [
+{
+"f": "2015-06-23",
+"t": 0,
+"u": "https://www.parcan.es/files/diputados/9L/004/09004declabienes-1.pdf",
+"oi": "local",
+"o": "Parlamento de Canarias, IX legislatura",
+"oc": "Legislatura IX",
+"ren": [
+{
+"k": "salario",
+"d": "Rendimientos del trabajo",
+"v": 49248.3
+},
+{
+"k": "intereses",
+"d": "Imposición a plazo fijo",
+"v": 10.24
+}
+],
+"civ": "Divorciada",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Santa Cruz de Tenerife",
+"y": 2002,
+"h": "compra",
+"q": "Dúplex"
+},
+{
+"t": {
+"garaje": 2
+},
+"p": "Santa Cruz de Tenerife",
+"y": 2002,
+"h": "compra"
+},
+{
+"t": {
+"trastero": 3
+},
+"p": "Santa Cruz de Tenerife",
+"y": 2002,
+"h": "compra"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Santa Cruz de Tenerife",
+"y": 2006,
+"h": "compra"
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Mutualidad de la Abogacía, ahorro",
+"v": 23461.1
+},
+{
+"d": "Seguros de vida",
+"v": 119000.0,
+"n": "seguro"
+}
+],
+"veh": [
+{
+"d": "Volkswagen Polo Adventure",
+"y": 2005
+}
+],
+"pre": [
+{
+"d": "Préstamo hipotecario Bankinter",
+"y": 2002,
+"c": 204344.12,
+"p": 106862.23
+},
+{
+"d": "Préstamo hipotecario Bankinter",
+"y": 2006,
+"c": 69000.0,
+"p": 39826.18
+}
+],
+"dep": {
+"d": "Plazo fijo y cuenta corriente",
+"v": 21731.61
+},
+"irpf": 17183.59
+},
+"m": {
+"dep": 21731.61,
+"inv": 23461.1,
+"deu": 146688.41,
+"inm": 7,
+"viv": 2,
+"veh": 1,
+"irpf": 17183.59
+}
+},
+{
+"f": "2019-05-29",
+"t": 2,
+"u": "https://www.parcan.es/files/diputados/9L/004/09004declabienes-2.pdf",
+"oi": "local",
+"o": "Parlamento de Canarias, IX legislatura",
+"oc": "Legislatura IX",
+"ren": [
+{
+"k": "salario",
+"d": "Rendimientos del trabajo",
+"v": 47023.15
+},
+{
+"k": "intereses",
+"d": "Cuentas bancarias",
+"v": 66.54
+}
+],
+"civ": "Divorciada",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Santa Cruz de Tenerife",
+"y": 2006,
+"h": "compra"
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Mutualidad de la Abogacía, ahorro",
+"v": 36386.31
+}
+],
+"veh": [
+{
+"d": "Turismo",
+"y": 2017
+}
+],
+"pre": [
+{
+"d": "Préstamo hipotecario Bankinter",
+"y": 2006,
+"c": 69000.0,
+"p": 24113.03
+}
+],
+"dep": {
+"d": "Cuenta corriente",
+"v": 461026.77
+},
+"irpf": 15690.23
+},
+"m": {
+"dep": 461026.77,
+"inv": 36386.31,
+"deu": 24113.03,
+"inm": 1,
+"viv": 1,
+"veh": 1,
+"irpf": 15690.23
+}
+},
+{
+"f": "2019-07-02",
+"t": 0,
+"u": "https://www.parcan.es/files/diputados/10L/009/10009declabienes-1.pdf",
+"oi": "local",
+"o": "Parlamento de Canarias, X legislatura",
+"oc": "Legislatura X",
+"ren": [
+{
+"k": "salario",
+"d": "Rendimientos del trabajo",
+"v": 47023.15
+},
+{
+"k": "intereses",
+"d": "Cuentas bancarias",
+"v": 66.54
+}
+],
+"civ": "Divorciada",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Santa Cruz de Tenerife",
+"y": 2006,
+"h": "compra"
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Mutualidad de la Abogacía, ahorro",
+"v": 36654.69
+}
+],
+"veh": [
+{
+"d": "Turismo",
+"y": 2017
+}
+],
+"pre": [
+{
+"d": "Préstamo hipotecario Bankinter",
+"y": 2006,
+"c": 69000.0,
+"p": 23781.38
+}
+],
+"dep": {
+"d": "Cuenta corriente",
+"v": 463783.34
+},
+"irpf": 15690.23
+},
+"m": {
+"dep": 463783.34,
+"inv": 36654.69,
+"deu": 23781.38,
+"inm": 1,
+"viv": 1,
+"veh": 1,
+"irpf": 15690.23
+}
+},
+{
+"f": "2023-03-30",
+"t": 2,
+"u": "https://www.parcan.es/files/diputados/10L/009/10009declabienes-2.pdf",
+"oi": "local",
+"o": "Parlamento de Canarias, X legislatura",
+"oc": "Legislatura X",
+"ren": [
+{
+"k": "salario",
+"d": "Rendimientos del trabajo",
+"v": 49125.76
+}
+],
+"civ": "Casada",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1,
+"garaje": 1,
+"trastero": 1
+},
+"p": "Santa Cruz de Tenerife",
+"y": 2021,
+"h": "compra",
+"q": "Parcela con vivienda, garaje y trasteros"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Santa Cruz de Tenerife",
+"y": 2006,
+"h": "compra"
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Mutualidad de la Abogacía, ahorro",
+"v": 49457.32
+}
+],
+"veh": [
+{
+"d": "Turismo",
+"y": 2017
+}
+],
+"pre": [
+{
+"d": "Préstamo hipotecario Bankinter",
+"y": 2006,
+"c": 69000.0,
+"p": 8773.97
+},
+{
+"d": "Préstamo hipotecario Bankinter",
+"y": 2021,
+"c": 280000.0,
+"p": 259353.33
+}
+],
+"dep": {
+"d": "Cuenta corriente",
+"v": 7636.22
+},
+"irpf": 17742.88
+},
+"m": {
+"dep": 7636.22,
+"inv": 49457.32,
+"deu": 268127.3,
+"inm": 4,
+"viv": 2,
+"veh": 1,
+"irpf": 17742.88
+}
+}
+],
+"canarias/mario-cabrera-gonzalez": [
+{
+"f": "2015-06-23",
+"t": 0,
+"u": "https://www.parcan.es/composicion/diputados/diputado/09060/declaracion_bienes/",
+"oi": "local",
+"o": "Parlamento de Canarias, IX legislatura",
+"oc": "Legislatura IX",
+"ren": [
+{
+"k": "salario",
+"d": "Cabildo Insular de Fuerteventura",
+"v": 47274.18
+},
+{
+"k": "salario",
+"d": "Mutua de Accidentes de Canarias",
+"v": 1515.25
+},
+{
+"k": "salario",
+"d": "Federación Canaria de Islas",
+"v": 1661.82
+},
+{
+"k": "salario",
+"d": "Consejo Insular de Aguas",
+"v": 150.25
+}
+],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Las Palmas",
+"l": "Puerto del Rosario",
+"y": 1995,
+"q": "Vivienda familiar"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Las Palmas",
+"l": "Puerto del Rosario",
+"q": "Vivienda tradicional"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Toyota Land Cruiser",
+"y": 2006
+},
+{
+"d": "Toyota Avensis",
+"y": 2004
+}
+],
+"pre": [
+{
+"d": "Préstamo hipotecario",
+"y": 2007,
+"c": 128400.0,
+"p": 84060.0
+}
+],
+"dep": null,
+"irpf": 20181.72
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 84060.0,
+"inm": 2,
+"viv": 2,
+"veh": 2,
+"irpf": 20181.72
+}
+},
+{
+"f": "2019-06-06",
+"t": 2,
+"u": "https://www.parcan.es/composicion/diputados/diputado/09060/declaracion_bienes/",
+"oi": "local",
+"o": "Parlamento de Canarias, IX legislatura",
+"oc": "Legislatura IX",
+"ren": [
+{
+"k": "salario",
+"d": "Percepciones salariales",
+"v": 65221.43
+},
+{
+"k": "salario",
+"d": "Trienios del Cabildo de Fuerteventura",
+"v": 4209.6
+}
+],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Las Palmas",
+"l": "Puerto del Rosario",
+"y": 2004,
+"pc": 50.0
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Las Palmas",
+"l": "Puerto del Rosario",
+"y": 1995,
+"q": "Vivienda habitual"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Las Palmas",
+"l": "Puerto del Rosario",
+"y": 2016,
+"q": "Vivienda tradicional"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Toyota Land Cruiser",
+"y": 2006
+},
+{
+"d": "Toyota Avensis",
+"y": 2004
+}
+],
+"pre": [
+{
+"d": "Préstamo hipotecario",
+"y": 2007,
+"c": 128400.0,
+"p": 56645.63
+}
+],
+"dep": null,
+"irpf": 1020.81
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 56645.63,
+"inm": 3,
+"viv": 3,
+"veh": 2,
+"irpf": 1020.81
+}
+},
+{
+"f": "2019-07-02",
+"t": 0,
+"u": "https://www.parcan.es/files/diputados/10L/002/10002declabienes-1.pdf",
+"oi": "local",
+"o": "Parlamento de Canarias, X legislatura",
+"oc": "Legislatura X",
+"ren": [
+{
+"k": "salario",
+"d": "Percepciones salariales",
+"v": 65221.43
+},
+{
+"k": "salario",
+"d": "Trienios del Cabildo de Fuerteventura",
+"v": 4209.6
+}
+],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Las Palmas",
+"l": "Puerto del Rosario",
+"y": 2004,
+"pc": 50.0
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Las Palmas",
+"l": "Puerto del Rosario",
+"y": 1995,
+"q": "Vivienda habitual"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Las Palmas",
+"l": "Puerto del Rosario",
+"y": 2016,
+"q": "Vivienda tradicional"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Toyota Land Cruiser",
+"y": 2006
+},
+{
+"d": "Toyota Avensis",
+"y": 2004
+}
+],
+"pre": [
+{
+"d": "Préstamo hipotecario",
+"y": 2007,
+"c": 128400.0,
+"p": 56645.63
+}
+],
+"dep": null,
+"irpf": 1020.81
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 56645.63,
+"inm": 3,
+"viv": 3,
+"veh": 2,
+"irpf": 1020.81
+}
+},
+{
+"f": "2023-04-27",
+"t": 2,
+"u": "https://www.parcan.es/files/diputados/10L/002/10002declabienes-2.pdf",
+"oi": "local",
+"o": "Parlamento de Canarias, X legislatura",
+"oc": "Legislatura X",
+"ren": [
+{
+"k": "salario",
+"d": "Percepciones salariales",
+"v": 52848.46
+}
+],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Las Palmas",
+"y": 2004,
+"h": "compra",
+"d": "gananciales"
+},
+{
+"t": {
+"vivienda": 2
+},
+"p": "Las Palmas",
+"y": 2020,
+"h": "herencia"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Las Palmas",
+"y": 1995,
+"h": "compra",
+"d": "gananciales",
+"q": "Vivienda habitual"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Las Palmas",
+"y": 2016,
+"h": "compra",
+"d": "gananciales"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Toyota Land Cruiser",
+"y": 2006
+},
+{
+"d": "Toyota Avensis",
+"y": 2004
+}
+],
+"pre": [
+{
+"d": "Préstamo hipotecario",
+"y": 2007,
+"c": 128400.0,
+"p": 28595.88
+}
+],
+"dep": null,
+"irpf": -1495.92
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 28595.88,
+"inm": 5,
+"viv": 5,
+"veh": 2,
+"irpf": -1495.92
+}
+}
+],
+"canarias/fernando-clavijo-batlle": [
+{
+"f": "2015-06-23",
+"t": 0,
+"u": "https://www.parcan.es/files/diputados/9L/002/09002declabienes-1.pdf",
+"oi": "local",
+"o": "Parlamento de Canarias, IX legislatura",
+"oc": "Legislatura IX",
+"ren": [
+{
+"k": "salario",
+"d": "Alcalde de La Laguna",
+"v": 42000.0
+}
+],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Santa Cruz de Tenerife",
+"y": 2007,
+"pc": 50.0,
+"q": "Vivienda habitual"
+},
+{
+"t": {
+"local": 1
+},
+"p": "Santa Cruz de Tenerife",
+"pc": 33.0,
+"q": "Local comercial familiar"
+}
+],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [
+{
+"d": "Crédito hipotecario (50 %)",
+"y": 2007,
+"c": 330000.0,
+"p": 227000.0
+}
+],
+"dep": {
+"d": "Cuenta corriente",
+"v": 28000.0
+},
+"irpf": null
+},
+"m": {
+"dep": 28000.0,
+"inv": null,
+"deu": 227000.0,
+"inm": 2,
+"viv": 1,
+"veh": 0,
+"irpf": null
+}
+},
+{
+"f": "2019-06-05",
+"t": 2,
+"u": "https://www.parcan.es/files/diputados/9L/002/09002declabienes-2.pdf",
+"oi": "local",
+"o": "Parlamento de Canarias, IX legislatura",
+"oc": "Legislatura IX",
+"ren": [
+{
+"k": "salario",
+"d": "Presidente del Gobierno de Canarias",
+"v": 77746.16
+}
+],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Santa Cruz de Tenerife",
+"y": 2007,
+"pc": 50.0,
+"h": "compra",
+"q": "Vivienda habitual"
+},
+{
+"t": {
+"local": 1
+},
+"p": "Santa Cruz de Tenerife",
+"y": 1992,
+"pc": 33.0,
+"h": "compra",
+"q": "Local comercial familiar"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Santa Cruz de Tenerife",
+"y": 2018,
+"pc": 50.0,
+"h": "compra"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Lexus",
+"y": 2015
+},
+{
+"d": "Mini Cooper",
+"y": 2018
+}
+],
+"pre": [
+{
+"d": "Crédito hipotecario (50 %)",
+"y": 2007,
+"c": 330000.0,
+"p": 191477.0
+},
+{
+"d": "Crédito hipotecario (50 %)",
+"y": 2018,
+"c": 80000.0,
+"p": 79716.0
+}
+],
+"dep": {
+"d": "Cuenta corriente",
+"v": 15000.0
+},
+"irpf": 24581.49
+},
+"m": {
+"dep": 15000.0,
+"inv": null,
+"deu": 271193.0,
+"inm": 3,
+"viv": 2,
+"veh": 2,
+"irpf": 24581.49
+}
+},
+{
+"f": "2019-07-02",
+"t": 0,
+"u": "https://www.parcan.es/files/diputados/10L/013/10013declabienes-1.pdf",
+"oi": "local",
+"o": "Parlamento de Canarias, X legislatura",
+"oc": "Legislatura X",
+"ren": [
+{
+"k": "salario",
+"d": "Presidente del Gobierno de Canarias",
+"v": 77746.16
+}
+],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Santa Cruz de Tenerife",
+"y": 2007,
+"pc": 50.0,
+"h": "compra",
+"q": "Vivienda habitual"
+},
+{
+"t": {
+"local": 1
+},
+"p": "Santa Cruz de Tenerife",
+"y": 1992,
+"pc": 33.0,
+"h": "compra",
+"q": "Local comercial familiar"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Santa Cruz de Tenerife",
+"y": 2018,
+"pc": 50.0,
+"h": "compra"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Lexus",
+"y": 2015
+},
+{
+"d": "Mini Cooper",
+"y": 2018
+}
+],
+"pre": [],
+"dep": {
+"d": "Cuenta corriente",
+"v": 15000.0
+},
+"irpf": 24581.49
+},
+"m": {
+"dep": 15000.0,
+"inv": null,
+"deu": null,
+"inm": 3,
+"viv": 2,
+"veh": 2,
+"irpf": 24581.49
+}
+},
+{
+"f": "2019-08-01",
+"t": 1,
+"u": "https://www.parcan.es/files/diputados/10L/013/10013declabienes-2.pdf",
+"oi": "local",
+"o": "Parlamento de Canarias, X legislatura",
+"oc": "Legislatura X",
+"ren": [
+{
+"k": "salario",
+"d": "Presidente del Gobierno de Canarias",
+"v": 77746.16
+}
+],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Santa Cruz de Tenerife",
+"y": 2007,
+"pc": 50.0,
+"h": "compra",
+"q": "Vivienda habitual"
+},
+{
+"t": {
+"local": 1
+},
+"p": "Santa Cruz de Tenerife",
+"y": 1992,
+"pc": 33.0,
+"h": "compra",
+"q": "Local comercial familiar"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Santa Cruz de Tenerife",
+"y": 2018,
+"pc": 50.0,
+"h": "compra"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Lexus",
+"y": 2015
+},
+{
+"d": "Mini Cooper",
+"y": 2018
+}
+],
+"pre": [],
+"dep": {
+"d": "Cuenta corriente",
+"v": 15000.0
+},
+"irpf": 24581.49
+},
+"m": {
+"dep": 15000.0,
+"inv": null,
+"deu": null,
+"inm": 3,
+"viv": 2,
+"veh": 2,
+"irpf": 24581.49
+}
+}
+],
+"canarias/jonathan-de-felipe-lorenzo": [
+{
+"f": "2019-07-02",
+"t": 0,
+"u": "https://www.parcan.es/files/diputados/10L/059/10059declabienes-1.pdf",
+"oi": "local",
+"o": "Parlamento de Canarias, X legislatura",
+"oc": "Legislatura X",
+"ren": [
+{
+"k": "salario",
+"d": "Alcalde de Breña Alta",
+"v": 33871.57
+}
+],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [],
+"val": [],
+"otros": [
+{
+"d": "Previsión social de la Mutualidad de la Abogacía (pone «hasta 120.000 €»)",
+"v": 120000.0,
+"n": "seguro"
+}
+],
+"veh": [
+{
+"d": "Volkswagen Cabriolet GTI",
+"y": 2013
+},
+{
+"d": "Volkswagen Tiguan 2.0 TDI",
+"y": 2016
+}
+],
+"pre": [
+{
+"d": "Préstamo de Caja Siete",
+"p": 32800.0
+}
+],
+"dep": {
+"d": "Cuentas",
+"v": 5000.0
+},
+"irpf": 9111.16
+},
+"m": {
+"dep": 5000.0,
+"inv": null,
+"deu": 32800.0,
+"inm": 0,
+"viv": 0,
+"veh": 2,
+"irpf": 9111.16
+}
+},
+{
+"f": "2023-05-22",
+"t": 2,
+"u": "https://www.parcan.es/files/diputados/10L/059/10059declabienes-2.pdf",
+"oi": "local",
+"o": "Parlamento de Canarias, X legislatura",
+"oc": "Legislatura X",
+"ren": [
+{
+"k": "salario",
+"d": "Percepciones como diputado",
+"v": 49445.71
+}
+],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [],
+"val": [],
+"otros": [
+{
+"d": "Previsión social de la Mutualidad de la Abogacía (pone «hasta 120.000 €»)",
+"v": 120000.0,
+"n": "seguro"
+}
+],
+"veh": [
+{
+"d": "Volkswagen Cabriolet GTI",
+"y": 2013
+},
+{
+"d": "Volkswagen Tiguan 2.0 TDI",
+"y": 2016
+}
+],
+"pre": [
+{
+"d": "Caja Siete",
+"y": 2019,
+"c": 34000.0,
+"p": 17948.22
+},
+{
+"d": "Caja Siete",
+"y": 2021,
+"c": 4500.0,
+"p": 1996.08
+},
+{
+"d": "Caja Siete",
+"y": 2022,
+"c": 7000.0,
+"p": 6692.22
+}
+],
+"dep": {
+"d": "Cuentas en Caja Siete y BBVA",
+"v": 7550.0
+},
+"irpf": 13372.05
+},
+"m": {
+"dep": 7550.0,
+"inv": null,
+"deu": 26636.52,
+"inm": 0,
+"viv": 0,
+"veh": 2,
+"irpf": 13372.05
+}
+}
+],
+"canarias/jana-maria-gonzalez-alonso": [
+{
+"f": "2019-07-02",
+"t": 0,
+"u": "https://www.parcan.es/files/diputados/10L/029/10029declabienes-1.pdf",
+"oi": "local",
+"o": "Parlamento de Canarias, X legislatura",
+"oc": "Legislatura X",
+"ren": [],
+"civ": "Soltera",
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": {
+"d": "Cuenta corriente",
+"v": 1064.0
+},
+"irpf": null
+},
+"m": {
+"dep": 1064.0,
+"inv": null,
+"deu": null,
+"inm": 0,
+"viv": 0,
+"veh": 0,
+"irpf": null
+}
+},
+{
+"f": "2023-04-19",
+"t": 2,
+"u": "https://www.parcan.es/files/diputados/10L/029/10029declabienes-2.pdf",
+"oi": "local",
+"o": "Parlamento de Canarias, X legislatura",
+"oc": "Legislatura X",
+"ren": [
+{
+"k": "salario",
+"d": "Parlamento de Canarias",
+"v": 51676.14
+}
+],
+"civ": "Soltera",
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Seat Arona",
+"y": 2019
+}
+],
+"pre": [],
+"dep": {
+"d": "Cuenta corriente",
+"v": 59116.65
+},
+"irpf": 12159.4
+},
+"m": {
+"dep": 59116.65,
+"inv": null,
+"deu": null,
+"inm": 0,
+"viv": 0,
+"veh": 1,
+"irpf": 12159.4
+}
+}
+],
+"canarias/luis-alberto-campos-jimenez": [
+{
+"f": "2015-06-23",
+"t": 0,
+"u": "https://www.parcan.es/files/diputados/9L/038/09038declabienes-1.pdf",
+"oi": "local",
+"o": "Parlamento de Canarias, IX legislatura",
+"oc": "Legislatura IX",
+"ren": [
+{
+"k": "salario",
+"d": "Concejal",
+"v": 30845.32
+},
+{
+"k": "intereses",
+"d": "Cuentas en Bankia e ING",
+"v": 3.33
+}
+],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"terreno": 1
+},
+"p": "Las Palmas",
+"y": 2008,
+"pc": 60.0,
+"h": "compra",
+"q": "Solar"
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Plan de pensiones",
+"v": 1200.0
+}
+],
+"veh": [
+{
+"d": "Mercedes",
+"y": 2008
+}
+],
+"pre": [],
+"dep": {
+"d": "Cuentas en Bankia e ING",
+"v": 59.29
+},
+"irpf": 7862.18
+},
+"nt": "Paga 8.400 € al año de pensión de alimentos.",
+"m": {
+"dep": 59.29,
+"inv": 1200.0,
+"deu": null,
+"inm": 1,
+"viv": 0,
+"veh": 1,
+"irpf": 7862.18
+}
+},
+{
+"f": "2019-05-29",
+"t": 2,
+"u": "https://www.parcan.es/composicion/diputados/diputado/09038/declaracion_bienes/",
+"oi": "local",
+"o": "Parlamento de Canarias, IX legislatura",
+"oc": "Legislatura IX",
+"ren": [
+{
+"k": "salario",
+"d": "Diputado",
+"v": 41502.03
+},
+{
+"k": "intereses",
+"d": "Cuenta en ING",
+"v": 0.1
+}
+],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [],
+"val": [],
+"otros": [
+{
+"d": "Plan de pensiones",
+"v": 4017.63
+}
+],
+"veh": [
+{
+"d": "Toyota Auris híbrido",
+"y": 2015
+}
+],
+"pre": [
+{
+"d": "Préstamo personal Bankia",
+"y": 2018,
+"c": 6000.0,
+"p": 1056.8
+},
+{
+"d": "Préstamo del vehículo",
+"y": 2015,
+"c": 14318.67,
+"p": 993.47
+}
+],
+"dep": {
+"d": "Cuentas en Bankia e ING",
+"v": 1113.38
+},
+"irpf": 12420.71
+},
+"nt": "Paga 7.800 € al año de pensión de alimentos.",
+"m": {
+"dep": 1113.38,
+"inv": 4017.63,
+"deu": 2050.27,
+"inm": 0,
+"viv": 0,
+"veh": 1,
+"irpf": 12420.71
+}
+},
+{
+"f": "2019-07-02",
+"t": 0,
+"u": "https://www.parcan.es/composicion/diputados/diputado/10046/declaracion_bienes/",
+"oi": "local",
+"o": "Parlamento de Canarias, X legislatura",
+"oc": "Legislatura X",
+"ren": [
+{
+"k": "salario",
+"d": "Diputado",
+"v": 41502.03
+},
+{
+"k": "intereses",
+"d": "Cuenta en ING",
+"v": 0.1
+}
+],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [],
+"val": [],
+"otros": [
+{
+"d": "Plan de pensiones",
+"v": 4050.01
+}
+],
+"veh": [
+{
+"d": "Toyota Auris híbrido",
+"y": 2015
+}
+],
+"pre": [
+{
+"d": "Préstamo personal Bankia",
+"y": 2018,
+"c": 6000.0,
+"p": 707.15
+},
+{
+"d": "Préstamo del vehículo",
+"y": 2015,
+"c": 14318.67,
+"p": 663.88
+}
+],
+"dep": null,
+"irpf": 12420.71
+},
+"nt": "Paga 7.800 € al año de pensión de alimentos.",
+"m": {
+"dep": null,
+"inv": 4050.01,
+"deu": 1371.03,
+"inm": 0,
+"viv": 0,
+"veh": 1,
+"irpf": 12420.71
+}
+},
+{
+"f": "2023-04-17",
+"t": 2,
+"u": "https://www.parcan.es/files/diputados/10L/046/10046declabienes-2.pdf",
+"oi": "local",
+"o": "Parlamento de Canarias, X legislatura",
+"oc": "Legislatura X",
+"ren": [
+{
+"k": "salario",
+"d": "Diputado",
+"v": 45658.22
+},
+{
+"k": "intereses",
+"d": "Cuenta en ING",
+"v": 1.85
+}
+],
+"civ": "Casado",
+"reg": "Separación de bienes",
+"s": {
+"inm": [],
+"val": [],
+"otros": [
+{
+"d": "Plan de pensiones ING",
+"v": 11592.4
+}
+],
+"veh": [
+{
+"d": "Toyota Auris híbrido",
+"y": 2015
+}
+],
+"pre": [],
+"dep": {
+"d": "Cuentas en La Caixa e ING",
+"v": 6667.1
+},
+"irpf": 14272.29
+},
+"nt": "Paga 6.000 € al año de pensión de alimentos.",
+"m": {
+"dep": 6667.1,
+"inv": 11592.4,
+"deu": null,
+"inm": 0,
+"viv": 0,
+"veh": 1,
+"irpf": 14272.29
+}
+}
+],
+"canarias/esther-gonzalez-gonzalez": [
+{
+"f": "2015-06-23",
+"t": 0,
+"u": "https://www.parcan.es/files/diputados/9L/023/09023declabienes-1.pdf",
+"oi": "local",
+"o": "Parlamento de Canarias, IX legislatura",
+"oc": "Legislatura IX",
+"ren": [
+{
+"k": "salario",
+"d": "Salario",
+"v": 39750.94
+},
+{
+"k": "intereses",
+"d": "Depósito",
+"v": 286.59
+}
+],
+"civ": "Divorciada",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Santa Cruz de Tenerife",
+"y": 1994
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Santa Cruz de Tenerife",
+"y": 1994
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Turismo",
+"y": 2002
+}
+],
+"pre": [],
+"dep": {
+"d": "Depósito",
+"v": 41400.0
+},
+"irpf": 16106.27
+},
+"m": {
+"dep": 41400.0,
+"inv": null,
+"deu": null,
+"inm": 2,
+"viv": 1,
+"veh": 1,
+"irpf": 16106.27
+}
+},
+{
+"f": "2019-05-29",
+"t": 2,
+"u": "https://www.parcan.es/files/diputados/9L/023/09023declabienes-2.pdf",
+"oi": "local",
+"o": "Parlamento de Canarias, IX legislatura",
+"oc": "Legislatura IX",
+"ren": [
+{
+"k": "salario",
+"d": "Salario",
+"v": 45163.79
+},
+{
+"k": "intereses",
+"d": "Depósito",
+"v": 0.02
+}
+],
+"civ": "Divorciada",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Santa Cruz de Tenerife",
+"y": 1994
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Santa Cruz de Tenerife",
+"y": 1994
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Turismo",
+"y": 2002
+}
+],
+"pre": [],
+"dep": null,
+"irpf": 17063.36
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": null,
+"inm": 2,
+"viv": 1,
+"veh": 1,
+"irpf": 17063.36
+}
+},
+{
+"f": "2019-07-02",
+"t": 0,
+"u": "https://www.parcan.es/files/diputados/10L/016/10016declabienes-1.pdf",
+"oi": "local",
+"o": "Parlamento de Canarias, X legislatura",
+"oc": "Legislatura X",
+"ren": [
+{
+"k": "salario",
+"d": "Diputada del Parlamento de Canarias",
+"v": 45704.21
+},
+{
+"k": "intereses",
+"d": "Depósito",
+"v": 0.01
+}
+],
+"civ": "Divorciada",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Santa Cruz de Tenerife",
+"y": 1994
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Santa Cruz de Tenerife",
+"y": 1994
+}
+],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": 17516.08
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": null,
+"inm": 2,
+"viv": 1,
+"veh": 0,
+"irpf": 17516.08
+}
+},
+{
+"f": "2023-03-31",
+"t": 2,
+"u": "https://www.parcan.es/files/diputados/10L/016/10016declabienes-2.pdf",
+"oi": "local",
+"o": "Parlamento de Canarias, X legislatura",
+"oc": "Legislatura X",
+"ren": [
+{
+"k": "salario",
+"d": "Diputada del Parlamento de Canarias",
+"v": 45704.21
+},
+{
+"k": "intereses",
+"d": "Depósito",
+"v": 0.01
+}
+],
+"civ": "Divorciada",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Santa Cruz de Tenerife",
+"y": 1994
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Santa Cruz de Tenerife",
+"y": 1994
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Volkswagen Passat",
+"y": 2002
+}
+],
+"pre": [],
+"dep": null,
+"irpf": 16879.78
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": null,
+"inm": 2,
+"viv": 1,
+"veh": 1,
+"irpf": 16879.78
+}
+}
+],
+"canarias/carmen-rosa-hernandez-jorge": [
+{
+"f": "2019-07-02",
+"t": 0,
+"u": "https://www.parcan.es/files/diputados/10L/022/10022declabienes-1.pdf",
+"oi": "local",
+"o": "Parlamento de Canarias, X legislatura",
+"oc": "Legislatura X",
+"ren": [
+{
+"k": "salario",
+"d": "Alcaldesa de Telde",
+"v": 54092.22
+},
+{
+"k": "salario",
+"d": "Consejera de Aguas de Telde",
+"v": 1202.0
+},
+{
+"k": "salario",
+"d": "Comunidad Autónoma de Canarias",
+"v": 54.96
+}
+],
+"civ": "Casada",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Las Palmas",
+"y": 1999,
+"h": "compra"
+}
+],
+"val": [
+{
+"d": "Bienes cotizados",
+"v": 2070.41
+}
+],
+"otros": [],
+"veh": [
+{
+"d": "Skoda Octavia",
+"y": 2007
+},
+{
+"d": "Peugeot 207",
+"y": 2007
+}
+],
+"pre": [
+{
+"d": "Hipotecario",
+"y": 2007,
+"c": 190628.58,
+"p": 128767.47
+},
+{
+"d": "Personal",
+"y": 2019,
+"c": 21500.0,
+"p": 21044.31
+}
+],
+"dep": {
+"d": "Cuenta corriente",
+"v": 248.51
+},
+"irpf": 12410.01
+},
+"m": {
+"dep": 248.51,
+"inv": 2070.41,
+"deu": 149811.78,
+"inm": 1,
+"viv": 1,
+"veh": 2,
+"irpf": 12410.01
+}
+},
+{
+"f": "2023-04-27",
+"t": 2,
+"u": "https://www.parcan.es/files/diputados/10L/022/10022declabienes-2.pdf",
+"oi": "local",
+"o": "Parlamento de Canarias, X legislatura",
+"oc": "Legislatura X",
+"ren": [
+{
+"k": "salario",
+"d": "Diputada del Parlamento de Canarias",
+"v": 48570.26
+},
+{
+"k": "salario",
+"d": "Ayuntamiento de Telde",
+"v": 2400.0
+},
+{
+"k": "salario",
+"d": "Aguas de Telde",
+"v": 721.2
+}
+],
+"civ": "Casada",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Las Palmas",
+"y": 2020,
+"h": "compra"
+}
+],
+"val": [
+{
+"d": "Bienes cotizados",
+"v": 2052.49
+}
+],
+"otros": [],
+"veh": [
+{
+"d": "Peugeot 207",
+"y": 2007
+}
+],
+"pre": [
+{
+"d": "Hipotecario",
+"y": 2020,
+"c": 283300.0,
+"p": 258980.48
+},
+{
+"d": "Personal",
+"y": 2019,
+"c": 21500.0,
+"p": 8432.15
+}
+],
+"dep": null,
+"irpf": 20347.49
+},
+"m": {
+"dep": null,
+"inv": 2052.49,
+"deu": 267412.63,
+"inm": 1,
+"viv": 1,
+"veh": 1,
+"irpf": 20347.49
+}
+}
+],
+"canarias/manuel-dominguez-gonzalez": [
+{
+"f": "2019-07-02",
+"t": 0,
+"u": "https://www.parcan.es/files/diputados/10L/057/10057declabienes-1.pdf",
+"oi": "local",
+"o": "Parlamento de Canarias, X legislatura",
+"oc": "Legislatura X",
+"ren": [
+{
+"k": "salario",
+"d": "Alcalde de Los Realejos",
+"v": 39384.3
+}
+],
+"civ": "Casado",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Santa Cruz de Tenerife",
+"y": 2015,
+"pc": 50.0,
+"h": "compra"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Santa Cruz de Tenerife",
+"y": 2018,
+"pc": 50.0,
+"h": "compra"
+}
+],
+"val": [
+{
+"d": "Proyectos e Inversiones Teosking SL, 3.377 participaciones",
+"v": 3877.0
+},
+{
+"d": "Distribuciones La Culata SL, 50 participaciones",
+"v": 1300.0
+},
+{
+"d": "PharmaMar, 69 acciones",
+"v": 142.14
+}
+],
+"otros": [
+{
+"d": "Seguro de vida con RGA",
+"v": 12000.0,
+"n": "seguro"
+}
+],
+"veh": [
+{
+"d": "BMW X1",
+"y": 2014
+}
+],
+"pre": [
+{
+"d": "Préstamo hipotecario Cajasiete",
+"y": 2015,
+"c": 144000.0,
+"p": 128335.23
+},
+{
+"d": "Préstamo personal Cajasiete",
+"y": 2016,
+"c": 40000.0,
+"p": 900.27
+},
+{
+"d": "Pago aplazado de una compraventa",
+"y": 2018,
+"c": 15000.0,
+"p": 15000.0
+}
+],
+"dep": {
+"d": "Cuenta de ahorro y cuenta corriente, solo su mitad",
+"v": 6803.49
+},
+"irpf": 14516.98
+},
+"m": {
+"dep": 6803.49,
+"inv": 5319.14,
+"deu": 144235.5,
+"inm": 2,
+"viv": 2,
+"veh": 1,
+"irpf": 14516.98
+}
+},
+{
+"f": "2023-04-19",
+"t": 2,
+"u": "https://www.parcan.es/files/diputados/10L/057/10057declabienes-2.pdf",
+"oi": "local",
+"o": "Parlamento de Canarias, X legislatura",
+"oc": "Legislatura X",
+"ren": [
+{
+"k": "salario",
+"d": "Parlamento de Canarias",
+"v": 65301.66
+},
+{
+"k": "salario",
+"d": "Ayuntamiento de Los Realejos",
+"v": 3105.0
+},
+{
+"k": "salario",
+"d": "Gerencia Municipal de Urbanismo de Los Realejos",
+"v": 856.0
+},
+{
+"k": "salario",
+"d": "Empresa pública de Servicios de Los Realejos",
+"v": 300.0
+},
+{
+"k": "salario",
+"d": "Empresa pública de Agua de Los Realejos",
+"v": 300.0
+},
+{
+"k": "otras",
+"d": "Alquileres",
+"v": 2700.0
+}
+],
+"civ": "Casado",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Santa Cruz de Tenerife",
+"y": 2015,
+"pc": 50.0,
+"h": "compra"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Santa Cruz de Tenerife",
+"y": 2018,
+"pc": 50.0,
+"h": "compra"
+}
+],
+"val": [
+{
+"d": "Distribuciones La Culata SL, 50 participaciones",
+"v": 1300.0
+},
+{
+"d": "Proyectos e Inversiones Teosking SL, 3.377 participaciones",
+"v": 3877.0
+}
+],
+"otros": [
+{
+"d": "Seguro de vida con RGA",
+"v": 12000.0,
+"n": "seguro"
+},
+{
+"d": "Plan de pensiones Cajamar",
+"v": 170.4
+}
+],
+"veh": [
+{
+"d": "BMW 318d",
+"y": 2022
+},
+{
+"d": "Audi Q5",
+"y": 2018
+}
+],
+"pre": [
+{
+"d": "Préstamo hipotecario Cajasiete",
+"y": 2015,
+"c": 144000.0,
+"p": 112903.7
+},
+{
+"d": "Préstamo personal Cajasiete",
+"y": 2019,
+"c": 27900.0,
+"p": 17657.63
+},
+{
+"d": "Préstamo BMW Bank",
+"y": 2022,
+"c": 17067.31,
+"p": 15600.0
+}
+],
+"dep": {
+"d": "Cuenta corriente, solo su mitad",
+"v": 3206.49
+},
+"irpf": 22772.11
+},
+"m": {
+"dep": 3206.49,
+"inv": 5347.4,
+"deu": 146161.33,
+"inm": 2,
+"viv": 2,
+"veh": 2,
+"irpf": 22772.11
+}
+}
+],
+"canarias/fernando-ensenat-bueno": [
+{
+"f": "2019-07-02",
+"t": 0,
+"u": "https://www.parcan.es/files/diputados/10L/031/10031declabienes-1.pdf",
+"oi": "local",
+"o": "Parlamento de Canarias, X legislatura",
+"oc": "Legislatura X",
+"ren": [
+{
+"k": "salario",
+"d": "Gestoría administrativa, asesoría fiscal, contable y laboral",
+"v": 24000.0
+},
+{
+"k": "dividendos",
+"d": "Dividendos de acciones",
+"v": 403.32
+},
+{
+"k": "otras",
+"d": "Mutua General de Previsión Social de Gestores Administrativos",
+"v": 104.0
+},
+{
+"k": "otras",
+"d": "Derechos de suscripción de Repsol",
+"v": 29.0
+},
+{
+"k": "otras",
+"d": "Alquileres de inmuebles propios",
+"v": 3400.0
+},
+{
+"k": "otras",
+"d": "Comunidad de propietarios en Candelaria",
+"v": 34.0
+}
+],
+"civ": "Soltero",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Las Palmas",
+"l": "Puerto del Rosario",
+"y": 2010,
+"pc": 25.0,
+"h": "herencia",
+"q": "Vivienda habitual. Además, el 16,67 % en usufructo"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Santa Cruz de Tenerife",
+"y": 2010,
+"pc": 25.0,
+"h": "herencia",
+"q": "Además, el 16,67 % en usufructo"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Santa Cruz de Tenerife",
+"y": 2010,
+"pc": 45.0,
+"h": "herencia",
+"q": "Además, el 42 % en usufructo"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Santa Cruz de Tenerife",
+"y": 2010,
+"pc": 25.0,
+"h": "herencia",
+"q": "Además, el 16,67 % en usufructo"
+},
+{
+"t": {
+"local": 1
+},
+"p": "Las Palmas",
+"l": "Puerto del Rosario",
+"y": 2006,
+"pc": 50.0,
+"q": "Oficina"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "A Coruña",
+"y": 2010,
+"pc": 25.0,
+"h": "herencia",
+"q": "Además, el 16,67 % en usufructo"
+},
+{
+"t": {
+"otro": 1
+},
+"p": "Santa Cruz de Tenerife",
+"y": 2010,
+"pc": 0.79,
+"q": "Derecho sobre la azotea"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Santa Cruz de Tenerife",
+"y": 2010,
+"pc": 25.0,
+"h": "herencia",
+"q": "Además, el 16,67 % en usufructo"
+}
+],
+"val": [
+{
+"d": "Acciones de Repsol",
+"v": 2025.0
+},
+{
+"d": "Acciones de Naturgy",
+"v": 1454.0
+},
+{
+"d": "Acciones de Banco Santander",
+"v": 2032.0
+},
+{
+"d": "Acciones de Indra",
+"v": 333.0
+},
+{
+"d": "Acciones de Atresmedia",
+"v": 18.65
+},
+{
+"d": "Acciones de Telefónica",
+"v": 4137.35
+},
+{
+"d": "Acciones de Repsol",
+"v": 1543.0
+},
+{
+"d": "Arcelor, Ezentis, Repsol y Royal Dutch, en Renta 4",
+"v": 1758.0
+}
+],
+"otros": [
+{
+"d": "Fondo de inversión Bankinter",
+"v": 2000.0
+}
+],
+"veh": [
+{
+"d": "Nissan Almera 1.5",
+"y": 2005
+}
+],
+"pre": [
+{
+"d": "Préstamo hipotecario Abanca (50 % titular)",
+"y": 2006,
+"c": 129000.0,
+"p": 70385.0
+},
+{
+"d": "Préstamo hipotecario Santander (16,66 % titular)",
+"y": 2009,
+"c": 386000.0,
+"p": 254529.0
+}
+],
+"dep": {
+"d": "En distintas entidades financieras",
+"v": 120000.0
+},
+"irpf": 1668.6
+},
+"m": {
+"dep": 120000.0,
+"inv": 15301.0,
+"deu": 324914.0,
+"inm": 8,
+"viv": 5,
+"veh": 1,
+"irpf": 1668.6
+}
+},
+{
+"f": "2023-05-12",
+"t": 2,
+"u": "https://www.parcan.es/files/diputados/10L/031/10031declabienes-2.pdf",
+"oi": "local",
+"o": "Parlamento de Canarias, X legislatura",
+"oc": "Legislatura X",
+"ren": [
+{
+"k": "salario",
+"d": "Diputado del Parlamento de Canarias",
+"v": 51676.14
+},
+{
+"k": "salario",
+"d": "Ayuntamiento de Puerto del Rosario",
+"v": 2655.23
+},
+{
+"k": "dividendos",
+"d": "Dividendos y derechos de suscripción",
+"v": 274.0
+}
+],
+"civ": "Soltero",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Las Palmas",
+"l": "Puerto del Rosario",
+"y": 2010,
+"pc": 25.0,
+"h": "herencia",
+"q": "Vivienda habitual. Además, el 16,67 % en usufructo"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Santa Cruz de Tenerife",
+"y": 2010,
+"pc": 25.0,
+"h": "herencia",
+"q": "Además, el 16,67 % en usufructo"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Santa Cruz de Tenerife",
+"y": 2010,
+"pc": 45.0,
+"h": "herencia",
+"q": "Además, el 42 % en usufructo"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Santa Cruz de Tenerife",
+"y": 2010,
+"pc": 25.0,
+"h": "herencia",
+"q": "Además, el 16,67 % en usufructo"
+},
+{
+"t": {
+"local": 1
+},
+"p": "Las Palmas",
+"l": "Puerto del Rosario",
+"y": 2006,
+"pc": 50.0,
+"q": "Oficina"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "A Coruña",
+"y": 2010,
+"pc": 25.0,
+"h": "herencia",
+"q": "Además, el 16,67 % en usufructo"
+},
+{
+"t": {
+"otro": 1
+},
+"p": "Santa Cruz de Tenerife",
+"y": 2010,
+"pc": 0.79,
+"q": "Derecho sobre la azotea"
+}
+],
+"val": [
+{
+"d": "Acciones de Repsol",
+"v": 2025.0
+},
+{
+"d": "Acciones de Naturgy",
+"v": 1454.0
+},
+{
+"d": "Acciones de Banco Santander",
+"v": 2032.0
+},
+{
+"d": "Acciones de Indra",
+"v": 333.0
+},
+{
+"d": "Acciones de Atresmedia",
+"v": 18.65
+},
+{
+"d": "Acciones de Telefónica",
+"v": 4137.35
+},
+{
+"d": "Acciones de Repsol",
+"v": 1543.0
+}
+],
+"otros": [],
+"veh": [
+{
+"d": "Seat Ateca",
+"y": 2022
+}
+],
+"pre": [
+{
+"d": "Préstamo hipotecario Abanca (50 % titular)",
+"y": 2006,
+"c": 129000.0,
+"p": 47528.0
+},
+{
+"d": "Préstamo hipotecario Santander (16,66 % titular)",
+"y": 2009,
+"c": 386000.0,
+"p": 206000.0
+}
+],
+"dep": {
+"d": "En distintas entidades financieras",
+"v": 170000.0
+},
+"irpf": null
+},
+"m": {
+"dep": 170000.0,
+"inv": 11543.0,
+"deu": 253528.0,
+"inm": 7,
+"viv": 4,
+"veh": 1,
+"irpf": null
+}
+}
+],
+"canarias/carlos-antonio-ester-sanchez": [
+{
+"f": "2019-07-02",
+"t": 0,
+"u": "https://www.parcan.es/files/diputados/10L/023/10023declabienes-1.pdf",
+"oi": "local",
+"o": "Parlamento de Canarias, X legislatura",
+"oc": "Legislatura X",
+"ren": [
+{
+"k": "salario",
+"d": "Consorcio de la Zona Franca de Gran Canaria",
+"v": 57135.21
+}
+],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Las Palmas",
+"y": 2010,
+"pc": 50.0,
+"d": "gananciales"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Las Palmas",
+"y": 2010,
+"pc": 50.0,
+"d": "gananciales"
+},
+{
+"t": {
+"trastero": 2
+},
+"p": "Las Palmas",
+"y": 2010,
+"pc": 50.0,
+"d": "gananciales"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Citroën Xsara",
+"y": 2003
+},
+{
+"d": "Honda Jazz",
+"y": 2008
+}
+],
+"pre": [
+{
+"d": "Préstamo hipotecario Bankinter (50 %)",
+"y": 2010,
+"c": 225000.0,
+"p": 183093.76
+}
+],
+"dep": {
+"d": "Cuentas en Bankia y Bankinter",
+"v": 4848.2
+},
+"irpf": 23600.0
+},
+"m": {
+"dep": 4848.2,
+"inv": null,
+"deu": 183093.76,
+"inm": 4,
+"viv": 1,
+"veh": 2,
+"irpf": 23600.0
+}
+},
+{
+"f": "2023-05-04",
+"t": 2,
+"u": "https://www.parcan.es/files/diputados/10L/023/10023declabienes-2.pdf",
+"oi": "local",
+"o": "Parlamento de Canarias, X legislatura",
+"oc": "Legislatura X",
+"ren": [
+{
+"k": "salario",
+"d": "Parlamento de Canarias, bruto al mes",
+"v": 3975.05
+}
+],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Las Palmas",
+"y": 2010,
+"pc": 50.0,
+"d": "gananciales"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Las Palmas",
+"y": 2010,
+"pc": 50.0,
+"d": "gananciales"
+},
+{
+"t": {
+"trastero": 2
+},
+"p": "Las Palmas",
+"y": 2010,
+"pc": 50.0,
+"d": "gananciales"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Las Palmas",
+"y": 2020,
+"pc": 16.0,
+"h": "herencia"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Jaguar E-Pace",
+"y": 2019
+}
+],
+"pre": [
+{
+"d": "Préstamo hipotecario Bankinter (50 %)",
+"y": 2010,
+"c": 225000.0,
+"p": 161740.02
+},
+{
+"d": "Préstamo del coche, BBVA",
+"y": 2019,
+"c": 38728.0,
+"p": 27911.95
+}
+],
+"dep": {
+"d": "Cuentas",
+"v": 3243.71
+},
+"irpf": null
+},
+"m": {
+"dep": 3243.71,
+"inv": null,
+"deu": 189651.97,
+"inm": 5,
+"viv": 2,
+"veh": 1,
+"irpf": null
+}
+}
+],
+"canarias/juan-manuel-garcia-casanas": [
+{
+"f": "2019-07-02",
+"t": 0,
+"u": "https://www.parcan.es/files/diputados/10L/066/10066declabienes-1.pdf",
+"oi": "local",
+"o": "Parlamento de Canarias, X legislatura",
+"oc": "Legislatura X",
+"ren": [
+{
+"k": "salario",
+"d": "Ayuntamiento de Valverde",
+"v": 30742.74
+},
+{
+"k": "salario",
+"d": "Actividades económicas",
+"v": 1615.0
+},
+{
+"k": "otras",
+"d": "Alquileres",
+"v": 600.0
+}
+],
+"civ": "Soltero",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Santa Cruz de Tenerife",
+"y": 2004,
+"h": "compra"
+}
+],
+"val": [
+{
+"d": "Fondo de inversión",
+"v": 3000.0
+},
+{
+"d": "Cartera de fondos",
+"v": 3042.0
+}
+],
+"otros": [
+{
+"d": "Plan de ahorros",
+"v": 820.0
+},
+{
+"d": "Plan de pensiones",
+"v": 1652.0
+}
+],
+"veh": [
+{
+"d": "Vehículo familiar",
+"y": 2009
+},
+{
+"d": "Vehículo familiar",
+"y": 2017
+}
+],
+"pre": [
+{
+"d": "Préstamo personal",
+"y": 2018,
+"c": 24926.0,
+"p": 22378.0
+},
+{
+"d": "Préstamo hipotecario",
+"y": 2008,
+"c": 119000.0,
+"p": 85523.41
+}
+],
+"dep": null,
+"irpf": 6196.35
+},
+"m": {
+"dep": null,
+"inv": 8514.0,
+"deu": 107901.41,
+"inm": 1,
+"viv": 1,
+"veh": 2,
+"irpf": 6196.35
+}
+},
+{
+"f": "2023-03-29",
+"t": 2,
+"u": "https://www.parcan.es/files/diputados/10L/066/10066declabienes-2.pdf",
+"oi": "local",
+"o": "Parlamento de Canarias, X legislatura",
+"oc": "Legislatura X",
+"ren": [
+{
+"k": "salario",
+"d": "Parlamento de Canarias",
+"v": 47968.0
+},
+{
+"k": "otras",
+"d": "Alquileres",
+"v": 6000.0
+}
+],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Santa Cruz de Tenerife",
+"y": 2004,
+"h": "compra"
+}
+],
+"val": [
+{
+"d": "Fondo de inversión",
+"v": 525.25
+}
+],
+"otros": [
+{
+"d": "Plan de ahorros",
+"v": 1048.85
+},
+{
+"d": "Plan de pensiones",
+"v": 3214.59
+}
+],
+"veh": [
+{
+"d": "Vehículo familiar",
+"y": 2009
+},
+{
+"d": "Vehículo familiar",
+"y": 2017
+}
+],
+"pre": [
+{
+"d": "Préstamo personal",
+"y": 2018,
+"c": 24926.0,
+"p": 7247.29
+},
+{
+"d": "Préstamo hipotecario",
+"y": 2008,
+"c": 119000.0,
+"p": 70310.34
+}
+],
+"dep": null,
+"irpf": 11081.72
+},
+"m": {
+"dep": null,
+"inv": 4788.69,
+"deu": 77557.63,
+"inm": 1,
+"viv": 1,
+"veh": 2,
+"irpf": 11081.72
+}
+}
+],
+"canarias/astrid-maria-perez-batista": [
+{
+"f": "2015-06-23",
+"t": 0,
+"u": "https://www.parcan.es/composicion/diputados/diputado/09012/declaracion_bienes/",
+"oi": "local",
+"o": "Parlamento de Canarias, IX legislatura",
+"oc": "Legislatura IX",
+"ren": [
+{
+"k": "salario",
+"d": "Parlamento de Canarias y otros",
+"v": 60488.42
+},
+{
+"k": "intereses",
+"d": "Bankia",
+"v": 34.27
+}
+],
+"civ": "Casada",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Las Palmas",
+"l": "Arrecife",
+"y": 2000,
+"pc": 50.0,
+"q": "Vivienda unifamiliar"
+},
+{
+"t": {
+"local": 1
+},
+"p": "Las Palmas",
+"l": "Arrecife",
+"y": 2007,
+"pc": 50.0,
+"q": "Oficina"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Vehículo",
+"y": 2003
+}
+],
+"pre": [
+{
+"d": "Crédito hipotecario Bankia",
+"y": 2005,
+"c": 240000.0,
+"p": 180000.0
+}
+],
+"dep": {
+"d": "Cuentas en Bankia y Banco Popular",
+"v": 7100.0
+},
+"irpf": 16228.6
+},
+"nt": "Declara el 50 % de una sociedad profesional y el 15 % de Astrinesa SL, sin beneficios ese año.",
+"m": {
+"dep": 7100.0,
+"inv": null,
+"deu": 180000.0,
+"inm": 2,
+"viv": 1,
+"veh": 1,
+"irpf": 16228.6
+}
+},
+{
+"f": "2019-06-25",
+"t": 2,
+"u": "https://www.parcan.es/files/diputados/9L/012/09012declabienes-2.pdf",
+"oi": "local",
+"o": "Parlamento de Canarias, IX legislatura",
+"oc": "Legislatura IX",
+"ren": [
+{
+"k": "salario",
+"d": "Parlamento de Canarias",
+"v": 54465.54
+}
+],
+"civ": "Casada",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Las Palmas",
+"l": "Arrecife",
+"y": 2000,
+"pc": 50.0,
+"q": "Vivienda unifamiliar"
+},
+{
+"t": {
+"local": 1
+},
+"p": "Las Palmas",
+"l": "Arrecife",
+"y": 2007,
+"pc": 50.0,
+"q": "Oficina"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Audi A1",
+"y": 2018
+}
+],
+"pre": [
+{
+"d": "Crédito hipotecario Bankia",
+"y": 2005,
+"c": 259464.57,
+"p": 155319.39
+}
+],
+"dep": {
+"d": "Cuentas en Bankia y Banco Popular",
+"v": 1400.61
+},
+"irpf": 2173.27
+},
+"nt": "Declara el 50 % de una sociedad profesional y el 15 % de Astrinesa SL, sin beneficios ese año.",
+"m": {
+"dep": 1400.61,
+"inv": null,
+"deu": 155319.39,
+"inm": 2,
+"viv": 1,
+"veh": 1,
+"irpf": 2173.27
+}
+},
+{
+"f": "2019-07-02",
+"t": 0,
+"u": "https://www.parcan.es/files/diputados/10L/007/10007declabienes-1.pdf",
+"oi": "local",
+"o": "Parlamento de Canarias, X legislatura",
+"oc": "Legislatura X",
+"ren": [
+{
+"k": "salario",
+"d": "Parlamento de Canarias",
+"v": 54465.54
+}
+],
+"civ": "Casada",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Las Palmas",
+"l": "Arrecife",
+"y": 2000,
+"pc": 50.0,
+"q": "Vivienda unifamiliar"
+},
+{
+"t": {
+"local": 1
+},
+"p": "Las Palmas",
+"l": "Arrecife",
+"y": 2007,
+"pc": 50.0,
+"q": "Oficina"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Audi A1",
+"y": 2018
+}
+],
+"pre": [
+{
+"d": "Crédito hipotecario Bankia",
+"y": 2005,
+"c": 259464.57,
+"p": 155319.39
+}
+],
+"dep": {
+"d": "Cuentas en Bankia",
+"v": 1400.63
+},
+"irpf": 2173.27
+},
+"nt": "Declara el 50 % de una sociedad profesional y el 15 % de Astrinesa SL, sin beneficios ese año.",
+"m": {
+"dep": 1400.63,
+"inv": null,
+"deu": 155319.39,
+"inm": 2,
+"viv": 1,
+"veh": 1,
+"irpf": 2173.27
+}
+},
+{
+"f": "2023-05-11",
+"t": 2,
+"u": "https://www.parcan.es/files/diputados/10L/007/10007declabienes-2.pdf",
+"oi": "local",
+"o": "Parlamento de Canarias, X legislatura",
+"oc": "Legislatura X",
+"ren": [
+{
+"k": "salario",
+"d": "Ayuntamiento de Arrecife",
+"v": 70969.08
+}
+],
+"civ": "Casada",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Las Palmas",
+"l": "Arrecife",
+"y": 2000,
+"pc": 50.0,
+"q": "Vivienda unifamiliar"
+},
+{
+"t": {
+"local": 1
+},
+"p": "Las Palmas",
+"l": "Arrecife",
+"y": 2007,
+"pc": 50.0,
+"q": "Oficina"
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Plan de pensiones Aegon",
+"v": 7493.63
+}
+],
+"veh": [
+{
+"d": "Audi A1",
+"y": 2018
+}
+],
+"pre": [
+{
+"d": "Préstamo hipotecario CaixaBank",
+"y": 2005,
+"c": 259464.57,
+"p": 119546.16
+}
+],
+"dep": {
+"d": "Cuentas en CaixaBank y Santander",
+"v": 5295.74
+},
+"irpf": null
+},
+"nt": "Declara el 50 % de una sociedad profesional y el 15 % de Astrinesa SL, sin beneficios ese año.",
+"m": {
+"dep": 5295.74,
+"inv": 7493.63,
+"deu": 119546.16,
+"inm": 2,
+"viv": 1,
+"veh": 1,
+"irpf": null
+}
+}
+],
+"canarias/jacob-anis-qadri-hijazo": [
+{
+"f": "2019-09-05",
+"t": 0,
+"u": "https://www.parcan.es/files/diputados/10L/072/10072declabienes-1.pdf",
+"oi": "local",
+"o": "Parlamento de Canarias, X legislatura",
+"oc": "Legislatura X",
+"ren": [
+{
+"k": "salario",
+"d": "Alcalde de Barlovento",
+"v": 34210.96
+},
+{
+"k": "salario",
+"d": "Farmacéutico adjunto",
+"v": 6925.06
+},
+{
+"k": "intereses",
+"d": "Capital mobiliario",
+"v": 821.75
+},
+{
+"k": "otras",
+"d": "Actividades agrícolas",
+"v": 1000.16
+}
+],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Santa Cruz de Tenerife",
+"y": 2009,
+"pc": 50.0,
+"h": "autoconstrucción",
+"d": "gananciales",
+"q": "Vivienda unifamiliar de 216 m2"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Santa Cruz de Tenerife",
+"y": 2016,
+"pc": 50.0,
+"h": "compra",
+"d": "gananciales",
+"q": "Piso de 50 m2"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "BMW Serie 1",
+"y": 2017
+}
+],
+"pre": [
+{
+"d": "Préstamo personal Banco Santander",
+"y": 2016,
+"c": 60000.0,
+"p": 52600.0
+}
+],
+"dep": {
+"d": "Cuentas en Santander y Caja 7",
+"v": 4291.66
+},
+"irpf": 6606.21
+},
+"m": {
+"dep": 4291.66,
+"inv": null,
+"deu": 52600.0,
+"inm": 2,
+"viv": 2,
+"veh": 1,
+"irpf": 6606.21
+}
+},
+{
+"f": "2023-05-16",
+"t": 2,
+"u": "https://www.parcan.es/files/diputados/10L/072/10072declabienes-2.pdf",
+"oi": "local",
+"o": "Parlamento de Canarias, X legislatura",
+"oc": "Legislatura X",
+"ren": [
+{
+"k": "salario",
+"d": "Diputado en el Parlamento de Canarias",
+"v": 51676.56
+},
+{
+"k": "salario",
+"d": "Indemnizaciones por dedicación exclusiva",
+"v": 7426.0
+}
+],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Santa Cruz de Tenerife",
+"y": 2009,
+"pc": 50.0,
+"h": "autoconstrucción",
+"d": "gananciales",
+"q": "Vivienda unifamiliar de 216 m2"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Santa Cruz de Tenerife",
+"y": 2016,
+"pc": 50.0,
+"d": "gananciales",
+"q": "Piso de 50 m2"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Santa Cruz de Tenerife",
+"y": 2019,
+"pc": 50.0,
+"d": "gananciales",
+"q": "Piso de 80 m2"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "BMW Serie 1",
+"y": 2017
+}
+],
+"pre": [
+{
+"d": "Préstamo personal Banco Santander",
+"y": 2016,
+"c": 60000.0,
+"p": 43633.62
+},
+{
+"d": "Préstamo hipotecario Banco Santander",
+"y": 2019,
+"c": 75000.0,
+"p": 65149.0
+}
+],
+"dep": {
+"d": "Cuenta corriente",
+"v": 12345.0
+},
+"irpf": 11916.56
+},
+"m": {
+"dep": 12345.0,
+"inv": null,
+"deu": 108782.62,
+"inm": 3,
+"viv": 3,
+"veh": 1,
+"irpf": 11916.56
+}
+}
+],
+"canarias/luz-reveron-gonzalez": [
+{
+"f": "2017-01-04",
+"t": 0,
+"u": "https://www.parcan.es/files/diputados/9L/067/09067declabienes-1.pdf",
+"oi": "local",
+"o": "Parlamento de Canarias, IX legislatura",
+"oc": "Legislatura IX",
+"ren": [
+{
+"k": "salario",
+"d": "Sueldo anual",
+"v": 72776.87
+}
+],
+"civ": "Casada",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Santa Cruz de Tenerife",
+"y": 2005,
+"h": "compra"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Santa Cruz de Tenerife",
+"l": "La Laguna",
+"y": 1997,
+"h": "compra"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Santa Cruz de Tenerife",
+"l": "La Laguna",
+"y": 2009,
+"h": "donación"
+}
+],
+"val": [
+{
+"d": "Fondo de inversión",
+"v": 5568.94
+}
+],
+"otros": [
+{
+"d": "Seguros de ahorro",
+"v": 29164.67
+},
+{
+"d": "Plan de pensiones",
+"v": 3983.64
+}
+],
+"veh": [
+{
+"d": "Mercedes Clase B",
+"y": 2011
+}
+],
+"pre": [
+{
+"d": "Hipoteca",
+"y": 2007,
+"c": 180000.0,
+"p": 139539.4
+},
+{
+"d": "Préstamo del vehículo",
+"y": 2011,
+"c": 25000.0,
+"p": 6422.81
+}
+],
+"dep": {
+"d": "Cuenta corriente y cuenta de ahorro",
+"v": 9336.33
+},
+"irpf": 21167.51
+},
+"m": {
+"dep": 9336.33,
+"inv": 38717.25,
+"deu": 145962.21,
+"inm": 3,
+"viv": 3,
+"veh": 1,
+"irpf": 21167.51
+}
+},
+{
+"f": "2019-05-29",
+"t": 2,
+"u": "https://www.parcan.es/files/diputados/9L/067/09067declabienes-2.pdf",
+"oi": "local",
+"o": "Parlamento de Canarias, IX legislatura",
+"oc": "Legislatura IX",
+"ren": [
+{
+"k": "salario",
+"d": "Sueldo anual",
+"v": 78240.92
+}
+],
+"civ": "Casada",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Santa Cruz de Tenerife",
+"y": 2005,
+"h": "compra"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Santa Cruz de Tenerife",
+"l": "La Laguna",
+"y": 1997,
+"h": "compra"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Santa Cruz de Tenerife",
+"l": "La Laguna",
+"y": 2009,
+"h": "donación"
+}
+],
+"val": [
+{
+"d": "Fondo de inversión",
+"v": 5671.74
+}
+],
+"otros": [
+{
+"d": "Seguros de ahorro",
+"v": 42254.88
+},
+{
+"d": "Plan de pensiones",
+"v": 8300.04
+}
+],
+"veh": [],
+"pre": [
+{
+"d": "Hipoteca",
+"y": 2007,
+"c": 180000.0,
+"p": 125280.39
+}
+],
+"dep": {
+"d": "Cuentas corrientes y de ahorro",
+"v": 25258.88
+},
+"irpf": 21125.74
+},
+"m": {
+"dep": 25258.88,
+"inv": 56226.66,
+"deu": 125280.39,
+"inm": 3,
+"viv": 3,
+"veh": 0,
+"irpf": 21125.74
+}
+},
+{
+"f": "2019-07-02",
+"t": 0,
+"u": "https://www.parcan.es/files/diputados/10L/011/10011declabienes-1.pdf",
+"oi": "local",
+"o": "Parlamento de Canarias, X legislatura",
+"oc": "Legislatura X",
+"ren": [
+{
+"k": "salario",
+"d": "Diputada",
+"v": 63276.36
+}
+],
+"civ": "Casada",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Santa Cruz de Tenerife",
+"y": 2005,
+"h": "compra"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Santa Cruz de Tenerife",
+"l": "La Laguna",
+"y": 1997,
+"h": "compra"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Santa Cruz de Tenerife",
+"l": "La Laguna",
+"y": 2009,
+"h": "donación"
+}
+],
+"val": [
+{
+"d": "Fondo de inversión",
+"v": 5673.91
+}
+],
+"otros": [
+{
+"d": "Seguro de ahorro",
+"v": 42531.84
+},
+{
+"d": "Plan de pensiones",
+"v": 8987.44
+}
+],
+"veh": [],
+"pre": [
+{
+"d": "Hipoteca",
+"y": 2007,
+"c": 180000.0,
+"p": 123673.8
+}
+],
+"dep": {
+"d": "Cuenta corriente y cuenta de ahorro",
+"v": 23771.33
+},
+"irpf": 12475.76
+},
+"m": {
+"dep": 23771.33,
+"inv": 57193.19,
+"deu": 123673.8,
+"inm": 3,
+"viv": 3,
+"veh": 0,
+"irpf": 12475.76
+}
+},
+{
+"f": "2023-04-21",
+"t": 2,
+"u": "https://www.parcan.es/files/diputados/10L/011/10011declabienes-2.pdf",
+"oi": "local",
+"o": "Parlamento de Canarias, X legislatura",
+"oc": "Legislatura X",
+"ren": [
+{
+"k": "salario",
+"d": "Diputada",
+"v": 50427.26
+}
+],
+"civ": "Casada",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Santa Cruz de Tenerife",
+"y": 2005,
+"h": "compra"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Santa Cruz de Tenerife",
+"l": "La Laguna",
+"y": 1997,
+"h": "compra"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Santa Cruz de Tenerife",
+"l": "La Laguna",
+"y": 2009,
+"h": "donación"
+}
+],
+"val": [
+{
+"d": "Fondo de inversión",
+"v": 5815.99
+}
+],
+"otros": [
+{
+"d": "Plan de pensiones",
+"v": 28636.48
+}
+],
+"veh": [],
+"pre": [
+{
+"d": "Hipoteca",
+"y": 2007,
+"c": 180000.0,
+"p": 98955.58
+}
+],
+"dep": {
+"d": "Cuenta corriente y cuenta de ahorro",
+"v": 54399.32
+},
+"irpf": 20356.91
+},
+"m": {
+"dep": 54399.32,
+"inv": 34452.47,
+"deu": 98955.58,
+"inm": 3,
+"viv": 3,
+"veh": 0,
+"irpf": 20356.91
+}
+}
+],
+"canarias/poli-suarez-nuez": [
+{
+"f": "2019-07-02",
+"t": 0,
+"u": "https://www.parcan.es/files/diputados/10L/069/10069declabienes-1.pdf",
+"oi": "local",
+"o": "Parlamento de Canarias, X legislatura",
+"oc": "Legislatura X",
+"ren": [
+{
+"k": "salario",
+"d": "Senador",
+"v": 53639.5
+}
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [
+{
+"d": "Préstamo de Bankia",
+"c": 4100.0,
+"p": 1166.64
+}
+],
+"dep": {
+"d": "Tres cuentas en CaixaBank",
+"v": 4957.76
+},
+"irpf": 14057.64
+},
+"m": {
+"dep": 4957.76,
+"inv": null,
+"deu": 1166.64,
+"inm": 0,
+"viv": 0,
+"veh": 0,
+"irpf": 14057.64
+}
+},
+{
+"f": "2023-04-04",
+"t": 2,
+"u": "https://www.parcan.es/files/diputados/10L/069/10069declabienes-2.pdf",
+"oi": "local",
+"o": "Parlamento de Canarias, X legislatura",
+"oc": "Legislatura X",
+"ren": [
+{
+"k": "salario",
+"d": "Diputado del Parlamento de Canarias",
+"v": 43763.42
+}
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [
+{
+"d": "Producto de previsión",
+"v": 7557.38
+},
+{
+"d": "Plan de ahorro",
+"v": 291.22
+}
+],
+"veh": [],
+"pre": [],
+"dep": {
+"d": "Tres cuentas corrientes",
+"v": 4157.46
+},
+"irpf": 13858.2
+},
+"m": {
+"dep": 4157.46,
+"inv": 7848.6,
+"deu": null,
+"inm": 0,
+"viv": 0,
+"veh": 0,
+"irpf": 13858.2
+}
+}
+],
+"canarias/manuel-jesus-abrante-brito": [
+{
+"f": "2019-07-02",
+"t": 0,
+"u": "https://www.parcan.es/files/diputados/10L/064/10064declabienes-1.pdf",
+"oi": "local",
+"o": "Parlamento de Canarias, X legislatura",
+"oc": "Legislatura X",
+"ren": [
+{
+"k": "salario",
+"d": "Nómina",
+"v": 34142.4
+}
+],
+"civ": "Soltero",
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": {
+"d": "Cuenta de ahorro",
+"v": 4863.0
+},
+"irpf": 3054.47
+},
+"m": {
+"dep": 4863.0,
+"inv": null,
+"deu": null,
+"inm": 0,
+"viv": 0,
+"veh": 0,
+"irpf": 3054.47
+}
+},
+{
+"f": "2023-03-29",
+"t": 2,
+"u": "https://www.parcan.es/files/diputados/10L/064/10064declabienes-2.pdf",
+"oi": "local",
+"o": "Parlamento de Canarias, X legislatura",
+"oc": "Legislatura X",
+"ren": [
+{
+"k": "salario",
+"d": "Parlamento de Canarias",
+"v": 51676.14
+}
+],
+"civ": "Soltero",
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [
+{
+"d": "Préstamo",
+"y": 2019,
+"c": 18500.0,
+"p": 9715.77
+},
+{
+"d": "Préstamo",
+"y": 2021,
+"c": 5000.0,
+"p": 2387.14
+}
+],
+"dep": {
+"d": "Cuentas de ahorro",
+"v": 19168.29
+},
+"irpf": null
+},
+"m": {
+"dep": 19168.29,
+"inv": null,
+"deu": 12102.91,
+"inm": 0,
+"viv": 0,
+"veh": 0,
+"irpf": null
+}
+}
+],
+"canarias/nayra-aleman-ojeda": [
+{
+"f": "2015-06-23",
+"t": 0,
+"u": "https://www.parcan.es/files/diputados/9L/054/09054declabienes-1.pdf",
+"oi": "local",
+"o": "Parlamento de Canarias, IX legislatura",
+"oc": "Legislatura IX",
+"ren": [
+{
+"k": "salario",
+"d": "Ayuntamiento de Arucas",
+"v": 21053.53
+},
+{
+"k": "salario",
+"d": "Plenos y comisiones del Cabildo de Gran Canaria",
+"v": 4381.6
+}
+],
+"civ": "Soltera",
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Nissan Juke",
+"y": 2011
+}
+],
+"pre": [],
+"dep": {
+"d": "Cuenta corriente en Sabadell Atlántico",
+"v": 3720.13
+},
+"irpf": 5909.07
+},
+"m": {
+"dep": 3720.13,
+"inv": null,
+"deu": null,
+"inm": 0,
+"viv": 0,
+"veh": 1,
+"irpf": 5909.07
+}
+},
+{
+"f": "2019-05-29",
+"t": 2,
+"u": "https://www.parcan.es/files/diputados/9L/054/09054declabienes-2.pdf",
+"oi": "local",
+"o": "Parlamento de Canarias, IX legislatura",
+"oc": "Legislatura IX",
+"ren": [
+{
+"k": "salario",
+"d": "Parlamento de Canarias",
+"v": 51576.09
+}
+],
+"civ": "Soltera",
+"s": {
+"inm": [],
+"val": [],
+"otros": [
+{
+"d": "Plan de ahorros",
+"v": 2172.56
+}
+],
+"veh": [
+{
+"d": "Vehículo",
+"y": 2011
+}
+],
+"pre": [],
+"dep": {
+"d": "Cuenta corriente",
+"v": 5996.03
+},
+"irpf": 12894.03
+},
+"m": {
+"dep": 5996.03,
+"inv": 2172.56,
+"deu": null,
+"inm": 0,
+"viv": 0,
+"veh": 1,
+"irpf": 12894.03
+}
+},
+{
+"f": "2019-07-02",
+"t": 0,
+"u": "https://www.parcan.es/files/diputados/10L/040/10040declabienes-1.pdf",
+"oi": "local",
+"o": "Parlamento de Canarias, X legislatura",
+"oc": "Legislatura X",
+"ren": [
+{
+"k": "salario",
+"d": "Parlamento de Canarias",
+"v": 38682.06
+}
+],
+"civ": "Soltera",
+"s": {
+"inm": [],
+"val": [],
+"otros": [
+{
+"d": "Plan de ahorros",
+"v": 2370.75
+}
+],
+"veh": [
+{
+"d": "Vehículo",
+"y": 2011
+}
+],
+"pre": [],
+"dep": {
+"d": "Cuenta corriente",
+"v": 4392.02
+},
+"irpf": 12894.03
+},
+"m": {
+"dep": 4392.02,
+"inv": 2370.75,
+"deu": null,
+"inm": 0,
+"viv": 0,
+"veh": 1,
+"irpf": 12894.03
+}
+},
+{
+"f": "2023-03-30",
+"t": 2,
+"u": "https://www.parcan.es/files/diputados/10L/040/10040declabienes-2.pdf",
+"oi": "local",
+"o": "Parlamento de Canarias, X legislatura",
+"oc": "Legislatura X",
+"ren": [
+{
+"k": "salario",
+"d": "Diputada del Parlamento de Canarias",
+"v": 45292.0
+}
+],
+"civ": "Casada",
+"reg": "Separación de bienes",
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Turismo",
+"y": 2019
+}
+],
+"pre": [
+{
+"d": "Renting",
+"y": 2019,
+"p": 22000.0
+}
+],
+"dep": {
+"d": "Cuenta y ahorro en Sabadell",
+"v": 23974.86
+},
+"irpf": 16194.21
+},
+"m": {
+"dep": 23974.86,
+"inv": null,
+"deu": 22000.0,
+"inm": 0,
+"viv": 0,
+"veh": 1,
+"irpf": 16194.21
+}
+}
+],
+"canarias/rosa-bella-cabrera-noda": [
+{
+"f": "2015-06-23",
+"t": 0,
+"u": "https://www.parcan.es/files/diputados/9L/048/09048declabienes-1.pdf",
+"oi": "local",
+"o": "Parlamento de Canarias, IX legislatura",
+"oc": "Legislatura IX",
+"ren": [
+{
+"k": "salario",
+"d": "Salario neto anual",
+"v": 45786.3
+}
+],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Las Palmas",
+"y": 2003,
+"h": "compra"
+}
+],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [
+{
+"d": "Préstamo hipotecario Banca March",
+"y": 2003,
+"c": 76350.0,
+"p": 16232.73
+}
+],
+"dep": {
+"d": "Cuenta corriente",
+"v": 40000.0
+},
+"irpf": -155.9
+},
+"m": {
+"dep": 40000.0,
+"inv": null,
+"deu": 16232.73,
+"inm": 1,
+"viv": 1,
+"veh": 0,
+"irpf": -155.9
+}
+},
+{
+"f": "2019-05-29",
+"t": 2,
+"u": "https://www.parcan.es/files/diputados/9L/048/09048declabienes-2.pdf",
+"oi": "local",
+"o": "Parlamento de Canarias, IX legislatura",
+"oc": "Legislatura IX",
+"ren": [
+{
+"k": "salario",
+"d": "Parlamento de Canarias",
+"v": 37218.05
+},
+{
+"k": "salario",
+"d": "Dietas por asistencia al Parlamento de Canarias",
+"v": 7232.02
+}
+],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Las Palmas",
+"y": 2003,
+"h": "compra"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Mercedes-Benz",
+"y": 2016
+}
+],
+"pre": [
+{
+"d": "Préstamo hipotecario Banca March",
+"y": 2003,
+"c": 76350.0,
+"p": 16232.73
+}
+],
+"dep": {
+"d": "Cuenta de ahorro Banca March",
+"v": 32122.51
+},
+"irpf": 12184.77
+},
+"m": {
+"dep": 32122.51,
+"inv": null,
+"deu": 16232.73,
+"inm": 1,
+"viv": 1,
+"veh": 1,
+"irpf": 12184.77
+}
+},
+{
+"f": "2019-07-02",
+"t": 0,
+"u": "https://www.parcan.es/files/diputados/10L/038/10038declabienes-1.pdf",
+"oi": "local",
+"o": "Parlamento de Canarias, X legislatura",
+"oc": "Legislatura X",
+"ren": [
+{
+"k": "salario",
+"d": "Parlamento de Canarias",
+"v": 37218.05
+},
+{
+"k": "salario",
+"d": "Dietas por asistencia al Parlamento de Canarias",
+"v": 7232.02
+}
+],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Las Palmas",
+"y": 2003,
+"h": "compra"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Mercedes-Benz",
+"y": 2016
+}
+],
+"pre": [
+{
+"d": "Préstamo hipotecario Banca March",
+"y": 2003,
+"c": 76350.0,
+"p": 16232.73
+}
+],
+"dep": {
+"d": "Cuenta de ahorro Banca March",
+"v": 32000.0
+},
+"irpf": 12184.77
+},
+"m": {
+"dep": 32000.0,
+"inv": null,
+"deu": 16232.73,
+"inm": 1,
+"viv": 1,
+"veh": 1,
+"irpf": 12184.77
+}
+},
+{
+"f": "2023-03-29",
+"t": 2,
+"u": "https://www.parcan.es/files/diputados/10L/038/10038declabienes-3.pdf",
+"oi": "local",
+"o": "Parlamento de Canarias, X legislatura",
+"oc": "Legislatura X",
+"ren": [
+{
+"k": "salario",
+"d": "Parlamento de Canarias",
+"v": 37218.05
+},
+{
+"k": "salario",
+"d": "Dietas por asistencia al Parlamento de Canarias",
+"v": 10064.0
+}
+],
+"civ": "Soltera",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Las Palmas",
+"y": 2003,
+"h": "compra"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Mercedes-Benz",
+"y": 2016
+}
+],
+"pre": [
+{
+"d": "Préstamo hipotecario",
+"y": 2003,
+"c": 76350.0,
+"p": 1133.0
+}
+],
+"dep": {
+"d": "Cuenta de ahorro Banca March",
+"v": 43000.0
+},
+"irpf": 12143.94
+},
+"m": {
+"dep": 43000.0,
+"inv": null,
+"deu": 1133.0,
+"inm": 1,
+"viv": 1,
+"veh": 1,
+"irpf": 12143.94
+}
+}
+],
+"canarias/nira-fierro-diaz": [
+{
+"f": "2019-07-02",
+"t": 0,
+"u": "https://www.parcan.es/files/diputados/10L/036/10036declabienes-1.pdf",
+"oi": "local",
+"o": "Parlamento de Canarias, X legislatura",
+"oc": "Legislatura X",
+"ren": [
+{
+"k": "salario",
+"d": "Percepción salarial",
+"v": 21135.98
+},
+{
+"k": "salario",
+"d": "Dietas del Ayuntamiento de Tacoronte",
+"v": 2570.0
+}
+],
+"civ": "Soltera",
+"s": {
+"inm": [],
+"val": [],
+"otros": [
+{
+"d": "Plan de pensiones",
+"v": 16868.31
+}
+],
+"veh": [],
+"pre": [],
+"dep": {
+"d": "Dos cuentas corrientes",
+"v": 1912.87
+},
+"irpf": null
+},
+"m": {
+"dep": 1912.87,
+"inv": 16868.31,
+"deu": null,
+"inm": 0,
+"viv": 0,
+"veh": 0,
+"irpf": null
+}
+},
+{
+"f": "2023-03-29",
+"t": 2,
+"u": "https://www.parcan.es/files/diputados/10L/036/10036declabienes-2.pdf",
+"oi": "local",
+"o": "Parlamento de Canarias, X legislatura",
+"oc": "Legislatura X",
+"ren": [
+{
+"k": "salario",
+"d": "Percepción salarial",
+"v": 40800.0
+},
+{
+"k": "salario",
+"d": "Dietas por asistencia",
+"v": 5700.0
+}
+],
+"civ": "Soltera",
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": null,
+"inm": 0,
+"viv": 0,
+"veh": 0,
+"irpf": null
+}
+}
+],
+"canarias/sebastian-franquis-vera": [
+{
+"f": "2019-07-02",
+"t": 0,
+"u": "https://www.parcan.es/files/diputados/10L/006/10006declabienes-1.pdf",
+"oi": "local",
+"o": "Parlamento de Canarias, X legislatura",
+"oc": "Legislatura X",
+"ren": [
+{
+"k": "salario",
+"d": "Retribuciones",
+"v": 54585.3
+},
+{
+"k": "otras",
+"d": "Alquiler de una vivienda",
+"v": 6000.0
+}
+],
+"civ": "Divorciado",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Las Palmas",
+"y": 1988,
+"h": "compra"
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Plan de previsión social de las Cortes Generales",
+"v": 328.28
+},
+{
+"d": "Plan de jubilación Nationale-Nederlanden",
+"v": 28996.49
+}
+],
+"veh": [
+{
+"d": "Seat Exeo",
+"y": 2010
+}
+],
+"pre": [],
+"dep": {
+"d": "Cuenta corriente",
+"v": 144867.36
+},
+"irpf": 13328.54
+},
+"m": {
+"dep": 144867.36,
+"inv": 29324.77,
+"deu": null,
+"inm": 1,
+"viv": 1,
+"veh": 1,
+"irpf": 13328.54
+}
+},
+{
+"f": "2023-05-12",
+"t": 2,
+"u": "https://www.parcan.es/files/diputados/10L/006/10006declabienes-2.pdf",
+"oi": "local",
+"o": "Parlamento de Canarias, X legislatura",
+"oc": "Legislatura X",
+"ren": [
+{
+"k": "salario",
+"d": "Parlamento de Canarias",
+"v": 72295.68
+}
+],
+"civ": "Divorciado",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Las Palmas",
+"y": 2021,
+"h": "compra"
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Plan de previsión social de las Cortes Generales",
+"v": 328.28
+},
+{
+"d": "Plan de jubilación Nationale-Nederlanden",
+"v": 28996.49
+}
+],
+"veh": [
+{
+"d": "Seat Exeo",
+"y": 2010
+}
+],
+"pre": [],
+"dep": null,
+"irpf": 21162.34
+},
+"m": {
+"dep": null,
+"inv": 29324.77,
+"deu": null,
+"inm": 1,
+"viv": 1,
+"veh": 1,
+"irpf": 21162.34
+}
+}
+],
+"canarias/jorge-tomas-gonzalez-cabrera": [
+{
+"f": "2019-07-02",
+"t": 0,
+"u": "https://www.parcan.es/files/diputados/10L/062/10062declabienes-1.pdf",
+"oi": "local",
+"o": "Parlamento de Canarias, X legislatura",
+"oc": "Legislatura X",
+"ren": [
+{
+"k": "salario",
+"d": "Salario",
+"v": 52754.66
+}
+],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Santa Cruz de Tenerife",
+"l": "Santa Cruz de La Palma",
+"y": 2003,
+"h": "compra"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Santa Cruz de Tenerife",
+"l": "Breña Alta",
+"y": 2014,
+"h": "herencia",
+"q": "En comunidad de bienes. No dice qué parte es suya"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Volkswagen Tiguan",
+"y": 2014
+}
+],
+"pre": [
+{
+"d": "Hipoteca La Caixa",
+"y": 2003,
+"c": 143750.0,
+"p": 83173.0
+},
+{
+"d": "Préstamo personal La Caixa",
+"y": 2016,
+"c": 28750.0,
+"p": 16786.18
+},
+{
+"d": "Préstamo personal La Caixa",
+"y": 2017,
+"c": 6350.0,
+"p": 4440.68
+}
+],
+"dep": {
+"d": "Flexiahorro La Caixa",
+"v": 2857.0
+},
+"irpf": 12465.19
+},
+"m": {
+"dep": 2857.0,
+"inv": null,
+"deu": 104399.86,
+"inm": 2,
+"viv": 2,
+"veh": 1,
+"irpf": 12465.19
+}
+},
+{
+"f": "2023-04-10",
+"t": 2,
+"u": "https://www.parcan.es/files/diputados/10L/062/10062declabienes-2.pdf",
+"oi": "local",
+"o": "Parlamento de Canarias, X legislatura",
+"oc": "Legislatura X",
+"ren": [
+{
+"k": "salario",
+"d": "Salario",
+"v": 65301.7
+}
+],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Santa Cruz de Tenerife",
+"l": "Santa Cruz de La Palma",
+"y": 2003,
+"h": "compra"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Santa Cruz de Tenerife",
+"l": "Breña Alta",
+"y": 2014,
+"h": "herencia",
+"q": "En comunidad de bienes. No dice qué parte es suya"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Volkswagen Tiguan",
+"y": 2014
+}
+],
+"pre": [
+{
+"d": "Hipoteca La Caixa",
+"y": 2003,
+"c": 134750.0,
+"p": 60260.0
+}
+],
+"dep": {
+"d": "Flexiahorro La Caixa",
+"v": 15000.0
+},
+"irpf": 14874.92
+},
+"m": {
+"dep": 15000.0,
+"inv": null,
+"deu": 60260.0,
+"inm": 2,
+"viv": 2,
+"veh": 1,
+"irpf": 14874.92
+}
+}
+],
+"canarias/marcos-francisco-hernandez-guillen": [
+{
+"f": "2015-06-23",
+"t": 0,
+"u": "https://www.parcan.es/files/diputados/9L/050/09050declabienes-1.pdf",
+"oi": "local",
+"o": "Parlamento de Canarias, IX legislatura",
+"oc": "Legislatura IX",
+"ren": [
+{
+"k": "salario",
+"d": "Salario",
+"v": 37351.0
+}
+],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Las Palmas",
+"y": 2007,
+"h": "autoconstrucción"
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Plan de pensiones Allianz",
+"v": 28300.0
+}
+],
+"veh": [
+{
+"d": "Saab 1.9 TDI",
+"y": 2007
+},
+{
+"d": "Renault Megane 1.9 TD",
+"y": 2010
+}
+],
+"pre": [
+{
+"d": "Hipotecario BBVA",
+"y": 2007,
+"c": 180000.0,
+"p": 124000.0
+}
+],
+"dep": {
+"d": "Cuenta corriente",
+"v": 15450.0
+},
+"irpf": 7567.04
+},
+"m": {
+"dep": 15450.0,
+"inv": 28300.0,
+"deu": 124000.0,
+"inm": 1,
+"viv": 1,
+"veh": 2,
+"irpf": 7567.04
+}
+},
+{
+"f": "2019-06-17",
+"t": 2,
+"u": "https://www.parcan.es/files/diputados/9L/050/09050declabienes-2.pdf",
+"oi": "local",
+"o": "Parlamento de Canarias, IX legislatura",
+"oc": "Legislatura IX",
+"ren": [
+{
+"k": "salario",
+"d": "Salario",
+"v": 56976.46
+}
+],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Las Palmas",
+"y": 2007,
+"h": "autoconstrucción",
+"d": "gananciales"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Saab 9-3",
+"y": 2007
+}
+],
+"pre": [
+{
+"d": "Préstamo hipotecario",
+"y": 2007,
+"c": 180000.0,
+"p": 87264.0
+}
+],
+"dep": {
+"d": "Cuenta corriente",
+"v": 48200.0
+},
+"irpf": 13704.08
+},
+"m": {
+"dep": 48200.0,
+"inv": null,
+"deu": 87264.0,
+"inm": 1,
+"viv": 1,
+"veh": 1,
+"irpf": 13704.08
+}
+},
+{
+"f": "2019-07-02",
+"t": 0,
+"u": "https://www.parcan.es/files/diputados/10L/042/10042declabienes-1.pdf",
+"oi": "local",
+"o": "Parlamento de Canarias, X legislatura",
+"oc": "Legislatura X",
+"ren": [
+{
+"k": "salario",
+"d": "Salario",
+"v": 56976.46
+}
+],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Las Palmas",
+"y": 2007,
+"h": "autoconstrucción",
+"d": "gananciales"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Saab 9-3",
+"y": 2007
+}
+],
+"pre": [
+{
+"d": "Préstamo hipotecario",
+"y": 2007,
+"c": 180000.0,
+"p": 86120.0
+}
+],
+"dep": {
+"d": "Cuenta corriente",
+"v": 54300.0
+},
+"irpf": 13704.08
+},
+"m": {
+"dep": 54300.0,
+"inv": null,
+"deu": 86120.0,
+"inm": 1,
+"viv": 1,
+"veh": 1,
+"irpf": 13704.08
+}
+},
+{
+"f": "2023-05-10",
+"t": 2,
+"u": "https://www.parcan.es/files/diputados/10L/042/10042declabienes-2.pdf",
+"oi": "local",
+"o": "Parlamento de Canarias, X legislatura",
+"oc": "Legislatura X",
+"ren": [
+{
+"k": "salario",
+"d": "Percepción salarial",
+"v": 44953.0
+}
+],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Las Palmas",
+"y": 2007,
+"h": "autoconstrucción",
+"d": "gananciales"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Vehículo particular",
+"y": 2020
+}
+],
+"pre": [
+{
+"d": "Préstamo hipotecario",
+"y": 2007,
+"c": 180000.0,
+"p": 44977.87
+},
+{
+"d": "Préstamo hipotecario",
+"y": 2022,
+"c": 114913.0,
+"p": 108757.14
+}
+],
+"dep": null,
+"irpf": 10013.79
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 153735.01,
+"inm": 1,
+"viv": 1,
+"veh": 1,
+"irpf": 10013.79
+}
+}
+],
+"canarias/patricia-hernandez-gutierrez": [
+{
+"f": "2015-06-23",
+"t": 0,
+"u": "https://www.parcan.es/files/diputados/9L/052/09052declabienes-1.pdf",
+"oi": "local",
+"o": "Parlamento de Canarias, IX legislatura",
+"oc": "Legislatura IX",
+"ren": [
+{
+"k": "salario",
+"d": "Congreso de los Diputados",
+"v": 35887.74
+},
+{
+"k": "intereses",
+"d": "Cuentas y depósitos",
+"v": 12.76
+}
+],
+"civ": "Casada",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Madrid",
+"y": 2004,
+"h": "compra"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Santa Cruz de Tenerife",
+"y": 2009,
+"h": "compra"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Santa Cruz de Tenerife",
+"y": 2009,
+"h": "compra"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Volkswagen Golf",
+"y": 2007
+}
+],
+"pre": [
+{
+"d": "Caja Madrid",
+"y": 2004,
+"c": 300000.0,
+"p": 220518.0
+},
+{
+"d": "Santander",
+"y": 2009,
+"c": 150000.0,
+"p": 137534.0
+}
+],
+"dep": {
+"d": "Cuenta corriente",
+"v": 4200.0
+},
+"irpf": 11210.86
+},
+"m": {
+"dep": 4200.0,
+"inv": null,
+"deu": 358052.0,
+"inm": 3,
+"viv": 2,
+"veh": 1,
+"irpf": 11210.86
+}
+},
+{
+"f": "2016-02-23",
+"t": 1,
+"u": "https://www.parcan.es/files/diputados/9L/052/09052declabienes-2.pdf",
+"oi": "local",
+"o": "Parlamento de Canarias, IX legislatura",
+"oc": "Legislatura IX",
+"ren": [
+{
+"k": "salario",
+"d": "Congreso de los Diputados",
+"v": 35887.74
+},
+{
+"k": "intereses",
+"d": "Cuentas y depósitos",
+"v": 12.76
+}
+],
+"civ": "Casada",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Madrid",
+"y": 2004,
+"h": "compra"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Santa Cruz de Tenerife",
+"y": 2009,
+"h": "compra"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Santa Cruz de Tenerife",
+"y": 2009,
+"h": "compra"
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Plan de previsión social de las Cortes Generales",
+"v": 21049.58
+}
+],
+"veh": [
+{
+"d": "Volkswagen Golf",
+"y": 2007
+}
+],
+"pre": [
+{
+"d": "Caja Madrid",
+"y": 2004,
+"c": 300000.0,
+"p": 220518.0
+},
+{
+"d": "Santander",
+"y": 2009,
+"c": 150000.0,
+"p": 134507.0
+}
+],
+"dep": {
+"d": "Cuentas",
+"v": 4200.0
+},
+"irpf": 11210.86
+},
+"m": {
+"dep": 4200.0,
+"inv": 21049.58,
+"deu": 355025.0,
+"inm": 3,
+"viv": 2,
+"veh": 1,
+"irpf": 11210.86
+}
+},
+{
+"f": "2019-05-29",
+"t": 2,
+"u": "https://www.parcan.es/files/diputados/9L/052/09052declabienes-3.pdf",
+"oi": "local",
+"o": "Parlamento de Canarias, IX legislatura",
+"oc": "Legislatura IX",
+"ren": [
+{
+"k": "salario",
+"d": "Parlamento de Canarias",
+"v": 57716.88
+},
+{
+"k": "intereses",
+"d": "Cuentas y depósitos",
+"v": 12.69
+},
+{
+"k": "otras",
+"d": "Capital inmobiliario",
+"v": 1873.2
+}
+],
+"civ": "Casada",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Madrid",
+"y": 2004,
+"h": "compra"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Santa Cruz de Tenerife",
+"y": 2009,
+"h": "compra"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Santa Cruz de Tenerife",
+"y": 2009,
+"h": "compra"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Volkswagen Golf",
+"y": 2007
+},
+{
+"d": "Hyundai Tucson",
+"y": 2016
+}
+],
+"pre": [
+{
+"d": "Caja Madrid",
+"y": 2004,
+"c": 300000.0,
+"p": 179145.84
+},
+{
+"d": "Santander",
+"y": 2009,
+"c": 150000.0,
+"p": 120642.34
+}
+],
+"dep": {
+"d": "Cuentas en Caja Madrid y Santander",
+"v": 2167.0
+},
+"irpf": 14457.61
+},
+"m": {
+"dep": 2167.0,
+"inv": null,
+"deu": 299788.18,
+"inm": 3,
+"viv": 2,
+"veh": 2,
+"irpf": 14457.61
+}
+},
+{
+"f": "2019-07-02",
+"t": 0,
+"u": "https://www.parcan.es/files/diputados/10L/052/10052declabienes-1.pdf",
+"oi": "local",
+"o": "Parlamento de Canarias, X legislatura",
+"oc": "Legislatura X",
+"ren": [
+{
+"k": "salario",
+"d": "Parlamento de Canarias",
+"v": 57716.88
+},
+{
+"k": "intereses",
+"d": "Cuentas y depósitos",
+"v": 12.69
+},
+{
+"k": "otras",
+"d": "Capital inmobiliario",
+"v": 1873.2
+}
+],
+"civ": "Casada",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Madrid",
+"y": 2004,
+"h": "compra"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Santa Cruz de Tenerife",
+"y": 2009,
+"h": "compra"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Santa Cruz de Tenerife",
+"y": 2009,
+"h": "compra"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Volkswagen Golf",
+"y": 2007
+},
+{
+"d": "Hyundai Tucson",
+"y": 2016
+}
+],
+"pre": [
+{
+"d": "Caja Madrid",
+"y": 2004,
+"c": 300000.0,
+"p": 177312.77
+},
+{
+"d": "Santander",
+"y": 2009,
+"c": 150000.0,
+"p": 120329.0
+}
+],
+"dep": {
+"d": "Cuentas en Caja Madrid y Santander",
+"v": 2160.0
+},
+"irpf": 14457.61
+},
+"m": {
+"dep": 2160.0,
+"inv": null,
+"deu": 297641.77,
+"inm": 3,
+"viv": 2,
+"veh": 2,
+"irpf": 14457.61
+}
+},
+{
+"f": "2023-05-11",
+"t": 2,
+"u": "https://www.parcan.es/files/diputados/10L/052/10052declabienes-2.pdf",
+"oi": "local",
+"o": "Parlamento de Canarias, X legislatura",
+"oc": "Legislatura X",
+"ren": [
+{
+"k": "salario",
+"d": "Parlamento de Canarias",
+"v": 36372.84
+},
+{
+"k": "salario",
+"d": "Ayuntamiento de Santa Cruz de Tenerife",
+"v": 10873.45
+},
+{
+"k": "intereses",
+"d": "Cuentas y depósitos",
+"v": 0.11
+}
+],
+"civ": "Casada",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Madrid",
+"y": 2004,
+"h": "compra"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Santa Cruz de Tenerife",
+"y": 2009,
+"h": "compra"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Santa Cruz de Tenerife",
+"y": 2009,
+"h": "compra"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Volkswagen Golf",
+"y": 2007
+},
+{
+"d": "Hyundai Tucson",
+"y": 2016
+}
+],
+"pre": [
+{
+"d": "Caja Madrid",
+"y": 2004,
+"c": 300000.0,
+"p": 133729.0
+},
+{
+"d": "Santander",
+"y": 2009,
+"c": 150000.0,
+"p": 105525.0
+}
+],
+"dep": {
+"d": "Cuentas en Caja Madrid y Santander",
+"v": 4200.0
+},
+"irpf": 7993.46
+},
+"m": {
+"dep": 4200.0,
+"inv": null,
+"deu": 239254.0,
+"inm": 3,
+"viv": 2,
+"veh": 2,
+"irpf": 7993.46
+}
+}
+],
+"canarias/gustavo-adolfo-matos-exposito": [
+{
+"f": "2015-06-23",
+"t": 0,
+"u": "https://www.parcan.es/files/diputados/9L/036/09036declabienes-1.pdf",
+"oi": "local",
+"o": "Parlamento de Canarias, IX legislatura",
+"oc": "Legislatura IX",
+"ren": [
+{
+"k": "salario",
+"d": "Director general de Comercio del Gobierno de Canarias",
+"v": 55828.32
+}
+],
+"civ": "Casado",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Santa Cruz de Tenerife",
+"l": "La Laguna",
+"y": 2006,
+"pc": 50.0,
+"h": "compra",
+"q": "Vivienda unifamiliar"
+}
+],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [
+{
+"d": "Hipotecario Barclays (50 %)",
+"y": 2006,
+"c": 202429.0,
+"p": 157717.0
+},
+{
+"d": "Hipotecario Barclays (50 %)",
+"y": 2008,
+"c": 24000.0,
+"p": 19698.0
+}
+],
+"dep": null,
+"irpf": 15233.64
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 177415.0,
+"inm": 1,
+"viv": 1,
+"veh": 0,
+"irpf": 15233.64
+}
+},
+{
+"f": "2019-05-29",
+"t": 2,
+"u": "https://www.parcan.es/composicion/diputados/diputado/09036/declaracion_bienes/",
+"oi": "local",
+"o": "Parlamento de Canarias, IX legislatura",
+"oc": "Legislatura IX",
+"ren": [
+{
+"k": "salario",
+"d": "Diputado y portavoz adjunto",
+"v": 53724.0
+}
+],
+"civ": "Casado",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Santa Cruz de Tenerife",
+"l": "La Laguna",
+"y": 2006,
+"pc": 50.0,
+"h": "compra",
+"q": "Vivienda unifamiliar"
+}
+],
+"val": [
+{
+"d": "Metabolismo SL, 10 % del capital",
+"v": 1200.0
+},
+{
+"d": "IMC SL, 10 % del capital",
+"v": 1200.0
+}
+],
+"otros": [],
+"veh": [
+{
+"d": "Volkswagen Touareg",
+"y": 2007
+},
+{
+"d": "Volkswagen Escarabajo",
+"y": 1973
+}
+],
+"pre": [
+{
+"d": "Préstamo hipotecario (50 %)",
+"y": 2006,
+"c": 202000.0,
+"p": 128000.0
+}
+],
+"dep": null,
+"irpf": 11247.0
+},
+"m": {
+"dep": null,
+"inv": 2400.0,
+"deu": 128000.0,
+"inm": 1,
+"viv": 1,
+"veh": 2,
+"irpf": 11247.0
+}
+},
+{
+"f": "2019-07-02",
+"t": 0,
+"u": "https://www.parcan.es/composicion/diputados/diputado/10050/declaracion_bienes/",
+"oi": "local",
+"o": "Parlamento de Canarias, X legislatura",
+"oc": "Legislatura X",
+"ren": [
+{
+"k": "salario",
+"d": "Retribuciones como diputado",
+"v": 55828.32
+}
+],
+"civ": "Casado",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Santa Cruz de Tenerife",
+"l": "La Laguna",
+"y": 2006,
+"pc": 50.0,
+"h": "compra",
+"q": "Vivienda unifamiliar"
+}
+],
+"val": [
+{
+"d": "Metabolismo SL, 10 % del capital",
+"v": 400.0
+}
+],
+"otros": [],
+"veh": [
+{
+"d": "Volkswagen Touareg",
+"y": 2007
+},
+{
+"d": "Volkswagen Escarabajo",
+"y": 1973
+}
+],
+"pre": [
+{
+"d": "Hipotecario (50 %)",
+"y": 2006,
+"c": 202429.17,
+"p": 128270.63
+}
+],
+"dep": null,
+"irpf": 11247.0
+},
+"m": {
+"dep": null,
+"inv": 400.0,
+"deu": 128270.63,
+"inm": 1,
+"viv": 1,
+"veh": 2,
+"irpf": 11247.0
+}
+},
+{
+"f": "2021-07-30",
+"t": 1,
+"u": "https://www.parcan.es/composicion/diputados/diputado/10050/declaracion_bienes/",
+"oi": "local",
+"o": "Parlamento de Canarias, X legislatura",
+"oc": "Legislatura X",
+"ren": [],
+"no": "Solo recoge lo que cambió: una vivienda comprada en mayo de 2021 y 12.000 € al año de alquiler"
+},
+{
+"f": "2023-05-04",
+"t": 2,
+"u": "https://www.parcan.es/files/diputados/10L/050/10050declabienes-3.pdf",
+"oi": "local",
+"o": "Parlamento de Canarias, X legislatura",
+"oc": "Legislatura X",
+"ren": [
+{
+"k": "salario",
+"d": "Parlamento de Canarias",
+"v": 80791.34
+},
+{
+"k": "otras",
+"d": "Alquileres",
+"v": 7954.0
+}
+],
+"civ": "Casado",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Santa Cruz de Tenerife",
+"l": "La Laguna",
+"y": 2006,
+"pc": 50.0,
+"h": "compra",
+"q": "Vivienda unifamiliar"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Santa Cruz de Tenerife",
+"l": "Santa Cruz de Tenerife",
+"y": 2020,
+"pc": 100.0,
+"h": "compra",
+"q": "Piso"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Volkswagen Touareg",
+"y": 2007
+},
+{
+"d": "Volkswagen Escarabajo",
+"y": 1973
+}
+],
+"pre": [
+{
+"d": "Crédito hipotecario CaixaBank (50 %)",
+"y": 2006,
+"c": 202429.0,
+"p": 99261.0
+},
+{
+"d": "Sabadell",
+"y": 2020,
+"c": 108000.0,
+"p": 98587.0
+}
+],
+"dep": {
+"d": "Cuentas",
+"v": 80000.0
+},
+"irpf": 24232.0
+},
+"m": {
+"dep": 80000.0,
+"inv": null,
+"deu": 197848.0,
+"inm": 2,
+"viv": 2,
+"veh": 2,
+"irpf": 24232.0
+}
+}
+],
+"canarias/lucia-olga-tejera-rodriguez": [
+{
+"f": "2019-07-02",
+"t": 0,
+"u": "https://www.parcan.es/files/diputados/10L/025/10025declabienes-1.pdf",
+"oi": "local",
+"o": "Parlamento de Canarias, X legislatura",
+"oc": "Legislatura X",
+"ren": [
+{
+"k": "salario",
+"d": "Consejera",
+"v": 36146.29
+},
+{
+"k": "otras",
+"d": "Pensión",
+"v": 16950.56
+},
+{
+"k": "salario",
+"d": "Asistencias en el Cabildo",
+"v": 3302.48
+},
+{
+"k": "otras",
+"d": "Alquiler de una vivienda",
+"v": 4800.0
+}
+],
+"civ": "Viuda",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Las Palmas",
+"y": 1988,
+"h": "autoconstrucción"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Las Palmas",
+"y": 2009
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Las Palmas",
+"y": 1999
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Honda"
+},
+{
+"d": "Toyota"
+}
+],
+"pre": [],
+"dep": {
+"d": "Cuenta en Bankia",
+"v": 20005.35
+},
+"irpf": 15853.71
+},
+"m": {
+"dep": 20005.35,
+"inv": null,
+"deu": null,
+"inm": 3,
+"viv": 3,
+"veh": 2,
+"irpf": 15853.71
+}
+},
+{
+"f": "2023-05-08",
+"t": 2,
+"u": "https://www.parcan.es/files/diputados/10L/025/10025declabienes-2.pdf",
+"oi": "local",
+"o": "Parlamento de Canarias, X legislatura",
+"oc": "Legislatura X",
+"ren": [
+{
+"k": "salario",
+"d": "Comunidad Autónoma de Canarias",
+"v": 58338.42
+},
+{
+"k": "otras",
+"d": "Instituto Nacional de la Seguridad Social",
+"v": 21097.58
+},
+{
+"k": "otras",
+"d": "Sin concepto en el documento",
+"v": 4938.0
+},
+{
+"k": "otras",
+"d": "Alquiler",
+"v": 4400.0
+}
+],
+"civ": "Viuda",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Las Palmas",
+"y": 1988,
+"h": "autoconstrucción"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Las Palmas",
+"y": 2009
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Las Palmas",
+"y": 1999
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Honda"
+}
+],
+"pre": [],
+"dep": {
+"d": "Cuenta en CaixaBank",
+"v": 20680.2
+},
+"irpf": 25165.14
+},
+"m": {
+"dep": 20680.2,
+"inv": null,
+"deu": null,
+"inm": 3,
+"viv": 3,
+"veh": 1,
+"irpf": 25165.14
+}
+}
+],
+"canarias/vidina-espino-ramirez": [
+{
+"f": "2019-07-02",
+"t": 0,
+"u": "https://www.parcan.es/files/diputados/10L/020/10020declabienes-1.pdf",
+"oi": "local",
+"o": "Parlamento de Canarias, X legislatura",
+"oc": "Legislatura X",
+"ren": [
+{
+"k": "salario",
+"d": "Antena 3 y Universidad Fernando Pessoa Canarias",
+"v": 32491.8
+},
+{
+"k": "intereses",
+"d": "Cuenta corriente",
+"v": 70.48
+},
+{
+"k": "salario",
+"d": "Presentadora de eventos",
+"v": 4852.0
+},
+{
+"k": "otras",
+"d": "Alquiler de una vivienda",
+"v": 3210.0
+}
+],
+"civ": "Casada",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Las Palmas",
+"y": 2006,
+"pc": 50.0,
+"h": "compra",
+"d": "gananciales"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Las Palmas",
+"y": 2010,
+"pc": 50.0,
+"h": "compra",
+"d": "gananciales"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Fiat 500",
+"y": 2015
+}
+],
+"pre": [
+{
+"d": "Hipotecario EVO Banco (50 %)",
+"y": 2006,
+"c": 180000.0,
+"p": 127915.76
+},
+{
+"d": "Hipotecario EVO Banco (50 %)",
+"y": 2010,
+"c": 174000.0,
+"p": 147591.72
+}
+],
+"dep": {
+"d": "Cuenta en EVO Banco",
+"v": 41424.52
+},
+"irpf": 6700.26
+},
+"m": {
+"dep": 41424.52,
+"inv": null,
+"deu": 275507.48,
+"inm": 2,
+"viv": 2,
+"veh": 1,
+"irpf": 6700.26
+}
+},
+{
+"f": "2023-05-10",
+"t": 2,
+"u": "https://www.parcan.es/files/diputados/10L/020/10020declabienes-2.pdf",
+"oi": "local",
+"o": "Parlamento de Canarias, X legislatura",
+"oc": "Legislatura X",
+"ren": [
+{
+"k": "salario",
+"d": "Diputada y portavoz del Grupo Mixto",
+"v": 65301.0
+},
+{
+"k": "salario",
+"d": "Universidad Fernando Pessoa Canarias",
+"v": 9069.0
+}
+],
+"civ": "Casada",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Las Palmas",
+"y": 2006,
+"pc": 50.0,
+"h": "compra",
+"d": "gananciales"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Las Palmas",
+"y": 2010,
+"pc": 50.0,
+"h": "compra",
+"d": "gananciales"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Fiat 500",
+"y": 2023
+}
+],
+"pre": [
+{
+"d": "Hipotecario EVO Banco (50 %)",
+"y": 2006,
+"c": 180000.0,
+"p": 105925.49
+},
+{
+"d": "Hipotecario EVO Banco (50 %)",
+"y": 2010,
+"c": 174000.0,
+"p": 131795.56
+},
+{
+"d": "Crédito al consumo",
+"y": 2023,
+"c": 5192.3,
+"p": 4905.91
+}
+],
+"dep": {
+"d": "Cuenta en EVO Banco",
+"v": 41221.64
+},
+"irpf": 21284.0
+},
+"m": {
+"dep": 41221.64,
+"inv": null,
+"deu": 242626.96,
+"inm": 2,
+"viv": 2,
+"veh": 1,
+"irpf": 21284.0
+}
+}
+],
+"canarias/oswaldo-betancort-garcia": [
+{
+"f": "2019-07-02",
+"t": 0,
+"u": "https://www.parcan.es/files/diputados/10L/026/10026declabienes-1.pdf",
+"oi": "local",
+"o": "Parlamento de Canarias, X legislatura",
+"oc": "Legislatura X",
+"ren": [
+{
+"k": "salario",
+"d": "Alcalde de Teguise, al mes",
+"v": 2874.43
+}
+],
+"civ": "Casado",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Las Palmas",
+"l": "Teguise",
+"y": 2005,
+"pc": 50.0
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Las Palmas",
+"l": "Yaiza",
+"y": 2011,
+"pc": 50.0,
+"h": "donación"
+}
+],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [
+{
+"d": "Préstamo hipotecario",
+"y": 2005,
+"c": 350000.0,
+"p": 271112.74
+},
+{
+"d": "Préstamo hipotecario",
+"y": 2012,
+"c": 141000.0,
+"p": 114347.79
+}
+],
+"dep": null,
+"irpf": null
+},
+"nt": "En vez de lo pagado por IRPF en el año pone 1.253,71 €, que parece la retención de un mes.",
+"m": {
+"dep": null,
+"inv": null,
+"deu": 385460.53,
+"inm": 2,
+"viv": 2,
+"veh": 0,
+"irpf": null
+}
+},
+{
+"f": "2023-05-02",
+"t": 2,
+"u": "https://www.parcan.es/files/diputados/10L/026/10026declabienes-2.pdf",
+"oi": "local",
+"o": "Parlamento de Canarias, X legislatura",
+"oc": "Legislatura X",
+"ren": [
+{
+"k": "salario",
+"d": "Alcalde de Teguise, al mes",
+"v": 3011.19
+},
+{
+"k": "salario",
+"d": "Asistencia a plenos y comisiones",
+"v": 600.0
+}
+],
+"civ": "Casado",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Las Palmas",
+"l": "Teguise",
+"y": 2005,
+"pc": 50.0
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Las Palmas",
+"l": "Yaiza",
+"y": 2011,
+"pc": 50.0,
+"h": "donación"
+}
+],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [
+{
+"d": "Préstamo hipotecario",
+"y": 2005,
+"c": 350000.0,
+"p": 236556.06
+},
+{
+"d": "Préstamo hipotecario",
+"y": 2012,
+"c": 141000.0,
+"p": 94709.97
+},
+{
+"d": "Préstamo del vehículo",
+"y": 2019,
+"c": 18000.0,
+"p": 6292.49
+}
+],
+"dep": null,
+"irpf": null
+},
+"nt": "En vez de lo pagado por IRPF en el año pone 1.368,25 €, que parece la retención de un mes.",
+"m": {
+"dep": null,
+"inv": null,
+"deu": 337558.52,
+"inm": 2,
+"viv": 2,
+"veh": 0,
+"irpf": null
+}
+}
+],
+"canarias/jose-alberto-diaz-estebanez-leon": [
+{
+"f": "2019-07-02",
+"t": 0,
+"u": "https://www.parcan.es/files/diputados/10L/035/10035declabienes-1.pdf",
+"oi": "local",
+"o": "Parlamento de Canarias, X legislatura",
+"oc": "Legislatura X",
+"ren": [
+{
+"k": "salario",
+"d": "Sueldo",
+"v": 57360.05
+}
+],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1,
+"garaje": 1
+},
+"p": "Santa Cruz de Tenerife",
+"y": 2012,
+"pc": 50.0
+},
+{
+"t": {
+"vivienda": 1,
+"garaje": 1
+},
+"p": "Santa Cruz de Tenerife",
+"y": 2007,
+"pc": 50.0
+},
+{
+"t": {
+"vivienda": 1,
+"garaje": 1
+},
+"p": "Santa Cruz de Tenerife",
+"y": 2001,
+"pc": 20.0
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Mercedes A 180",
+"y": 2018
+}
+],
+"pre": [
+{
+"d": "Préstamo hipotecario",
+"y": 2012,
+"c": 264000.0,
+"p": 167318.37
+}
+],
+"dep": {
+"d": "Cuentas",
+"v": 25000.0
+},
+"irpf": 13135.84
+},
+"m": {
+"dep": 25000.0,
+"inv": null,
+"deu": 167318.37,
+"inm": 6,
+"viv": 3,
+"veh": 1,
+"irpf": 13135.84
+}
+},
+{
+"f": "2023-04-04",
+"t": 2,
+"u": "https://www.parcan.es/composicion/diputados/diputado/10035/declaracion_bienes/",
+"oi": "local",
+"o": "Parlamento de Canarias, X legislatura",
+"oc": "Legislatura X",
+"ren": [
+{
+"k": "salario",
+"d": "Sueldo",
+"v": 51676.14
+}
+],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1,
+"garaje": 1
+},
+"p": "Santa Cruz de Tenerife",
+"y": 2012,
+"pc": 50.0
+},
+{
+"t": {
+"vivienda": 1,
+"garaje": 1
+},
+"p": "Santa Cruz de Tenerife",
+"y": 2007,
+"pc": 50.0
+},
+{
+"t": {
+"vivienda": 1,
+"garaje": 1
+},
+"p": "Santa Cruz de Tenerife",
+"y": 2001,
+"pc": 25.0
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Mercedes A 180",
+"y": 2018
+}
+],
+"pre": [
+{
+"d": "Préstamo hipotecario",
+"y": 2012,
+"c": 264000.0,
+"p": 135122.78
+}
+],
+"dep": {
+"d": "Cuentas",
+"v": 27000.0
+},
+"irpf": 11926.84
+},
+"m": {
+"dep": 27000.0,
+"inv": null,
+"deu": 135122.78,
+"inm": 6,
+"viv": 3,
+"veh": 1,
+"irpf": 11926.84
+}
+}
+],
 "cataluna/francesc-jesus-becerra-ramirez": [
 {
 "f": "2026-07-15",
@@ -1607,7 +8191,7 @@
 "irpf": null
 },
 "nd": 2,
-"ob": "También declara la mitad de una comunidad de bienes, de una sociedad limitada y de una sociedad civil, sin decir cuánto valen.",
+"nt": "También declara la mitad de una comunidad de bienes, de una sociedad limitada y de una sociedad civil, sin decir cuánto valen.",
 "m": {
 "dep": null,
 "inv": null,
@@ -1962,7 +8546,7 @@
 "irpf": null
 },
 "nd": 1,
-"ob": "También declara el usufructo de 1.532,75 acciones de una sociedad familiar, heredado en 2021, sin decir cuánto valen.",
+"nt": "También declara el usufructo de 1.532,75 acciones de una sociedad familiar, heredado en 2021, sin decir cuánto valen.",
 "m": {
 "dep": 7920.09,
 "inv": null,
@@ -3270,7 +9854,7 @@
 "irpf": null
 },
 "nd": 1,
-"ob": "Al lado de la casa apunta una carga de 1.891 € y al lado del piso otra de 409,36 €, sin decir si es lo que queda por pagar.",
+"nt": "Al lado de la casa apunta una carga de 1.891 € y al lado del piso otra de 409,36 €, sin decir si es lo que queda por pagar.",
 "m": {
 "dep": 5000.0,
 "inv": null,
@@ -4692,7 +11276,7 @@
 },
 "irpf": 18300.84
 },
-"ob": "Las cifras son el valor total, sin tener en cuenta el régimen de gananciales.",
+"nt": "Las cifras son el valor total, sin tener en cuenta el régimen de gananciales.",
 "m": {
 "dep": 5868.48,
 "inv": 13775.06,
@@ -4775,7 +11359,7 @@
 },
 "irpf": 22442.79
 },
-"ob": "Las cifras son el valor total, sin tener en cuenta el régimen de gananciales. Tiene pendiente de repartir una herencia, con una base de 151.741,22 €.",
+"nt": "Las cifras son el valor total, sin tener en cuenta el régimen de gananciales. Tiene pendiente de repartir una herencia, con una base de 151.741,22 €.",
 "m": {
 "dep": 5199.17,
 "inv": null,
@@ -5330,7 +11914,7 @@
 },
 "irpf": 9853.68
 },
-"ob": "El coche lo financia con Volkswagen Bank a 4 años, con opción de futuro. No pone cuánto debe.",
+"nt": "El coche lo financia con Volkswagen Bank a 4 años, con opción de futuro. No pone cuánto debe.",
 "m": {
 "dep": 4593.85,
 "inv": null,
@@ -6225,7 +12809,7 @@
 },
 "irpf": 20054.98
 },
-"ob": "Adjunta los documentos del impuesto de sucesiones de una herencia.",
+"nt": "Adjunta los documentos del impuesto de sucesiones de una herencia.",
 "m": {
 "dep": 24172.28,
 "inv": null,

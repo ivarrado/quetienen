@@ -172,3 +172,929 @@ R s Diputado en el Parlamento de Canarias=73178.03
 I v;Santa Cruz de Tenerife:Vallehermoso;;;;;Casa en El Cercado
 C Cuenta en La Caixa=21503.12
 V 2022;Honda CB 1000R (moto)
+=Parlamento de Canarias, X legislatura|Legislatura X|https://www.parcan.es|
+@canarias/jose-miguel-barragan-cabrera
+#2019-07-02|0|https://www.parcan.es/files/diputados/10L/014/10014declabienes-1.pdf|Divorciado|Separación de bienes|18824.21
+R s Consejero de Presidencia, Justicia e Igualdad=63672.65
+R o Seguro de vida y operaciones de capitalización=1420.15
+P Tarjeta Visa;;;1217.81
+P Crédito para la compra del Volkswagen Polo, Sabadell Consumer;2018;15155.64;10426.76
+N El documento publicado no incluye la hoja de inmuebles, cuentas y vehículos.
+=Parlamento de Canarias, X legislatura|Legislatura X|https://www.parcan.es|
+@canarias/jose-miguel-barragan-cabrera
+#2023-03-29|2|https://www.parcan.es/files/diputados/10L/014/10014declabienes-2.pdf|Pareja de hecho|Separación de bienes|19590.48
+R s Diputado y portavoz del Grupo Nacionalista Canario=65301.70
+C Cuenta corriente=5900
+V 2018;Volkswagen Polo
+O Póliza de ahorro Generali Equilibrio Protección=13279.38
+P Crédito para la compra del Volkswagen Polo, Sabadell Consumer;2018;15155.64;1019.72
+=Parlamento de Canarias, X legislatura|Legislatura X|https://www.parcan.es|
+@canarias/nieves-lady-barreto-hernandez
+#2019-07-02|0|https://www.parcan.es/files/diputados/10L/058/10058declabienes-1.pdf|Casada|Separación de bienes|-662.75
+R s Consejera de Política Territorial, Sostenibilidad y Seguridad=66736.40
+I v;Santa Cruz de Tenerife;2017;50;;;Apartamento
+I v*2;Santa Cruz de Tenerife;2016;100;herencia
+I v;Santa Cruz de Tenerife;2016;33;herencia
+I r;Santa Cruz de Tenerife;2016;33;herencia;;Terrenos. No dice cuántos;r
+C Tres cuentas en BBVA y Caja 7=5300
+V ;Volkswagen Tiguan
+O Plan de pensiones Zurich=7180.78
+O Plan de jubilación BBVA=1290.74
+P Préstamo vivienda;2018;20000;18300
+=Parlamento de Canarias, X legislatura|Legislatura X|https://www.parcan.es|
+@canarias/nieves-lady-barreto-hernandez
+#2023-04-26|2|https://www.parcan.es/files/diputados/10L/058/10058declabienes-2.pdf|Casada|Separación de bienes|12236.94
+R s Diputada en el Parlamento de Canarias=44122.64
+I v;Santa Cruz de Tenerife;2017;50;;;Apartamento
+I v;Santa Cruz de Tenerife;2023;64;;;Apartamento
+I v;Santa Cruz de Tenerife;2016;100;herencia
+I v;Santa Cruz de Tenerife;2016;33;herencia
+I r;Santa Cruz de Tenerife;2016;33;herencia;;Terrenos. No dice cuántos;r
+C Cuentas en BBVA y Caja 7=5200
+O Plan de pensiones Zurich=10000
+O Plan de jubilación BBVA=2674
+P Préstamo vivienda;2018;20000;10651
+P Hipoteca;2023;138000;136000
+=Parlamento de Canarias, IX legislatura|Legislatura IX|https://www.parcan.es|
+@canarias/socorro-beato-castellano
+#2015-06-23|0|https://www.parcan.es/files/diputados/9L/004/09004declabienes-1.pdf|Divorciada||17183.59
+R s Rendimientos del trabajo=49248.30
+R i Imposición a plazo fijo=10.24
+I v;Santa Cruz de Tenerife;2002;;compra;;Dúplex
+I g*2;Santa Cruz de Tenerife;2002;;compra
+I t*3;Santa Cruz de Tenerife;2002;;compra
+I v;Santa Cruz de Tenerife;2006;;compra
+C Plazo fijo y cuenta corriente=21731.61
+V 2005;Volkswagen Polo Adventure
+O Mutualidad de la Abogacía, ahorro=23461.10
+O ~Seguros de vida=119000
+P Préstamo hipotecario Bankinter;2002;204344.12;106862.23
+P Préstamo hipotecario Bankinter;2006;69000;39826.18
+=Parlamento de Canarias, IX legislatura|Legislatura IX|https://www.parcan.es|
+@canarias/socorro-beato-castellano
+#2019-05-29|2|https://www.parcan.es/files/diputados/9L/004/09004declabienes-2.pdf|Divorciada||15690.23
+R s Rendimientos del trabajo=47023.15
+R i Cuentas bancarias=66.54
+I v;Santa Cruz de Tenerife;2006;;compra
+C Cuenta corriente=461026.77
+V 2017;Turismo
+O Mutualidad de la Abogacía, ahorro=36386.31
+P Préstamo hipotecario Bankinter;2006;69000;24113.03
+=Parlamento de Canarias, X legislatura|Legislatura X|https://www.parcan.es|
+@canarias/socorro-beato-castellano
+#2019-07-02|0|https://www.parcan.es/files/diputados/10L/009/10009declabienes-1.pdf|Divorciada||15690.23
+R s Rendimientos del trabajo=47023.15
+R i Cuentas bancarias=66.54
+I v;Santa Cruz de Tenerife;2006;;compra
+C Cuenta corriente=463783.34
+V 2017;Turismo
+O Mutualidad de la Abogacía, ahorro=36654.69
+P Préstamo hipotecario Bankinter;2006;69000;23781.38
+=Parlamento de Canarias, X legislatura|Legislatura X|https://www.parcan.es|
+@canarias/socorro-beato-castellano
+#2023-03-30|2|https://www.parcan.es/files/diputados/10L/009/10009declabienes-2.pdf|Casada|Separación de bienes|17742.88
+R s Rendimientos del trabajo=49125.76
+I v+g+t;Santa Cruz de Tenerife;2021;;compra;;Parcela con vivienda, garaje y trasteros
+I v;Santa Cruz de Tenerife;2006;;compra
+C Cuenta corriente=7636.22
+V 2017;Turismo
+O Mutualidad de la Abogacía, ahorro=49457.32
+P Préstamo hipotecario Bankinter;2006;69000;8773.97
+P Préstamo hipotecario Bankinter;2021;280000;259353.33
+=Parlamento de Canarias, IX legislatura|Legislatura IX|https://www.parcan.es|
+@canarias/mario-cabrera-gonzalez
+#2015-06-23|0|https://www.parcan.es/composicion/diputados/diputado/09060/declaracion_bienes/|Casado|Gananciales|20181.72
+R s Cabildo Insular de Fuerteventura=47274.18
+R s Mutua de Accidentes de Canarias=1515.25
+R s Federación Canaria de Islas=1661.82
+R s Consejo Insular de Aguas=150.25
+I v;Las Palmas:Puerto del Rosario;1995;;;;Vivienda familiar
+I v;Las Palmas:Puerto del Rosario;;;;;Vivienda tradicional
+V 2006;Toyota Land Cruiser
+V 2004;Toyota Avensis
+P Préstamo hipotecario;2007;128400;84060
+=Parlamento de Canarias, IX legislatura|Legislatura IX|https://www.parcan.es|
+@canarias/mario-cabrera-gonzalez
+#2019-06-06|2|https://www.parcan.es/composicion/diputados/diputado/09060/declaracion_bienes/|Casado|Gananciales|1020.81
+R s Percepciones salariales=65221.43
+R s Trienios del Cabildo de Fuerteventura=4209.60
+I v;Las Palmas:Puerto del Rosario;2004;50
+I v;Las Palmas:Puerto del Rosario;1995;;;;Vivienda habitual
+I v;Las Palmas:Puerto del Rosario;2016;;;;Vivienda tradicional
+V 2006;Toyota Land Cruiser
+V 2004;Toyota Avensis
+P Préstamo hipotecario;2007;128400;56645.63
+=Parlamento de Canarias, X legislatura|Legislatura X|https://www.parcan.es|
+@canarias/mario-cabrera-gonzalez
+#2019-07-02|0|https://www.parcan.es/files/diputados/10L/002/10002declabienes-1.pdf|Casado|Gananciales|1020.81
+R s Percepciones salariales=65221.43
+R s Trienios del Cabildo de Fuerteventura=4209.60
+I v;Las Palmas:Puerto del Rosario;2004;50
+I v;Las Palmas:Puerto del Rosario;1995;;;;Vivienda habitual
+I v;Las Palmas:Puerto del Rosario;2016;;;;Vivienda tradicional
+V 2006;Toyota Land Cruiser
+V 2004;Toyota Avensis
+P Préstamo hipotecario;2007;128400;56645.63
+=Parlamento de Canarias, X legislatura|Legislatura X|https://www.parcan.es|
+@canarias/mario-cabrera-gonzalez
+#2023-04-27|2|https://www.parcan.es/files/diputados/10L/002/10002declabienes-2.pdf|Casado|Gananciales|-1495.92
+R s Percepciones salariales=52848.46
+I v;Las Palmas;2004;;compra;gananciales
+I v*2;Las Palmas;2020;;herencia
+I v;Las Palmas;1995;;compra;gananciales;Vivienda habitual
+I v;Las Palmas;2016;;compra;gananciales
+V 2006;Toyota Land Cruiser
+V 2004;Toyota Avensis
+P Préstamo hipotecario;2007;128400;28595.88
+=Parlamento de Canarias, IX legislatura|Legislatura IX|https://www.parcan.es|
+@canarias/fernando-clavijo-batlle
+#2015-06-23|0|https://www.parcan.es/files/diputados/9L/002/09002declabienes-1.pdf|Casado|Gananciales|
+R s Alcalde de La Laguna=42000
+I v;Santa Cruz de Tenerife;2007;50;;;Vivienda habitual
+I l;Santa Cruz de Tenerife;;33;;;Local comercial familiar
+C Cuenta corriente=28000
+P Crédito hipotecario (50 %);2007;330000;227000
+=Parlamento de Canarias, IX legislatura|Legislatura IX|https://www.parcan.es|
+@canarias/fernando-clavijo-batlle
+#2019-06-05|2|https://www.parcan.es/files/diputados/9L/002/09002declabienes-2.pdf|Casado|Gananciales|24581.49
+R s Presidente del Gobierno de Canarias=77746.16
+I v;Santa Cruz de Tenerife;2007;50;compra;;Vivienda habitual
+I l;Santa Cruz de Tenerife;1992;33;compra;;Local comercial familiar
+I v;Santa Cruz de Tenerife;2018;50;compra
+C Cuenta corriente=15000
+V 2015;Lexus
+V 2018;Mini Cooper
+P Crédito hipotecario (50 %);2007;330000;191477
+P Crédito hipotecario (50 %);2018;80000;79716
+=Parlamento de Canarias, X legislatura|Legislatura X|https://www.parcan.es|
+@canarias/fernando-clavijo-batlle
+#2019-07-02|0|https://www.parcan.es/files/diputados/10L/013/10013declabienes-1.pdf|Casado|Gananciales|24581.49
+R s Presidente del Gobierno de Canarias=77746.16
+I v;Santa Cruz de Tenerife;2007;50;compra;;Vivienda habitual
+I l;Santa Cruz de Tenerife;1992;33;compra;;Local comercial familiar
+I v;Santa Cruz de Tenerife;2018;50;compra
+C Cuenta corriente=15000
+V 2015;Lexus
+V 2018;Mini Cooper
+=Parlamento de Canarias, X legislatura|Legislatura X|https://www.parcan.es|
+@canarias/fernando-clavijo-batlle
+#2019-08-01|1|https://www.parcan.es/files/diputados/10L/013/10013declabienes-2.pdf|Casado|Gananciales|24581.49
+R s Presidente del Gobierno de Canarias=77746.16
+I v;Santa Cruz de Tenerife;2007;50;compra;;Vivienda habitual
+I l;Santa Cruz de Tenerife;1992;33;compra;;Local comercial familiar
+I v;Santa Cruz de Tenerife;2018;50;compra
+C Cuenta corriente=15000
+V 2015;Lexus
+V 2018;Mini Cooper
+=Parlamento de Canarias, X legislatura|Legislatura X|https://www.parcan.es|
+@canarias/jonathan-de-felipe-lorenzo
+#2019-07-02|0|https://www.parcan.es/files/diputados/10L/059/10059declabienes-1.pdf|Casado|Gananciales|9111.16
+R s Alcalde de Breña Alta=33871.57
+C Cuentas=5000
+V 2013;Volkswagen Cabriolet GTI
+V 2016;Volkswagen Tiguan 2.0 TDI
+O ~Previsión social de la Mutualidad de la Abogacía (pone «hasta 120.000 €»)=120000
+P Préstamo de Caja Siete;;;32800
+=Parlamento de Canarias, X legislatura|Legislatura X|https://www.parcan.es|
+@canarias/jonathan-de-felipe-lorenzo
+#2023-05-22|2|https://www.parcan.es/files/diputados/10L/059/10059declabienes-2.pdf|Casado|Gananciales|13372.05
+R s Percepciones como diputado=49445.71
+C Cuentas en Caja Siete y BBVA=7550
+V 2013;Volkswagen Cabriolet GTI
+V 2016;Volkswagen Tiguan 2.0 TDI
+O ~Previsión social de la Mutualidad de la Abogacía (pone «hasta 120.000 €»)=120000
+P Caja Siete;2019;34000;17948.22
+P Caja Siete;2021;4500;1996.08
+P Caja Siete;2022;7000;6692.22
+=Parlamento de Canarias, X legislatura|Legislatura X|https://www.parcan.es|
+@canarias/jana-maria-gonzalez-alonso
+#2019-07-02|0|https://www.parcan.es/files/diputados/10L/029/10029declabienes-1.pdf|Soltera||
+C Cuenta corriente=1064
+=Parlamento de Canarias, X legislatura|Legislatura X|https://www.parcan.es|
+@canarias/jana-maria-gonzalez-alonso
+#2023-04-19|2|https://www.parcan.es/files/diputados/10L/029/10029declabienes-2.pdf|Soltera||12159.40
+R s Parlamento de Canarias=51676.14
+C Cuenta corriente=59116.65
+V 2019;Seat Arona
+=Parlamento de Canarias, IX legislatura|Legislatura IX|https://www.parcan.es|
+@canarias/luis-alberto-campos-jimenez
+#2015-06-23|0|https://www.parcan.es/files/diputados/9L/038/09038declabienes-1.pdf|Casado|Gananciales|7862.18
+R s Concejal=30845.32
+R i Cuentas en Bankia e ING=3.33
+I r;Las Palmas;2008;60;compra;;Solar
+C Cuentas en Bankia e ING=59.29
+V 2008;Mercedes
+O Plan de pensiones=1200
+N Paga 8.400 € al año de pensión de alimentos.
+=Parlamento de Canarias, IX legislatura|Legislatura IX|https://www.parcan.es|
+@canarias/luis-alberto-campos-jimenez
+#2019-05-29|2|https://www.parcan.es/composicion/diputados/diputado/09038/declaracion_bienes/|Casado|Gananciales|12420.71
+R s Diputado=41502.03
+R i Cuenta en ING=0.10
+C Cuentas en Bankia e ING=1113.38
+V 2015;Toyota Auris híbrido
+O Plan de pensiones=4017.63
+P Préstamo personal Bankia;2018;6000;1056.80
+P Préstamo del vehículo;2015;14318.67;993.47
+N Paga 7.800 € al año de pensión de alimentos.
+=Parlamento de Canarias, X legislatura|Legislatura X|https://www.parcan.es|
+@canarias/luis-alberto-campos-jimenez
+#2019-07-02|0|https://www.parcan.es/composicion/diputados/diputado/10046/declaracion_bienes/|Casado|Gananciales|12420.71
+R s Diputado=41502.03
+R i Cuenta en ING=0.10
+V 2015;Toyota Auris híbrido
+O Plan de pensiones=4050.01
+P Préstamo personal Bankia;2018;6000;707.15
+P Préstamo del vehículo;2015;14318.67;663.88
+N Paga 7.800 € al año de pensión de alimentos.
+=Parlamento de Canarias, X legislatura|Legislatura X|https://www.parcan.es|
+@canarias/luis-alberto-campos-jimenez
+#2023-04-17|2|https://www.parcan.es/files/diputados/10L/046/10046declabienes-2.pdf|Casado|Separación de bienes|14272.29
+R s Diputado=45658.22
+R i Cuenta en ING=1.85
+C Cuentas en La Caixa e ING=6667.10
+V 2015;Toyota Auris híbrido
+O Plan de pensiones ING=11592.40
+N Paga 6.000 € al año de pensión de alimentos.
+=Parlamento de Canarias, IX legislatura|Legislatura IX|https://www.parcan.es|
+@canarias/esther-gonzalez-gonzalez
+#2015-06-23|0|https://www.parcan.es/files/diputados/9L/023/09023declabienes-1.pdf|Divorciada||16106.27
+R s Salario=39750.94
+R i Depósito=286.59
+I v;Santa Cruz de Tenerife;1994
+I g;Santa Cruz de Tenerife;1994
+C Depósito=41400
+V 2002;Turismo
+=Parlamento de Canarias, IX legislatura|Legislatura IX|https://www.parcan.es|
+@canarias/esther-gonzalez-gonzalez
+#2019-05-29|2|https://www.parcan.es/files/diputados/9L/023/09023declabienes-2.pdf|Divorciada||17063.36
+R s Salario=45163.79
+R i Depósito=0.02
+I v;Santa Cruz de Tenerife;1994
+I g;Santa Cruz de Tenerife;1994
+V 2002;Turismo
+=Parlamento de Canarias, X legislatura|Legislatura X|https://www.parcan.es|
+@canarias/esther-gonzalez-gonzalez
+#2019-07-02|0|https://www.parcan.es/files/diputados/10L/016/10016declabienes-1.pdf|Divorciada||17516.08
+R s Diputada del Parlamento de Canarias=45704.21
+R i Depósito=0.01
+I v;Santa Cruz de Tenerife;1994
+I g;Santa Cruz de Tenerife;1994
+=Parlamento de Canarias, X legislatura|Legislatura X|https://www.parcan.es|
+@canarias/esther-gonzalez-gonzalez
+#2023-03-31|2|https://www.parcan.es/files/diputados/10L/016/10016declabienes-2.pdf|Divorciada||16879.78
+R s Diputada del Parlamento de Canarias=45704.21
+R i Depósito=0.01
+I v;Santa Cruz de Tenerife;1994
+I g;Santa Cruz de Tenerife;1994
+V 2002;Volkswagen Passat
+=Parlamento de Canarias, X legislatura|Legislatura X|https://www.parcan.es|
+@canarias/carmen-rosa-hernandez-jorge
+#2019-07-02|0|https://www.parcan.es/files/diputados/10L/022/10022declabienes-1.pdf|Casada|Gananciales|12410.01
+R s Alcaldesa de Telde=54092.22
+R s Consejera de Aguas de Telde=1202
+R s Comunidad Autónoma de Canarias=54.96
+I v;Las Palmas;1999;;compra
+C Cuenta corriente=248.51
+A Bienes cotizados=2070.41
+V 2007;Skoda Octavia
+V 2007;Peugeot 207
+P Hipotecario;2007;190628.58;128767.47
+P Personal;2019;21500;21044.31
+=Parlamento de Canarias, X legislatura|Legislatura X|https://www.parcan.es|
+@canarias/carmen-rosa-hernandez-jorge
+#2023-04-27|2|https://www.parcan.es/files/diputados/10L/022/10022declabienes-2.pdf|Casada|Gananciales|20347.49
+R s Diputada del Parlamento de Canarias=48570.26
+R s Ayuntamiento de Telde=2400
+R s Aguas de Telde=721.20
+I v;Las Palmas;2020;;compra
+A Bienes cotizados=2052.49
+V 2007;Peugeot 207
+P Hipotecario;2020;283300;258980.48
+P Personal;2019;21500;8432.15
+=Parlamento de Canarias, X legislatura|Legislatura X|https://www.parcan.es|
+@canarias/manuel-dominguez-gonzalez
+#2019-07-02|0|https://www.parcan.es/files/diputados/10L/057/10057declabienes-1.pdf|Casado|Separación de bienes|14516.98
+R s Alcalde de Los Realejos=39384.30
+I v;Santa Cruz de Tenerife;2015;50;compra
+I v;Santa Cruz de Tenerife;2018;50;compra
+C Cuenta de ahorro y cuenta corriente, solo su mitad=6803.49
+A Proyectos e Inversiones Teosking SL, 3.377 participaciones=3877
+A Distribuciones La Culata SL, 50 participaciones=1300
+A PharmaMar, 69 acciones=142.14
+V 2014;BMW X1
+O ~Seguro de vida con RGA=12000
+P Préstamo hipotecario Cajasiete;2015;144000;128335.23
+P Préstamo personal Cajasiete;2016;40000;900.27
+P Pago aplazado de una compraventa;2018;15000;15000
+=Parlamento de Canarias, X legislatura|Legislatura X|https://www.parcan.es|
+@canarias/manuel-dominguez-gonzalez
+#2023-04-19|2|https://www.parcan.es/files/diputados/10L/057/10057declabienes-2.pdf|Casado|Separación de bienes|22772.11
+R s Parlamento de Canarias=65301.66
+R s Ayuntamiento de Los Realejos=3105
+R s Gerencia Municipal de Urbanismo de Los Realejos=856
+R s Empresa pública de Servicios de Los Realejos=300
+R s Empresa pública de Agua de Los Realejos=300
+R o Alquileres=2700
+I v;Santa Cruz de Tenerife;2015;50;compra
+I v;Santa Cruz de Tenerife;2018;50;compra
+C Cuenta corriente, solo su mitad=3206.49
+A Distribuciones La Culata SL, 50 participaciones=1300
+A Proyectos e Inversiones Teosking SL, 3.377 participaciones=3877
+V 2022;BMW 318d
+V 2018;Audi Q5
+O ~Seguro de vida con RGA=12000
+O Plan de pensiones Cajamar=170.40
+P Préstamo hipotecario Cajasiete;2015;144000;112903.70
+P Préstamo personal Cajasiete;2019;27900;17657.63
+P Préstamo BMW Bank;2022;17067.31;15600
+=Parlamento de Canarias, X legislatura|Legislatura X|https://www.parcan.es|
+@canarias/fernando-ensenat-bueno
+#2019-07-02|0|https://www.parcan.es/files/diputados/10L/031/10031declabienes-1.pdf|Soltero||1668.60
+R s Gestoría administrativa, asesoría fiscal, contable y laboral=24000
+R d Dividendos de acciones=403.32
+R o Mutua General de Previsión Social de Gestores Administrativos=104
+R o Derechos de suscripción de Repsol=29
+R o Alquileres de inmuebles propios=3400
+R o Comunidad de propietarios en Candelaria=34
+I v;Las Palmas:Puerto del Rosario;2010;25;herencia;;Vivienda habitual. Además, el 16,67 % en usufructo
+I v;Santa Cruz de Tenerife;2010;25;herencia;;Además, el 16,67 % en usufructo
+I v;Santa Cruz de Tenerife;2010;45;herencia;;Además, el 42 % en usufructo
+I g;Santa Cruz de Tenerife;2010;25;herencia;;Además, el 16,67 % en usufructo
+I l;Las Palmas:Puerto del Rosario;2006;50;;;Oficina
+I v;A Coruña;2010;25;herencia;;Además, el 16,67 % en usufructo
+I o;Santa Cruz de Tenerife;2010;0.79;;;Derecho sobre la azotea
+A Acciones de Repsol=2025
+A Acciones de Naturgy=1454
+A Acciones de Banco Santander=2032
+A Acciones de Indra=333
+A Acciones de Atresmedia=18.65
+A Acciones de Telefónica=4137.35
+A Acciones de Repsol=1543
+I v;Santa Cruz de Tenerife;2010;25;herencia;;Además, el 16,67 % en usufructo
+A Arcelor, Ezentis, Repsol y Royal Dutch, en Renta 4=1758
+C En distintas entidades financieras=120000
+V 2005;Nissan Almera 1.5
+O Fondo de inversión Bankinter=2000
+P Préstamo hipotecario Abanca (50 % titular);2006;129000;70385
+P Préstamo hipotecario Santander (16,66 % titular);2009;386000;254529
+=Parlamento de Canarias, X legislatura|Legislatura X|https://www.parcan.es|
+@canarias/fernando-ensenat-bueno
+#2023-05-12|2|https://www.parcan.es/files/diputados/10L/031/10031declabienes-2.pdf|Soltero||
+R s Diputado del Parlamento de Canarias=51676.14
+R s Ayuntamiento de Puerto del Rosario=2655.23
+R d Dividendos y derechos de suscripción=274
+I v;Las Palmas:Puerto del Rosario;2010;25;herencia;;Vivienda habitual. Además, el 16,67 % en usufructo
+I v;Santa Cruz de Tenerife;2010;25;herencia;;Además, el 16,67 % en usufructo
+I v;Santa Cruz de Tenerife;2010;45;herencia;;Además, el 42 % en usufructo
+I g;Santa Cruz de Tenerife;2010;25;herencia;;Además, el 16,67 % en usufructo
+I l;Las Palmas:Puerto del Rosario;2006;50;;;Oficina
+I v;A Coruña;2010;25;herencia;;Además, el 16,67 % en usufructo
+I o;Santa Cruz de Tenerife;2010;0.79;;;Derecho sobre la azotea
+A Acciones de Repsol=2025
+A Acciones de Naturgy=1454
+A Acciones de Banco Santander=2032
+A Acciones de Indra=333
+A Acciones de Atresmedia=18.65
+A Acciones de Telefónica=4137.35
+A Acciones de Repsol=1543
+C En distintas entidades financieras=170000
+V 2022;Seat Ateca
+P Préstamo hipotecario Abanca (50 % titular);2006;129000;47528
+P Préstamo hipotecario Santander (16,66 % titular);2009;386000;206000
+=Parlamento de Canarias, X legislatura|Legislatura X|https://www.parcan.es|
+@canarias/carlos-antonio-ester-sanchez
+#2019-07-02|0|https://www.parcan.es/files/diputados/10L/023/10023declabienes-1.pdf|Casado|Gananciales|23600
+R s Consorcio de la Zona Franca de Gran Canaria=57135.21
+I v;Las Palmas;2010;50;;gananciales
+I g;Las Palmas;2010;50;;gananciales
+I t*2;Las Palmas;2010;50;;gananciales
+C Cuentas en Bankia y Bankinter=4848.20
+V 2003;Citroën Xsara
+V 2008;Honda Jazz
+P Préstamo hipotecario Bankinter (50 %);2010;225000;183093.76
+=Parlamento de Canarias, X legislatura|Legislatura X|https://www.parcan.es|
+@canarias/carlos-antonio-ester-sanchez
+#2023-05-04|2|https://www.parcan.es/files/diputados/10L/023/10023declabienes-2.pdf|Casado|Gananciales|
+R s Parlamento de Canarias, bruto al mes=3975.05
+I v;Las Palmas;2010;50;;gananciales
+I g;Las Palmas;2010;50;;gananciales
+I t*2;Las Palmas;2010;50;;gananciales
+I v;Las Palmas;2020;16;herencia
+C Cuentas=3243.71
+V 2019;Jaguar E-Pace
+P Préstamo hipotecario Bankinter (50 %);2010;225000;161740.02
+P Préstamo del coche, BBVA;2019;38728;27911.95
+=Parlamento de Canarias, X legislatura|Legislatura X|https://www.parcan.es|
+@canarias/juan-manuel-garcia-casanas
+#2019-07-02|0|https://www.parcan.es/files/diputados/10L/066/10066declabienes-1.pdf|Soltero||6196.35
+R s Ayuntamiento de Valverde=30742.74
+R s Actividades económicas=1615
+R o Alquileres=600
+I v;Santa Cruz de Tenerife;2004;;compra
+A Fondo de inversión=3000
+A Cartera de fondos=3042
+O Plan de ahorros=820
+O Plan de pensiones=1652
+V 2009;Vehículo familiar
+V 2017;Vehículo familiar
+P Préstamo personal;2018;24926;22378
+P Préstamo hipotecario;2008;119000;85523.41
+=Parlamento de Canarias, X legislatura|Legislatura X|https://www.parcan.es|
+@canarias/juan-manuel-garcia-casanas
+#2023-03-29|2|https://www.parcan.es/files/diputados/10L/066/10066declabienes-2.pdf|Casado|Gananciales|11081.72
+R s Parlamento de Canarias=47968
+R o Alquileres=6000
+I v;Santa Cruz de Tenerife;2004;;compra
+A Fondo de inversión=525.25
+O Plan de ahorros=1048.85
+O Plan de pensiones=3214.59
+V 2009;Vehículo familiar
+V 2017;Vehículo familiar
+P Préstamo personal;2018;24926;7247.29
+P Préstamo hipotecario;2008;119000;70310.34
+=Parlamento de Canarias, IX legislatura|Legislatura IX|https://www.parcan.es|
+@canarias/astrid-maria-perez-batista
+#2015-06-23|0|https://www.parcan.es/composicion/diputados/diputado/09012/declaracion_bienes/|Casada|Separación de bienes|16228.60
+R s Parlamento de Canarias y otros=60488.42
+R i Bankia=34.27
+I v;Las Palmas:Arrecife;2000;50;;;Vivienda unifamiliar
+I l;Las Palmas:Arrecife;2007;50;;;Oficina
+N Declara el 50 % de una sociedad profesional y el 15 % de Astrinesa SL, sin beneficios ese año.
+C Cuentas en Bankia y Banco Popular=7100
+V 2003;Vehículo
+P Crédito hipotecario Bankia;2005;240000;180000
+=Parlamento de Canarias, IX legislatura|Legislatura IX|https://www.parcan.es|
+@canarias/astrid-maria-perez-batista
+#2019-06-25|2|https://www.parcan.es/files/diputados/9L/012/09012declabienes-2.pdf|Casada|Separación de bienes|2173.27
+R s Parlamento de Canarias=54465.54
+I v;Las Palmas:Arrecife;2000;50;;;Vivienda unifamiliar
+I l;Las Palmas:Arrecife;2007;50;;;Oficina
+N Declara el 50 % de una sociedad profesional y el 15 % de Astrinesa SL, sin beneficios ese año.
+C Cuentas en Bankia y Banco Popular=1400.61
+V 2018;Audi A1
+P Crédito hipotecario Bankia;2005;259464.57;155319.39
+=Parlamento de Canarias, X legislatura|Legislatura X|https://www.parcan.es|
+@canarias/astrid-maria-perez-batista
+#2019-07-02|0|https://www.parcan.es/files/diputados/10L/007/10007declabienes-1.pdf|Casada|Separación de bienes|2173.27
+R s Parlamento de Canarias=54465.54
+I v;Las Palmas:Arrecife;2000;50;;;Vivienda unifamiliar
+I l;Las Palmas:Arrecife;2007;50;;;Oficina
+N Declara el 50 % de una sociedad profesional y el 15 % de Astrinesa SL, sin beneficios ese año.
+C Cuentas en Bankia=1400.63
+V 2018;Audi A1
+P Crédito hipotecario Bankia;2005;259464.57;155319.39
+=Parlamento de Canarias, X legislatura|Legislatura X|https://www.parcan.es|
+@canarias/astrid-maria-perez-batista
+#2023-05-11|2|https://www.parcan.es/files/diputados/10L/007/10007declabienes-2.pdf|Casada|Separación de bienes|
+R s Ayuntamiento de Arrecife=70969.08
+I v;Las Palmas:Arrecife;2000;50;;;Vivienda unifamiliar
+I l;Las Palmas:Arrecife;2007;50;;;Oficina
+N Declara el 50 % de una sociedad profesional y el 15 % de Astrinesa SL, sin beneficios ese año.
+C Cuentas en CaixaBank y Santander=5295.74
+V 2018;Audi A1
+O Plan de pensiones Aegon=7493.63
+P Préstamo hipotecario CaixaBank;2005;259464.57;119546.16
+=Parlamento de Canarias, X legislatura|Legislatura X|https://www.parcan.es|
+@canarias/jacob-anis-qadri-hijazo
+#2019-09-05|0|https://www.parcan.es/files/diputados/10L/072/10072declabienes-1.pdf|Casado|Gananciales|6606.21
+R s Alcalde de Barlovento=34210.96
+R s Farmacéutico adjunto=6925.06
+R i Capital mobiliario=821.75
+R o Actividades agrícolas=1000.16
+I v;Santa Cruz de Tenerife;2009;50;autoconstrucción;gananciales;Vivienda unifamiliar de 216 m2
+I v;Santa Cruz de Tenerife;2016;50;compra;gananciales;Piso de 50 m2
+C Cuentas en Santander y Caja 7=4291.66
+V 2017;BMW Serie 1
+P Préstamo personal Banco Santander;2016;60000;52600
+=Parlamento de Canarias, X legislatura|Legislatura X|https://www.parcan.es|
+@canarias/jacob-anis-qadri-hijazo
+#2023-05-16|2|https://www.parcan.es/files/diputados/10L/072/10072declabienes-2.pdf|Casado|Gananciales|11916.56
+R s Diputado en el Parlamento de Canarias=51676.56
+R s Indemnizaciones por dedicación exclusiva=7426
+I v;Santa Cruz de Tenerife;2009;50;autoconstrucción;gananciales;Vivienda unifamiliar de 216 m2
+I v;Santa Cruz de Tenerife;2016;50;;gananciales;Piso de 50 m2
+I v;Santa Cruz de Tenerife;2019;50;;gananciales;Piso de 80 m2
+C Cuenta corriente=12345
+V 2017;BMW Serie 1
+P Préstamo personal Banco Santander;2016;60000;43633.62
+P Préstamo hipotecario Banco Santander;2019;75000;65149
+=Parlamento de Canarias, IX legislatura|Legislatura IX|https://www.parcan.es|
+@canarias/luz-reveron-gonzalez
+#2017-01-04|0|https://www.parcan.es/files/diputados/9L/067/09067declabienes-1.pdf|Casada|Separación de bienes|21167.51
+R s Sueldo anual=72776.87
+I v;Santa Cruz de Tenerife;2005;;compra
+I v;Santa Cruz de Tenerife:La Laguna;1997;;compra
+I v;Santa Cruz de Tenerife:La Laguna;2009;;donación
+C Cuenta corriente y cuenta de ahorro=9336.33
+O Seguros de ahorro=29164.67
+A Fondo de inversión=5568.94
+O Plan de pensiones=3983.64
+V 2011;Mercedes Clase B
+P Hipoteca;2007;180000;139539.40
+P Préstamo del vehículo;2011;25000;6422.81
+=Parlamento de Canarias, IX legislatura|Legislatura IX|https://www.parcan.es|
+@canarias/luz-reveron-gonzalez
+#2019-05-29|2|https://www.parcan.es/files/diputados/9L/067/09067declabienes-2.pdf|Casada|Separación de bienes|21125.74
+R s Sueldo anual=78240.92
+I v;Santa Cruz de Tenerife;2005;;compra
+I v;Santa Cruz de Tenerife:La Laguna;1997;;compra
+I v;Santa Cruz de Tenerife:La Laguna;2009;;donación
+C Cuentas corrientes y de ahorro=25258.88
+O Seguros de ahorro=42254.88
+A Fondo de inversión=5671.74
+O Plan de pensiones=8300.04
+P Hipoteca;2007;180000;125280.39
+=Parlamento de Canarias, X legislatura|Legislatura X|https://www.parcan.es|
+@canarias/luz-reveron-gonzalez
+#2019-07-02|0|https://www.parcan.es/files/diputados/10L/011/10011declabienes-1.pdf|Casada|Separación de bienes|12475.76
+R s Diputada=63276.36
+I v;Santa Cruz de Tenerife;2005;;compra
+I v;Santa Cruz de Tenerife:La Laguna;1997;;compra
+I v;Santa Cruz de Tenerife:La Laguna;2009;;donación
+C Cuenta corriente y cuenta de ahorro=23771.33
+O Seguro de ahorro=42531.84
+A Fondo de inversión=5673.91
+O Plan de pensiones=8987.44
+P Hipoteca;2007;180000;123673.80
+=Parlamento de Canarias, X legislatura|Legislatura X|https://www.parcan.es|
+@canarias/luz-reveron-gonzalez
+#2023-04-21|2|https://www.parcan.es/files/diputados/10L/011/10011declabienes-2.pdf|Casada|Separación de bienes|20356.91
+R s Diputada=50427.26
+I v;Santa Cruz de Tenerife;2005;;compra
+I v;Santa Cruz de Tenerife:La Laguna;1997;;compra
+I v;Santa Cruz de Tenerife:La Laguna;2009;;donación
+C Cuenta corriente y cuenta de ahorro=54399.32
+A Fondo de inversión=5815.99
+O Plan de pensiones=28636.48
+P Hipoteca;2007;180000;98955.58
+=Parlamento de Canarias, X legislatura|Legislatura X|https://www.parcan.es|
+@canarias/poli-suarez-nuez
+#2019-07-02|0|https://www.parcan.es/files/diputados/10L/069/10069declabienes-1.pdf|||14057.64
+R s Senador=53639.50
+C Tres cuentas en CaixaBank=4957.76
+P Préstamo de Bankia;;4100;1166.64
+=Parlamento de Canarias, X legislatura|Legislatura X|https://www.parcan.es|
+@canarias/poli-suarez-nuez
+#2023-04-04|2|https://www.parcan.es/files/diputados/10L/069/10069declabienes-2.pdf|||13858.20
+R s Diputado del Parlamento de Canarias=43763.42
+C Tres cuentas corrientes=4157.46
+O Producto de previsión=7557.38
+O Plan de ahorro=291.22
+=Parlamento de Canarias, X legislatura|Legislatura X|https://www.parcan.es|
+@canarias/manuel-jesus-abrante-brito
+#2019-07-02|0|https://www.parcan.es/files/diputados/10L/064/10064declabienes-1.pdf|Soltero||3054.47
+R s Nómina=34142.40
+C Cuenta de ahorro=4863
+=Parlamento de Canarias, X legislatura|Legislatura X|https://www.parcan.es|
+@canarias/manuel-jesus-abrante-brito
+#2023-03-29|2|https://www.parcan.es/files/diputados/10L/064/10064declabienes-2.pdf|Soltero||
+R s Parlamento de Canarias=51676.14
+C Cuentas de ahorro=19168.29
+P Préstamo;2019;18500;9715.77
+P Préstamo;2021;5000;2387.14
+=Parlamento de Canarias, IX legislatura|Legislatura IX|https://www.parcan.es|
+@canarias/nayra-aleman-ojeda
+#2015-06-23|0|https://www.parcan.es/files/diputados/9L/054/09054declabienes-1.pdf|Soltera||5909.07
+R s Ayuntamiento de Arucas=21053.53
+R s Plenos y comisiones del Cabildo de Gran Canaria=4381.60
+C Cuenta corriente en Sabadell Atlántico=3720.13
+V 2011;Nissan Juke
+=Parlamento de Canarias, IX legislatura|Legislatura IX|https://www.parcan.es|
+@canarias/nayra-aleman-ojeda
+#2019-05-29|2|https://www.parcan.es/files/diputados/9L/054/09054declabienes-2.pdf|Soltera||12894.03
+R s Parlamento de Canarias=51576.09
+C Cuenta corriente=5996.03
+O Plan de ahorros=2172.56
+V 2011;Vehículo
+=Parlamento de Canarias, X legislatura|Legislatura X|https://www.parcan.es|
+@canarias/nayra-aleman-ojeda
+#2019-07-02|0|https://www.parcan.es/files/diputados/10L/040/10040declabienes-1.pdf|Soltera||12894.03
+R s Parlamento de Canarias=38682.06
+C Cuenta corriente=4392.02
+O Plan de ahorros=2370.75
+V 2011;Vehículo
+=Parlamento de Canarias, X legislatura|Legislatura X|https://www.parcan.es|
+@canarias/nayra-aleman-ojeda
+#2023-03-30|2|https://www.parcan.es/files/diputados/10L/040/10040declabienes-2.pdf|Casada|Separación de bienes|16194.21
+R s Diputada del Parlamento de Canarias=45292
+C Cuenta y ahorro en Sabadell=23974.86
+V 2019;Turismo
+P Renting;2019;;22000
+=Parlamento de Canarias, IX legislatura|Legislatura IX|https://www.parcan.es|
+@canarias/rosa-bella-cabrera-noda
+#2015-06-23|0|https://www.parcan.es/files/diputados/9L/048/09048declabienes-1.pdf|||-155.90
+R s Salario neto anual=45786.30
+I v;Las Palmas;2003;;compra
+C Cuenta corriente=40000
+P Préstamo hipotecario Banca March;2003;76350;16232.73
+=Parlamento de Canarias, IX legislatura|Legislatura IX|https://www.parcan.es|
+@canarias/rosa-bella-cabrera-noda
+#2019-05-29|2|https://www.parcan.es/files/diputados/9L/048/09048declabienes-2.pdf|||12184.77
+R s Parlamento de Canarias=37218.05
+R s Dietas por asistencia al Parlamento de Canarias=7232.02
+I v;Las Palmas;2003;;compra
+C Cuenta de ahorro Banca March=32122.51
+V 2016;Mercedes-Benz
+P Préstamo hipotecario Banca March;2003;76350;16232.73
+=Parlamento de Canarias, X legislatura|Legislatura X|https://www.parcan.es|
+@canarias/rosa-bella-cabrera-noda
+#2019-07-02|0|https://www.parcan.es/files/diputados/10L/038/10038declabienes-1.pdf|||12184.77
+R s Parlamento de Canarias=37218.05
+R s Dietas por asistencia al Parlamento de Canarias=7232.02
+I v;Las Palmas;2003;;compra
+C Cuenta de ahorro Banca March=32000
+V 2016;Mercedes-Benz
+P Préstamo hipotecario Banca March;2003;76350;16232.73
+=Parlamento de Canarias, X legislatura|Legislatura X|https://www.parcan.es|
+@canarias/rosa-bella-cabrera-noda
+#2023-03-29|2|https://www.parcan.es/files/diputados/10L/038/10038declabienes-3.pdf|Soltera||12143.94
+R s Parlamento de Canarias=37218.05
+R s Dietas por asistencia al Parlamento de Canarias=10064
+I v;Las Palmas;2003;;compra
+C Cuenta de ahorro Banca March=43000
+V 2016;Mercedes-Benz
+P Préstamo hipotecario;2003;76350;1133
+=Parlamento de Canarias, X legislatura|Legislatura X|https://www.parcan.es|
+@canarias/nira-fierro-diaz
+#2019-07-02|0|https://www.parcan.es/files/diputados/10L/036/10036declabienes-1.pdf|Soltera||
+R s Percepción salarial=21135.98
+R s Dietas del Ayuntamiento de Tacoronte=2570
+C Dos cuentas corrientes=1912.87
+O Plan de pensiones=16868.31
+=Parlamento de Canarias, X legislatura|Legislatura X|https://www.parcan.es|
+@canarias/nira-fierro-diaz
+#2023-03-29|2|https://www.parcan.es/files/diputados/10L/036/10036declabienes-2.pdf|Soltera||
+R s Percepción salarial=40800
+R s Dietas por asistencia=5700
+=Parlamento de Canarias, X legislatura|Legislatura X|https://www.parcan.es|
+@canarias/sebastian-franquis-vera
+#2019-07-02|0|https://www.parcan.es/files/diputados/10L/006/10006declabienes-1.pdf|Divorciado||13328.54
+R s Retribuciones=54585.30
+R o Alquiler de una vivienda=6000
+I v;Las Palmas;1988;;compra
+C Cuenta corriente=144867.36
+V 2010;Seat Exeo
+O Plan de previsión social de las Cortes Generales=328.28
+O Plan de jubilación Nationale-Nederlanden=28996.49
+=Parlamento de Canarias, X legislatura|Legislatura X|https://www.parcan.es|
+@canarias/sebastian-franquis-vera
+#2023-05-12|2|https://www.parcan.es/files/diputados/10L/006/10006declabienes-2.pdf|Divorciado||21162.34
+R s Parlamento de Canarias=72295.68
+I v;Las Palmas;2021;;compra
+V 2010;Seat Exeo
+O Plan de previsión social de las Cortes Generales=328.28
+O Plan de jubilación Nationale-Nederlanden=28996.49
+=Parlamento de Canarias, X legislatura|Legislatura X|https://www.parcan.es|
+@canarias/jorge-tomas-gonzalez-cabrera
+#2019-07-02|0|https://www.parcan.es/files/diputados/10L/062/10062declabienes-1.pdf|Casado|Gananciales|12465.19
+R s Salario=52754.66
+I v;Santa Cruz de Tenerife:Santa Cruz de La Palma;2003;;compra
+I v;Santa Cruz de Tenerife:Breña Alta;2014;;herencia;;En comunidad de bienes. No dice qué parte es suya
+V 2014;Volkswagen Tiguan
+C Flexiahorro La Caixa=2857
+P Hipoteca La Caixa;2003;143750;83173
+P Préstamo personal La Caixa;2016;28750;16786.18
+P Préstamo personal La Caixa;2017;6350;4440.68
+=Parlamento de Canarias, X legislatura|Legislatura X|https://www.parcan.es|
+@canarias/jorge-tomas-gonzalez-cabrera
+#2023-04-10|2|https://www.parcan.es/files/diputados/10L/062/10062declabienes-2.pdf|Casado|Gananciales|14874.92
+R s Salario=65301.70
+I v;Santa Cruz de Tenerife:Santa Cruz de La Palma;2003;;compra
+I v;Santa Cruz de Tenerife:Breña Alta;2014;;herencia;;En comunidad de bienes. No dice qué parte es suya
+V 2014;Volkswagen Tiguan
+C Flexiahorro La Caixa=15000
+P Hipoteca La Caixa;2003;134750;60260
+=Parlamento de Canarias, IX legislatura|Legislatura IX|https://www.parcan.es|
+@canarias/marcos-francisco-hernandez-guillen
+#2015-06-23|0|https://www.parcan.es/files/diputados/9L/050/09050declabienes-1.pdf|Casado|Gananciales|7567.04
+R s Salario=37351
+I v;Las Palmas;2007;;autoconstrucción
+C Cuenta corriente=15450
+V 2007;Saab 1.9 TDI
+V 2010;Renault Megane 1.9 TD
+O Plan de pensiones Allianz=28300
+P Hipotecario BBVA;2007;180000;124000
+=Parlamento de Canarias, IX legislatura|Legislatura IX|https://www.parcan.es|
+@canarias/marcos-francisco-hernandez-guillen
+#2019-06-17|2|https://www.parcan.es/files/diputados/9L/050/09050declabienes-2.pdf|Casado|Gananciales|13704.08
+R s Salario=56976.46
+I v;Las Palmas;2007;;autoconstrucción;gananciales
+C Cuenta corriente=48200
+V 2007;Saab 9-3
+P Préstamo hipotecario;2007;180000;87264
+=Parlamento de Canarias, X legislatura|Legislatura X|https://www.parcan.es|
+@canarias/marcos-francisco-hernandez-guillen
+#2019-07-02|0|https://www.parcan.es/files/diputados/10L/042/10042declabienes-1.pdf|Casado|Gananciales|13704.08
+R s Salario=56976.46
+I v;Las Palmas;2007;;autoconstrucción;gananciales
+C Cuenta corriente=54300
+V 2007;Saab 9-3
+P Préstamo hipotecario;2007;180000;86120
+=Parlamento de Canarias, X legislatura|Legislatura X|https://www.parcan.es|
+@canarias/marcos-francisco-hernandez-guillen
+#2023-05-10|2|https://www.parcan.es/files/diputados/10L/042/10042declabienes-2.pdf|Casado|Gananciales|10013.79
+R s Percepción salarial=44953
+I v;Las Palmas;2007;;autoconstrucción;gananciales
+V 2020;Vehículo particular
+P Préstamo hipotecario;2007;180000;44977.87
+P Préstamo hipotecario;2022;114913;108757.14
+=Parlamento de Canarias, IX legislatura|Legislatura IX|https://www.parcan.es|
+@canarias/patricia-hernandez-gutierrez
+#2015-06-23|0|https://www.parcan.es/files/diputados/9L/052/09052declabienes-1.pdf|Casada|Separación de bienes|11210.86
+R s Congreso de los Diputados=35887.74
+R i Cuentas y depósitos=12.76
+I v;Madrid;2004;;compra
+I v;Santa Cruz de Tenerife;2009;;compra
+I g;Santa Cruz de Tenerife;2009;;compra
+C Cuenta corriente=4200
+V 2007;Volkswagen Golf
+P Caja Madrid;2004;300000;220518
+P Santander;2009;150000;137534
+=Parlamento de Canarias, IX legislatura|Legislatura IX|https://www.parcan.es|
+@canarias/patricia-hernandez-gutierrez
+#2016-02-23|1|https://www.parcan.es/files/diputados/9L/052/09052declabienes-2.pdf|Casada|Separación de bienes|11210.86
+R s Congreso de los Diputados=35887.74
+R i Cuentas y depósitos=12.76
+I v;Madrid;2004;;compra
+I v;Santa Cruz de Tenerife;2009;;compra
+I g;Santa Cruz de Tenerife;2009;;compra
+C Cuentas=4200
+V 2007;Volkswagen Golf
+O Plan de previsión social de las Cortes Generales=21049.58
+P Caja Madrid;2004;300000;220518
+P Santander;2009;150000;134507
+=Parlamento de Canarias, IX legislatura|Legislatura IX|https://www.parcan.es|
+@canarias/patricia-hernandez-gutierrez
+#2019-05-29|2|https://www.parcan.es/files/diputados/9L/052/09052declabienes-3.pdf|Casada|Separación de bienes|14457.61
+R s Parlamento de Canarias=57716.88
+R i Cuentas y depósitos=12.69
+R o Capital inmobiliario=1873.20
+I v;Madrid;2004;;compra
+I v;Santa Cruz de Tenerife;2009;;compra
+I g;Santa Cruz de Tenerife;2009;;compra
+V 2007;Volkswagen Golf
+V 2016;Hyundai Tucson
+C Cuentas en Caja Madrid y Santander=2167
+P Caja Madrid;2004;300000;179145.84
+P Santander;2009;150000;120642.34
+=Parlamento de Canarias, X legislatura|Legislatura X|https://www.parcan.es|
+@canarias/patricia-hernandez-gutierrez
+#2019-07-02|0|https://www.parcan.es/files/diputados/10L/052/10052declabienes-1.pdf|Casada|Separación de bienes|14457.61
+R s Parlamento de Canarias=57716.88
+R i Cuentas y depósitos=12.69
+R o Capital inmobiliario=1873.20
+I v;Madrid;2004;;compra
+I v;Santa Cruz de Tenerife;2009;;compra
+I g;Santa Cruz de Tenerife;2009;;compra
+V 2007;Volkswagen Golf
+V 2016;Hyundai Tucson
+C Cuentas en Caja Madrid y Santander=2160
+P Caja Madrid;2004;300000;177312.77
+P Santander;2009;150000;120329
+=Parlamento de Canarias, X legislatura|Legislatura X|https://www.parcan.es|
+@canarias/patricia-hernandez-gutierrez
+#2023-05-11|2|https://www.parcan.es/files/diputados/10L/052/10052declabienes-2.pdf|Casada|Separación de bienes|7993.46
+R s Parlamento de Canarias=36372.84
+R s Ayuntamiento de Santa Cruz de Tenerife=10873.45
+R i Cuentas y depósitos=0.11
+I v;Madrid;2004;;compra
+I v;Santa Cruz de Tenerife;2009;;compra
+I g;Santa Cruz de Tenerife;2009;;compra
+C Cuentas en Caja Madrid y Santander=4200
+V 2007;Volkswagen Golf
+V 2016;Hyundai Tucson
+P Caja Madrid;2004;300000;133729
+P Santander;2009;150000;105525
+=Parlamento de Canarias, IX legislatura|Legislatura IX|https://www.parcan.es|
+@canarias/gustavo-adolfo-matos-exposito
+#2015-06-23|0|https://www.parcan.es/files/diputados/9L/036/09036declabienes-1.pdf|Casado|Separación de bienes|15233.64
+R s Director general de Comercio del Gobierno de Canarias=55828.32
+I v;Santa Cruz de Tenerife:La Laguna;2006;50;compra;;Vivienda unifamiliar
+P Hipotecario Barclays (50 %);2006;202429;157717
+P Hipotecario Barclays (50 %);2008;24000;19698
+=Parlamento de Canarias, IX legislatura|Legislatura IX|https://www.parcan.es|
+@canarias/gustavo-adolfo-matos-exposito
+#2019-05-29|2|https://www.parcan.es/composicion/diputados/diputado/09036/declaracion_bienes/|Casado|Separación de bienes|11247
+R s Diputado y portavoz adjunto=53724
+I v;Santa Cruz de Tenerife:La Laguna;2006;50;compra;;Vivienda unifamiliar
+A Metabolismo SL, 10 % del capital=1200
+A IMC SL, 10 % del capital=1200
+V 2007;Volkswagen Touareg
+V 1973;Volkswagen Escarabajo
+P Préstamo hipotecario (50 %);2006;202000;128000
+=Parlamento de Canarias, X legislatura|Legislatura X|https://www.parcan.es|
+@canarias/gustavo-adolfo-matos-exposito
+#2019-07-02|0|https://www.parcan.es/composicion/diputados/diputado/10050/declaracion_bienes/|Casado|Separación de bienes|11247
+R s Retribuciones como diputado=55828.32
+I v;Santa Cruz de Tenerife:La Laguna;2006;50;compra;;Vivienda unifamiliar
+A Metabolismo SL, 10 % del capital=400
+V 2007;Volkswagen Touareg
+V 1973;Volkswagen Escarabajo
+P Hipotecario (50 %);2006;202429.17;128270.63
+=Parlamento de Canarias, X legislatura|Legislatura X|https://www.parcan.es|
+@canarias/gustavo-adolfo-matos-exposito
+#2021-07-30|1|https://www.parcan.es/composicion/diputados/diputado/10050/declaracion_bienes/|||
+* Solo recoge lo que cambió: una vivienda comprada en mayo de 2021 y 12.000 € al año de alquiler
+=Parlamento de Canarias, X legislatura|Legislatura X|https://www.parcan.es|
+@canarias/gustavo-adolfo-matos-exposito
+#2023-05-04|2|https://www.parcan.es/files/diputados/10L/050/10050declabienes-3.pdf|Casado|Separación de bienes|24232
+R s Parlamento de Canarias=80791.34
+R o Alquileres=7954
+I v;Santa Cruz de Tenerife:La Laguna;2006;50;compra;;Vivienda unifamiliar
+I v;Santa Cruz de Tenerife:Santa Cruz de Tenerife;2020;100;compra;;Piso
+C Cuentas=80000
+V 2007;Volkswagen Touareg
+V 1973;Volkswagen Escarabajo
+P Crédito hipotecario CaixaBank (50 %);2006;202429;99261
+P Sabadell;2020;108000;98587
+=Parlamento de Canarias, X legislatura|Legislatura X|https://www.parcan.es|
+@canarias/lucia-olga-tejera-rodriguez
+#2019-07-02|0|https://www.parcan.es/files/diputados/10L/025/10025declabienes-1.pdf|Viuda||15853.71
+R s Consejera=36146.29
+R o Pensión=16950.56
+R s Asistencias en el Cabildo=3302.48
+R o Alquiler de una vivienda=4800
+I v;Las Palmas;1988;;autoconstrucción
+I v;Las Palmas;2009
+I v;Las Palmas;1999
+C Cuenta en Bankia=20005.35
+V ;Honda
+V ;Toyota
+=Parlamento de Canarias, X legislatura|Legislatura X|https://www.parcan.es|
+@canarias/lucia-olga-tejera-rodriguez
+#2023-05-08|2|https://www.parcan.es/files/diputados/10L/025/10025declabienes-2.pdf|Viuda||25165.14
+R s Comunidad Autónoma de Canarias=58338.42
+R o Instituto Nacional de la Seguridad Social=21097.58
+R o Sin concepto en el documento=4938
+R o Alquiler=4400
+I v;Las Palmas;1988;;autoconstrucción
+I v;Las Palmas;2009
+I v;Las Palmas;1999
+C Cuenta en CaixaBank=20680.20
+V ;Honda
+=Parlamento de Canarias, X legislatura|Legislatura X|https://www.parcan.es|
+@canarias/vidina-espino-ramirez
+#2019-07-02|0|https://www.parcan.es/files/diputados/10L/020/10020declabienes-1.pdf|Casada|Gananciales|6700.26
+R s Antena 3 y Universidad Fernando Pessoa Canarias=32491.80
+R i Cuenta corriente=70.48
+R s Presentadora de eventos=4852
+R o Alquiler de una vivienda=3210
+I v;Las Palmas;2006;50;compra;gananciales
+I v;Las Palmas;2010;50;compra;gananciales
+C Cuenta en EVO Banco=41424.52
+V 2015;Fiat 500
+P Hipotecario EVO Banco (50 %);2006;180000;127915.76
+P Hipotecario EVO Banco (50 %);2010;174000;147591.72
+=Parlamento de Canarias, X legislatura|Legislatura X|https://www.parcan.es|
+@canarias/vidina-espino-ramirez
+#2023-05-10|2|https://www.parcan.es/files/diputados/10L/020/10020declabienes-2.pdf|Casada|Gananciales|21284
+R s Diputada y portavoz del Grupo Mixto=65301
+R s Universidad Fernando Pessoa Canarias=9069
+I v;Las Palmas;2006;50;compra;gananciales
+I v;Las Palmas;2010;50;compra;gananciales
+C Cuenta en EVO Banco=41221.64
+V 2023;Fiat 500
+P Hipotecario EVO Banco (50 %);2006;180000;105925.49
+P Hipotecario EVO Banco (50 %);2010;174000;131795.56
+P Crédito al consumo;2023;5192.30;4905.91
+=Parlamento de Canarias, X legislatura|Legislatura X|https://www.parcan.es|
+@canarias/oswaldo-betancort-garcia
+#2019-07-02|0|https://www.parcan.es/files/diputados/10L/026/10026declabienes-1.pdf|Casado||
+R s Alcalde de Teguise, al mes=2874.43
+I v;Las Palmas:Teguise;2005;50
+I v;Las Palmas:Yaiza;2011;50;donación
+P Préstamo hipotecario;2005;350000;271112.74
+P Préstamo hipotecario;2012;141000;114347.79
+N En vez de lo pagado por IRPF en el año pone 1.253,71 €, que parece la retención de un mes.
+=Parlamento de Canarias, X legislatura|Legislatura X|https://www.parcan.es|
+@canarias/oswaldo-betancort-garcia
+#2023-05-02|2|https://www.parcan.es/files/diputados/10L/026/10026declabienes-2.pdf|Casado||
+R s Alcalde de Teguise, al mes=3011.19
+R s Asistencia a plenos y comisiones=600
+I v;Las Palmas:Teguise;2005;50
+I v;Las Palmas:Yaiza;2011;50;donación
+P Préstamo hipotecario;2005;350000;236556.06
+P Préstamo hipotecario;2012;141000;94709.97
+P Préstamo del vehículo;2019;18000;6292.49
+N En vez de lo pagado por IRPF en el año pone 1.368,25 €, que parece la retención de un mes.
+=Parlamento de Canarias, X legislatura|Legislatura X|https://www.parcan.es|
+@canarias/jose-alberto-diaz-estebanez-leon
+#2019-07-02|0|https://www.parcan.es/files/diputados/10L/035/10035declabienes-1.pdf|Casado|Gananciales|13135.84
+R s Sueldo=57360.05
+I v+g;Santa Cruz de Tenerife;2012;50
+I v+g;Santa Cruz de Tenerife;2007;50
+I v+g;Santa Cruz de Tenerife;2001;20
+C Cuentas=25000
+V 2018;Mercedes A 180
+P Préstamo hipotecario;2012;264000;167318.37
+=Parlamento de Canarias, X legislatura|Legislatura X|https://www.parcan.es|
+@canarias/jose-alberto-diaz-estebanez-leon
+#2023-04-04|2|https://www.parcan.es/composicion/diputados/diputado/10035/declaracion_bienes/|Casado|Gananciales|11926.84
+R s Sueldo=51676.14
+I v+g;Santa Cruz de Tenerife;2012;50
+I v+g;Santa Cruz de Tenerife;2007;50
+I v+g;Santa Cruz de Tenerife;2001;25
+C Cuentas=27000
+V 2018;Mercedes A 180
+P Préstamo hipotecario;2012;264000;135122.78

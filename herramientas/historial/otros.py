@@ -1,7 +1,7 @@
 # Declaraciones en otras instituciones, leídas a mano -> otros.json. Los textos están en otros/*.txt:
 #   =institución|nombre corto|dirección base     @institución de la web/id de la persona     #fecha|0 inicial, 1 cambio, 2 final|documento («-» si lleva datos personales)|estado civil|régimen|irpf
 #   «=» copia la declaración anterior. «*» documento sin datos, con una nota. «+» solo da las sumas: inmuebles|otros bienes|deudas
-#   R renta · I inmueble (tipo;provincia:lugar;año;%;cómo;derecho;nota;s sociedad, r rústica;valor) · C cuentas · A inversiones · O otros (~ seguro) · V vehículo (año;cuál;valor) · P préstamo (cuál;año;concedido;pendiente) · N observaciones · ! el formulario no dice cuánto debe · !! ni cuánto debe ni cuánto tiene en cuentas · fecha~texto cuando el día no se sabe
+#   R renta · I inmueble (tipo;provincia:lugar;año;%;cómo;derecho;nota;s sociedad, r rústica;valor) · C cuentas · A inversiones · O otros (~ seguro) · V vehículo (año;cuál;valor) · P préstamo (cuál;año;concedido;pendiente) · N aviso nuestro sobre ese documento · ! el formulario no dice cuánto debe · !! ni cuánto debe ni cuánto tiene en cuentas · fecha~texto cuando el día no se sabe
 import json,os,re,glob,copy,urllib.parse
 A=os.path.dirname(os.path.abspath(__file__)); O={}; TI={'v':'vivienda','g':'garaje','t':'trastero','l':'local','r':'terreno','o':'otro'}; n=lambda s:float(s) if s.strip() else None
 def med(s):
@@ -33,7 +33,7 @@ for F in sorted(glob.glob(A+'/otros/*.txt')):
             elif k in'AO': e,v=r.rsplit('=',1); s['val' if k=='A' else 'otros'].append({'d':e.lstrip('~'),'v':float(v),**({'n':'seguro'} if e[0]=='~' else {})})
             elif k=='V': y,e,v=(r.split(';')+[''])[:3]; s['veh'].append({'d':e,**({'y':int(y)} if y else {}),**({'v':float(v)} if v else {})})
             elif k=='P': e,y,c,p=r.split(';'); s['pre'].append({'d':e,**({'y':int(y)} if y else {}),**({'c':float(c)} if c else {}),'p':n(p)})
-            elif k=='N': d['ob']=r
+            elif k=='N': d['nt']=r
             else: raise ValueError('?')
         except Exception as e: raise SystemExit(f'{F}: {l}: {e}')
 for L in O.values():

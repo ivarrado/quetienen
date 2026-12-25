@@ -241,6 +241,7 @@ function ficha(id, i) {
   else if (d.h?.length && d.par) avisos.push(`En este documento solo puso lo que cambiaba. ${lista([...new Set(d.h.map(k => HN[k]))]).replace(/^./, c => c.toUpperCase())}: lo último que había declarado.`);
   if (d.bl?.length) avisos.push(`En este documento dejó en blanco un apartado que antes rellenaba: ${lista(d.bl.map(k => HN[k]))}.`);
   if (d.oi) avisos.push(`${d.ft ? `Declaración sin día exacto: ${d.ft}` : `Declaración presentada en ${mesAnio(d.f).toLowerCase()}`}. ${d.o}. ${j === TD.indexOf(ult(r)) ? 'Es la más reciente que hay de esta persona.' : 'El patrimonio de arriba es el de la más reciente.'}`);
+  if (d.nt) avisos.push(esc(d.nt));
   if (d.nd) avisos.push(d.nd > 1 ? 'Este resumen no dice cuánto dinero tenía en cuentas ni cuánto debía.' : 'Este formulario no dice cuánto debe, aunque tuviera préstamos.');
   if (r.pend && d === ult(r)) avisos.push('Repite como diputado y su declaración final es la misma que ha presentado para la legislatura nueva. El Congreso aún no la ha publicado; esto es lo último que se conoce.');
   const pasivo = m.deu || 0, activo = (m.dep || 0) + (m.inv || 0), mx = Math.max(activo, pasivo, 1);
