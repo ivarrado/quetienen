@@ -18,7 +18,8 @@ const INST = [
 ];
 let PL = null; // plano oficial de escaños de la institución, si lo publica
 let K = INST[0], FUENTE = K.fuente;
-const h = (p = '') => '#/' + (K === INST[0] ? '' : K.id + '/') + p;
+const TODO = { id: 'todo', l: 'Todas las instituciones', n: 'todas las instituciones', pie: 'las propias instituciones' }; // la portada
+const h = (p = '') => '#/' + (K === TODO ? '' : K.id + '/') + p;
 const $ = (s, e = document) => e.querySelector(s), $$ = (s, e = document) => [...e.querySelectorAll(s)];
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const plano = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
@@ -110,13 +111,13 @@ function ranking() {
 const que = m => typeof m.que === 'function' ? m.que() : m.que || '';
 const selMedida = (L, act) => `<div class="pick" role="group" aria-label="Qué comparar">${L.map(m => `<button type="button" data-m="${m.id}" aria-pressed="${m.id === act}">${ico(m.i)}${m.t}</button>`).join('')}</div>`;
 function escuchaMedida(c, f) { const p = $('.pick', c), a = $('[aria-pressed=true]', p); if (a) p.scrollLeft = a.offsetLeft - p.clientWidth / 2 + a.clientWidth / 2; $$('button', p).forEach(b => b.onclick = () => f(b.dataset.m)); }
-function buscador() {
+function buscador(L0 = D, ir = r => h('d/' + r.id), cara = av, linea = sub, nada = 'No hay ningún diputado con ese nombre, partido o provincia.') {
   const q = $('#q'), s = $('#sug'); let k = -1;
   const ver = () => {
     const t = plano(q.value.trim()).split(/\s+/).filter(Boolean); k = -1;
     if (!t.length) { s.hidden = true; q.setAttribute('aria-expanded', 'false'); return; }
-    const L = D.filter(r => t.every(x => r.busca.some(w => w.startsWith(x))));
-    s.innerHTML = L.length ? L.slice(0, 40).map(r => `<a role="option" href="${h('d/' + r.id)}">${av(r)}<span><b>${esc(r.n)}</b><br><small style="color:var(--mut)">${sub(r)}</small></span></a>`).join('') : '<p>No hay ningún diputado con ese nombre, partido o provincia.</p>';
+    const L = L0.filter(r => t.every(x => r.busca.some(w => w.startsWith(x))));
+    s.innerHTML = L.length ? L.slice(0, 40).map(r => `<a role="option" href="${ir(r)}">${cara(r)}<span><b>${esc(r.n)}</b><br><small style="color:var(--mut)">${linea(r)}</small></span></a>`).join('') : `<p>${nada}</p>`;
     s.style.maxHeight = '340px'; s.style.overflowY = 'auto'; s.hidden = false; q.setAttribute('aria-expanded', 'true');
   };
   q.oninput = ver; q.onfocus = ver;
@@ -234,7 +235,7 @@ function ficha(id, i) {
   const NR = { salario: 'Sueldo u honorarios', dividendos: 'Dividendos', intereses: 'Intereses', otras: 'Otros ingresos' };
   const ing = d.ren.map(x => it('ingreso', x.d || NR[x.k], NR[x.k], x.v != null ? eur(x.v) + (x.per ? '<small>al mes</small>' : '') : null, 'cta')).join('') + raros.map(x => it(x.n === 'seguro' ? 'deuda' : 'ingreso', x.d, x.n === 'seguro' ? 'Seguro de vida: es la cobertura, no dinero ahorrado' : 'Lo puso en «otros bienes, rentas o derechos»', x.v != null ? eur(x.v) : null, 'veh')).join('');
   pinta('inicio', r.n, `<button class="back">${ico('atras')}Volver</button>
-  <div class="head">${av(r)}<div><h1>${esc(r.n)}</h1><p>${esc(r.pt)}${r.fe && r.fe !== r.pt ? ` (${esc(r.fe)})` : ''}, escaño por ${esc(r.pr)}</p>${r.xvi ? '<span class="tag">Repite en la legislatura nueva</span>' : ''}${(r.tb || []).map(([i, d, t]) => `<a class="tag" href="#/${i === INST[0].id ? '' : i + '/'}d/${d}">También: ${esc(t)}</a>`).join('')}</div></div>
+  <div class="head">${av(r)}<div><h1>${esc(r.n)}</h1><p>${esc(r.pt)}${r.fe && r.fe !== r.pt ? ` (${esc(r.fe)})` : ''}, escaño por ${esc(r.pr)}</p>${r.xvi ? '<span class="tag">Repite en la legislatura nueva</span>' : ''}${(r.tb || []).map(([i, d, t]) => `<a class="tag" href="#/${i}/d/${d}">También: ${esc(t)}</a>`).join('')}</div></div>
   <div class="quien">${r.bio ? `<ul class="bio"${K.web ? ' lang="ca"' : ''}>${r.bio.map((b, n) => `<li${n > 2 ? ' hidden' : ''}>${esc(b)}</li>`).join('')}</ul>${r.bio.length > 3 ? '<button type="button" class="lnk" id="bio">Ver toda su biografía</button>' : ''}` : ''}
     <dl><div><dt>Grupo</dt><dd>${esc(r.g)}</dd></div><div><dt>En el escaño</dt><dd>${!r.a ? 'En esta legislatura' : `${r.b ? 'Del' : 'Desde el'} ${fecha(r.a)}`}${r.b ? ` al ${fecha(r.b)}` : ''}</dd></div>${civ('civ') ? `<div><dt>Estado civil</dt><dd>${civ('civ')}</dd></div>` : ''}${civ('reg') && /Casad|Pareja/.test(civ('civ') || '') ? `<div><dt>Régimen económico</dt><dd>${civ('reg')}</dd></div>` : ''}</dl>
     <a class="btn sec" href="${oficial}" target="_blank" rel="noopener">Ver su página y su foto</a></div>
@@ -410,27 +411,58 @@ function datosAndalucia() {
 let prev = false, ultimo = '';
 const GR = [['Corona', 'Corona'], ['Cortes Generales', 'Cortes Generales'], ['Parlamentos autonómicos', 'Parlamento autonómico'], ['Ciudades autónomas', 'Ciudad autónoma']];
 function marca(k) { // botón central con la institución que se está viendo
-  $('#inst').dataset.inst = k.id; $('#inst small').textContent = (GR.find(g => g[0] === k.gr) || [, k.gr])[1]; $('#inst b').textContent = k.l;
+  $('#inst').dataset.inst = k.id; $('#inst small').textContent = (GR.find(g => g[0] === k.gr) || [, 'Estás viendo'])[1]; $('#inst b').textContent = k.l;
   $$('#elige a').forEach(a => a.dataset.inst === k.id ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current'));
 }
+const tarjetas = () => GR.map(([g]) => [g, INST.filter(k => k.gr === g)]).filter(x => x[1].length).map(([g, L]) => `<section><h3>${g}</h3><ul>${L.map(k => `<li><a href="#/${k.id}" data-inst="${k.id}"><b>${k.l}</b><small>${k.an}</small></a></li>`).join('')}</ul></section>`).join('');
 { const d = $('#elige');
-  $('#elige div').innerHTML = GR.map(([g]) => [g, INST.filter(k => k.gr === g)]).filter(x => x[1].length).map(([g, L]) => `<section><h3>${g}</h3><ul>${L.map(k => `<li><a href="${k.id === 'congreso' ? '#/' : '#/' + k.id}" data-inst="${k.id}"><b>${k.l}</b><small>${k.an}</small></a></li>`).join('')}</ul></section>`).join('');
+  $('#elige div').innerHTML = `<section><ul><li class="ancho"><a href="#/" data-inst="todo"><b>Todas las instituciones</b><small>Buscar a cualquier cargo y comparar a todos</small></a></li></ul></section>` + tarjetas();
   $('#inst').onclick = () => { d.showModal(); d.querySelector('[aria-current]')?.focus({ preventScroll: true }); };
   d.onclick = e => { if (e.target === d || e.target.closest('a,button')) d.close(); };
 }
+/* portada: todas las instituciones juntas */
+let T = null; const est0 = { m: 'cuentas', k: '', p: '', n: 15 };
+async function indice() { // cada persona, con la forma que esperan las medidas de TM
+  T ||= (await fetch('data/indice.json' + V).then(r => { if (!r.ok) throw r.status; return r.json(); })).map(x => { const [dep, inv, deu, inm, viv, veh, a] = x.m, k = INST.find(i => i.id === x.k); return { ...x, id: x.i, kk: k, co: x.c, pt: x.t, pr: x.r, ap: x.a, m: { dep, inv, deu, inm, viv, veh }, su: { a }, busca: [...plano(`${x.n} ${x.t} ${x.r} ${k.l}`).split(/[^a-z0-9]+/), plano(k.l), plano(x.r)] }; });
+}
+const PCOL = { ...PART, 'Casa Real': '#64288c' };
+const avT = r => `<span class="av" style="background:${PCOL[r.pt]}" aria-hidden="true">${ini(r)}${r.kk.fotos ? `<img src="${r.kk.fotos}${r.co}.jpg" alt="" loading="lazy" decoding="async" onerror="this.remove()">` : ''}</span>`;
+const subT = r => `${r.k === 'casareal' ? '' : esc(r.pt) + ', '}${esc(r.k === 'casareal' ? r.pr : r.kk.l)}`, dir = r => `#/${r.k}${r.id ? '/d/' + r.id : ''}`;
+function portada() {
+  const n = T.length;
+  pinta('inicio', 'Qué tienen los políticos', `<h1>¿Qué tienen los políticos?</h1>
+  <p class="lead">Casas, ahorros, inversiones, préstamos y sueldo de ${nf.format(n)} cargos públicos, sacados de los documentos oficiales.</p>
+  <div class="find" role="search"><i>${ico('lupa')}</i><input id="q" type="search" placeholder="Busca a cualquier cargo" aria-label="Buscar por nombre, partido, provincia o institución" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="sug"><div class="sug" id="sug" role="listbox" hidden></div></div>
+  <div class="insts">${tarjetas()}</div>
+  <section><h2>Los que más tienen y más ganan</h2><div id="rk"></div></section>`);
+  buscador(T, dir, avT, subT, 'No hay ningún cargo con ese nombre, partido, provincia o institución.'); rankingT();
+}
+function rankingT() {
+  const L0 = TM.filter(m => ['cuentas', 'sueldo', 'inversiones', 'viviendas', 'inmuebles', 'deudas', 'prestamos'].includes(m.id)), m = L0.find(x => x.id === est0.m) || L0[0], caja = $('#rk');
+  const L = T.filter(r => r.f && (!est0.k || r.k === est0.k) && (!est0.p || r.pt === est0.p) && m.g(r) > 0).sort((a, b) => m.g(b) - m.g(a) || a.ap.localeCompare(b.ap, 'es')), max = m.g(L[0] || { m: {}, su: {} }) || 1;
+  const P = Object.keys(PART).filter(p => T.some(r => r.pt === p && (!est0.k || r.k === est0.k)));
+  caja.innerHTML = selMedida(L0, m.id) + `<div class="bar2"><select id="fk" aria-label="Institución"><option value="">Todas las instituciones</option>${INST.map(k => `<option value="${k.id}" ${k.id === est0.k ? 'selected' : ''}>${k.l}</option>`).join('')}</select><select id="fp" aria-label="Partido"><option value="">Todos los partidos</option>${P.map(p => `<option ${p === est0.p ? 'selected' : ''}>${p}</option>`).join('')}</select></div>
+  <ol class="rank">${L.slice(0, est0.n).map((r, i) => `<li><a href="${dir(r)}"><span class="n">${i + 1}</span>${avT(r)}<span class="who"><b>${esc(r.n)}</b><small>${subT(r)}</small></span><span class="v">${valor(m, m.g(r))}</span><span class="b" style="width:${Math.max(.8, m.g(r) / max * 100)}%"></span></a></li>`).join('') || '<li style="padding:18px">Nadie con estos filtros declara este dato.</li>'}</ol>
+  ${L.length > est0.n ? `<button class="more">Ver ${Math.min(30, L.length - est0.n)} más de ${L.length}</button>` : ''}
+  <p class="note">${m.id === 'sueldo' ? 'Lo que cobran al año por su cargo, antes de impuestos. En el Congreso, Andalucía y la Casa Real es de 2026; en Cataluña, lo cobrado en 2025.' : 'Cada uno, con la última declaración que ha publicado su institución. Cada parlamento usa su propio formulario, así que las comparaciones entre instituciones son orientativas.'} Quien está en dos instituciones sale dos veces.</p>`;
+  escuchaMedida(caja, id => { est0.m = id; est0.n = 15; rankingT(); });
+  $('#fk').onchange = e => { est0.k = e.target.value; est0.p = ''; est0.n = 15; rankingT(); }; $('#fp').onchange = e => { est0.p = e.target.value; est0.n = 15; rankingT(); };
+  const b = $('.more', caja); if (b) b.onclick = () => { const y = scrollY; est0.n += 30; rankingT(); scrollTo(0, y); };
+}
 function pinta(tab, titulo, html, quieto) {
-  const y = scrollY; $('#main').innerHTML = html + `<footer>Hecho por <a href="https://ivarrado.me/">ivarrado</a> con los datos publicados por ${K.pagina ? "la" : "el"} ${K.n}. No es una web oficial.</footer>`;
+  const y = scrollY; $('#main').innerHTML = html + `<footer>Hecho por <a href="https://ivarrado.me/">ivarrado</a> con los datos publicados por ${K.pie || (K.pagina ? 'la ' : 'el ') + K.n}. No es una web oficial.</footer>`;
   const h1 = $('#main').firstElementChild; if (h1.tagName === 'H1') { const he = document.createElement('div'), l = h1.nextElementSibling; he.className = 'hero'; h1.before(he); he.append(h1); if (l?.className === 'lead') he.append(l); }
-  document.title = tab === 'inicio' && titulo.startsWith('Qué') ? 'Qué tienen los diputados' : `${titulo} | quetienen`;
+  document.title = tab === 'inicio' && titulo.startsWith('Qué') ? titulo : `${titulo} | quetienen`;
   $$('.tabs a').forEach(a => a.dataset.t === tab ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
   scrollTo(0, quieto ? y : 0);
 }
 const pos = {};
 async function ruta() {
   cierra(); if (ultimo) prev = true; const hh = decodeURIComponent(location.hash.slice(1)) || '/', p = hh.split('/').filter(Boolean);
-  const k = INST.find((x, i) => i && x.id === p[0]) || INST[0]; if (k !== INST[0]) p.shift();
+  const k = !p.length || p[0] === 'coches' ? TODO : INST.find(x => x.id === p[0]) || INST[0]; if (k.id === p[0]) p.shift(); // las direcciones viejas, sin institución, son del Congreso
   document.documentElement.dataset.inst = k.id; const tc = getComputedStyle(document.documentElement).getPropertyValue('--bg'); $$('meta[name=theme-color]').forEach(x => { x.content = tc; });
-  document.body.classList.toggle('solo', !!k.pagina); if (k.pagina) { K = k; FUENTE = k.fuente; D = []; marca(k); $('.brand').href = h(); k.pagina(); ultimo = hh; return; }
+  document.body.classList.toggle('solo', k === TODO || !!k.pagina); if (k === TODO) { K = k; D = []; marca(k); $('#main').ariaBusy = 'true'; try { await indice(); if ((decodeURIComponent(location.hash.slice(1)) || '/') !== hh) return; portada(); } catch (e) { console.error(e); $('#main').innerHTML = '<div class="loading">No se han podido cargar los datos. Comprueba la conexión y vuelve a entrar.</div>'; } finally { $('#main').ariaBusy = null; } if (pos[hh] && volviendo) scrollTo(0, pos[hh]); volviendo = false; ultimo = hh; return; }
+  if (k.pagina) { K = k; FUENTE = k.fuente; D = []; marca(k); k.pagina(); ultimo = hh; return; }
   if (k !== K || !D.length) { marca(k); $('#main').ariaBusy = 'true'; try { await carga(k); } catch (e) { console.error(e); $('#main').innerHTML = '<div class="loading">No se han podido cargar los datos. Comprueba la conexión.<br><button class="btn" id="otra">Volver a intentarlo</button></div>'; $('#otra').onclick = ruta; D = []; return; } finally { $('#main').ariaBusy = null; } if ((decodeURIComponent(location.hash.slice(1)) || '/') !== hh) return; }
   ({ hemiciclo, partidos, inmuebles, datos }[p[0]] || (p[0] === 'd' ? () => ficha(p[1]) : inicio))();
   if (pos[hh] && volviendo) scrollTo(0, pos[hh]); volviendo = false; ultimo = hh;
@@ -442,7 +474,7 @@ async function carga(k) {
   K = k; FUENTE = k.fuente; D = L; PL = planos[k.id] || null; porId = new Map(); ORDEN = Object.keys(PART).filter(p => D.some(r => r.pt === p)); M = TM.filter(m => !m.solo_en || m.solo_en.split(' ').includes(k.id)); TM.find(m => m.id === 'sueldo').nada = k.nada || 'No cobra'; TM.find(m => m.id === 'catastral').t = k.tv ? 'Valor de inmuebles' : 'Valor catastral';
   D.forEach(r => { porId.set(r.id, r); r.busca ||= [...plano(`${r.n} ${r.pt} ${r.pr} ${r.g}`).split(/[^a-z0-9]+/), plano(r.pr)]; const e = r.docs.filter(d => d.m && !d.h?.includes('dep') && d.m.dep != null); r.dif = e.length > 1 ? e.at(-1).m.dep - e[0].m.dep : null; });
   Object.assign(est, { p: '', q: '', n: 15 }); if (!M.includes(medida(est.m)) || !M.some(m => m.id === est.m)) est.m = 'cuentas'; if (hm !== 'partido' && !M.some(m => m.id === hm)) hm = 'partido'; if (!M.some(m => m.id === pm)) pm = 'cuentas';
-  $$('.tabs a').forEach(a => a.href = h(a.dataset.t === 'inicio' ? '' : a.dataset.t)); $('.brand').href = h(); marca(k); 
+  $$('.tabs a').forEach(a => a.href = h(a.dataset.t === 'inicio' ? '' : a.dataset.t)); marca(k); 
 }
 let volviendo = false; addEventListener('popstate', () => volviendo = true);
 addEventListener('scroll', () => { if (ultimo) pos[ultimo] = scrollY; }, { passive: true });
