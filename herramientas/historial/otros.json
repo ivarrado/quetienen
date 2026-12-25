@@ -18043,6 +18043,222 @@
 }
 }
 ],
+"andalucia/paula-de-los-angeles-badanelli-berriozabal": [
+{
+"f": "2023-06-17",
+"ft": "mandato 2023-2027",
+"t": 0,
+"u": "https://www.cordoba.es/sites/default/files/transparencia/ayuntamiento/organizacion/REGISTRO_DE_BIENES_E_INTERESES/electos.pdf",
+"oi": "local",
+"o": "Ayuntamiento de Córdoba",
+"oc": "Ayto. Córdoba",
+"ren": [
+{
+"k": "salario",
+"d": "Rendimientos del trabajo, 2022",
+"v": 59146.44
+}
+],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Cádiz",
+"l": "El Puerto de Santa María",
+"y": 2003,
+"pc": 100.0,
+"q": "Chalet pareado",
+"vc": 84826.32
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Seguro de vida e incapacidad",
+"v": 120000.0,
+"n": "seguro"
+}
+],
+"veh": [
+{
+"d": "Mercedes C 180 Kompressor",
+"y": 2015
+},
+{
+"d": "Moto Vespa 125",
+"y": 2010
+},
+{
+"d": "Microcar M.Go Dynamic",
+"y": 2019
+}
+],
+"pre": [
+{
+"d": "Préstamo hipotecario",
+"p": 102852.94
+}
+],
+"dep": {
+"d": "Todas las cuentas",
+"v": 34850.0
+},
+"irpf": null
+},
+"nt": "En el apartado de seguros y rentas pone «alquiler vivienda», 19.600 €, sin explicar si lo cobra o lo paga. No lo contamos.",
+"m": {
+"dep": 34850.0,
+"inv": null,
+"deu": 102852.94,
+"inm": 1,
+"viv": 1,
+"veh": 3,
+"irpf": null
+}
+},
+{
+"f": "2025-07-01",
+"ft": "2025",
+"t": 1,
+"u": "https://www.cordoba.es/sites/default/files/transparencia/ayuntamiento/organizacion/REGISTRO_DE_BIENES_E_INTERESES/Cargos-electos-2025.pdf",
+"oi": "local",
+"o": "Ayuntamiento de Córdoba",
+"oc": "Ayto. Córdoba",
+"ren": [
+{
+"k": "salario",
+"d": "Rendimientos del trabajo, 2024",
+"v": 66311.98
+}
+],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Cádiz",
+"l": "El Puerto de Santa María",
+"y": 2003,
+"pc": 100.0,
+"q": "Chalet pareado",
+"vc": 84826.32
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Seguro de vida e incapacidad",
+"v": 120000.0,
+"n": "seguro"
+}
+],
+"veh": [
+{
+"d": "Audi Q5",
+"y": 2023
+},
+{
+"d": "Volvo XC90",
+"y": 2024
+},
+{
+"d": "Moto Vespa 125",
+"y": 2010
+}
+],
+"pre": [
+{
+"d": "Préstamo hipotecario",
+"p": 96080.0
+}
+],
+"dep": {
+"d": "Todas las cuentas",
+"v": 32520.0
+},
+"irpf": null
+},
+"nt": "En el apartado de seguros y rentas pone «alquiler vivienda», 19.800 €, sin explicar si lo cobra o lo paga. No lo contamos.",
+"m": {
+"dep": 32520.0,
+"inv": null,
+"deu": 96080.0,
+"inm": 1,
+"viv": 1,
+"veh": 3,
+"irpf": null
+}
+},
+{
+"f": "2026-05-31",
+"ft": "2026",
+"t": 2,
+"u": "https://www.cordoba.es/sites/default/files/transparencia/ayuntamiento/organizacion/REGISTRO_DE_BIENES_E_INTERESES/Cargos_electos_Cesantes_2026.pdf",
+"oi": "local",
+"o": "Ayuntamiento de Córdoba",
+"oc": "Ayto. Córdoba",
+"ren": [
+{
+"k": "salario",
+"d": "Rendimientos del trabajo, 2025",
+"v": 69801.17
+}
+],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Cádiz",
+"l": "El Puerto de Santa María",
+"y": 2003,
+"pc": 100.0,
+"q": "Chalet pareado",
+"vc": 84826.32
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Seguro de vida e incapacidad",
+"v": 120000.0,
+"n": "seguro"
+}
+],
+"veh": [
+{
+"d": "Audi Q5",
+"y": 2023
+}
+],
+"pre": [
+{
+"d": "Préstamo hipotecario",
+"p": 85000.0
+}
+],
+"dep": {
+"d": "Todas las cuentas",
+"v": 26500.0
+},
+"irpf": null
+},
+"nt": "Ella misma avisa de que el saldo de las cuentas y el del préstamo no están actualizados.",
+"m": {
+"dep": 26500.0,
+"inv": null,
+"deu": 85000.0,
+"inm": 1,
+"viv": 1,
+"veh": 1,
+"irpf": null
+}
+}
+],
 "andalucia/fernando-carlos-lopez-gil": [
 {
 "f": "2019-09-12",

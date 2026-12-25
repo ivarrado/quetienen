@@ -446,3 +446,33 @@ P Pensión de alimentos (5.040 € al año);;;
 C BBVA y cuenta de ahorro en Openbank=47970.99
 P Hipoteca de BBVA;;;60416.16
 P Pensión de alimentos (5.040 € al año);;;
+=Ayuntamiento de Córdoba|Ayto. Córdoba|https://www.cordoba.es/sites/default/files/transparencia/ayuntamiento/organizacion/REGISTRO_DE_BIENES_E_INTERESES/
+@andalucia/paula-de-los-angeles-badanelli-berriozabal
+#2023-06-17~mandato 2023-2027|0|electos.pdf
+R s Rendimientos del trabajo, 2022=59146.44
+I v;Cádiz:El Puerto de Santa María;2003;100;;;Chalet pareado;;84826.32
+C Todas las cuentas=34850
+O ~Seguro de vida e incapacidad=120000
+V 2015;Mercedes C 180 Kompressor
+V 2010;Moto Vespa 125
+V 2019;Microcar M.Go Dynamic
+P Préstamo hipotecario;;;102852.94
+N En el apartado de seguros y rentas pone «alquiler vivienda», 19.600 €, sin explicar si lo cobra o lo paga. No lo contamos.
+#2025-07-01~2025|1|Cargos-electos-2025.pdf
+=
+-RCVP
+R s Rendimientos del trabajo, 2024=66311.98
+C Todas las cuentas=32520
+V 2023;Audi Q5
+V 2024;Volvo XC90
+V 2010;Moto Vespa 125
+P Préstamo hipotecario;;;96080
+N En el apartado de seguros y rentas pone «alquiler vivienda», 19.800 €, sin explicar si lo cobra o lo paga. No lo contamos.
+#2026-05-31~2026|2|Cargos_electos_Cesantes_2026.pdf
+=
+-RCVP
+R s Rendimientos del trabajo, 2025=69801.17
+C Todas las cuentas=26500
+V 2023;Audi Q5
+P Préstamo hipotecario;;;85000
+N Ella misma avisa de que el saldo de las cuentas y el del préstamo no están actualizados.
