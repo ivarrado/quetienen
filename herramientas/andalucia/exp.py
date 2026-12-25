@@ -25,6 +25,8 @@ def bon(s,n=140):
     return (s[:1].upper()+s[1:])[:n].strip()
 PT=lambda s:'PP' if 'POPULAR' in s.upper() else 'PSOE' if re.search('PSOE|SOCIALISTA',s.upper()) else 'VOX' if 'VOX' in s.upper() else 'Adelante' if 'ADELANTE' in s.upper() else 'Por Andalucía'
 SAL={next(k for k,v in N.items() if 'Pozo Fern' in v):35500.0,next(k for k,v in N.items() if 'Torres Caballero' in v):50868.42}  # saldos escritos como suma
+# su PDF lleva en esta frase el cargo de otro diputado (o está mal escrita): se usan los cargos que detalla más abajo él mismo
+CARGO={'Cuenca Rodr':'Concejal del Ayuntamiento de Granada, del que fue alcalde, y diputado provincial de Granada','Blanco Eguren':'Consejera de la Junta de Andalucía, desde enero de 2019','Alonso Lapp':'Concejala del Ayuntamiento de Mairena del Aljarafe y diputada provincial de Sevilla','Peláez Izq':'Concejala del Ayuntamiento de Sevilla','López Gil':'Primer teniente de alcaldesa del Ayuntamiento de San Fernando y diputado provincial de Cádiz'}
 exec(open('gob.py').read())  # GOB: nombre -> (cargo, anual, mensualidades)
 GR={'G.P. Popular de Andalucía':'Popular','G.P. Socialista':'Socialista','G.P. Vox en Andalucía':'Vox','G.P. Adelante Andalucía':'Adelante Andalucía','G.P. Por Andalucía':'Por Andalucía'}
 CARGO={1832.33:r'Presiden\w+ del Parlamento',1471.08:r'^Vicepresident\w+ (Primer|Segund|Tercer)|^Portavoz$',1106.14:r'^Secretari\w+ (Primer|Segund|Tercer)|Representante de Grupo|Portavoz Adjunt',585.29:r'^President\w+ de la Comisi|Portavoz',397.44:r'^Vicepresident\w+ de la Comisi',209.6:r'^Secretari\w+ de la Comisi'}
@@ -58,6 +60,8 @@ for c,nn in N.items():
     if e:
         d0=e['D'][-1]; p=d0['prof']
         if p and 'DECLARACIONES DE' not in p and len(p)>3: r['bio']=['Trabajo o cargo anterior: '+bon(p,200)]
+        z=next((v for k,v in CARGO.items() if k in N[c]),None)
+        if z: r['bio']=['Trabajo o cargo anterior: '+z]
         for k,d in enumerate(e['D']):
             s={'inm':[],'val':[],'otros':[],'veh':[],'pre':[]}
             for x in d['inm']:

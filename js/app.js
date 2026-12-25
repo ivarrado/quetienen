@@ -366,7 +366,8 @@ function datosAndalucia() {
   <li>Los inmuebles llevan su valor catastral, que suele ser bastante menor que el precio de mercado. Cuando solo tienen una parte, unos ponen el valor entero y otros solo el de su parte.</li>
   <li>Con los préstamos pasa igual: donde pone «50 %», no siempre queda claro si la cifra es el préstamo entero o solo su mitad. Se deja la que escribieron.</li>
   <li>Solo tienen que declarar los vehículos y otros bienes que valgan más de 6.000 €, y los seguros de vida de más de 30.000 €.</li>
-  <li>Algunos ponen varias cosas en una sola línea, y así aparecen.</li></ul>
+  <li>Algunos ponen varias cosas en una sola línea, y así aparecen.</li>
+  <li>En cuatro documentos, la frase del trabajo o cargo anterior es la de otro diputado. Ahí se ponen los cargos que cada uno detalla más abajo en su propia declaración.</li></ul>
   <h2>Los sueldos</h2><p>Salen de la última nómina mensual que publica el Parlamento. Para el total del año se suman las dos pagas extra, de junio y diciembre. No incluyen las dietas semanales por desplazamiento, de 200 a 500 € según la distancia, que no aparecen en la nómina.</p>
   <p>Quien está en el Gobierno andaluz no cobra del Parlamento. Su sueldo es el que fija la <a href="https://www.juntadeandalucia.es/boja/2026/14/48" target="_blank" rel="noopener">resolución oficial de 2026</a> para su cargo, sin contar la antigüedad.</p>
   <h2>Qué falta</h2><p>Faltan los diputados que han entrado hace poco y aún no tienen su declaración publicada.</p>
