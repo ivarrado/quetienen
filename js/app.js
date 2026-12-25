@@ -8,18 +8,18 @@ const INST = [
     lead: n => `Casas, ahorros, inversiones y préstamos que ${n} diputados andaluces han declarado al Parlamento de Andalucía desde las elecciones de mayo de 2026.`,
     hemi: 'Los diputados que ya tienen su declaración publicada. Toca un escaño para ver de quién es.',
     sueldo: 'Lo que cobra al año antes de impuestos según su última nómina publicada, con dos pagas extra. Quien está en el Gobierno andaluz cobra el sueldo de su cargo en vez del de diputado. No incluye las dietas por desplazamiento.' },
-  { id: 'cataluna', gr: 'Parlamentos autonómicos', l: 'Cataluña', n: 'Parlament de Catalunya', c: 'Parlamento catalán', an: 'desde 2024', archivo: 'data/cataluna-15.json', fuente: 'https://www.parlament.cat', plano: true, catastral: true, web: true, tv: 'Valor catastral o de compra', nada: 'Sin dato del año',
+  { id: 'cataluna', gr: 'Parlamentos autonómicos', l: 'Cataluña', n: 'Parlament de Catalunya', c: 'Parlamento catalán', an: 'desde 2024', archivo: 'data/cataluna-15.json', fuente: 'https://www.parlament.cat', fotos: 'fotos/cataluna/', plano: true, catastral: true, web: true, tv: 'Valor catastral o de compra', nada: 'Sin dato del año',
     lead: n => `Casas, ahorros, inversiones y préstamos que ${n} diputados catalanes declararon al Parlament al llegar al escaño, casi todos en 2024.`,
     hemi: 'Los diputados que tienen ahora el escaño y su declaración publicada. Toca un escaño para ver de quién es.',
     sueldo: 'Lo que cobró del Parlament en todo 2025, antes de impuestos: sueldo e indemnización para gastos.',
     sin: n => `${n} no salen: están en el Govern y los paga la Generalitat, entraron con 2025 ya empezado o no tienen el dato publicado.`,
     que_cat: 'Suma del valor de sus inmuebles. Si solo tienen una parte, cuenta esa parte. El formulario pide el valor catastral o el precio de compra, el que sea más alto, así que no se puede comparar con el de otros parlamentos.' },
-  { id: 'canarias', gr: 'Parlamentos autonómicos', l: 'Canarias', n: 'Parlamento de Canarias', c: 'Parlamento canario', an: 'desde 2023', archivo: 'data/canarias-11.json', fuente: 'https://www.parcan.es', aprox: 'el Parlamento de Canarias', faltan: [['José Bruno Ramírez Cubas', 'CCa']], plano: 'La forma de la sala y el sitio de cada grupo son los reales: salen de la <a href="https://www.parcan.es/informacion/salas/pleno/" target="_blank" rel="noopener">foto oficial del salón</a> y de la <a href="https://www.parcan.es/files/pub/bop/9l/2015/012/bo012.pdf" target="_blank" rel="noopener">norma de la Mesa</a>, que pone al Gobierno a un lado con sus grupos detrás y a la oposición enfrente. Arriba está la Mesa. Lo que el Parlamento no publica es la silla exacta de cada uno dentro de su grupo, así que ahí van por orden alfabético. Los vacíos son del Gobierno, de senadores o están libres.', nada: 'Sin sueldo fijo',
+  { id: 'canarias', gr: 'Parlamentos autonómicos', l: 'Canarias', n: 'Parlamento de Canarias', c: 'Parlamento canario', an: 'desde 2023', archivo: 'data/canarias-11.json', fuente: 'https://www.parcan.es', fotos: 'fotos/canarias/', aprox: 'el Parlamento de Canarias', faltan: [{ n: 'José Bruno Ramírez Cubas', ap: 'Ramírez Cubas', pt: 'CCa', co: 'f0', id: 'jose-bruno-ramirez-cubas', pr: 'Lanzarote' }], plano: 'La forma de la sala y el sitio de cada grupo son los reales: salen de la <a href="https://www.parcan.es/informacion/salas/pleno/" target="_blank" rel="noopener">foto oficial del salón</a> y de la <a href="https://www.parcan.es/files/pub/bop/9l/2015/012/bo012.pdf" target="_blank" rel="noopener">norma de la Mesa</a>, que pone al Gobierno a un lado con sus grupos detrás y a la oposición enfrente. Arriba está la Mesa. Lo que el Parlamento no publica es la silla exacta de cada uno dentro de su grupo, así que ahí van por orden alfabético. Los vacíos son del Gobierno, de senadores o están libres.', nada: 'Sin sueldo fijo',
     lead: n => `Casas, ahorros, inversiones y préstamos que ${n} diputados canarios declararon al Parlamento de Canarias, casi todos en 2023.`,
     hemi: 'Los 70 diputados que tienen ahora el escaño. Toca uno para ver de quién es.',
     sueldo: 'Lo que cobra al año antes de impuestos quien se dedica solo al Parlamento, según las cantidades oficiales y su cargo.',
     sin: n => `${n} no salen: no tienen dedicación exclusiva y cobran por sesión, o están en el Gobierno de Canarias.` },
-  { id: 'casareal', gr: 'Corona', l: 'Casa Real', n: 'Casa Real', c: 'Casa Real', an: '2026', fuente: 'https://www.casareal.es', pagina: () => casaReal() },
+  { id: 'casareal', gr: 'Corona', l: 'Casa Real', n: 'Casa Real', c: 'Casa Real', an: '2026', fuente: 'https://www.casareal.es', fotos: 'fotos/casareal/', pagina: () => casaReal() },
 ];
 let PL = null; // plano oficial de escaños de la institución, si lo publica
 let K = INST[0], FUENTE = K.fuente;
@@ -86,7 +86,14 @@ const medida = id => M.find(m => m.id === id) || M[0];
 const valor = (m, v, largo) => v == null ? m.nada || 'No declara' : m.u ? plural(v, ...m.u) : (m.signo && v > 0 ? '+' : '') + (largo || m.ex ? eur(v) : corto(v));
 
 const ini = r => { const n = r.n.split(' '), a = r.ap.replace(/^(de |del |la |las |los )+/i, ''); return (n[0][0] + a[0]).toUpperCase(); };
-const av = r => `<span class="av" style="background:${PART[r.pt]}" aria-hidden="true">${ini(r)}${K.fotos ? `<img src="${K.fotos}${r.co}.jpg" alt="" loading="lazy" decoding="async" onerror="this.remove()">` : ''}</span>`;
+const fotosCasa = new Set(['felipe-vi', 'letizia-ortiz', 'sofia-de-grecia', 'camilo-villarino-marzo', 'mercedes-araujo-diaz-de-teran', 'eduardo-diz-monje', 'bernardo-francisco-lizaur-cuesta', 'marta-carazo-sebastian', 'carmen-castiella-ruiz-de-velasco']);
+function av(r) {
+  const k = r.kk || K;
+  const casa = k.id === 'casareal';
+  const archivo = casa ? plano(r.n).replaceAll(' ', '-') : r.co;
+  const foto = !casa || fotosCasa.has(archivo);
+  return `<span class="av" style="background:${PCOL[r.pt]}" aria-hidden="true">${ini(r)}${foto ? `<img src="${k.fotos}${archivo}.jpg" alt="" loading="lazy" decoding="async" onerror="this.remove()">` : ''}</span>`;
+}
 const sub = r => `${esc(r.pt)}, ${esc(r.pr)}`;
 const est = { m: 'patrimonio', p: '', q: '', asc: false, n: 15 };
 
@@ -147,7 +154,7 @@ function escanos(n) {
   return R.flatMap((r, i) => [...Array(c[i])].map((_, j) => { const a = Math.PI * (1 - j / (c[i] - 1)); return { x: 420 + r * Math.cos(a), y: 415 - r * Math.sin(a), a, r }; })).sort((p, q) => q.a - p.a || p.r - q.r);
 }
 function dibujo(S, col, dice, num, txt, que, P, rad) { // con plano oficial, cada uno en su asiento; sin él, repartidos en arcos
-  const t = (x, y, f, g) => `<text x="${x}" y="${y}" text-anchor="middle" font-size="${f}" font-weight="700">${num}</text><text x="${x}" y="${y + g * 1.5}" text-anchor="middle" font-size="${g}">${txt}</text>`, at = i => S[i].falta ? `style="fill:${col(S[i])}" role="img" aria-label="${esc(S[i].n)}, ${esc(S[i].pt)}, sin declaración publicada"` : `style="fill:${col(S[i])}" data-id="${S[i].id}" tabindex="${i % 50 ? -1 : 0}" role="button" aria-label="${dice(i)}"`;
+  const t = (x, y, f, g) => `<text x="${x}" y="${y}" text-anchor="middle" font-size="${f}" font-weight="700">${num}</text><text x="${x}" y="${y + g * 1.5}" text-anchor="middle" font-size="${g}">${txt}</text>`, at = i => `style="fill:${col(S[i])}" data-id="${S[i].id}" tabindex="${i % 50 ? -1 : 0}" role="button" aria-label="${S[i].falta ? esc(S[i].n) + ', sin declaración publicada' : dice(i)}"`;
   if (!PL) return `<svg class="hemi" viewBox="0 -8 840 448" role="group" aria-label="Escaños coloreados por ${esc(que)}">${P.map((p, i) => `<circle cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="${rad.toFixed(1)}" ${at(i)}/>`).join('')}${t(420, 386, 52, 19)}</svg>`;
   const [w, hh, rx] = PL.s, en = new Set(S.map(r => PL.d[r.co])), caja = ([x, y], ex) => `<rect x="${(x - w / 2).toFixed(1)}" y="${(y - hh / 2).toFixed(1)}" width="${w}" height="${hh}" rx="${rx}" ${ex}/>`;
   return `<svg class="hemi plano" style="max-width:${PL.v[2] > PL.v[3] * 1.2 ? 820 : 520}px" viewBox="${PL.v.join(' ')}" role="group" aria-label="Asientos reales coloreados por ${esc(que)}">${PL.a.map((p, i) => en.has(i) ? '' : caja(p, 'class="vac"')).join('')}${S.map((r, i) => PL.d[r.co] == null ? '' : caja(PL.a[PL.d[r.co]], at(i))).join('')}${t(...PL.t)}</svg>`;
@@ -156,7 +163,7 @@ function cerca(e) { // en el móvil los asientos son pequeños: vale tocar al la
   let m = 16, c = null; $$('.hemi [data-id]').forEach(x => { const b = x.getBoundingClientRect(), d = Math.hypot(b.x + b.width / 2 - e.clientX, b.y + b.height / 2 - e.clientY); if (d < m) { m = d; c = x; } }); return c;
 }
 function hemiciclo() {
-  const L = [...D.filter(r => r.fin), ...(K.faltan || []).map(([n, pt], i) => ({ n, pt, m: {}, falta: 1, co: 'f' + i }))].sort((a, b) => ORDEN.indexOf(a.pt) - ORDEN.indexOf(b.pt)), P = escanos(L.length), med = [{ id: 'partido', t: 'Partido', i: 'part' }, ...M.filter(m => !m.solo)];
+  const L = [...D.filter(r => r.fin), ...(K.faltan || []).map(r => ({ ...r, m: {}, falta: 1 }))].sort((a, b) => ORDEN.indexOf(a.pt) - ORDEN.indexOf(b.pt)), P = escanos(L.length), med = [{ id: 'partido', t: 'Partido', i: 'part' }, ...M.filter(m => !m.solo)];
   // dentro de cada partido se ordena por la medida para que se vea el reparto
   const dib = () => {
     const m = med.find(x => x.id === hm), S = [...L], cor = m.cortes?.[K.id] || m.cortes, rad = Math.min(20, 248 / (Math.max(3, Math.round(Math.sqrt(L.length / 4.3))) - 1) * .371); if (hm !== 'partido') S.sort((a, b) => ORDEN.indexOf(a.pt) - ORDEN.indexOf(b.pt) || (m.g(b) ?? -1) - (m.g(a) ?? -1));
@@ -173,14 +180,14 @@ function hemiciclo() {
     <div class="legend">${ley.map(([c, t]) => `<span><i style="background:${c}"></i>${t}</span>`).join('')}</div></div>
     <p class="note">${PL && K.plano !== true ? K.plano : PL ? 'Es el asiento real de cada diputado, según el plano que publica el parlamento. Los que están vacíos no tienen a nadie o son de alguien sin declaración publicada.' : 'Los escaños van de izquierda a derecha por partido y, dentro de cada partido, de más a menos. No es el asiento real de cada uno' + (K.sinplano || '') + '.'} ${que(m)}</p>`, true);
     escuchaMedida($('#hc'), id => { hm = id; cierra(); dib(); });
-    $('.hemi').onclick = e => { const c = e.target.closest('[data-id]') || cerca(e); if (c) abre(porId.get(c.dataset.id), hm === 'partido' ? M[0] : m, c); };
+    $('.hemi').onclick = e => { const c = e.target.closest('[data-id]') || cerca(e); if (c) abre(L.find(r => r.id === c.dataset.id), hm === 'partido' ? M[0] : m, c); };
     $('.hemi').onkeydown = e => { const c = e.target.closest('[data-id]'); if (!c) return; const n = e.key === 'ArrowRight' ? c.nextElementSibling : e.key === 'ArrowLeft' ? c.previousElementSibling : null; if (n?.dataset.id) { e.preventDefault(); n.focus(); } if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); c.dispatchEvent(new MouseEvent('click', { bubbles: true })); } };
   };
   dib();
 }
 function abre(r, m, el) {
   $$('.on').forEach(x => x.classList.remove('on')); el?.classList.add('on'); const s = $('#sheet');
-  s.innerHTML = `<div class="r">${av(r)}<div><b>${esc(r.n)}</b><br><small style="color:var(--mut)">${sub(r)}${PL?.n[r.co] ? `. Escaño ${PL.n[r.co]}` : ''}</small></div><button class="x" aria-label="Cerrar">×</button></div><p class="big">${valor(m, m.g(r), true)}</p><small style="color:var(--mut)">${m.t}</small><a class="btn" href="${h('d/' + r.id)}">Ver todo lo que declara</a>`;
+  s.innerHTML = `<div class="r">${av(r)}<div><b>${esc(r.n)}</b><br><small style="color:var(--mut)">${sub(r)}${PL?.n[r.co] ? `. Escaño ${PL.n[r.co]}` : ''}</small></div><button class="x" aria-label="Cerrar">×</button></div>${r.falta ? '<p>Sin declaración publicada.</p>' : `<p class="big">${valor(m, m.g(r), true)}</p><small style="color:var(--mut)">${m.t}</small><a class="btn" href="${h('d/' + r.id)}">Ver todo lo que declara</a>`}`;
   s.hidden = false; s.style.animation = 'none'; s.offsetWidth; s.style.animation = ''; $('.x', s).onclick = cierra;
 }
 const cierra = () => { $('#sheet').hidden = true; $$('.on').forEach(x => x.classList.remove('on')); };
@@ -358,7 +365,7 @@ function casaReal() { // una sola página: publican pocas cifras y todas caben a
   const FAM = [['Felipe VI', 290000, 'El Rey'], ['Letizia Ortiz', 160000, 'La Reina'], ['Sofía de Grecia', 131000, 'La Reina Sofía, madre del Rey']];
   const CAR = [['Camilo Villarino Marzo', 178915.94, 'Jefe de la Casa', 68], ['Mercedes Araújo Díaz de Terán', 157658.5, 'Secretaria general', 86], ['Eduardo Diz Monje', 135859.76, 'Jefe del Cuarto Militar', 82], ['Juan Carlos González Díez', 127125.7, 'Jefe del Gabinete de Planificación y Coordinación', 72], ['Miguel Ángel Herráiz Alarcón', 126719.01, 'Jefe del Servicio de Seguridad', 60], ['Alfonso Azores García', 126419.1, 'Jefe de Administración, Infraestructura y Servicios', 76], ['Bernardo Francisco Lizaur Cuesta', 126164.92, 'Jefe de Protocolo', 62], ['Marta Carazo Sebastián', 124806.1, 'Jefa de la Secretaría de la Reina', 90], ['Carmen Castiella Ruiz de Velasco', 122972.45, 'Consejera diplomática', 84], ['Rosa Lerchundi Ariceta', 122886.1, 'Directora de Comunicación', 88], ['Ana Varela Varela', 122886.1, 'Interventora', 80]];
   const Q = FUENTE + '/ES/Transparencia/informacioninstitucional/Paginas/quien_es_quien';
-  const filas = L => `<ul class="pagos">${L.map(([t, v, q, id]) => `<li><span><b>${id ? `<a href="${Q}_interior.aspx?data=${id}" target="_blank" rel="noopener">${t}</a>` : t}</b><small>${q}</small></span><strong>${eur(v)}</strong><i style="width:${v / FAM[0][1] * 100}%"></i></li>`).join('')}</ul>`;
+  const filas = L => `<ul class="pagos">${L.map(([t, v, q, id]) => `<li>${av({ n: t, ap: t.split(' ')[1], pt: 'Casa Real' })}<span><b>${id ? `<a href="${Q}_interior.aspx?data=${id}" target="_blank" rel="noopener">${t}</a>` : t}</b><small>${q}</small></span><strong>${eur(v)}</strong><i style="width:${v / FAM[0][1] * 100}%"></i></li>`).join('')}</ul>`;
   const din = 2267942.8, arte = 305450, tot = din + arte, W = FUENTE + '/ES/Transparencia/informacioneconomica/Ejercicio2026/Paginas/', C = FUENTE + '/sitios/listasaux/Documents/Comunicados/20220425_';
   const doc = (t, q, u) => `<li><a href="${u}" target="_blank" rel="noopener"><i>${ico('pdf')}</i><span><b>${t}</b><small>${q}</small></span><span class="go">Abrir</span></a></li>`;
   pinta('inicio', 'Casa Real', `<h1>¿Qué tiene y qué cobra<br>la Casa Real?</h1><p class="lead">Lo que cobran este año el Rey, las dos reinas y los altos cargos de la Casa, y el patrimonio que hizo público el Rey.</p>
@@ -368,7 +375,15 @@ function casaReal() { // una sola página: publican pocas cifras y todas caben a
   <ul class="nom"><li><i style="background:var(--cta)"></i><span><b>Cuentas e inversiones</b><small>Lo publican en una sola cifra, sin separar</small></span><span class="v">${eur2(din)}</span></li><li><i style="background:var(--veh)"></i><span><b>Arte, antigüedades y joyas</b><small>De carácter personal, según tasación</small></span><span class="v">${eur2(arte)}</span></li></ul></div>
   <p class="note">Es de abril de 2022, el único que hemos encontrado en su web. Dice que sale sobre todo de lo que ha cobrado desde 1998: 4.275.796,94 € antes de impuestos. En la web no aparece el patrimonio de las dos reinas.</p></section>
   <section><div class="hd"><h2>Los altos cargos de la Casa</h2></div>${filas(CAR)}<p class="note">Presupuestado para 2026, antes de impuestos y con la antigüedad incluida. Las barras usan la misma escala que las de arriba. Toca un nombre para ver su perfil oficial.</p></section>
-  <section><div class="hd"><h2>Documentos oficiales</h2></div><ul class="docs">${doc('Retribuciones de la Familia Real', 'Año 2026', W + 'retribuciones-de-familia-real.aspx')}${doc('Retribuciones de los altos cargos', 'Año 2026', W + 'retribuciones-de-altos-cargos.aspx')}${doc('Quién es quién en la Casa', 'Nombres y cargos', Q + '.aspx')}${doc('Patrimonio del Rey', '25 de abril de 2022. Nota con el detalle', C + 'nota_adjunta_comunicado.pdf')}${doc('Comunicado sobre el patrimonio', '25 de abril de 2022', C + 'comunicado.pdf')}</ul></section>`);
+  <section><div class="hd"><h2>Documentos oficiales</h2></div><ul class="docs">${doc('Retribuciones de la Familia Real', 'Año 2026', W + 'retribuciones-de-familia-real.aspx')}${doc('Retribuciones de los altos cargos', 'Año 2026', W + 'retribuciones-de-altos-cargos.aspx')}${doc('Quién es quién en la Casa', 'Nombres y cargos', Q + '.aspx')}${doc('Patrimonio del Rey', '25 de abril de 2022. Nota con el detalle', C + 'nota_adjunta_comunicado.pdf')}${doc('Comunicado sobre el patrimonio', '25 de abril de 2022', C + 'comunicado.pdf')}</ul></section>
+  <details class="prose"><summary>Fuentes de los retratos</summary><p>Fotos recortadas o reducidas para esta página.</p><ul>
+  <li><a href="https://commons.wikimedia.org/wiki/File:Daiga_Mieri%C5%86a_tiekas_ar_Sp%C4%81nijas_karali_-_53814974005_%28cropped%29-2.jpg">Felipe VI</a> · Saeima · <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></li>
+  <li><a href="https://commons.wikimedia.org/wiki/File:Queen_Letizia_2026_%28cropped%29.jpg">Letizia Ortiz</a> · Esteban González // Emiliano García-Page · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li>
+  <li><a href="https://commons.wikimedia.org/wiki/File:Karaliene_Sofija_%28cropped%29.jpg">Sofía de Grecia</a> · Cancillería del Estado de Letonia · <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></li>
+  <li><a href="https://commons.wikimedia.org/wiki/File:Camilo_Villarino_2022_%28cropped%29.jpg">Camilo Villarino Marzo</a> · Comisión Europea, Aurore Martignoni · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></li>
+  <li><a href="https://commons.wikimedia.org/wiki/File:Marta_Carazo.jpg">Marta Carazo Sebastián</a> · 12tv, edición de B.N.Sanchez · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></li>
+  <li>Casa del Rey · <a href="https://www.eldebate.com/espana/casa-real/20241206/quienes-son-dos-nuevas-colaboradoras-rey_251022.html">Mercedes Araújo y Carmen Castiella</a> · <a href="${Q}_interior.aspx?data=62">Bernardo Lizaur</a></li>
+  <li><a href="https://www.mujerhoy.com/celebrities/realeza/eduardo-diz-monje-jefe-cuarto-militar-rey-felipe-vi-amistad-20251101082448-nt.html">Eduardo Diz Monje, vía Mujer Hoy</a></li></ul></details>`);
 }
 function sueldoAnual(r, s) { // parlamentos que publican lo cobrado en el año entero
   if (s.o === 'gov') return `<section class="sue"><div class="hd"><h2>Lo que cobra</h2></div><p class="none">Está en el Govern: en ${s.y} no cobró nada del Parlament. Su sueldo lo paga la Generalitat.</p></section>`;
@@ -400,6 +415,7 @@ function datosCanarias() {
   <li>Los ingresos son los netos del año anterior a la declaración, en los trabajos que tenían entonces.</li></ul>
   <h2>Los sueldos</h2><p>Salen del <a href="${FUENTE}/transparencia/administracion/" target="_blank" rel="noopener">acuerdo de la Mesa del Parlamento de julio de 2024</a>: 4.054 € al mes en 14 pagas para quien tiene dedicación exclusiva, y un complemento en 12 pagas para la Mesa y las portavocías. Quien no tiene dedicación exclusiva solo cobra por las sesiones a las que va.</p>
   <h2>Qué falta</h2><p>De los 70 diputados, falta José Bruno Ramírez Cubas, que aún no tiene ninguna declaración publicada. Tampoco está lo que cobran los miembros del Gobierno de Canarias.</p>
+  <h2>Fotografías</h2><p>Los retratos proceden de las fichas oficiales del <a href="${FUENTE}">Parlamento de Canarias</a>. Cada ficha enlaza al original.</p>
   <h2>Descargar</h2><p>Puedes usar los datos libremente citando la fuente: Parlamento de Canarias, elaboración de quetienen.</p><p><button class="btn" id="csv">Descargar tabla (CSV)</button><a class="btn sec" href="${K.archivo}" download>Datos completos (JSON)</a></p>
   <h2>¿Ves un error?</h2><p>Escribe a <a href="mailto:yo@ivarrado.me?subject=Error%20en%20quetienen">yo@ivarrado.me</a> con el nombre del diputado y lo que no cuadra.</p></div>`);
   $('#csv').onclick = csv;
@@ -415,6 +431,7 @@ function datosCataluna() {
   <p>Quien está en el Govern no cobra del Parlament, sino de la Generalitat, y ese sueldo aún no está aquí.</p>
   <h2>Qué falta</h2><p>El Parlament tiene 135 escaños y aquí hay ${D.length} diputados. Los demás no tienen aún la declaración publicada o su ficha oficial da error.</p>
   <h2>Qué no se muestra</h2><p>No se muestran direcciones, matrículas, lugar de residencia ni datos de familiares.</p>
+  <h2>Fotografías</h2><p>Los retratos proceden de las fichas oficiales del <a href="${FUENTE}">Parlament de Catalunya</a>. Cada ficha enlaza al original.</p>
   <h2>Descargar</h2><p>Puedes usar los datos libremente citando la fuente: Parlament de Catalunya, elaboración de quetienen.</p><p><button class="btn" id="csv">Descargar tabla (CSV)</button><a class="btn sec" href="${K.archivo}" download>Datos completos (JSON)</a></p>
   <h2>¿Ves un error?</h2><p>Escribe a <a href="mailto:yo@ivarrado.me?subject=Error%20en%20quetienen">yo@ivarrado.me</a> con el nombre del diputado y lo que no cuadra.</p></div>`);
   $('#csv').onclick = csv;
@@ -434,7 +451,7 @@ function datosAndalucia() {
   <p>Quien está en el Gobierno andaluz no cobra del Parlamento. Su sueldo es el que fija la <a href="https://www.juntadeandalucia.es/boja/2026/14/48" target="_blank" rel="noopener">resolución oficial de 2026</a> para su cargo, sin contar la antigüedad.</p>
   <h2>Qué falta</h2><p>Faltan los diputados que han entrado hace poco y aún no tienen su declaración publicada.</p>
   <h2>Qué no se muestra</h2><p>No se muestran direcciones ni nombres de familiares, aunque aparezcan en algún documento.</p>
-  <h2>Fotografías</h2><p>Los retratos proceden del Parlamento de Andalucía, de la Junta de Andalucía y de las demás fuentes que se indican abajo. Se han recortado y ajustado a 200 píxeles de ancho. Cada foto conserva su licencia original.</p>
+  <h2>Fotografías</h2><p>Los retratos proceden del Parlamento de Andalucía, de la Junta de Andalucía y de las demás fuentes que se indican abajo. Se han recortado o reducido a un máximo de 200 píxeles de ancho. Cada foto conserva su licencia original.</p>
   <details><summary>Ver fuentes, autores y licencias</summary><ul>
   <li>Parlamento de Andalucía (<a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>) · <a href="https://commons.wikimedia.org/wiki/File:Mar%C3%ADa_de_los_%C3%81ngeles_F%C3%A9rriz_(40694195934).jpg" title="María de los Ángeles Férriz (40694195934)">María de los Ángeles Férriz Gómez</a>, <a href="https://commons.wikimedia.org/wiki/File:Mar%C3%ADa_del_Carmen_Garc%C3%ADa_Bueno_(38470757814).jpg" title="María del Carmen García Bueno (38470757814)">María del Carmen García Bueno</a>, <a href="https://commons.wikimedia.org/wiki/File:(Esperanza_G%C3%B3mez)_1A_PLENO_180321_(39132651980)_(cropped).jpg" title="(Esperanza Gómez) 1A PLENO 180321 (39132651980) (cropped)">Esperanza Gómez Corona</a>, <a href="https://commons.wikimedia.org/wiki/File:Olga_Manzano_P%C3%A9rez_(27851025838).jpg" title="Olga Manzano Pérez (27851025838)">Olga Manzano Pérez</a></li>
   <li>Ajuntament de Sabadell (<a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>) · <a href="https://commons.wikimedia.org/wiki/File:(Francisco_Reyes)_Recepci%C3%B3_a_la_Diputaci%C3%B3_de_Ja%C3%A9n.jpg" title="(Francisco Reyes) Recepció a la Diputació de Jaén">Francisco Reyes Martínez</a></li>
@@ -483,7 +500,6 @@ async function indice() { // cada persona, con la forma que esperan las medidas 
   T ||= (await fetch('data/indice.json' + V).then(r => { if (!r.ok) throw r.status; return r.json(); })).map(x => { const [dep, inv, deu, inm, viv, veh, a, cat, vh] = x.m, k = INST.find(i => i.id === x.k); return { ...x, id: x.i, kk: k, co: x.c, pt: x.t, pr: x.r, ap: x.a, m: { dep, inv, deu, inm, viv, veh, cat, vh }, su: { a }, busca: [...plano(`${x.n} ${x.t} ${x.r} ${k.l}`).split(/[^a-z0-9]+/), plano(k.l), plano(x.r)] }; });
 }
 const PCOL = { ...PART, 'Casa Real': '#64288c' };
-const avT = r => `<span class="av" style="background:${PCOL[r.pt]}" aria-hidden="true">${ini(r)}${r.kk.fotos ? `<img src="${r.kk.fotos}${r.co}.jpg" alt="" loading="lazy" decoding="async" onerror="this.remove()">` : ''}</span>`;
 const subT = r => `${r.k === 'casareal' ? '' : esc(r.pt) + ', '}${esc(r.k === 'casareal' ? r.pr : r.kk.l)}`, dir = r => `#/${r.k}${r.id ? '/d/' + r.id : ''}`;
 function portada() {
   const n = T.length;
@@ -493,7 +509,7 @@ function portada() {
   <div class="insts">${tarjetas()}</div>
   <a class="teaser" href="#/coches"><span><b>¿Quién tiene los mejores coches?</b><small>Todos los que declaran, del más caro al más barato</small></span>${ico('coche')}</a>
   <section><h2>Los que más tienen y más ganan</h2><div id="rk"></div></section>`);
-  buscador(T, dir, avT, subT, 'No hay ningún cargo con ese nombre, partido, provincia o institución.'); rankingT();
+  buscador(T, dir, av, subT, 'No hay ningún cargo con ese nombre, partido, provincia o institución.'); rankingT();
 }
 /* coches: precio de nuevo según las tablas de Hacienda */
 let AU = null; const esC = { c: 'coche', k: '', p: '', n: 20 };
@@ -507,7 +523,7 @@ function coches() {
   const dib = () => {
     const pr = x => x.p ?? x.v, L = AU.filter(x => x.c === esC.c).map(x => ({ x, r: P.get(x.k + x.i) })).filter(o => o.r && (!esC.k || o.x.k === esC.k) && (!esC.p || o.r.pt === esC.p)).sort((a, b) => esC.c === 'coche' ? (pr(b.x) || 0) - (pr(a.x) || 0) || a.x.d.localeCompare(b.x.d, 'es') : (b.x.v || 0) - (a.x.v || 0) || a.x.d.localeCompare(b.x.d, 'es')), mx = L.length ? pr(L[0].x) || 1 : 1, sin = cc.filter(x => !pr(x)).length;
     $('#ck').innerHTML = `<div class="pick" role="group" aria-label="Qué ver">${[['coche', 'Coches'], ['moto', 'Motos'], ['barco', 'Barcos'], ['otro', 'Tractores y otros']].map(([i, t]) => `<button type="button" data-m="${i}" aria-pressed="${i === esC.c}">${t}</button>`).join('')}</div><div class="bar2"><select id="fk" aria-label="Institución"><option value="">Todas las instituciones</option>${INST.filter(k => AU.some(x => x.k === k.id)).map(k => `<option value="${k.id}" ${k.id === esC.k ? 'selected' : ''}>${k.l}</option>`).join('')}</select><select id="fp" aria-label="Partido"><option value="">Todos los partidos</option>${Object.keys(PART).filter(p => T.some(r => r.pt === p && (!esC.k || r.k === esC.k))).map(p => `<option ${p === esC.p ? 'selected' : ''}>${p}</option>`).join('')}</select></div>
-    <ol class="rank">${L.slice(0, esC.n).map(({ x, r }, i) => `<li><a href="${dir(r)}"><span class="n">${i + 1}</span>${avT(r)}<span class="who"><b>${x.d === 'Sin descripción' ? 'No dice qué coche es' : esc(x.d)}</b><small>${esc(r.n)}. ${subT(r)}${x.y ? `. Comprado en ${x.y}` : ''}</small></span><span class="v">${esC.c === 'coche' ? pr(x) ? corto(pr(x)) : '' : x.v ? corto(x.v) : ''}${esC.c === 'coche' ? `<small>${x.p ? 'nuevo' : x.v ? 'declara' : 'sin precio'}</small>` : ''}</span>${esC.c === 'coche' && pr(x) ? `<span class="b" style="width:${Math.max(.8, pr(x) / mx * 100)}%"></span>` : ''}</a></li>`).join('') || '<li style="padding:18px">Nadie con estos filtros declara ninguno.</li>'}</ol>
+    <ol class="rank">${L.slice(0, esC.n).map(({ x, r }, i) => `<li><a href="${dir(r)}"><span class="n">${i + 1}</span>${av(r)}<span class="who"><b>${x.d === 'Sin descripción' ? 'No dice qué coche es' : esc(x.d)}</b><small>${esc(r.n)}. ${subT(r)}${x.y ? `. Comprado en ${x.y}` : ''}</small></span><span class="v">${esC.c === 'coche' ? pr(x) ? corto(pr(x)) : '' : x.v ? corto(x.v) : ''}${esC.c === 'coche' ? `<small>${x.p ? 'nuevo' : x.v ? 'declara' : 'sin precio'}</small>` : ''}</span>${esC.c === 'coche' && pr(x) ? `<span class="b" style="width:${Math.max(.8, pr(x) / mx * 100)}%"></span>` : ''}</a></li>`).join('') || '<li style="padding:18px">Nadie con estos filtros declara ninguno.</li>'}</ol>
     ${L.length > esC.n ? `<button class="more">Ver ${Math.min(30, L.length - esC.n)} más de ${L.length}</button>` : ''}
     <p class="note">${esC.c === 'coche' ? `El precio es aproximado: lo que cuesta ese modelo nuevo, en una versión normal, según la tabla oficial de Hacienda para 2026. No es lo que vale hoy ni lo que pagaron, porque las declaraciones no lo dicen, y muchos son de segunda mano. ${sin} coches están al final sin precio porque no ponen el modelo, no está en la tabla o es un clásico.` : 'Las motos y los barcos no se pueden ordenar por precio: casi nadie pone cuánto valen.'} Alguno es solo en parte suyo o de su empresa.</p>`;
     const c = $('#ck'); escuchaMedida(c, id => { esC.c = id; esC.n = 20; dib(); }); $('#fk').onchange = e => { esC.k = e.target.value; esC.p = ''; esC.n = 20; dib(); }; $('#fp').onchange = e => { esC.p = e.target.value; esC.n = 20; dib(); };
@@ -519,7 +535,7 @@ function rankingT() {
   const L = T.filter(r => r.f && (!est0.k || r.k === est0.k) && (!est0.p || r.pt === est0.p) && m.g(r) > 0).sort((a, b) => m.g(b) - m.g(a) || a.ap.localeCompare(b.ap, 'es')), max = m.g(L[0] || { m: {}, su: {} }) || 1;
   const P = Object.keys(PART).filter(p => T.some(r => r.pt === p && (!est0.k || r.k === est0.k)));
   caja.innerHTML = selMedida(L0, m.id) + `<div class="bar2"><select id="fk" aria-label="Institución"><option value="">Todas las instituciones</option>${INST.map(k => `<option value="${k.id}" ${k.id === est0.k ? 'selected' : ''}>${k.l}</option>`).join('')}</select><select id="fp" aria-label="Partido"><option value="">Todos los partidos</option>${P.map(p => `<option ${p === est0.p ? 'selected' : ''}>${p}</option>`).join('')}</select></div>
-  <ol class="rank">${L.slice(0, est0.n).map((r, i) => `<li><a href="${dir(r)}"><span class="n">${i + 1}</span>${avT(r)}<span class="who"><b>${esc(r.n)}</b><small>${subT(r)}</small></span><span class="v">${valor(m, m.g(r))}</span><span class="b" style="width:${Math.max(.8, m.g(r) / max * 100)}%"></span></a></li>`).join('') || '<li style="padding:18px">Nadie con estos filtros declara este dato.</li>'}</ol>
+  <ol class="rank">${L.slice(0, est0.n).map((r, i) => `<li><a href="${dir(r)}"><span class="n">${i + 1}</span>${av(r)}<span class="who"><b>${esc(r.n)}</b><small>${subT(r)}</small></span><span class="v">${valor(m, m.g(r))}</span><span class="b" style="width:${Math.max(.8, m.g(r) / max * 100)}%"></span></a></li>`).join('') || '<li style="padding:18px">Nadie con estos filtros declara este dato.</li>'}</ol>
   ${L.length > est0.n ? `<button class="more">Ver ${Math.min(30, L.length - est0.n)} más de ${L.length}</button>` : ''}
   <p class="note">${m.id === 'patrimonio' ? 'Dinero en cuentas, inversiones, inmuebles y vehículos, menos lo que deben en préstamos. Los vehículos cuentan por lo que declaran o, si no lo dicen, por lo que valían el año de la declaración según las tablas de Hacienda. Los inmuebles cuentan por su valor catastral y solo por la parte que es suya. En el Congreso es una aproximación, porque no publica cuánto valen: se usa el valor catastral medio de su provincia según el Catastro.' : m.id === 'sueldo' ? 'Lo que cobran al año por su cargo, antes de impuestos. En el Congreso, Andalucía y la Casa Real es de 2026; en Cataluña, lo cobrado en 2025.' : 'Cada uno, con la última declaración que ha publicado su institución. Cada parlamento usa su propio formulario, así que las comparaciones entre instituciones son orientativas.'} Quien está en dos instituciones sale dos veces.</p>`;
   escuchaMedida(caja, id => { est0.m = id; est0.n = 15; rankingT(); });

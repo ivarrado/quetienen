@@ -113,8 +113,9 @@ footer{margin-top:44px;color:var(--mut);font-size:14px;border-top:1px solid var(
 #main[aria-busy=true]{opacity:.45;transition:opacity .15s .1s}.loading .btn{margin-top:16px}
 
 .solo .tabs{display:none}
-.pagos{list-style:none;margin:0;padding:4px 18px;background:var(--card);border-radius:22px}.pagos li{display:grid;grid-template-columns:1fr auto;gap:8px 14px;align-items:center;padding:13px 0}.pagos li+li{border-top:1px solid var(--line)}
+.pagos{list-style:none;margin:0;padding:4px 18px;background:var(--card);border-radius:22px}.pagos li{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:8px 10px;align-items:center;padding:13px 0}.pagos li+li{border-top:1px solid var(--line)}
 .pagos b a{text-decoration-thickness:1px;text-underline-offset:3px}.pagos b{display:block;font-weight:600;line-height:1.25}.pagos small{color:var(--mut);font-size:13.5px}.pagos strong{font:700 19px/1.1 var(--h);white-space:nowrap}.pagos i{grid-column:1/-1;height:8px;border-radius:0 4px 4px 0;background:var(--cta)}
+@media(max-width:420px){.pagos{padding:4px 12px}.pagos li{grid-template-columns:auto 1fr}.pagos strong{grid-column:2}}
 .plano{margin-inline:auto}.plano .vac{fill:none;stroke:var(--line);stroke-width:.09em;vector-effect:non-scaling-stroke}.plano .on{stroke-width:2.6px;vector-effect:non-scaling-stroke}
 .plano [data-id]:focus,.plano [data-id]:focus-visible{outline:none;stroke:var(--ink);stroke-width:2.6px;vector-effect:non-scaling-stroke}
 /* cabecera con los colores de cada institución */
