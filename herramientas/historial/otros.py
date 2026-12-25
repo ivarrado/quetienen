@@ -1,6 +1,6 @@
 # Declaraciones en otras instituciones, leídas a mano -> otros.json. Los textos están en otros/*.txt:
 #   =institución|nombre corto|dirección base     @institución de la web/id de la persona     #fecha|0 inicial, 1 cambio, 2 final|documento («-» si lleva datos personales)|estado civil|régimen|irpf
-#   «=» copia la declaración anterior. «*» documento sin datos, con una nota. «+» solo da las sumas: inmuebles|otros bienes|deudas
+#   «=» copia la declaración anterior (y «-PO» vacía después sus préstamos y sus otros bienes). «*» documento sin datos, con una nota. «+» solo da las sumas: inmuebles|otros bienes|deudas
 #   R renta · I inmueble (tipo;provincia:lugar;año;%;cómo;derecho;nota;s sociedad, r rústica;valor) · C cuentas · A inversiones · O otros (~ seguro) · V vehículo (año;cuál;valor) · P préstamo (cuál;año;concedido;pendiente) · N aviso nuestro sobre ese documento · ! el formulario no dice cuánto debe · !! ni cuánto debe ni cuánto tiene en cuentas · fecha~texto cuando el día no se sabe
 import json,os,re,glob,copy,urllib.parse
 A=os.path.dirname(os.path.abspath(__file__)); O={}; TI={'v':'vivienda','g':'garaje','t':'trastero','l':'local','r':'terreno','o':'otro'}; n=lambda s:float(s) if s.strip() else None
@@ -10,7 +10,7 @@ def med(s):
 def doc(l,org):
     c=(l.split('|')+['']*6)[:6]; f,t,u,civ,reg,irpf=c
     f,_,ft=f.partition('~')
-    return {'f':f,**({'ft':ft} if ft else {}),'t':int(t),'u':org[3] if u=='-' else u if u.startswith('http') else org[2]+urllib.parse.quote(u),'oi':'local','o':org[0],'oc':org[1],'ren':[],**({'civ':civ} if civ else {}),**({'reg':reg} if reg else {}),'s':{'inm':[],'val':[],'otros':[],'veh':[],'pre':[],'dep':None,'irpf':n(irpf)}}
+    return {'f':f,**({'ft':ft} if ft else {}),'t':int(t),'u':org[3] if u=='-' else u if u.startswith('http') else org[2].replace('{}',u.split('_')[0].lstrip('0'))+u+'.PDF' if '{}' in org[2] else org[2]+urllib.parse.quote(u),'oi':'local','o':org[0],'oc':org[1],'ren':[],**({'civ':civ} if civ else {}),**({'reg':reg} if reg else {}),'s':{'inm':[],'val':[],'otros':[],'veh':[],'pre':[],'dep':None,'irpf':n(irpf)}}
 for F in sorted(glob.glob(A+'/otros/*.txt')):
     org=q=d=None
     for l in open(F,encoding='utf8'):
@@ -20,6 +20,11 @@ for F in sorted(glob.glob(A+'/otros/*.txt')):
             if l[0]=='=' and len(l)>1: org=(l[1:].split('|')+['',''])[:4]; org[3]=org[3] or org[2]; continue
             if l[0]=='@': q=l[1:]; continue
             if l[0]=='#': ant=d; d=doc(l[1:],org); O.setdefault(q,[]).append(d); s=d['s']; continue
+            if l[0]=='-' and len(l)<9:
+                for z in l[1:]:
+                    if z=='R': d['ren']=[]
+                    else: s=d['s']; k={'I':'inm','A':'val','O':'otros','V':'veh','P':'pre','C':'dep'}[z]; s[k]=None if z=='C' else []
+                continue
             if l=='=': d['ren'],d['s']=copy.deepcopy(ant['ren']),copy.deepcopy(ant['s']); continue
             k,r=l[0],l[2:]
             if k=='!': d['nd']=2 if l=='!!' else 1

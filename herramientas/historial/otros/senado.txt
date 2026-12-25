@@ -1,0 +1,752 @@
+// Senado: declaraciones publicadas en el BOCG (legislaturas X a XV). Se leen del texto del PDF oficial. La fecha es la de presentación en el registro.
+// De la IX legislatura (2008-2011) el Senado solo publicó unas pocas de cese: no están las de Casimiro Curbelo, Marcos Hernández Guillén, Patricia Hernández ni Carmen Fúnez.
+=Senado|Senado|https://www.senado.es/legis{}/publicaciones/pdf/senado/bocg/BOCG_D_|https://www.senado.es
+@canarias/fernando-clavijo-batlle
+#2019-07-31|0|13_18_386|Casado|Gananciales|24581.49
+R s Retribución por cargo público=77746.16
+I v;Santa Cruz de Tenerife;2007;50;compraventa
+I l;Santa Cruz de Tenerife;1992;33;compraventa
+I v+g;Santa Cruz de Tenerife;2018;50;compraventa
+I g;Santa Cruz de Tenerife;2019;50;compraventa
+C Cuenta corriente=15000
+V 2015;Lexus NH300
+V 2018;Mini Cooper
+P Préstamo hipotecario de La Caixa;2007;330000;191477
+P Préstamo hipotecario de La Caixa;2018;80000;79716
+#2019-11-14|0|14_6_30|Casado|Gananciales|24581.49
+=
+#2021-03-17|1|14_162_1647|Casado|Gananciales|24581.49
+=
+-V
+I l;Santa Cruz de Tenerife:San Cristóbal de La Laguna;2020;50;compraventa
+V 2015;Lexus NH300
+V 2020;Volkswagen T-Roc
+P Préstamo personal;2020;36000;33000
+P Préstamo personal;2020;16000;15000
+#2023-06-27|2|14_512_4318|Casado|Gananciales|33011.96
+=
+-CVP
+C Cuenta corriente=21000
+V 2022;Moto BMW 750 GS
+P Préstamo hipotecario de La Caixa;2007;330000;151383
+P Préstamo hipotecario de La Caixa;2018;80000;64019.93
+@andalucia/fernando-carlos-lopez-gil
+#2019-09-12|0|13_23_411|Casado|Gananciales|17062.44
+R s Retribuciones=64409.89
+R s Retribución en especie=515.79
+R s Ingresos a cuenta de la retribución en especie=136.12
+I v;Cádiz:San Fernando;2003;50;compraventa;Ganancial
+C Cuenta de ahorro y cuenta corriente=21000
+V 2017;Audi A3
+P Hipotecario;2005;231000;168689.37
+P Personal;2018;23000;17408.22
+#2019-09-30|2|13_29_441|Casado|Gananciales|17062.44
+=
+#2019-11-14|0|14_6_33|Casado|Gananciales|17062.44
+=
+@congreso/alberto-nunez-feijoo
+#2022-05-25|0|14_341_3104|Soltero||69291.43
+R s Rendimientos del trabajo=85601.86
+R i Rendimientos del capital mobiliario=705.29
+R o Rendimientos de bienes inmuebles=5119.24
+R o Ganancias patrimoniales=183861.65
+I v;Madrid;2001;;compraventa;Pleno dominio
+I v;Pontevedra:Vigo;2001;;compraventa;Pleno dominio
+I g;Pontevedra:Vigo;2001;;compraventa;Pleno dominio
+I r;A Coruña:Ames;1992;;compraventa;Pleno dominio;Finca rústica;r
+C Cuenta corriente y depósito a plazo=207420
+A 97 acciones de Telefónica=455
+A 2.500 acciones de Inditex=51050
+A Fondo de inversión de Abanca=481500
+O Plan de pensiones=190547
+@congreso/maria-mercedes-fernandez-gonzalez
+#2019-11-18|0|14_6_42|Casada|Separación de bienes|16669
+R s Diputada en la Junta General del Principado de Asturias=61813
+R d Dividendos de acciones cotizadas=4302
+I v;Asturias;1985;50;compraventa;Pleno dominio
+I v;Asturias;1992;;compraventa;Pleno dominio
+I g;Asturias;1993;;compraventa;Pleno dominio
+I v+g;Asturias;2005;50;compraventa;Pleno dominio
+C Cuentas bancarias=5461
+A Acciones, participaciones y fondos cotizados=181509
+O Mutualidad de la Abogacía y planes de pensiones=79898
+V 2008;Coche
+P Préstamo hipotecario;2005;149411.55;26066.02
+#2020-12-11|1|14_129_1130|Casada|Separación de bienes|16669
+=
+-I
+I v;Asturias;1985;50;compraventa;Pleno dominio
+I g;Asturias;1993;;compraventa;Pleno dominio
+I v+g;Asturias;2005;50;compraventa;Pleno dominio
+N Con esta declaración avisa de que en 2020 vendió por 167.000 € el piso que tenía en Asturias desde 1992. Por eso ya no lo contamos.
+@congreso/pablo-perez-coronado
+#2019-11-19|0|14_6_77|Casado|Gananciales|7727.34
+R s Salario hasta el 12-11-2019=25331.48
+R o Dietas del Ayuntamiento de Segovia hasta el 12-11-2019=1559.25
+I v;Segovia;2009;;herencia;Nuda propiedad
+C Cuenta corriente=34175.75
+V 2008;Turismo
+@congreso/maria-adrio-taracido
+#2019-05-09|0|13_4_104|Casada|Separación de bienes|1371.09
+R s Abogacía, 2018=19160.62
+I v;Pontevedra;1987;;compraventa;Propiedad
+I g;Pontevedra;1987;;compraventa;Propiedad
+I t;Pontevedra;1987;;compraventa;Propiedad
+I v;Pontevedra;2018;50;herencia;Propiedad
+I v;Pontevedra;2018;;herencia;Propiedad
+C Cuenta de ahorro=8178
+O Plan de pensiones del Banco Santander=12992.51
+O Mutualidad General de la Abogacía=56642.22
+P Préstamo personal de Bankia;2018;7000;6000
+#2019-11-20|0|14_6_128|Casada|Separación de bienes|1383.29
+=
+-RCOP
+R s Abogacía, 2018=15795.55
+R s Abogacía, tres trimestres de 2019=10550.04
+C Cuenta de ahorro=6000
+O Plan de pensiones del Banco Santander=12992.51
+O Mutualidad General de la Abogacía=59832.11
+P Préstamo personal de Bankia;2018;7000;5200
+#2023-06-12|2|14_509_4271|Casada|Separación de bienes|13362.10
+=
+-RCOP
+C Cuentas en CaixaBank y Banco Santander=5092.59
+O Plan de pensiones de CaixaBank=11856.57
+O Mutualidad General de la Abogacía=86637.70
+P Banco Santander;2021;7105;5510.54
+@congreso/ana-isabel-alos-lopez
+#2019-05-06|0|13_4_27|Casada|Gananciales|27241.60
+R s Grupo Popular del Congreso=21174.23
+R i Intereses de cuentas=0.30
+R o Alquiler de una vivienda=3780
+I v;Huesca;1986;;compraventa;Pleno dominio, privativo
+C Tres cuentas corrientes (gananciales)=84000
+A 50 % de Luis y Alós, S.L.=10998.19
+A 25 % de Autolavados Huesca, S.L., inactiva y en disolución=266
+A 1 acción del Club de Tenis Osca de Huesca=2500
+O Allianz Pensiones=413.41
+O Plan de ahorro Allianz=16894.32
+O Fondo Vida Plus (ganancial)=629.26
+O Fondo Vida Allianz, de inversión asegurado (ganancial)=12007.62
+V 2010;Todoterreno Lexus de 2007 (ganancial)
+V 2011;Opel Astra de 2010 (de Luis y Alós, S.L.)
+P Préstamo hipotecario (50 %);2002;55500;21047.80
+P Préstamo hipotecario (50 %);2002;49030;18594.09
+#2019-11-21|0|14_6_187|Casada|Gananciales|27241.60
+=
+-OP
+O Allianz Pensiones=448.25
+O Plan de ahorro Allianz=17832.72
+O Fondo Vida Plus (50 %, ganancial)=1511.58
+O Fondo Vida Allianz, de inversión asegurado (50 %, ganancial)=12434.66
+P Préstamo hipotecario (50 %);2002;55500;19735.71
+P Préstamo hipotecario (50 %);2002;49030;17434.94
+#2021-02-18|1|14_150_1544|Casada|Separación de bienes|27241.60
+=
+-ICAOVP
+I v;Huesca;2020;;compraventa;Pleno dominio, privativo
+C Cuenta corriente=16260
+A 50 % de Luis y Alós, S.L.=10998.19
+A 25 % de Autolavados Huesca, S.L., inactiva y en disolución=266
+A 1 acción del Club de Tenis Osca de Huesca=2500
+A 1 acción de la SD Huesca=150
+O Allianz Pensiones=448.25
+O Plan de ahorro Allianz=18975
+O Fondo Vida Plus=2380
+V 2011;Opel Astra de 2010 (de Luis y Alós, S.L.)
+P Préstamo hipotecario;2020;148000;143500
+P Préstamo hipotecario (50 %);2002;49030;14507
+@congreso/felix-de-las-cuevas-cortes
+#2019-11-22|0|14_6_194|Soltero||36657.42
+R s Saint-Gobain, 2018=120187.94
+R d Dividendos=5041.94
+I v;Madrid;2004;;compraventa;Pleno dominio
+I g;Madrid;2004;;compraventa;Pleno dominio
+C Cuentas bancarias=8696.06
+A Fondo de inversión=49327.74
+A Acciones de Santander (41.756), BBVA (4.436), Antena 3 (182) y Saint-Gobain (3.600)=326467.87
+O Planes de pensiones=185441.43
+O Plan de jubilación de Saint-Gobain=33830.30
+V 2019;Audi Q5
+P Crédito hipotecario de BBVA;2004;390000;115317.37
+@congreso/rafael-antonio-hernando-fraile
+#2019-05-14|0|13_4_213|Divorciado||40207
+R s Grupo Parlamentario Popular=39473.74
+I v;Madrid;2009;;compraventa;Pleno dominio
+I v;Guadalajara;2015;10;herencia;Nuda propiedad;Vivienda familiar
+C Cuentas corrientes=54235
+A Acciones de BBVA=6173
+O Planes de pensiones y Mutualidad de la Abogacía=162058.17
+V 1997;Audi A4 1.8 T
+V 2009;VW Golf 6 GTD
+P Préstamo hipotecario de BBVA;2009;200000;89012.75
+P Pensión de alimentos (26.400 € al año);;;
+#2019-11-22|0|14_6_198|Divorciado||41219
+=
+-RCAOP
+R s Grupo Parlamentario Popular=36276.91
+C Cuentas corrientes=56378
+A Acciones de BBVA=5686
+O Planes de pensiones y Mutualidad de la Abogacía=163724.36
+P Préstamo hipotecario de BBVA;2009;200000;84243.61
+P Pensión de alimentos (26.400 € al año);;;
+P Vivienda en alquiler en Almería (8.300 € al año);;;
+@congreso/jose-vicente-mari-boso
+#2019-07-18|0|13_14_358|Casado|Separación de bienes|18578.54
+R s Ejercicio de la abogacía=21193.26
+I v;Illes Balears:Eivissa;2004;50;compraventa;Pleno dominio
+C Tres cuentas corrientes=6389.90
+O Plan de pensiones de la Mutualidad de la Abogacía=46702.41
+V 2013;Nissan Qashqai+2
+P Préstamo hipotecario;2004;369000;286067.25
+#2019-11-22|0|14_6_208|Casado|Separación de bienes|18278.54
+=
+-CP
+C Tres cuentas corrientes=7567.63
+P Préstamo hipotecario;2004;369000;279838.81
+@andalucia/jose-aurelio-aguilar-roman
+#2019-05-14|0|13_4_182|Divorciado||58116.42
+R s Profesor asociado de la Universidad de Málaga=5790.42
+R s Abogado=149650
+R i Intereses=13.56
+I v;Málaga;2008;50;compraventa;Pleno dominio;Unifamiliar
+C Cuentas corrientes y fondo de inversión=92408.44
+A Aguilar Román Abogados, S.L.P.=91877.29
+A Microcrédito al PSOE=1000
+V 2018;Mercedes CLS 350
+V 2018;Opel Corsa
+#2019-09-26|2|13_29_434|Divorciado||58116.42
+=
+-CA
+C Cuentas corrientes y fondo de inversión=86412.10
+A Aguilar Román Abogados, S.L.P.=91877.29
+A Microcrédito al PSOE=2000
+#2019-11-25|0|14_6_216|Divorciado||58116.42
+=
+-CAV
+C Cuentas corrientes y fondo de inversión=101812.85
+A Aguilar Román Abogados, S.L.P.=91877.29
+A Microcrédito al PSOE=3000
+V 2019;BMW X2
+V 2018;Opel Corsa
+P BMW Bank;2019;23224.90;23046.65
+#2022-07-29|2|14_375_3355|Casado|Separación de bienes|60277.12
+=
+-RCAP
+R s Profesor asociado de la Universidad de Málaga=1417.40
+R s Abogado=110000
+R i Intereses=18.08
+C Cuentas corrientes=282437.33
+A Aguilar Román Abogados, S.L.P.=294744.74
+A Microcrédito al PSOE de Andalucía=10000
+P BMW Bank;2019;23224.90;17669.15
+@congreso/fernando-de-rosa-torner
+#2019-05-14|0|13_4_209|Casado|Gananciales|35738.34
+R s Secretaría General de la Administración de Justicia=61638.03
+R s Consejo General del Poder Judicial=5070
+R d Dividendos de Banco Santander=2.78
+R i Cuenta en Banco Santander=20.48
+R o Alquiler de dos oficinas en Valencia=15552
+R o 50 % del alquiler de una vivienda en Nàquera=3600
+R o Comunidad de propietarios=325.86
+I o;Valencia;2009;;herencia;Pleno dominio;No dice de qué tipo
+I o;Valencia;2009;;herencia;Pleno dominio;No dice de qué tipo
+I o;Alicante:Dénia;1980;25;herencia;Pleno dominio;No dice de qué tipo
+I v;Valencia:Nàquera;1996;50;compraventa;Pleno dominio
+C Cuentas en Ibercaja y Banco Santander=5800
+A 2 acciones de Banco Santander=8.70
+V 2006;Mercedes C 180 Kompressor
+P Hipoteca de Banco Santander sobre el inmueble de Nàquera;1996;300000;200000
+#2019-11-25|0|14_6_218|Casado|Gananciales|35738.34
+=
+@congreso/carlos-javier-floriano-corrales
+#2019-05-14|0|13_4_190|Casado|Gananciales|36269.54
+R s Trienios de la universidad=4721.41
+R s Dirección del Grupo Parlamentario Popular=15911.64
+R i Rendimientos del capital mobiliario=22.77
+I v+t;Cáceres;2007;50;compraventa;Ganancial
+I g*2;Cáceres;2007;50;compraventa;Ganancial
+I v+g+t;Cádiz;2003;50;compraventa;Ganancial
+C Cuenta corriente=58089.83
+A Acciones cotizadas=3106.06
+O Plan de pensiones=44682.96
+V 2012;Vehículo (50 %)
+V 2016;Vehículo (50 %)
+P Préstamo hipotecario;2010;130000;85039.53
+#2019-11-26|0|14_6_251|Casado|Gananciales|36269.54
+=
+@congreso/raul-diaz-marin
+#2019-07-30|0|13_18_381|Soltero||0
+R o Indemnización mensual del Parlamento de La Rioja=732
+C Cuenta corriente y plan de ahorro=6995.95
+A Bodegas Patrocinio, S.C.L.=2241.15
+#2019-10-07|2|13_33_479|Soltero||0
+=
+#2019-11-28|0|14_6_273|Soltero||0
+=
+-RC
+R o Indemnización mensual del Parlamento de La Rioja=917
+C Cuenta corriente y plan de ahorro=17033.25
+#2021-03-05|1|14_158_1605|Soltero||0
+=
+-C
+C Cuenta corriente y plan de ahorro=78717
+V 2019;Volvo XC40
+#2022-01-21|2|14_286_2700|Soltero||12684.70
+=
+-C
+C Cuenta corriente y plan de ahorro=96918.65
+@cataluna/lorena-roldan-suarez
+#2018-05-08|0|12_231_1851|Soltera||9899.89
+R s Parlamento de Cataluña=51718.65
+C Cuentas corrientes=68141.57
+#2019-05-14|0|13_4_203|Soltera||12709.35
+R s Parlamento de Cataluña=52575.29
+C Dos cuentas corrientes de BBVA=104040.71
+#2019-12-02|0|14_6_282|Soltera||15683.55
+R s Parlamento de Cataluña=56469.34
+R o Gastos de representación de Ciudadanos=3000
+C Dos cuentas corrientes de BBVA=144257.55
+#2021-02-03|2|14_138_1176|Soltera||25889.75
+R s Parlamento de Cataluña (salario y dietas)=81408.33
+R o Gastos de representación de Ciudadanos=1600
+C Dos cuentas corrientes de BBVA=223196.97
+#2024-07-30|0|15_142_1483|Soltera||15938.55
+R s Parlamento de Cataluña=61275.70
+I v;Tarragona;2023;100;compraventa
+I g;Tarragona;2023;100;compraventa
+I t;Tarragona;2023;100;compraventa
+C Dos cuentas corrientes de BBVA=92173.98
+V 2021;Volvo XC40
+P Hipoteca de BBVA;2023;150000;147495.26
+P Préstamo para el coche, de Cetelem;2021;22563;9049.37
+@congreso/jacobo-gonzalez-robatto-perote
+#2019-12-19|0|14_11_308|Casado|Gananciales|5272.16
+R s Percepciones salariales=27779.25
+I v;Sevilla;2019;50;compraventa;Ganancial;Casa
+C Dos cuentas corrientes, una de ellas ganancial=151017.77
+A 33,3 % de Zhoes by Zattanco, S.L.=15000
+A Participación en una sicav=29129.62
+V 2010;Jeep Wrangler JK
+V 2017;Harley-Davidson Breakout
+V 2019;Honda XRC 750 de 1992
+P Préstamo hipotecario de La Caixa (50 %);2019;296000;291240.65
+P Préstamo personal;2017;21000;13166.87
+@congreso/jaime-miguel-de-los-santos-gonzalez
+#2021-07-09|0|14_218_2135|Soltero||13315.69
+R s Diputado en la Asamblea de Madrid=53581.76
+R o Adelanto de una novela, editorial Planeta=1333
+C Cuenta corriente de La Caixa=167425.51
+@congreso/luis-alfonso-rey-de-las-heras
+#2021-10-04|0|14_240_2282|Separado||10700.62
+R s Ayuntamiento de Soria=47631.78
+R o Indemnizaciones de la Diputación de Soria=8533
+I v;Soria;2002;;compraventa;Copropietario;No dice qué parte es suya
+I v;Soria;2020;;compraventa;Copropietario;No dice qué parte es suya
+I g;Soria;2015;;;Derecho de superficie
+C Cuenta corriente en Caja Rural=3000
+V 2007;Saab 1.9 TDi
+V 2016;Moto McCormick Seventy 125 cc
+P Préstamo hipotecario;2002;168000;24000
+P Préstamo hipotecario;2015;15000;11130
+P Préstamo hipotecario;2020;150000;133519
+#2023-06-12|2|14_510_4279|Separado||15481.76
+=
+-RCP
+R o Indemnizaciones del Ayuntamiento de Soria=12614.76
+C Cuenta corriente en Caja Rural=14385.42
+P Préstamo hipotecario;2002;168000;9000
+P Préstamo hipotecario;2015;15000;9921
+P Préstamo hipotecario;2020;150000;144100
+@congreso/miguel-tellado-filgueira
+#2022-05-25|0|14_341_3105|Casado|Gananciales|11498
+R s Diputado en el Parlamento de Galicia=52685
+I v;A Coruña:Ferrol;2004;50;compraventa;;Vivienda habitual
+I g;A Coruña:Ferrol;2004;50;compraventa
+I v;A Coruña:Ferrol;2022;7;herencia
+C Cuentas corrientes y planes de pensiones=19400
+V 2012;Peugeot 207
+V 2018;Citroën C4 SpaceTourer
+P Préstamo para la vivienda;2008;133000;78000
+P Préstamo personal;2018;15127;10000
+@congreso/elias-bendodo-benasayag
+#2022-07-28|0|14_372_3334|Casado|Separación de bienes|13796.54
+I v;Málaga;2006;;compraventa;Ganancial
+I v;Málaga;2013;;compraventa;Pleno dominio
+I v;Málaga:Estepona;2016;;compraventa;Pleno dominio
+I g;Málaga;2006;;compraventa;Ganancial
+I o;Málaga;2018;;compraventa;Pleno dominio;No dice de qué tipo
+C Todas las cuentas=7459.82
+V 2018;BMW automático de 4 puertas
+V 2017;Moto Harley-Davidson de 2006
+V 2021;Mini de segunda mano
+P Hipoteca de La Caixa (100 %);2013;140000;107033.47
+P Préstamo personal de Caixa (100 %);2020;7000;5551.30
+P Hipoteca de Unicaja (100 %);2018;66550;60532.63
+P Hipoteca de Unicaja (100 %);2017;97000;84154.79
+P Hipoteca de Cajamar (50 %);2007;325000;179400.63
+#2022-12-14|1|14_432_3790|Casado|Separación de bienes|13796.54
+=
+-V
+V 2018;BMW automático de 4 puertas
+V 2017;Moto Harley-Davidson de 2006
+V 2022;Mini de segunda mano
+#2023-03-02|1|14_470_4046|Casado|Separación de bienes|13796.54
+=
+-CP
+I g;Málaga:Estepona;2022;;compraventa;Pleno dominio;Le costó 8.470 €
+C Todas las cuentas=16246.79
+P Hipoteca de La Caixa (100 %);2013;140000;103389.23
+P Hipoteca de Unicaja (100 %);2018;66550;59225.14
+P Hipoteca de Unicaja (100 %);2017;97000;82186.80
+P Hipoteca de Cajamar (50 %);2007;325000;170864.35
+@congreso/maria-jose-rodriguez-de-millan-parro
+#2022-07-28|0|14_372_3336|Soltera||
+R s Salario bruto anual por cuenta ajena=28000
+@congreso/juan-bravo-baena
+#2022-07-29|0|14_372_3347|Casado|Gananciales|42581.42
+R s Rendimiento del trabajo=125040.53
+I g*2;Jaén;2003;;compraventa;Pleno dominio
+C Cuentas bancarias=13215.99
+A Acciones de BBVA=5037.23
+O Plan de pensiones=3172.21
+V 2019;Volvo XC90
+P Bankinter;2001;71000;26002.23
+P BBVA;2021;25000;21998.68
+@congreso/francisco-jose-alcaraz-martos
+#2019-02-11|0|12_342_2602|Divorciado||0
+R s Rendimiento neto de actividad económica=7743.07
+I r;Jaén:Torredonjimeno;1989;;herencia;Propiedad;Parcela
+I g;Jaén:Torredonjimeno;1999;;herencia;Propiedad
+O Mobil home=80000
+O Plan de pensiones=8567
+V 2005;Audi A6
+V 2014;Alfa Romeo Giulietta
+V 2019;Ford Focus
+P Hipotecario;2007;76343.65;50535.94
+P Personal;2017;20000;11262.14
+P Personal;2019;30000;30000
+P Personal familiar;2019;6000;5100
+#2019-05-07|0|13_4_36|Divorciado||0
+=
+-P
+P Hipotecario;2007;76343.65;50004
+P Personal;2017;20000;10015
+P Personal;2019;30000;28311
+P Personal familiar;2019;6000;5100
+@congreso/antidio-fagundez-campo
+#2018-12-17|0|12_321_2449|Casado|Separación de bienes|5064
+R s Salario en una empresa privada=38500
+I v;Zamora;2003;;compraventa;Plena propiedad
+I v;Zamora;2008;;compraventa;Plena propiedad
+C Cuentas corrientes=24500
+V 2012;BMW X5
+P Vivienda;2003;96161;10894
+P Vivienda;2008;388000;302318
+#2019-02-27|1|12_351_2682|Casado|Separación de bienes|5064
+=
+A 79.754 participaciones de Soma Rehabilitación, S.L.=39500
+#2019-05-08|0|13_4_71|Casado|Separación de bienes|5064
+=
+-P
+P Vivienda;2003;96161;10030
+P Vivienda;2008;388000;298291
+@congreso/obdulia-taboadela-alvarez
+#2019-05-09|0|13_4_101|Casada|Separación de bienes|14239.27
+R s Salarios=57624.66
+R i Rendimientos de cuentas, 2018=246.92
+I v;A Coruña;2016;;compraventa;Pleno dominio
+C Dos cuentas corrientes=5000
+A Acciones de Inditex=2011
+A Acciones de Banco Santander=8.71
+O Joyas y relojes=10000
+O Plan de pensiones=156.15
+V 2017;Mini Cooper
+P Préstamo personal de Banco Santander;2016;15000;8152.61
+@congreso/sergio-carlos-matos-castro
+#2019-05-14|0|13_4_188|Soltero||10856.17
+R s Ayuntamiento de Santa Cruz de La Palma=40424.78
+R s Autoridad Portuaria de Santa Cruz de Tenerife=5607.81
+C Dos cuentas corrientes, una de ellas al 25 %=2477.73
+O Plan de pensiones=6540.26
+V 2007;Land Rover Freelander
+P Préstamo;2017;3000;784.01
+@andalucia/esperanza-gomez-corona
+#2019-02-12|0|12_346_2615|Divorciada||14298.44
+R s Parlamento de Andalucía=60652.08
+R i Intereses (50 %)=81.10
+R o Alquiler de un piso que es suyo al 50 %=6050
+I v;Sevilla;2004;50;compraventa;Privativo
+I v;Sevilla;2011;50;compraventa;Ganancial;Casa
+I v;Badajoz;2009;50;compraventa;Ganancial;Casa
+I v;Sevilla;2019;;compraventa;Privativo;Casa
+C Tres cuentas corrientes, una de ellas al 50 %=46006.08
+V 2018;Peugeot 107 de segunda mano
+P Préstamo hipotecario (al 50 %);2011;363000;162805
+P Préstamo hipotecario;2019;269000;269000
+N Avisa de que se divorció en febrero de 2019 y de que aún faltaba repartir los gananciales.
+#2019-05-14|0|13_4_202|Divorciada||14298.44
+=
+-ICP
+I v;Sevilla;2004;50;compraventa;Privativo
+I v;Sevilla;2011;50;compraventa;Ganancial;Casa
+I v;Sevilla;2019;;compraventa;Privativo;Casa
+C Tres cuentas corrientes, una de ellas al 50 %=40265.45
+P Préstamo hipotecario (al 50 %);2011;363000;160914
+P Préstamo hipotecario;2019;269000;266701
+#2019-09-05|1|13_20_390|Divorciada||14298.44
+=
+-I
+I v;Sevilla;2011;50;compraventa;Ganancial;Casa
+I v;Sevilla;2019;;compraventa;Privativo;Casa
+@congreso/begona-nasarre-oliva
+#2016-01-08|0|11_7_238|Soltera||
+C Cuentas en BBVA e Ibercaja=32012
+#2016-06-03|2|11_44_492|Soltera||
+R s Cortes de Aragón=21690
+C Cuentas en BBVA e Ibercaja=42895
+#2016-07-05|0|12_4_65|Soltera||4037.64
+R s Retribuciones salariales=26567.56
+C Cuentas en BBVA e Ibercaja=44080
+@congreso/tomas-cabezon-casas
+#2015-12-28|0|11_7_29|Soltero||-87.04
+I v;Soria;2010;;compraventa;Pleno dominio;Vivienda habitual
+I g;Soria;2012;;compraventa;Pleno dominio
+C Caja Rural=6000
+P Préstamo hipotecario de la vivienda habitual;2010;170000;133000
+#2016-01-27|1|11_10_310|Soltero||12598.78
+=
+R s Sin decir de dónde=39762.20
+#2016-07-06|0|12_4_114|Soltero||11802.89
+=
+-RCP
+R s Diputación Provincial de Soria=23554.47
+R s Ayuntamiento de Soria=3430.26
+R o Prestación por desempleo=9658.59
+C Caja Rural=13000
+P Préstamo hipotecario de la vivienda habitual;2010;170000;130000
+@andalucia/maria-beatriz-jurado-fernandez-de-cordoba
+#2011-12-01|0|10_8_172|Casada|Separación de bienes|6149.40
+R s Asesora jurídica del Grupo Popular en el Ayuntamiento de Córdoba=38235.74
+R i Rendimiento del capital mobiliario=9.63
+I v;Córdoba;2008;50;compraventa;Pleno dominio;Unifamiliar
+C Cuenta corriente=807.12
+V 2007;Volkswagen Polo
+P Préstamo hipotecario de Cajasur (compartido al 50 %);2002;306375;248970.03
+P Préstamo de Cajasur;2008;30000;9435.79
+#2016-01-04|0|11_7_117|Casada|Gananciales|7267.27
+=
+-RCVP
+C Cuenta corriente (compartida al 50 %)=27000
+P Préstamo hipotecario de Cajasur (compartido al 50 %);2002;306375;225854.75
+#2016-07-07|0|12_4_131|Casada|Gananciales|7267.27
+=
+-CP
+C Cuenta corriente (compartida al 50 %)=21000
+P Préstamo hipotecario de Cajasur (compartido al 50 %);2002;306375;222046
+#2016-11-02|1|12_32_373|Casada|Gananciales|7267.27
+=
+N Solo cambia una explicación: entraron en esa hipoteca en 2008, cuando ya la tenía la dueña anterior de la casa.
+@andalucia/juan-manuel-moreno-bonilla
+#2014-06-03|0|10_361_2484|Casado|Separación de bienes|36127.29
+R s Secretario de Estado de Servicios Sociales e Igualdad=104432.51
+R i Rendimientos de cuentas, depósitos y activos financieros=-2657.44
+I v;Málaga;1999;;compraventa;Pleno dominio
+I g;Málaga;2001;;compraventa;Pleno dominio
+I v;Madrid;2005;50;compraventa;Pleno dominio
+I r;Málaga;2009;;herencia;Pleno dominio;Finca de regadío;r
+C Tres cuentas corrientes=13063
+O Plan de pensiones=9750
+P Crédito hipotecario de Banco Santander (50 %);2005;338000;29570
+P Crédito personal de Banco Santander (50 %);2012;49000;40082
+#2014-06-04|1|10_366_2511|Casado|Separación de bienes|36127.29
+=
+N Es una corrección que solo repite dos inmuebles, el apartamento de Madrid y la finca rústica, para aclarar que la finca está en Cártama. El resto lo tomamos de la declaración del día anterior.
+#2015-07-07|0|10_566_3837|Casado|Separación de bienes|22640.99
+R s Secretario de Estado de Servicios Sociales e Igualdad y Partido Popular=41669.77
+R i Rendimientos de cuentas, depósitos y activos financieros=71.92
+I v;Málaga;1999;;compraventa;Pleno dominio
+I g;Málaga;2001;;compraventa;Pleno dominio
+I v;Madrid;2005;50;compraventa;Pleno dominio
+I l;Málaga;2014;50;herencia;Nuda propiedad
+I r;Málaga:Cártama;2009;;herencia;Pleno dominio;Finca rústica;r
+I o;Málaga:Cártama;2014;50;herencia;Nuda propiedad;Inmueble rústico;r
+I o;Málaga:Cártama;2014;50;herencia;Nuda propiedad;Industrial
+C Tres cuentas corrientes=8931
+O Plan de pensiones=11908
+P Crédito hipotecario de Banco Santander (50 %);2005;338000;18360
+P Crédito personal de Banco Santander (50 %);2012;49000;32241
+#2016-01-12|0|11_7_285|Casado|Separación de bienes|22640.99
+=
+-RCOP
+R i Rendimientos de cuentas, depósitos y activos financieros=71.92
+C Tres cuentas corrientes=12549
+O Plan de pensiones=12642
+P Crédito hipotecario de Banco Santander (50 %);2005;338000;13137
+P Crédito personal de Banco Santander (50 %);2012;49000;28788
+#2016-07-12|0|12_4_264|Casado|Separación de bienes|15889.02
+=
+-RCOP
+R i Rendimientos de cuentas, depósitos y activos financieros=47.31
+C Tres cuentas corrientes en Santander e ING=14289
+O Plan de pensiones=13520
+P Crédito hipotecario de Banco Santander (50 %);2005;338000;7895
+P Crédito personal de Banco Santander (50 %);2012;49000;25276
+@andalucia/maria-dolores-lopez-gabarro
+#2016-01-12|0|11_7_286|Soltera||
+R s Renta bruta de 2014=52419.83
+R i Cuentas bancarias=1362.17
+I v;Huelva;2008;;compraventa;Pleno dominio
+C Cuenta corriente y otra compartida al 25 %=163492.18
+V 2010;Seat Exeo
+P Préstamo hipotecario de la vivienda habitual;2008;280000;255050.98
+#2016-07-18|0|12_4_249|Soltera||14127.41
+=
+-RCP
+R s Renta neta de 2015=57856.50
+R i Cuentas bancarias=15.35
+C Cuenta corriente y otra compartida al 25 %=189983.92
+P Préstamo hipotecario de la vivienda habitual;2008;280000;253017.75
+@andalucia/antonio-martin-iglesias
+#2017-10-09|0|12_159_1319|Casado|Gananciales|415.73
+R o Rentas de inmuebles, 2016=857.70
+I l*2;Sevilla;2007;16.66;herencia;8,33 % en pleno dominio y 8,33 % en nuda propiedad
+I l*2;Sevilla;2007;16.66;herencia;8,33 % en pleno dominio y 8,33 % en nuda propiedad
+I v;Sevilla;2007;16.66;herencia;8,33 % en pleno dominio y 8,33 % en nuda propiedad;Casa
+I v;Sevilla:Palomares del Río;2007;16.66;herencia;8,33 % en pleno dominio y 8,33 % en nuda propiedad;Casa
+I l;Sevilla:Mairena del Aljarafe;2007;16.66;herencia;8,33 % en pleno dominio y 8,33 % en nuda propiedad;Nave
+I g;Sevilla;;;;Derecho de uso
+I v;Sevilla:Sanlúcar la Mayor;2006;50;;Ganancial
+I g;Sevilla;1999;;;Privativo
+I v;Sevilla;2017;;;;De una sociedad suya;s
+C Cuentas corrientes=33762.50
+A Participaciones de Oymtk Turistic, S.L.=35000
+A Participaciones de Martín Iglesias, S.L.=39455.84
+V 2011;Citroën C4 Grand Picasso
+V 2005;Moto Yamaha Cygnus 125
+V 2012;Moto SYM 125
+@andalucia/antonio-sanz-cabello
+#2012-05-28|0|10_61_495|Casado|Gananciales|14269.64
+I v;Cádiz;2001;50;compraventa;Pleno dominio
+I v;Cádiz;2003;50;compraventa;Pleno dominio
+I g;Cádiz;2001;50;compraventa;Pleno dominio
+I v;Cádiz;1975;16.67;herencia;Nuda propiedad
+I v;Cádiz;1978;16.67;herencia;Nuda propiedad
+I g;Cádiz;1997;16.67;herencia;Nuda propiedad
+C Dos cuentas corrientes (50 %)=17597.06
+V 2007;Volkswagen Sharan
+V 2010;Skoda Fabia
+P Préstamo hipotecario (50 %);2003;72121;60780.78
+P Préstamo hipotecario (50 %);2001;60101.21;17150.18
+#2018-07-05|0|12_269_2095|Casado|Gananciales|30031
+R s Delegado del Gobierno en Andalucía=96701
+I v;Cádiz;2001;50;;Ganancial
+I v;Cádiz:El Puerto de Santa María;2003;50;;Ganancial
+I g;Cádiz;2001;50;;Ganancial
+I g;Cádiz:Jerez de la Frontera;1978;16.67;herencia;Usufructo
+I v;Cádiz:Jerez de la Frontera;1978;16.67;herencia;Usufructo
+I v;Cádiz;1972;16.67;herencia;Usufructo
+C Tres cuentas corrientes=43000
+V 2007;Volkswagen Sharan 2.0
+V 2016;Skoda Fabia
+P Préstamo hipotecario de Bankinter;2003;144242;95926
+@andalucia/maria-rocio-diaz-jimenez
+#2016-01-07|0|11_7_197|Casada|Separación de bienes|45361.64
+R s Concejala del Ayuntamiento de Granada=48973.28
+I v;Granada;2014;;compraventa;Pleno dominio
+C Cuentas corrientes=8968.22
+V 2010;Volkswagen Passat
+P Préstamo hipotecario de Caja Rural de Granada;2014;240000;233117.59
+P Préstamo privado de un familiar;2014;57000;56500
+N Avisa de que en mayo de 2015 vendió una cochera por 18.000 €, de los que ese día cobró 3.000 y el resto lo cobraría a razón de 3.000 al año.
+#2016-01-27|1|11_10_331|Casada|Separación de bienes|11989.76
+=
+N Corrige lo que pagó de IRPF.
+@congreso/carmen-funez-de-gregorio
+#2011-12-05|0|10_8_243|Soltera||11773.95
+I v;Ciudad Real;1999;;;Pleno dominio
+I v;Madrid;2005;;;Pleno dominio
+C Cuenta corriente y cartilla de ahorro=8383.51
+P Préstamo hipotecario de Banesto;1999;108182.18;70840.85
+P Préstamo hipotecario;2005;374500;305435.85
+@andalucia/catalina-montserrat-garcia-carrasco
+#2012-06-05|0|10_67_540|Separada||5096.20
+R o Plan de pensiones=2056.36
+I v;Jaén;2003;;compraventa;Pleno dominio
+I v;Jaén;2005;;compraventa;Pleno dominio
+I v;Granada;2006;;compraventa;Pleno dominio
+C Cuentas bancarias=9068.02
+O ~Seguro de vida=54000
+V 2005;Hyundai Elantra
+P Préstamo hipotecario de Caja Granada;2006;100800;92831.17
+P Préstamo hipotecario de Caja Granada;2005;54000;40225.12
+P Préstamo hipotecario de Unicaja;2003;89293.11;65995.26
+@cataluna/ester-capella-i-farre
+#2013-01-30|0|10_149_1108|Separada|Separación de bienes|13452.34
+R s Gerente del Institut Municipal d’Educació, Ayuntamiento de Barcelona=64663.05
+I v;Barcelona;2002;50;compraventa;Proindiviso
+I v;Lleida:La Pobla de Segur;1994;33.33;herencia;Nuda propiedad
+C Cuentas, depósitos al 50 % y plan de pensiones=13811.71
+P Hipoteca de una vivienda unifamiliar (50 %);2002;163000;110000
+@andalucia/mario-jesus-jimenez-diaz
+#2013-09-17|0|10_239_1774|Divorciado||11089.01
+R s Parlamento de Andalucía=54460
+C Cuentas corrientes o de ahorro=31200
+V 2011;Volvo XC90 de 2005
+P Préstamo personal;2011;18000;13434.28
+P Pensión de alimentos (22.388 € al año);;;
+@andalucia/maria-jesus-montero-cuadrado
+#2026-07-27|0|15_447_3755|Casada|Gananciales|31134.09
+R s Salario bruto de un mes como portavoz socialista en el Parlamento de Andalucía=5070.86
+R o Alquiler de un local, al año=4500
+I v;Sevilla;2006;50;compraventa;Pleno dominio
+I l;Sevilla;2004;50;compraventa;Pleno dominio
+I v;Sevilla;2004;50;compraventa;Pleno dominio
+I v;Sevilla;2004;50;compraventa;Pleno dominio
+I g;Sevilla;2006;50;compraventa;Pleno dominio
+C Cuentas bancarias=93946
+P Hipoteca;2004;88808;31214.04
+P Hipoteca;2006;240000;39714.48
+@congreso/ester-munoz-de-la-iglesia
+// el PDF de 2016 lleva un número de cuenta: se enlaza la página del expediente
+#2015-12-29|0|https://www.senado.es/web/actividadparlamentaria/iniciativas/detalleiniciativa/index.html?legis=11&id1=502&id2=000047|Soltera||5569.98
+R s Salario bruto anual del Partido Popular=30944.52
+R i Cuenta de ahorro=0.05
+C Cuentas bancarias a 31-12-2014=1787.26
+V 2012;Moto Motormanía Bella 125 de segunda mano
+#2016-07-04|0|12_4_27|Soltera||5551.38
+R s Partido Popular=31735.18
+R i Intereses de cuentas=0.04
+C Cuentas corrientes=1576.59
+V 2016;Volkswagen Scirocco 1.4 TSI de segunda mano
+@congreso/maribel-vaquero-montero
+#2019-05-16|0|13_4_225|Casada|Gananciales|14165.71
+R s Diputación Foral de Gipuzkoa=54789.84
+R o Asistencia a plenos=5550
+I v;Gipuzkoa;2015;50;compraventa;Propiedad
+C Plan de ahorro y cinco cuentas corrientes=50346.30
+O ~Seguro de vida=45000
+V 2013;Audi A4 Avant 2.0 TDI de 2008
+P Préstamo hipotecario de Kutxabank;2015;76036.22;57702.97
+#2019-11-21|0|14_6_171|Casada|Gananciales|16572.81
+=
+-RCP
+R s Diputación Foral de Gipuzkoa=40183.16
+R o Asistencia a plenos=5940
+C Plan de ahorro y cinco cuentas corrientes=64985.36
+P Préstamo hipotecario de Kutxabank;2015;76036.22;56249.74
+#2021-09-22|1|14_237_2264|Casada|Gananciales|16572.81
+=
+-V
+V 2021;Audi A4 Allroad de 2015
+#2023-06-12|2|14_510_4285|Casada|Gananciales|25396.01
+=
+-RCOP
+C Plan de ahorro y cuentas corrientes=89502.48
+O Plan de pensiones=7552.56
+P Préstamo hipotecario de Kutxabank;2015;76036.22;35433.92
+@canarias/poli-suarez-nuez
+#2016-07-06|0|12_4_93|Soltero||9524.15
+R s Retribuciones del ayuntamiento=40098.98
+C Dos cuentas corrientes=6416.91
+O Plan de ahorro PIAS=43.36

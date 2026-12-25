@@ -2586,6 +2586,426 @@
 "veh": 2,
 "irpf": 24581.49
 }
+},
+{
+"f": "2019-07-31",
+"t": 0,
+"u": "https://www.senado.es/legis13/publicaciones/pdf/senado/bocg/BOCG_D_13_18_386.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "salario",
+"d": "Retribución por cargo público",
+"v": 77746.16
+}
+],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Santa Cruz de Tenerife",
+"y": 2007,
+"pc": 50.0,
+"h": "compraventa"
+},
+{
+"t": {
+"local": 1
+},
+"p": "Santa Cruz de Tenerife",
+"y": 1992,
+"pc": 33.0,
+"h": "compraventa"
+},
+{
+"t": {
+"vivienda": 1,
+"garaje": 1
+},
+"p": "Santa Cruz de Tenerife",
+"y": 2018,
+"pc": 50.0,
+"h": "compraventa"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Santa Cruz de Tenerife",
+"y": 2019,
+"pc": 50.0,
+"h": "compraventa"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Lexus NH300",
+"y": 2015
+},
+{
+"d": "Mini Cooper",
+"y": 2018
+}
+],
+"pre": [
+{
+"d": "Préstamo hipotecario de La Caixa",
+"y": 2007,
+"c": 330000.0,
+"p": 191477.0
+},
+{
+"d": "Préstamo hipotecario de La Caixa",
+"y": 2018,
+"c": 80000.0,
+"p": 79716.0
+}
+],
+"dep": {
+"d": "Cuenta corriente",
+"v": 15000.0
+},
+"irpf": 24581.49
+},
+"m": {
+"dep": 15000.0,
+"inv": null,
+"deu": 271193.0,
+"inm": 5,
+"viv": 2,
+"veh": 2,
+"irpf": 24581.49
+}
+},
+{
+"f": "2019-11-14",
+"t": 0,
+"u": "https://www.senado.es/legis14/publicaciones/pdf/senado/bocg/BOCG_D_14_6_30.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "salario",
+"d": "Retribución por cargo público",
+"v": 77746.16
+}
+],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Santa Cruz de Tenerife",
+"y": 2007,
+"pc": 50.0,
+"h": "compraventa"
+},
+{
+"t": {
+"local": 1
+},
+"p": "Santa Cruz de Tenerife",
+"y": 1992,
+"pc": 33.0,
+"h": "compraventa"
+},
+{
+"t": {
+"vivienda": 1,
+"garaje": 1
+},
+"p": "Santa Cruz de Tenerife",
+"y": 2018,
+"pc": 50.0,
+"h": "compraventa"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Santa Cruz de Tenerife",
+"y": 2019,
+"pc": 50.0,
+"h": "compraventa"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Lexus NH300",
+"y": 2015
+},
+{
+"d": "Mini Cooper",
+"y": 2018
+}
+],
+"pre": [
+{
+"d": "Préstamo hipotecario de La Caixa",
+"y": 2007,
+"c": 330000.0,
+"p": 191477.0
+},
+{
+"d": "Préstamo hipotecario de La Caixa",
+"y": 2018,
+"c": 80000.0,
+"p": 79716.0
+}
+],
+"dep": {
+"d": "Cuenta corriente",
+"v": 15000.0
+},
+"irpf": 24581.49
+},
+"m": {
+"dep": 15000.0,
+"inv": null,
+"deu": 271193.0,
+"inm": 5,
+"viv": 2,
+"veh": 2,
+"irpf": 24581.49
+}
+},
+{
+"f": "2021-03-17",
+"t": 1,
+"u": "https://www.senado.es/legis14/publicaciones/pdf/senado/bocg/BOCG_D_14_162_1647.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "salario",
+"d": "Retribución por cargo público",
+"v": 77746.16
+}
+],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Santa Cruz de Tenerife",
+"y": 2007,
+"pc": 50.0,
+"h": "compraventa"
+},
+{
+"t": {
+"local": 1
+},
+"p": "Santa Cruz de Tenerife",
+"y": 1992,
+"pc": 33.0,
+"h": "compraventa"
+},
+{
+"t": {
+"vivienda": 1,
+"garaje": 1
+},
+"p": "Santa Cruz de Tenerife",
+"y": 2018,
+"pc": 50.0,
+"h": "compraventa"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Santa Cruz de Tenerife",
+"y": 2019,
+"pc": 50.0,
+"h": "compraventa"
+},
+{
+"t": {
+"local": 1
+},
+"p": "Santa Cruz de Tenerife",
+"l": "San Cristóbal de La Laguna",
+"y": 2020,
+"pc": 50.0,
+"h": "compraventa"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Lexus NH300",
+"y": 2015
+},
+{
+"d": "Volkswagen T-Roc",
+"y": 2020
+}
+],
+"pre": [
+{
+"d": "Préstamo hipotecario de La Caixa",
+"y": 2007,
+"c": 330000.0,
+"p": 191477.0
+},
+{
+"d": "Préstamo hipotecario de La Caixa",
+"y": 2018,
+"c": 80000.0,
+"p": 79716.0
+},
+{
+"d": "Préstamo personal",
+"y": 2020,
+"c": 36000.0,
+"p": 33000.0
+},
+{
+"d": "Préstamo personal",
+"y": 2020,
+"c": 16000.0,
+"p": 15000.0
+}
+],
+"dep": {
+"d": "Cuenta corriente",
+"v": 15000.0
+},
+"irpf": 24581.49
+},
+"m": {
+"dep": 15000.0,
+"inv": null,
+"deu": 319193.0,
+"inm": 6,
+"viv": 2,
+"veh": 2,
+"irpf": 24581.49
+}
+},
+{
+"f": "2023-06-27",
+"t": 2,
+"u": "https://www.senado.es/legis14/publicaciones/pdf/senado/bocg/BOCG_D_14_512_4318.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "salario",
+"d": "Retribución por cargo público",
+"v": 77746.16
+}
+],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Santa Cruz de Tenerife",
+"y": 2007,
+"pc": 50.0,
+"h": "compraventa"
+},
+{
+"t": {
+"local": 1
+},
+"p": "Santa Cruz de Tenerife",
+"y": 1992,
+"pc": 33.0,
+"h": "compraventa"
+},
+{
+"t": {
+"vivienda": 1,
+"garaje": 1
+},
+"p": "Santa Cruz de Tenerife",
+"y": 2018,
+"pc": 50.0,
+"h": "compraventa"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Santa Cruz de Tenerife",
+"y": 2019,
+"pc": 50.0,
+"h": "compraventa"
+},
+{
+"t": {
+"local": 1
+},
+"p": "Santa Cruz de Tenerife",
+"l": "San Cristóbal de La Laguna",
+"y": 2020,
+"pc": 50.0,
+"h": "compraventa"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Moto BMW 750 GS",
+"y": 2022
+}
+],
+"pre": [
+{
+"d": "Préstamo hipotecario de La Caixa",
+"y": 2007,
+"c": 330000.0,
+"p": 151383.0
+},
+{
+"d": "Préstamo hipotecario de La Caixa",
+"y": 2018,
+"c": 80000.0,
+"p": 64019.93
+}
+],
+"dep": {
+"d": "Cuenta corriente",
+"v": 21000.0
+},
+"irpf": 24581.49
+},
+"m": {
+"dep": 21000.0,
+"inv": null,
+"deu": 215402.93,
+"inm": 6,
+"viv": 2,
+"veh": 1,
+"irpf": 24581.49
+}
 }
 ],
 "canarias/jonathan-de-felipe-lorenzo": [
@@ -5322,6 +5742,48 @@
 "viv": 0,
 "veh": 0,
 "irpf": 13858.2
+}
+},
+{
+"f": "2016-07-06",
+"t": 0,
+"u": "https://www.senado.es/legis12/publicaciones/pdf/senado/bocg/BOCG_D_12_4_93.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "salario",
+"d": "Retribuciones del ayuntamiento",
+"v": 40098.98
+}
+],
+"civ": "Soltero",
+"s": {
+"inm": [],
+"val": [],
+"otros": [
+{
+"d": "Plan de ahorro PIAS",
+"v": 43.36
+}
+],
+"veh": [],
+"pre": [],
+"dep": {
+"d": "Dos cuentas corrientes",
+"v": 6416.91
+},
+"irpf": 9524.15
+},
+"m": {
+"dep": 6416.91,
+"inv": 43.36,
+"deu": null,
+"inm": 0,
+"viv": 0,
+"veh": 0,
+"irpf": 9524.15
 }
 }
 ],
@@ -11151,6 +11613,118 @@
 }
 },
 {
+"f": "2022-05-25",
+"t": 0,
+"u": "https://www.senado.es/legis14/publicaciones/pdf/senado/bocg/BOCG_D_14_341_3104.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "salario",
+"d": "Rendimientos del trabajo",
+"v": 85601.86
+},
+{
+"k": "intereses",
+"d": "Rendimientos del capital mobiliario",
+"v": 705.29
+},
+{
+"k": "otras",
+"d": "Rendimientos de bienes inmuebles",
+"v": 5119.24
+},
+{
+"k": "otras",
+"d": "Ganancias patrimoniales",
+"v": 183861.65
+}
+],
+"civ": "Soltero",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Madrid",
+"y": 2001,
+"h": "compraventa",
+"d": "Pleno dominio"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Pontevedra",
+"l": "Vigo",
+"y": 2001,
+"h": "compraventa",
+"d": "Pleno dominio"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Pontevedra",
+"l": "Vigo",
+"y": 2001,
+"h": "compraventa",
+"d": "Pleno dominio"
+},
+{
+"t": {
+"terreno": 1
+},
+"p": "A Coruña",
+"l": "Ames",
+"y": 1992,
+"h": "compraventa",
+"d": "Pleno dominio",
+"q": "Finca rústica",
+"s": "r"
+}
+],
+"val": [
+{
+"d": "97 acciones de Telefónica",
+"v": 455.0
+},
+{
+"d": "2.500 acciones de Inditex",
+"v": 51050.0
+},
+{
+"d": "Fondo de inversión de Abanca",
+"v": 481500.0
+}
+],
+"otros": [
+{
+"d": "Plan de pensiones",
+"v": 190547.0
+}
+],
+"veh": [],
+"pre": [],
+"dep": {
+"d": "Cuenta corriente y depósito a plazo",
+"v": 207420.0
+},
+"irpf": 69291.43
+},
+"m": {
+"dep": 207420.0,
+"inv": 723552.0,
+"deu": null,
+"inm": 4,
+"viv": 2,
+"veh": 0,
+"irpf": 69291.43
+}
+},
+{
 "f": "2013-02-22",
 "t": 1,
 "u": "https://www.xunta.gal/dog/Publicados/2013/20130222/AnuncioCA01-210213-0002_gl.html",
@@ -13338,6 +13912,7161 @@
 "viv": 2,
 "veh": 2,
 "irpf": null
+}
+},
+{
+"f": "2022-05-25",
+"t": 0,
+"u": "https://www.senado.es/legis14/publicaciones/pdf/senado/bocg/BOCG_D_14_341_3105.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "salario",
+"d": "Diputado en el Parlamento de Galicia",
+"v": 52685.0
+}
+],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "A Coruña",
+"l": "Ferrol",
+"y": 2004,
+"pc": 50.0,
+"h": "compraventa",
+"q": "Vivienda habitual"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "A Coruña",
+"l": "Ferrol",
+"y": 2004,
+"pc": 50.0,
+"h": "compraventa"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "A Coruña",
+"l": "Ferrol",
+"y": 2022,
+"pc": 7.0,
+"h": "herencia"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Peugeot 207",
+"y": 2012
+},
+{
+"d": "Citroën C4 SpaceTourer",
+"y": 2018
+}
+],
+"pre": [
+{
+"d": "Préstamo para la vivienda",
+"y": 2008,
+"c": 133000.0,
+"p": 78000.0
+},
+{
+"d": "Préstamo personal",
+"y": 2018,
+"c": 15127.0,
+"p": 10000.0
+}
+],
+"dep": {
+"d": "Cuentas corrientes y planes de pensiones",
+"v": 19400.0
+},
+"irpf": 11498.0
+},
+"m": {
+"dep": 19400.0,
+"inv": null,
+"deu": 88000.0,
+"inm": 3,
+"viv": 2,
+"veh": 2,
+"irpf": 11498.0
+}
+}
+],
+"andalucia/fernando-carlos-lopez-gil": [
+{
+"f": "2019-09-12",
+"t": 0,
+"u": "https://www.senado.es/legis13/publicaciones/pdf/senado/bocg/BOCG_D_13_23_411.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "salario",
+"d": "Retribuciones",
+"v": 64409.89
+},
+{
+"k": "salario",
+"d": "Retribución en especie",
+"v": 515.79
+},
+{
+"k": "salario",
+"d": "Ingresos a cuenta de la retribución en especie",
+"v": 136.12
+}
+],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Cádiz",
+"l": "San Fernando",
+"y": 2003,
+"pc": 50.0,
+"h": "compraventa",
+"d": "Ganancial"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Audi A3",
+"y": 2017
+}
+],
+"pre": [
+{
+"d": "Hipotecario",
+"y": 2005,
+"c": 231000.0,
+"p": 168689.37
+},
+{
+"d": "Personal",
+"y": 2018,
+"c": 23000.0,
+"p": 17408.22
+}
+],
+"dep": {
+"d": "Cuenta de ahorro y cuenta corriente",
+"v": 21000.0
+},
+"irpf": 17062.44
+},
+"m": {
+"dep": 21000.0,
+"inv": null,
+"deu": 186097.59,
+"inm": 1,
+"viv": 1,
+"veh": 1,
+"irpf": 17062.44
+}
+},
+{
+"f": "2019-09-30",
+"t": 2,
+"u": "https://www.senado.es/legis13/publicaciones/pdf/senado/bocg/BOCG_D_13_29_441.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "salario",
+"d": "Retribuciones",
+"v": 64409.89
+},
+{
+"k": "salario",
+"d": "Retribución en especie",
+"v": 515.79
+},
+{
+"k": "salario",
+"d": "Ingresos a cuenta de la retribución en especie",
+"v": 136.12
+}
+],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Cádiz",
+"l": "San Fernando",
+"y": 2003,
+"pc": 50.0,
+"h": "compraventa",
+"d": "Ganancial"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Audi A3",
+"y": 2017
+}
+],
+"pre": [
+{
+"d": "Hipotecario",
+"y": 2005,
+"c": 231000.0,
+"p": 168689.37
+},
+{
+"d": "Personal",
+"y": 2018,
+"c": 23000.0,
+"p": 17408.22
+}
+],
+"dep": {
+"d": "Cuenta de ahorro y cuenta corriente",
+"v": 21000.0
+},
+"irpf": 17062.44
+},
+"m": {
+"dep": 21000.0,
+"inv": null,
+"deu": 186097.59,
+"inm": 1,
+"viv": 1,
+"veh": 1,
+"irpf": 17062.44
+}
+},
+{
+"f": "2019-11-14",
+"t": 0,
+"u": "https://www.senado.es/legis14/publicaciones/pdf/senado/bocg/BOCG_D_14_6_33.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "salario",
+"d": "Retribuciones",
+"v": 64409.89
+},
+{
+"k": "salario",
+"d": "Retribución en especie",
+"v": 515.79
+},
+{
+"k": "salario",
+"d": "Ingresos a cuenta de la retribución en especie",
+"v": 136.12
+}
+],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Cádiz",
+"l": "San Fernando",
+"y": 2003,
+"pc": 50.0,
+"h": "compraventa",
+"d": "Ganancial"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Audi A3",
+"y": 2017
+}
+],
+"pre": [
+{
+"d": "Hipotecario",
+"y": 2005,
+"c": 231000.0,
+"p": 168689.37
+},
+{
+"d": "Personal",
+"y": 2018,
+"c": 23000.0,
+"p": 17408.22
+}
+],
+"dep": {
+"d": "Cuenta de ahorro y cuenta corriente",
+"v": 21000.0
+},
+"irpf": 17062.44
+},
+"m": {
+"dep": 21000.0,
+"inv": null,
+"deu": 186097.59,
+"inm": 1,
+"viv": 1,
+"veh": 1,
+"irpf": 17062.44
+}
+}
+],
+"congreso/maria-mercedes-fernandez-gonzalez": [
+{
+"f": "2019-11-18",
+"t": 0,
+"u": "https://www.senado.es/legis14/publicaciones/pdf/senado/bocg/BOCG_D_14_6_42.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "salario",
+"d": "Diputada en la Junta General del Principado de Asturias",
+"v": 61813.0
+},
+{
+"k": "dividendos",
+"d": "Dividendos de acciones cotizadas",
+"v": 4302.0
+}
+],
+"civ": "Casada",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Asturias",
+"y": 1985,
+"pc": 50.0,
+"h": "compraventa",
+"d": "Pleno dominio"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Asturias",
+"y": 1992,
+"h": "compraventa",
+"d": "Pleno dominio"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Asturias",
+"y": 1993,
+"h": "compraventa",
+"d": "Pleno dominio"
+},
+{
+"t": {
+"vivienda": 1,
+"garaje": 1
+},
+"p": "Asturias",
+"y": 2005,
+"pc": 50.0,
+"h": "compraventa",
+"d": "Pleno dominio"
+}
+],
+"val": [
+{
+"d": "Acciones, participaciones y fondos cotizados",
+"v": 181509.0
+}
+],
+"otros": [
+{
+"d": "Mutualidad de la Abogacía y planes de pensiones",
+"v": 79898.0
+}
+],
+"veh": [
+{
+"d": "Coche",
+"y": 2008
+}
+],
+"pre": [
+{
+"d": "Préstamo hipotecario",
+"y": 2005,
+"c": 149411.55,
+"p": 26066.02
+}
+],
+"dep": {
+"d": "Cuentas bancarias",
+"v": 5461.0
+},
+"irpf": 16669.0
+},
+"m": {
+"dep": 5461.0,
+"inv": 261407.0,
+"deu": 26066.02,
+"inm": 5,
+"viv": 3,
+"veh": 1,
+"irpf": 16669.0
+}
+},
+{
+"f": "2020-12-11",
+"t": 1,
+"u": "https://www.senado.es/legis14/publicaciones/pdf/senado/bocg/BOCG_D_14_129_1130.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "salario",
+"d": "Diputada en la Junta General del Principado de Asturias",
+"v": 61813.0
+},
+{
+"k": "dividendos",
+"d": "Dividendos de acciones cotizadas",
+"v": 4302.0
+}
+],
+"civ": "Casada",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Asturias",
+"y": 1985,
+"pc": 50.0,
+"h": "compraventa",
+"d": "Pleno dominio"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Asturias",
+"y": 1993,
+"h": "compraventa",
+"d": "Pleno dominio"
+},
+{
+"t": {
+"vivienda": 1,
+"garaje": 1
+},
+"p": "Asturias",
+"y": 2005,
+"pc": 50.0,
+"h": "compraventa",
+"d": "Pleno dominio"
+}
+],
+"val": [
+{
+"d": "Acciones, participaciones y fondos cotizados",
+"v": 181509.0
+}
+],
+"otros": [
+{
+"d": "Mutualidad de la Abogacía y planes de pensiones",
+"v": 79898.0
+}
+],
+"veh": [
+{
+"d": "Coche",
+"y": 2008
+}
+],
+"pre": [
+{
+"d": "Préstamo hipotecario",
+"y": 2005,
+"c": 149411.55,
+"p": 26066.02
+}
+],
+"dep": {
+"d": "Cuentas bancarias",
+"v": 5461.0
+},
+"irpf": 16669.0
+},
+"nt": "Con esta declaración avisa de que en 2020 vendió por 167.000 € el piso que tenía en Asturias desde 1992. Por eso ya no lo contamos.",
+"m": {
+"dep": 5461.0,
+"inv": 261407.0,
+"deu": 26066.02,
+"inm": 4,
+"viv": 2,
+"veh": 1,
+"irpf": 16669.0
+}
+}
+],
+"congreso/pablo-perez-coronado": [
+{
+"f": "2019-11-19",
+"t": 0,
+"u": "https://www.senado.es/legis14/publicaciones/pdf/senado/bocg/BOCG_D_14_6_77.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "salario",
+"d": "Salario hasta el 12-11-2019",
+"v": 25331.48
+},
+{
+"k": "otras",
+"d": "Dietas del Ayuntamiento de Segovia hasta el 12-11-2019",
+"v": 1559.25
+}
+],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Segovia",
+"y": 2009,
+"h": "herencia",
+"d": "Nuda propiedad"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Turismo",
+"y": 2008
+}
+],
+"pre": [],
+"dep": {
+"d": "Cuenta corriente",
+"v": 34175.75
+},
+"irpf": 7727.34
+},
+"m": {
+"dep": 34175.75,
+"inv": null,
+"deu": null,
+"inm": 1,
+"viv": 1,
+"veh": 1,
+"irpf": 7727.34
+}
+}
+],
+"congreso/maria-adrio-taracido": [
+{
+"f": "2019-05-09",
+"t": 0,
+"u": "https://www.senado.es/legis13/publicaciones/pdf/senado/bocg/BOCG_D_13_4_104.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "salario",
+"d": "Abogacía, 2018",
+"v": 19160.62
+}
+],
+"civ": "Casada",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Pontevedra",
+"y": 1987,
+"h": "compraventa",
+"d": "Propiedad"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Pontevedra",
+"y": 1987,
+"h": "compraventa",
+"d": "Propiedad"
+},
+{
+"t": {
+"trastero": 1
+},
+"p": "Pontevedra",
+"y": 1987,
+"h": "compraventa",
+"d": "Propiedad"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Pontevedra",
+"y": 2018,
+"pc": 50.0,
+"h": "herencia",
+"d": "Propiedad"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Pontevedra",
+"y": 2018,
+"h": "herencia",
+"d": "Propiedad"
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Plan de pensiones del Banco Santander",
+"v": 12992.51
+},
+{
+"d": "Mutualidad General de la Abogacía",
+"v": 56642.22
+}
+],
+"veh": [],
+"pre": [
+{
+"d": "Préstamo personal de Bankia",
+"y": 2018,
+"c": 7000.0,
+"p": 6000.0
+}
+],
+"dep": {
+"d": "Cuenta de ahorro",
+"v": 8178.0
+},
+"irpf": 1371.09
+},
+"m": {
+"dep": 8178.0,
+"inv": 69634.73,
+"deu": 6000.0,
+"inm": 5,
+"viv": 3,
+"veh": 0,
+"irpf": 1371.09
+}
+},
+{
+"f": "2019-11-20",
+"t": 0,
+"u": "https://www.senado.es/legis14/publicaciones/pdf/senado/bocg/BOCG_D_14_6_128.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "salario",
+"d": "Abogacía, 2018",
+"v": 15795.55
+},
+{
+"k": "salario",
+"d": "Abogacía, tres trimestres de 2019",
+"v": 10550.04
+}
+],
+"civ": "Casada",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Pontevedra",
+"y": 1987,
+"h": "compraventa",
+"d": "Propiedad"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Pontevedra",
+"y": 1987,
+"h": "compraventa",
+"d": "Propiedad"
+},
+{
+"t": {
+"trastero": 1
+},
+"p": "Pontevedra",
+"y": 1987,
+"h": "compraventa",
+"d": "Propiedad"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Pontevedra",
+"y": 2018,
+"pc": 50.0,
+"h": "herencia",
+"d": "Propiedad"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Pontevedra",
+"y": 2018,
+"h": "herencia",
+"d": "Propiedad"
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Plan de pensiones del Banco Santander",
+"v": 12992.51
+},
+{
+"d": "Mutualidad General de la Abogacía",
+"v": 59832.11
+}
+],
+"veh": [],
+"pre": [
+{
+"d": "Préstamo personal de Bankia",
+"y": 2018,
+"c": 7000.0,
+"p": 5200.0
+}
+],
+"dep": {
+"d": "Cuenta de ahorro",
+"v": 6000.0
+},
+"irpf": 1371.09
+},
+"m": {
+"dep": 6000.0,
+"inv": 72824.62,
+"deu": 5200.0,
+"inm": 5,
+"viv": 3,
+"veh": 0,
+"irpf": 1371.09
+}
+},
+{
+"f": "2023-06-12",
+"t": 2,
+"u": "https://www.senado.es/legis14/publicaciones/pdf/senado/bocg/BOCG_D_14_509_4271.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [],
+"civ": "Casada",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Pontevedra",
+"y": 1987,
+"h": "compraventa",
+"d": "Propiedad"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Pontevedra",
+"y": 1987,
+"h": "compraventa",
+"d": "Propiedad"
+},
+{
+"t": {
+"trastero": 1
+},
+"p": "Pontevedra",
+"y": 1987,
+"h": "compraventa",
+"d": "Propiedad"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Pontevedra",
+"y": 2018,
+"pc": 50.0,
+"h": "herencia",
+"d": "Propiedad"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Pontevedra",
+"y": 2018,
+"h": "herencia",
+"d": "Propiedad"
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Plan de pensiones de CaixaBank",
+"v": 11856.57
+},
+{
+"d": "Mutualidad General de la Abogacía",
+"v": 86637.7
+}
+],
+"veh": [],
+"pre": [
+{
+"d": "Banco Santander",
+"y": 2021,
+"c": 7105.0,
+"p": 5510.54
+}
+],
+"dep": {
+"d": "Cuentas en CaixaBank y Banco Santander",
+"v": 5092.59
+},
+"irpf": 1371.09
+},
+"m": {
+"dep": 5092.59,
+"inv": 98494.27,
+"deu": 5510.54,
+"inm": 5,
+"viv": 3,
+"veh": 0,
+"irpf": 1371.09
+}
+}
+],
+"congreso/ana-isabel-alos-lopez": [
+{
+"f": "2019-05-06",
+"t": 0,
+"u": "https://www.senado.es/legis13/publicaciones/pdf/senado/bocg/BOCG_D_13_4_27.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "salario",
+"d": "Grupo Popular del Congreso",
+"v": 21174.23
+},
+{
+"k": "intereses",
+"d": "Intereses de cuentas",
+"v": 0.3
+},
+{
+"k": "otras",
+"d": "Alquiler de una vivienda",
+"v": 3780.0
+}
+],
+"civ": "Casada",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Huesca",
+"y": 1986,
+"h": "compraventa",
+"d": "Pleno dominio, privativo"
+}
+],
+"val": [
+{
+"d": "50 % de Luis y Alós, S.L.",
+"v": 10998.19
+},
+{
+"d": "25 % de Autolavados Huesca, S.L., inactiva y en disolución",
+"v": 266.0
+},
+{
+"d": "1 acción del Club de Tenis Osca de Huesca",
+"v": 2500.0
+}
+],
+"otros": [
+{
+"d": "Allianz Pensiones",
+"v": 413.41
+},
+{
+"d": "Plan de ahorro Allianz",
+"v": 16894.32
+},
+{
+"d": "Fondo Vida Plus (ganancial)",
+"v": 629.26
+},
+{
+"d": "Fondo Vida Allianz, de inversión asegurado (ganancial)",
+"v": 12007.62
+}
+],
+"veh": [
+{
+"d": "Todoterreno Lexus de 2007 (ganancial)",
+"y": 2010
+},
+{
+"d": "Opel Astra de 2010 (de Luis y Alós, S.L.)",
+"y": 2011
+}
+],
+"pre": [
+{
+"d": "Préstamo hipotecario (50 %)",
+"y": 2002,
+"c": 55500.0,
+"p": 21047.8
+},
+{
+"d": "Préstamo hipotecario (50 %)",
+"y": 2002,
+"c": 49030.0,
+"p": 18594.09
+}
+],
+"dep": {
+"d": "Tres cuentas corrientes (gananciales)",
+"v": 84000.0
+},
+"irpf": 27241.6
+},
+"m": {
+"dep": 84000.0,
+"inv": 43708.8,
+"deu": 39641.89,
+"inm": 1,
+"viv": 1,
+"veh": 2,
+"irpf": 27241.6
+}
+},
+{
+"f": "2019-11-21",
+"t": 0,
+"u": "https://www.senado.es/legis14/publicaciones/pdf/senado/bocg/BOCG_D_14_6_187.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "salario",
+"d": "Grupo Popular del Congreso",
+"v": 21174.23
+},
+{
+"k": "intereses",
+"d": "Intereses de cuentas",
+"v": 0.3
+},
+{
+"k": "otras",
+"d": "Alquiler de una vivienda",
+"v": 3780.0
+}
+],
+"civ": "Casada",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Huesca",
+"y": 1986,
+"h": "compraventa",
+"d": "Pleno dominio, privativo"
+}
+],
+"val": [
+{
+"d": "50 % de Luis y Alós, S.L.",
+"v": 10998.19
+},
+{
+"d": "25 % de Autolavados Huesca, S.L., inactiva y en disolución",
+"v": 266.0
+},
+{
+"d": "1 acción del Club de Tenis Osca de Huesca",
+"v": 2500.0
+}
+],
+"otros": [
+{
+"d": "Allianz Pensiones",
+"v": 448.25
+},
+{
+"d": "Plan de ahorro Allianz",
+"v": 17832.72
+},
+{
+"d": "Fondo Vida Plus (50 %, ganancial)",
+"v": 1511.58
+},
+{
+"d": "Fondo Vida Allianz, de inversión asegurado (50 %, ganancial)",
+"v": 12434.66
+}
+],
+"veh": [
+{
+"d": "Todoterreno Lexus de 2007 (ganancial)",
+"y": 2010
+},
+{
+"d": "Opel Astra de 2010 (de Luis y Alós, S.L.)",
+"y": 2011
+}
+],
+"pre": [
+{
+"d": "Préstamo hipotecario (50 %)",
+"y": 2002,
+"c": 55500.0,
+"p": 19735.71
+},
+{
+"d": "Préstamo hipotecario (50 %)",
+"y": 2002,
+"c": 49030.0,
+"p": 17434.94
+}
+],
+"dep": {
+"d": "Tres cuentas corrientes (gananciales)",
+"v": 84000.0
+},
+"irpf": 27241.6
+},
+"m": {
+"dep": 84000.0,
+"inv": 45991.4,
+"deu": 37170.65,
+"inm": 1,
+"viv": 1,
+"veh": 2,
+"irpf": 27241.6
+}
+},
+{
+"f": "2021-02-18",
+"t": 1,
+"u": "https://www.senado.es/legis14/publicaciones/pdf/senado/bocg/BOCG_D_14_150_1544.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "salario",
+"d": "Grupo Popular del Congreso",
+"v": 21174.23
+},
+{
+"k": "intereses",
+"d": "Intereses de cuentas",
+"v": 0.3
+},
+{
+"k": "otras",
+"d": "Alquiler de una vivienda",
+"v": 3780.0
+}
+],
+"civ": "Casada",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Huesca",
+"y": 2020,
+"h": "compraventa",
+"d": "Pleno dominio, privativo"
+}
+],
+"val": [
+{
+"d": "50 % de Luis y Alós, S.L.",
+"v": 10998.19
+},
+{
+"d": "25 % de Autolavados Huesca, S.L., inactiva y en disolución",
+"v": 266.0
+},
+{
+"d": "1 acción del Club de Tenis Osca de Huesca",
+"v": 2500.0
+},
+{
+"d": "1 acción de la SD Huesca",
+"v": 150.0
+}
+],
+"otros": [
+{
+"d": "Allianz Pensiones",
+"v": 448.25
+},
+{
+"d": "Plan de ahorro Allianz",
+"v": 18975.0
+},
+{
+"d": "Fondo Vida Plus",
+"v": 2380.0
+}
+],
+"veh": [
+{
+"d": "Opel Astra de 2010 (de Luis y Alós, S.L.)",
+"y": 2011
+}
+],
+"pre": [
+{
+"d": "Préstamo hipotecario",
+"y": 2020,
+"c": 148000.0,
+"p": 143500.0
+},
+{
+"d": "Préstamo hipotecario (50 %)",
+"y": 2002,
+"c": 49030.0,
+"p": 14507.0
+}
+],
+"dep": {
+"d": "Cuenta corriente",
+"v": 16260.0
+},
+"irpf": 27241.6
+},
+"m": {
+"dep": 16260.0,
+"inv": 35717.44,
+"deu": 158007.0,
+"inm": 1,
+"viv": 1,
+"veh": 1,
+"irpf": 27241.6
+}
+}
+],
+"congreso/felix-de-las-cuevas-cortes": [
+{
+"f": "2019-11-22",
+"t": 0,
+"u": "https://www.senado.es/legis14/publicaciones/pdf/senado/bocg/BOCG_D_14_6_194.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "salario",
+"d": "Saint-Gobain, 2018",
+"v": 120187.94
+},
+{
+"k": "dividendos",
+"d": "Dividendos",
+"v": 5041.94
+}
+],
+"civ": "Soltero",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Madrid",
+"y": 2004,
+"h": "compraventa",
+"d": "Pleno dominio"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Madrid",
+"y": 2004,
+"h": "compraventa",
+"d": "Pleno dominio"
+}
+],
+"val": [
+{
+"d": "Fondo de inversión",
+"v": 49327.74
+},
+{
+"d": "Acciones de Santander (41.756), BBVA (4.436), Antena 3 (182) y Saint-Gobain (3.600)",
+"v": 326467.87
+}
+],
+"otros": [
+{
+"d": "Planes de pensiones",
+"v": 185441.43
+},
+{
+"d": "Plan de jubilación de Saint-Gobain",
+"v": 33830.3
+}
+],
+"veh": [
+{
+"d": "Audi Q5",
+"y": 2019
+}
+],
+"pre": [
+{
+"d": "Crédito hipotecario de BBVA",
+"y": 2004,
+"c": 390000.0,
+"p": 115317.37
+}
+],
+"dep": {
+"d": "Cuentas bancarias",
+"v": 8696.06
+},
+"irpf": 36657.42
+},
+"m": {
+"dep": 8696.06,
+"inv": 595067.34,
+"deu": 115317.37,
+"inm": 2,
+"viv": 1,
+"veh": 1,
+"irpf": 36657.42
+}
+}
+],
+"congreso/rafael-antonio-hernando-fraile": [
+{
+"f": "2019-05-14",
+"t": 0,
+"u": "https://www.senado.es/legis13/publicaciones/pdf/senado/bocg/BOCG_D_13_4_213.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "salario",
+"d": "Grupo Parlamentario Popular",
+"v": 39473.74
+}
+],
+"civ": "Divorciado",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Madrid",
+"y": 2009,
+"h": "compraventa",
+"d": "Pleno dominio"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Guadalajara",
+"y": 2015,
+"pc": 10.0,
+"h": "herencia",
+"d": "Nuda propiedad",
+"q": "Vivienda familiar"
+}
+],
+"val": [
+{
+"d": "Acciones de BBVA",
+"v": 6173.0
+}
+],
+"otros": [
+{
+"d": "Planes de pensiones y Mutualidad de la Abogacía",
+"v": 162058.17
+}
+],
+"veh": [
+{
+"d": "Audi A4 1.8 T",
+"y": 1997
+},
+{
+"d": "VW Golf 6 GTD",
+"y": 2009
+}
+],
+"pre": [
+{
+"d": "Préstamo hipotecario de BBVA",
+"y": 2009,
+"c": 200000.0,
+"p": 89012.75
+},
+{
+"d": "Pensión de alimentos (26.400 € al año)",
+"p": null
+}
+],
+"dep": {
+"d": "Cuentas corrientes",
+"v": 54235.0
+},
+"irpf": 40207.0
+},
+"m": {
+"dep": 54235.0,
+"inv": 168231.17,
+"deu": 89012.75,
+"inm": 2,
+"viv": 2,
+"veh": 2,
+"irpf": 40207.0
+}
+},
+{
+"f": "2019-11-22",
+"t": 0,
+"u": "https://www.senado.es/legis14/publicaciones/pdf/senado/bocg/BOCG_D_14_6_198.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "salario",
+"d": "Grupo Parlamentario Popular",
+"v": 36276.91
+}
+],
+"civ": "Divorciado",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Madrid",
+"y": 2009,
+"h": "compraventa",
+"d": "Pleno dominio"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Guadalajara",
+"y": 2015,
+"pc": 10.0,
+"h": "herencia",
+"d": "Nuda propiedad",
+"q": "Vivienda familiar"
+}
+],
+"val": [
+{
+"d": "Acciones de BBVA",
+"v": 5686.0
+}
+],
+"otros": [
+{
+"d": "Planes de pensiones y Mutualidad de la Abogacía",
+"v": 163724.36
+}
+],
+"veh": [
+{
+"d": "Audi A4 1.8 T",
+"y": 1997
+},
+{
+"d": "VW Golf 6 GTD",
+"y": 2009
+}
+],
+"pre": [
+{
+"d": "Préstamo hipotecario de BBVA",
+"y": 2009,
+"c": 200000.0,
+"p": 84243.61
+},
+{
+"d": "Pensión de alimentos (26.400 € al año)",
+"p": null
+},
+{
+"d": "Vivienda en alquiler en Almería (8.300 € al año)",
+"p": null
+}
+],
+"dep": {
+"d": "Cuentas corrientes",
+"v": 56378.0
+},
+"irpf": 40207.0
+},
+"m": {
+"dep": 56378.0,
+"inv": 169410.36,
+"deu": 84243.61,
+"inm": 2,
+"viv": 2,
+"veh": 2,
+"irpf": 40207.0
+}
+}
+],
+"congreso/jose-vicente-mari-boso": [
+{
+"f": "2019-07-18",
+"t": 0,
+"u": "https://www.senado.es/legis13/publicaciones/pdf/senado/bocg/BOCG_D_13_14_358.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "salario",
+"d": "Ejercicio de la abogacía",
+"v": 21193.26
+}
+],
+"civ": "Casado",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Illes Balears",
+"l": "Eivissa",
+"y": 2004,
+"pc": 50.0,
+"h": "compraventa",
+"d": "Pleno dominio"
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Plan de pensiones de la Mutualidad de la Abogacía",
+"v": 46702.41
+}
+],
+"veh": [
+{
+"d": "Nissan Qashqai+2",
+"y": 2013
+}
+],
+"pre": [
+{
+"d": "Préstamo hipotecario",
+"y": 2004,
+"c": 369000.0,
+"p": 286067.25
+}
+],
+"dep": {
+"d": "Tres cuentas corrientes",
+"v": 6389.9
+},
+"irpf": 18578.54
+},
+"m": {
+"dep": 6389.9,
+"inv": 46702.41,
+"deu": 286067.25,
+"inm": 1,
+"viv": 1,
+"veh": 1,
+"irpf": 18578.54
+}
+},
+{
+"f": "2019-11-22",
+"t": 0,
+"u": "https://www.senado.es/legis14/publicaciones/pdf/senado/bocg/BOCG_D_14_6_208.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "salario",
+"d": "Ejercicio de la abogacía",
+"v": 21193.26
+}
+],
+"civ": "Casado",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Illes Balears",
+"l": "Eivissa",
+"y": 2004,
+"pc": 50.0,
+"h": "compraventa",
+"d": "Pleno dominio"
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Plan de pensiones de la Mutualidad de la Abogacía",
+"v": 46702.41
+}
+],
+"veh": [
+{
+"d": "Nissan Qashqai+2",
+"y": 2013
+}
+],
+"pre": [
+{
+"d": "Préstamo hipotecario",
+"y": 2004,
+"c": 369000.0,
+"p": 279838.81
+}
+],
+"dep": {
+"d": "Tres cuentas corrientes",
+"v": 7567.63
+},
+"irpf": 18578.54
+},
+"m": {
+"dep": 7567.63,
+"inv": 46702.41,
+"deu": 279838.81,
+"inm": 1,
+"viv": 1,
+"veh": 1,
+"irpf": 18578.54
+}
+}
+],
+"andalucia/jose-aurelio-aguilar-roman": [
+{
+"f": "2019-05-14",
+"t": 0,
+"u": "https://www.senado.es/legis13/publicaciones/pdf/senado/bocg/BOCG_D_13_4_182.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "salario",
+"d": "Profesor asociado de la Universidad de Málaga",
+"v": 5790.42
+},
+{
+"k": "salario",
+"d": "Abogado",
+"v": 149650.0
+},
+{
+"k": "intereses",
+"d": "Intereses",
+"v": 13.56
+}
+],
+"civ": "Divorciado",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Málaga",
+"y": 2008,
+"pc": 50.0,
+"h": "compraventa",
+"d": "Pleno dominio",
+"q": "Unifamiliar"
+}
+],
+"val": [
+{
+"d": "Aguilar Román Abogados, S.L.P.",
+"v": 91877.29
+},
+{
+"d": "Microcrédito al PSOE",
+"v": 1000.0
+}
+],
+"otros": [],
+"veh": [
+{
+"d": "Mercedes CLS 350",
+"y": 2018
+},
+{
+"d": "Opel Corsa",
+"y": 2018
+}
+],
+"pre": [],
+"dep": {
+"d": "Cuentas corrientes y fondo de inversión",
+"v": 92408.44
+},
+"irpf": 58116.42
+},
+"m": {
+"dep": 92408.44,
+"inv": 92877.29,
+"deu": null,
+"inm": 1,
+"viv": 1,
+"veh": 2,
+"irpf": 58116.42
+}
+},
+{
+"f": "2019-09-26",
+"t": 2,
+"u": "https://www.senado.es/legis13/publicaciones/pdf/senado/bocg/BOCG_D_13_29_434.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "salario",
+"d": "Profesor asociado de la Universidad de Málaga",
+"v": 5790.42
+},
+{
+"k": "salario",
+"d": "Abogado",
+"v": 149650.0
+},
+{
+"k": "intereses",
+"d": "Intereses",
+"v": 13.56
+}
+],
+"civ": "Divorciado",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Málaga",
+"y": 2008,
+"pc": 50.0,
+"h": "compraventa",
+"d": "Pleno dominio",
+"q": "Unifamiliar"
+}
+],
+"val": [
+{
+"d": "Aguilar Román Abogados, S.L.P.",
+"v": 91877.29
+},
+{
+"d": "Microcrédito al PSOE",
+"v": 2000.0
+}
+],
+"otros": [],
+"veh": [
+{
+"d": "Mercedes CLS 350",
+"y": 2018
+},
+{
+"d": "Opel Corsa",
+"y": 2018
+}
+],
+"pre": [],
+"dep": {
+"d": "Cuentas corrientes y fondo de inversión",
+"v": 86412.1
+},
+"irpf": 58116.42
+},
+"m": {
+"dep": 86412.1,
+"inv": 93877.29,
+"deu": null,
+"inm": 1,
+"viv": 1,
+"veh": 2,
+"irpf": 58116.42
+}
+},
+{
+"f": "2019-11-25",
+"t": 0,
+"u": "https://www.senado.es/legis14/publicaciones/pdf/senado/bocg/BOCG_D_14_6_216.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "salario",
+"d": "Profesor asociado de la Universidad de Málaga",
+"v": 5790.42
+},
+{
+"k": "salario",
+"d": "Abogado",
+"v": 149650.0
+},
+{
+"k": "intereses",
+"d": "Intereses",
+"v": 13.56
+}
+],
+"civ": "Divorciado",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Málaga",
+"y": 2008,
+"pc": 50.0,
+"h": "compraventa",
+"d": "Pleno dominio",
+"q": "Unifamiliar"
+}
+],
+"val": [
+{
+"d": "Aguilar Román Abogados, S.L.P.",
+"v": 91877.29
+},
+{
+"d": "Microcrédito al PSOE",
+"v": 3000.0
+}
+],
+"otros": [],
+"veh": [
+{
+"d": "BMW X2",
+"y": 2019
+},
+{
+"d": "Opel Corsa",
+"y": 2018
+}
+],
+"pre": [
+{
+"d": "BMW Bank",
+"y": 2019,
+"c": 23224.9,
+"p": 23046.65
+}
+],
+"dep": {
+"d": "Cuentas corrientes y fondo de inversión",
+"v": 101812.85
+},
+"irpf": 58116.42
+},
+"m": {
+"dep": 101812.85,
+"inv": 94877.29,
+"deu": 23046.65,
+"inm": 1,
+"viv": 1,
+"veh": 2,
+"irpf": 58116.42
+}
+},
+{
+"f": "2022-07-29",
+"t": 2,
+"u": "https://www.senado.es/legis14/publicaciones/pdf/senado/bocg/BOCG_D_14_375_3355.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "salario",
+"d": "Profesor asociado de la Universidad de Málaga",
+"v": 1417.4
+},
+{
+"k": "salario",
+"d": "Abogado",
+"v": 110000.0
+},
+{
+"k": "intereses",
+"d": "Intereses",
+"v": 18.08
+}
+],
+"civ": "Casado",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Málaga",
+"y": 2008,
+"pc": 50.0,
+"h": "compraventa",
+"d": "Pleno dominio",
+"q": "Unifamiliar"
+}
+],
+"val": [
+{
+"d": "Aguilar Román Abogados, S.L.P.",
+"v": 294744.74
+},
+{
+"d": "Microcrédito al PSOE de Andalucía",
+"v": 10000.0
+}
+],
+"otros": [],
+"veh": [
+{
+"d": "BMW X2",
+"y": 2019
+},
+{
+"d": "Opel Corsa",
+"y": 2018
+}
+],
+"pre": [
+{
+"d": "BMW Bank",
+"y": 2019,
+"c": 23224.9,
+"p": 17669.15
+}
+],
+"dep": {
+"d": "Cuentas corrientes",
+"v": 282437.33
+},
+"irpf": 58116.42
+},
+"m": {
+"dep": 282437.33,
+"inv": 304744.74,
+"deu": 17669.15,
+"inm": 1,
+"viv": 1,
+"veh": 2,
+"irpf": 58116.42
+}
+}
+],
+"congreso/fernando-de-rosa-torner": [
+{
+"f": "2019-05-14",
+"t": 0,
+"u": "https://www.senado.es/legis13/publicaciones/pdf/senado/bocg/BOCG_D_13_4_209.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "salario",
+"d": "Secretaría General de la Administración de Justicia",
+"v": 61638.03
+},
+{
+"k": "salario",
+"d": "Consejo General del Poder Judicial",
+"v": 5070.0
+},
+{
+"k": "dividendos",
+"d": "Dividendos de Banco Santander",
+"v": 2.78
+},
+{
+"k": "intereses",
+"d": "Cuenta en Banco Santander",
+"v": 20.48
+},
+{
+"k": "otras",
+"d": "Alquiler de dos oficinas en Valencia",
+"v": 15552.0
+},
+{
+"k": "otras",
+"d": "50 % del alquiler de una vivienda en Nàquera",
+"v": 3600.0
+},
+{
+"k": "otras",
+"d": "Comunidad de propietarios",
+"v": 325.86
+}
+],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"otro": 1
+},
+"p": "Valencia",
+"y": 2009,
+"h": "herencia",
+"d": "Pleno dominio",
+"q": "No dice de qué tipo"
+},
+{
+"t": {
+"otro": 1
+},
+"p": "Valencia",
+"y": 2009,
+"h": "herencia",
+"d": "Pleno dominio",
+"q": "No dice de qué tipo"
+},
+{
+"t": {
+"otro": 1
+},
+"p": "Alicante",
+"l": "Dénia",
+"y": 1980,
+"pc": 25.0,
+"h": "herencia",
+"d": "Pleno dominio",
+"q": "No dice de qué tipo"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Valencia",
+"l": "Nàquera",
+"y": 1996,
+"pc": 50.0,
+"h": "compraventa",
+"d": "Pleno dominio"
+}
+],
+"val": [
+{
+"d": "2 acciones de Banco Santander",
+"v": 8.7
+}
+],
+"otros": [],
+"veh": [
+{
+"d": "Mercedes C 180 Kompressor",
+"y": 2006
+}
+],
+"pre": [
+{
+"d": "Hipoteca de Banco Santander sobre el inmueble de Nàquera",
+"y": 1996,
+"c": 300000.0,
+"p": 200000.0
+}
+],
+"dep": {
+"d": "Cuentas en Ibercaja y Banco Santander",
+"v": 5800.0
+},
+"irpf": 35738.34
+},
+"m": {
+"dep": 5800.0,
+"inv": 8.7,
+"deu": 200000.0,
+"inm": 4,
+"viv": 1,
+"veh": 1,
+"irpf": 35738.34
+}
+},
+{
+"f": "2019-11-25",
+"t": 0,
+"u": "https://www.senado.es/legis14/publicaciones/pdf/senado/bocg/BOCG_D_14_6_218.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "salario",
+"d": "Secretaría General de la Administración de Justicia",
+"v": 61638.03
+},
+{
+"k": "salario",
+"d": "Consejo General del Poder Judicial",
+"v": 5070.0
+},
+{
+"k": "dividendos",
+"d": "Dividendos de Banco Santander",
+"v": 2.78
+},
+{
+"k": "intereses",
+"d": "Cuenta en Banco Santander",
+"v": 20.48
+},
+{
+"k": "otras",
+"d": "Alquiler de dos oficinas en Valencia",
+"v": 15552.0
+},
+{
+"k": "otras",
+"d": "50 % del alquiler de una vivienda en Nàquera",
+"v": 3600.0
+},
+{
+"k": "otras",
+"d": "Comunidad de propietarios",
+"v": 325.86
+}
+],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"otro": 1
+},
+"p": "Valencia",
+"y": 2009,
+"h": "herencia",
+"d": "Pleno dominio",
+"q": "No dice de qué tipo"
+},
+{
+"t": {
+"otro": 1
+},
+"p": "Valencia",
+"y": 2009,
+"h": "herencia",
+"d": "Pleno dominio",
+"q": "No dice de qué tipo"
+},
+{
+"t": {
+"otro": 1
+},
+"p": "Alicante",
+"l": "Dénia",
+"y": 1980,
+"pc": 25.0,
+"h": "herencia",
+"d": "Pleno dominio",
+"q": "No dice de qué tipo"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Valencia",
+"l": "Nàquera",
+"y": 1996,
+"pc": 50.0,
+"h": "compraventa",
+"d": "Pleno dominio"
+}
+],
+"val": [
+{
+"d": "2 acciones de Banco Santander",
+"v": 8.7
+}
+],
+"otros": [],
+"veh": [
+{
+"d": "Mercedes C 180 Kompressor",
+"y": 2006
+}
+],
+"pre": [
+{
+"d": "Hipoteca de Banco Santander sobre el inmueble de Nàquera",
+"y": 1996,
+"c": 300000.0,
+"p": 200000.0
+}
+],
+"dep": {
+"d": "Cuentas en Ibercaja y Banco Santander",
+"v": 5800.0
+},
+"irpf": 35738.34
+},
+"m": {
+"dep": 5800.0,
+"inv": 8.7,
+"deu": 200000.0,
+"inm": 4,
+"viv": 1,
+"veh": 1,
+"irpf": 35738.34
+}
+}
+],
+"congreso/carlos-javier-floriano-corrales": [
+{
+"f": "2019-05-14",
+"t": 0,
+"u": "https://www.senado.es/legis13/publicaciones/pdf/senado/bocg/BOCG_D_13_4_190.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "salario",
+"d": "Trienios de la universidad",
+"v": 4721.41
+},
+{
+"k": "salario",
+"d": "Dirección del Grupo Parlamentario Popular",
+"v": 15911.64
+},
+{
+"k": "intereses",
+"d": "Rendimientos del capital mobiliario",
+"v": 22.77
+}
+],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1,
+"trastero": 1
+},
+"p": "Cáceres",
+"y": 2007,
+"pc": 50.0,
+"h": "compraventa",
+"d": "Ganancial"
+},
+{
+"t": {
+"garaje": 2
+},
+"p": "Cáceres",
+"y": 2007,
+"pc": 50.0,
+"h": "compraventa",
+"d": "Ganancial"
+},
+{
+"t": {
+"vivienda": 1,
+"garaje": 1,
+"trastero": 1
+},
+"p": "Cádiz",
+"y": 2003,
+"pc": 50.0,
+"h": "compraventa",
+"d": "Ganancial"
+}
+],
+"val": [
+{
+"d": "Acciones cotizadas",
+"v": 3106.06
+}
+],
+"otros": [
+{
+"d": "Plan de pensiones",
+"v": 44682.96
+}
+],
+"veh": [
+{
+"d": "Vehículo (50 %)",
+"y": 2012
+},
+{
+"d": "Vehículo (50 %)",
+"y": 2016
+}
+],
+"pre": [
+{
+"d": "Préstamo hipotecario",
+"y": 2010,
+"c": 130000.0,
+"p": 85039.53
+}
+],
+"dep": {
+"d": "Cuenta corriente",
+"v": 58089.83
+},
+"irpf": 36269.54
+},
+"m": {
+"dep": 58089.83,
+"inv": 47789.02,
+"deu": 85039.53,
+"inm": 7,
+"viv": 2,
+"veh": 2,
+"irpf": 36269.54
+}
+},
+{
+"f": "2019-11-26",
+"t": 0,
+"u": "https://www.senado.es/legis14/publicaciones/pdf/senado/bocg/BOCG_D_14_6_251.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "salario",
+"d": "Trienios de la universidad",
+"v": 4721.41
+},
+{
+"k": "salario",
+"d": "Dirección del Grupo Parlamentario Popular",
+"v": 15911.64
+},
+{
+"k": "intereses",
+"d": "Rendimientos del capital mobiliario",
+"v": 22.77
+}
+],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1,
+"trastero": 1
+},
+"p": "Cáceres",
+"y": 2007,
+"pc": 50.0,
+"h": "compraventa",
+"d": "Ganancial"
+},
+{
+"t": {
+"garaje": 2
+},
+"p": "Cáceres",
+"y": 2007,
+"pc": 50.0,
+"h": "compraventa",
+"d": "Ganancial"
+},
+{
+"t": {
+"vivienda": 1,
+"garaje": 1,
+"trastero": 1
+},
+"p": "Cádiz",
+"y": 2003,
+"pc": 50.0,
+"h": "compraventa",
+"d": "Ganancial"
+}
+],
+"val": [
+{
+"d": "Acciones cotizadas",
+"v": 3106.06
+}
+],
+"otros": [
+{
+"d": "Plan de pensiones",
+"v": 44682.96
+}
+],
+"veh": [
+{
+"d": "Vehículo (50 %)",
+"y": 2012
+},
+{
+"d": "Vehículo (50 %)",
+"y": 2016
+}
+],
+"pre": [
+{
+"d": "Préstamo hipotecario",
+"y": 2010,
+"c": 130000.0,
+"p": 85039.53
+}
+],
+"dep": {
+"d": "Cuenta corriente",
+"v": 58089.83
+},
+"irpf": 36269.54
+},
+"m": {
+"dep": 58089.83,
+"inv": 47789.02,
+"deu": 85039.53,
+"inm": 7,
+"viv": 2,
+"veh": 2,
+"irpf": 36269.54
+}
+}
+],
+"congreso/raul-diaz-marin": [
+{
+"f": "2019-07-30",
+"t": 0,
+"u": "https://www.senado.es/legis13/publicaciones/pdf/senado/bocg/BOCG_D_13_18_381.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "otras",
+"d": "Indemnización mensual del Parlamento de La Rioja",
+"v": 732.0
+}
+],
+"civ": "Soltero",
+"s": {
+"inm": [],
+"val": [
+{
+"d": "Bodegas Patrocinio, S.C.L.",
+"v": 2241.15
+}
+],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": {
+"d": "Cuenta corriente y plan de ahorro",
+"v": 6995.95
+},
+"irpf": 0.0
+},
+"m": {
+"dep": 6995.95,
+"inv": 2241.15,
+"deu": null,
+"inm": 0,
+"viv": 0,
+"veh": 0,
+"irpf": 0.0
+}
+},
+{
+"f": "2019-10-07",
+"t": 2,
+"u": "https://www.senado.es/legis13/publicaciones/pdf/senado/bocg/BOCG_D_13_33_479.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "otras",
+"d": "Indemnización mensual del Parlamento de La Rioja",
+"v": 732.0
+}
+],
+"civ": "Soltero",
+"s": {
+"inm": [],
+"val": [
+{
+"d": "Bodegas Patrocinio, S.C.L.",
+"v": 2241.15
+}
+],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": {
+"d": "Cuenta corriente y plan de ahorro",
+"v": 6995.95
+},
+"irpf": 0.0
+},
+"m": {
+"dep": 6995.95,
+"inv": 2241.15,
+"deu": null,
+"inm": 0,
+"viv": 0,
+"veh": 0,
+"irpf": 0.0
+}
+},
+{
+"f": "2019-11-28",
+"t": 0,
+"u": "https://www.senado.es/legis14/publicaciones/pdf/senado/bocg/BOCG_D_14_6_273.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "otras",
+"d": "Indemnización mensual del Parlamento de La Rioja",
+"v": 917.0
+}
+],
+"civ": "Soltero",
+"s": {
+"inm": [],
+"val": [
+{
+"d": "Bodegas Patrocinio, S.C.L.",
+"v": 2241.15
+}
+],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": {
+"d": "Cuenta corriente y plan de ahorro",
+"v": 17033.25
+},
+"irpf": 0.0
+},
+"m": {
+"dep": 17033.25,
+"inv": 2241.15,
+"deu": null,
+"inm": 0,
+"viv": 0,
+"veh": 0,
+"irpf": 0.0
+}
+},
+{
+"f": "2021-03-05",
+"t": 1,
+"u": "https://www.senado.es/legis14/publicaciones/pdf/senado/bocg/BOCG_D_14_158_1605.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "otras",
+"d": "Indemnización mensual del Parlamento de La Rioja",
+"v": 917.0
+}
+],
+"civ": "Soltero",
+"s": {
+"inm": [],
+"val": [
+{
+"d": "Bodegas Patrocinio, S.C.L.",
+"v": 2241.15
+}
+],
+"otros": [],
+"veh": [
+{
+"d": "Volvo XC40",
+"y": 2019
+}
+],
+"pre": [],
+"dep": {
+"d": "Cuenta corriente y plan de ahorro",
+"v": 78717.0
+},
+"irpf": 0.0
+},
+"m": {
+"dep": 78717.0,
+"inv": 2241.15,
+"deu": null,
+"inm": 0,
+"viv": 0,
+"veh": 1,
+"irpf": 0.0
+}
+},
+{
+"f": "2022-01-21",
+"t": 2,
+"u": "https://www.senado.es/legis14/publicaciones/pdf/senado/bocg/BOCG_D_14_286_2700.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "otras",
+"d": "Indemnización mensual del Parlamento de La Rioja",
+"v": 917.0
+}
+],
+"civ": "Soltero",
+"s": {
+"inm": [],
+"val": [
+{
+"d": "Bodegas Patrocinio, S.C.L.",
+"v": 2241.15
+}
+],
+"otros": [],
+"veh": [
+{
+"d": "Volvo XC40",
+"y": 2019
+}
+],
+"pre": [],
+"dep": {
+"d": "Cuenta corriente y plan de ahorro",
+"v": 96918.65
+},
+"irpf": 0.0
+},
+"m": {
+"dep": 96918.65,
+"inv": 2241.15,
+"deu": null,
+"inm": 0,
+"viv": 0,
+"veh": 1,
+"irpf": 0.0
+}
+}
+],
+"cataluna/lorena-roldan-suarez": [
+{
+"f": "2018-05-08",
+"t": 0,
+"u": "https://www.senado.es/legis12/publicaciones/pdf/senado/bocg/BOCG_D_12_231_1851.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "salario",
+"d": "Parlamento de Cataluña",
+"v": 51718.65
+}
+],
+"civ": "Soltera",
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": {
+"d": "Cuentas corrientes",
+"v": 68141.57
+},
+"irpf": 9899.89
+},
+"m": {
+"dep": 68141.57,
+"inv": null,
+"deu": null,
+"inm": 0,
+"viv": 0,
+"veh": 0,
+"irpf": 9899.89
+}
+},
+{
+"f": "2019-05-14",
+"t": 0,
+"u": "https://www.senado.es/legis13/publicaciones/pdf/senado/bocg/BOCG_D_13_4_203.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "salario",
+"d": "Parlamento de Cataluña",
+"v": 52575.29
+}
+],
+"civ": "Soltera",
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": {
+"d": "Dos cuentas corrientes de BBVA",
+"v": 104040.71
+},
+"irpf": 12709.35
+},
+"m": {
+"dep": 104040.71,
+"inv": null,
+"deu": null,
+"inm": 0,
+"viv": 0,
+"veh": 0,
+"irpf": 12709.35
+}
+},
+{
+"f": "2019-12-02",
+"t": 0,
+"u": "https://www.senado.es/legis14/publicaciones/pdf/senado/bocg/BOCG_D_14_6_282.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "salario",
+"d": "Parlamento de Cataluña",
+"v": 56469.34
+},
+{
+"k": "otras",
+"d": "Gastos de representación de Ciudadanos",
+"v": 3000.0
+}
+],
+"civ": "Soltera",
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": {
+"d": "Dos cuentas corrientes de BBVA",
+"v": 144257.55
+},
+"irpf": 15683.55
+},
+"m": {
+"dep": 144257.55,
+"inv": null,
+"deu": null,
+"inm": 0,
+"viv": 0,
+"veh": 0,
+"irpf": 15683.55
+}
+},
+{
+"f": "2021-02-03",
+"t": 2,
+"u": "https://www.senado.es/legis14/publicaciones/pdf/senado/bocg/BOCG_D_14_138_1176.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "salario",
+"d": "Parlamento de Cataluña (salario y dietas)",
+"v": 81408.33
+},
+{
+"k": "otras",
+"d": "Gastos de representación de Ciudadanos",
+"v": 1600.0
+}
+],
+"civ": "Soltera",
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": {
+"d": "Dos cuentas corrientes de BBVA",
+"v": 223196.97
+},
+"irpf": 25889.75
+},
+"m": {
+"dep": 223196.97,
+"inv": null,
+"deu": null,
+"inm": 0,
+"viv": 0,
+"veh": 0,
+"irpf": 25889.75
+}
+},
+{
+"f": "2024-07-30",
+"t": 0,
+"u": "https://www.senado.es/legis15/publicaciones/pdf/senado/bocg/BOCG_D_15_142_1483.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "salario",
+"d": "Parlamento de Cataluña",
+"v": 61275.7
+}
+],
+"civ": "Soltera",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Tarragona",
+"y": 2023,
+"pc": 100.0,
+"h": "compraventa"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Tarragona",
+"y": 2023,
+"pc": 100.0,
+"h": "compraventa"
+},
+{
+"t": {
+"trastero": 1
+},
+"p": "Tarragona",
+"y": 2023,
+"pc": 100.0,
+"h": "compraventa"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Volvo XC40",
+"y": 2021
+}
+],
+"pre": [
+{
+"d": "Hipoteca de BBVA",
+"y": 2023,
+"c": 150000.0,
+"p": 147495.26
+},
+{
+"d": "Préstamo para el coche, de Cetelem",
+"y": 2021,
+"c": 22563.0,
+"p": 9049.37
+}
+],
+"dep": {
+"d": "Dos cuentas corrientes de BBVA",
+"v": 92173.98
+},
+"irpf": 15938.55
+},
+"m": {
+"dep": 92173.98,
+"inv": null,
+"deu": 156544.63,
+"inm": 3,
+"viv": 1,
+"veh": 1,
+"irpf": 15938.55
+}
+}
+],
+"congreso/jacobo-gonzalez-robatto-perote": [
+{
+"f": "2019-12-19",
+"t": 0,
+"u": "https://www.senado.es/legis14/publicaciones/pdf/senado/bocg/BOCG_D_14_11_308.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "salario",
+"d": "Percepciones salariales",
+"v": 27779.25
+}
+],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Sevilla",
+"y": 2019,
+"pc": 50.0,
+"h": "compraventa",
+"d": "Ganancial",
+"q": "Casa"
+}
+],
+"val": [
+{
+"d": "33,3 % de Zhoes by Zattanco, S.L.",
+"v": 15000.0
+},
+{
+"d": "Participación en una sicav",
+"v": 29129.62
+}
+],
+"otros": [],
+"veh": [
+{
+"d": "Jeep Wrangler JK",
+"y": 2010
+},
+{
+"d": "Harley-Davidson Breakout",
+"y": 2017
+},
+{
+"d": "Honda XRC 750 de 1992",
+"y": 2019
+}
+],
+"pre": [
+{
+"d": "Préstamo hipotecario de La Caixa (50 %)",
+"y": 2019,
+"c": 296000.0,
+"p": 291240.65
+},
+{
+"d": "Préstamo personal",
+"y": 2017,
+"c": 21000.0,
+"p": 13166.87
+}
+],
+"dep": {
+"d": "Dos cuentas corrientes, una de ellas ganancial",
+"v": 151017.77
+},
+"irpf": 5272.16
+},
+"m": {
+"dep": 151017.77,
+"inv": 44129.62,
+"deu": 304407.52,
+"inm": 1,
+"viv": 1,
+"veh": 3,
+"irpf": 5272.16
+}
+}
+],
+"congreso/jaime-miguel-de-los-santos-gonzalez": [
+{
+"f": "2021-07-09",
+"t": 0,
+"u": "https://www.senado.es/legis14/publicaciones/pdf/senado/bocg/BOCG_D_14_218_2135.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "salario",
+"d": "Diputado en la Asamblea de Madrid",
+"v": 53581.76
+},
+{
+"k": "otras",
+"d": "Adelanto de una novela, editorial Planeta",
+"v": 1333.0
+}
+],
+"civ": "Soltero",
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": {
+"d": "Cuenta corriente de La Caixa",
+"v": 167425.51
+},
+"irpf": 13315.69
+},
+"m": {
+"dep": 167425.51,
+"inv": null,
+"deu": null,
+"inm": 0,
+"viv": 0,
+"veh": 0,
+"irpf": 13315.69
+}
+}
+],
+"congreso/luis-alfonso-rey-de-las-heras": [
+{
+"f": "2021-10-04",
+"t": 0,
+"u": "https://www.senado.es/legis14/publicaciones/pdf/senado/bocg/BOCG_D_14_240_2282.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "salario",
+"d": "Ayuntamiento de Soria",
+"v": 47631.78
+},
+{
+"k": "otras",
+"d": "Indemnizaciones de la Diputación de Soria",
+"v": 8533.0
+}
+],
+"civ": "Separado",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Soria",
+"y": 2002,
+"h": "compraventa",
+"d": "Copropietario",
+"q": "No dice qué parte es suya"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Soria",
+"y": 2020,
+"h": "compraventa",
+"d": "Copropietario",
+"q": "No dice qué parte es suya"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Soria",
+"y": 2015,
+"d": "Derecho de superficie"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Saab 1.9 TDi",
+"y": 2007
+},
+{
+"d": "Moto McCormick Seventy 125 cc",
+"y": 2016
+}
+],
+"pre": [
+{
+"d": "Préstamo hipotecario",
+"y": 2002,
+"c": 168000.0,
+"p": 24000.0
+},
+{
+"d": "Préstamo hipotecario",
+"y": 2015,
+"c": 15000.0,
+"p": 11130.0
+},
+{
+"d": "Préstamo hipotecario",
+"y": 2020,
+"c": 150000.0,
+"p": 133519.0
+}
+],
+"dep": {
+"d": "Cuenta corriente en Caja Rural",
+"v": 3000.0
+},
+"irpf": 10700.62
+},
+"m": {
+"dep": 3000.0,
+"inv": null,
+"deu": 168649.0,
+"inm": 3,
+"viv": 2,
+"veh": 2,
+"irpf": 10700.62
+}
+},
+{
+"f": "2023-06-12",
+"t": 2,
+"u": "https://www.senado.es/legis14/publicaciones/pdf/senado/bocg/BOCG_D_14_510_4279.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "otras",
+"d": "Indemnizaciones del Ayuntamiento de Soria",
+"v": 12614.76
+}
+],
+"civ": "Separado",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Soria",
+"y": 2002,
+"h": "compraventa",
+"d": "Copropietario",
+"q": "No dice qué parte es suya"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Soria",
+"y": 2020,
+"h": "compraventa",
+"d": "Copropietario",
+"q": "No dice qué parte es suya"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Soria",
+"y": 2015,
+"d": "Derecho de superficie"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Saab 1.9 TDi",
+"y": 2007
+},
+{
+"d": "Moto McCormick Seventy 125 cc",
+"y": 2016
+}
+],
+"pre": [
+{
+"d": "Préstamo hipotecario",
+"y": 2002,
+"c": 168000.0,
+"p": 9000.0
+},
+{
+"d": "Préstamo hipotecario",
+"y": 2015,
+"c": 15000.0,
+"p": 9921.0
+},
+{
+"d": "Préstamo hipotecario",
+"y": 2020,
+"c": 150000.0,
+"p": 144100.0
+}
+],
+"dep": {
+"d": "Cuenta corriente en Caja Rural",
+"v": 14385.42
+},
+"irpf": 10700.62
+},
+"m": {
+"dep": 14385.42,
+"inv": null,
+"deu": 163021.0,
+"inm": 3,
+"viv": 2,
+"veh": 2,
+"irpf": 10700.62
+}
+}
+],
+"congreso/elias-bendodo-benasayag": [
+{
+"f": "2022-07-28",
+"t": 0,
+"u": "https://www.senado.es/legis14/publicaciones/pdf/senado/bocg/BOCG_D_14_372_3334.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [],
+"civ": "Casado",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Málaga",
+"y": 2006,
+"h": "compraventa",
+"d": "Ganancial"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Málaga",
+"y": 2013,
+"h": "compraventa",
+"d": "Pleno dominio"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Málaga",
+"l": "Estepona",
+"y": 2016,
+"h": "compraventa",
+"d": "Pleno dominio"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Málaga",
+"y": 2006,
+"h": "compraventa",
+"d": "Ganancial"
+},
+{
+"t": {
+"otro": 1
+},
+"p": "Málaga",
+"y": 2018,
+"h": "compraventa",
+"d": "Pleno dominio",
+"q": "No dice de qué tipo"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "BMW automático de 4 puertas",
+"y": 2018
+},
+{
+"d": "Moto Harley-Davidson de 2006",
+"y": 2017
+},
+{
+"d": "Mini de segunda mano",
+"y": 2021
+}
+],
+"pre": [
+{
+"d": "Hipoteca de La Caixa (100 %)",
+"y": 2013,
+"c": 140000.0,
+"p": 107033.47
+},
+{
+"d": "Préstamo personal de Caixa (100 %)",
+"y": 2020,
+"c": 7000.0,
+"p": 5551.3
+},
+{
+"d": "Hipoteca de Unicaja (100 %)",
+"y": 2018,
+"c": 66550.0,
+"p": 60532.63
+},
+{
+"d": "Hipoteca de Unicaja (100 %)",
+"y": 2017,
+"c": 97000.0,
+"p": 84154.79
+},
+{
+"d": "Hipoteca de Cajamar (50 %)",
+"y": 2007,
+"c": 325000.0,
+"p": 179400.63
+}
+],
+"dep": {
+"d": "Todas las cuentas",
+"v": 7459.82
+},
+"irpf": 13796.54
+},
+"m": {
+"dep": 7459.82,
+"inv": null,
+"deu": 436672.82,
+"inm": 5,
+"viv": 3,
+"veh": 3,
+"irpf": 13796.54
+}
+},
+{
+"f": "2022-12-14",
+"t": 1,
+"u": "https://www.senado.es/legis14/publicaciones/pdf/senado/bocg/BOCG_D_14_432_3790.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [],
+"civ": "Casado",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Málaga",
+"y": 2006,
+"h": "compraventa",
+"d": "Ganancial"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Málaga",
+"y": 2013,
+"h": "compraventa",
+"d": "Pleno dominio"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Málaga",
+"l": "Estepona",
+"y": 2016,
+"h": "compraventa",
+"d": "Pleno dominio"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Málaga",
+"y": 2006,
+"h": "compraventa",
+"d": "Ganancial"
+},
+{
+"t": {
+"otro": 1
+},
+"p": "Málaga",
+"y": 2018,
+"h": "compraventa",
+"d": "Pleno dominio",
+"q": "No dice de qué tipo"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "BMW automático de 4 puertas",
+"y": 2018
+},
+{
+"d": "Moto Harley-Davidson de 2006",
+"y": 2017
+},
+{
+"d": "Mini de segunda mano",
+"y": 2022
+}
+],
+"pre": [
+{
+"d": "Hipoteca de La Caixa (100 %)",
+"y": 2013,
+"c": 140000.0,
+"p": 107033.47
+},
+{
+"d": "Préstamo personal de Caixa (100 %)",
+"y": 2020,
+"c": 7000.0,
+"p": 5551.3
+},
+{
+"d": "Hipoteca de Unicaja (100 %)",
+"y": 2018,
+"c": 66550.0,
+"p": 60532.63
+},
+{
+"d": "Hipoteca de Unicaja (100 %)",
+"y": 2017,
+"c": 97000.0,
+"p": 84154.79
+},
+{
+"d": "Hipoteca de Cajamar (50 %)",
+"y": 2007,
+"c": 325000.0,
+"p": 179400.63
+}
+],
+"dep": {
+"d": "Todas las cuentas",
+"v": 7459.82
+},
+"irpf": 13796.54
+},
+"m": {
+"dep": 7459.82,
+"inv": null,
+"deu": 436672.82,
+"inm": 5,
+"viv": 3,
+"veh": 3,
+"irpf": 13796.54
+}
+},
+{
+"f": "2023-03-02",
+"t": 1,
+"u": "https://www.senado.es/legis14/publicaciones/pdf/senado/bocg/BOCG_D_14_470_4046.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [],
+"civ": "Casado",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Málaga",
+"y": 2006,
+"h": "compraventa",
+"d": "Ganancial"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Málaga",
+"y": 2013,
+"h": "compraventa",
+"d": "Pleno dominio"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Málaga",
+"l": "Estepona",
+"y": 2016,
+"h": "compraventa",
+"d": "Pleno dominio"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Málaga",
+"y": 2006,
+"h": "compraventa",
+"d": "Ganancial"
+},
+{
+"t": {
+"otro": 1
+},
+"p": "Málaga",
+"y": 2018,
+"h": "compraventa",
+"d": "Pleno dominio",
+"q": "No dice de qué tipo"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Málaga",
+"l": "Estepona",
+"y": 2022,
+"h": "compraventa",
+"d": "Pleno dominio",
+"q": "Le costó 8.470 €"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "BMW automático de 4 puertas",
+"y": 2018
+},
+{
+"d": "Moto Harley-Davidson de 2006",
+"y": 2017
+},
+{
+"d": "Mini de segunda mano",
+"y": 2022
+}
+],
+"pre": [
+{
+"d": "Hipoteca de La Caixa (100 %)",
+"y": 2013,
+"c": 140000.0,
+"p": 103389.23
+},
+{
+"d": "Hipoteca de Unicaja (100 %)",
+"y": 2018,
+"c": 66550.0,
+"p": 59225.14
+},
+{
+"d": "Hipoteca de Unicaja (100 %)",
+"y": 2017,
+"c": 97000.0,
+"p": 82186.8
+},
+{
+"d": "Hipoteca de Cajamar (50 %)",
+"y": 2007,
+"c": 325000.0,
+"p": 170864.35
+}
+],
+"dep": {
+"d": "Todas las cuentas",
+"v": 16246.79
+},
+"irpf": 13796.54
+},
+"m": {
+"dep": 16246.79,
+"inv": null,
+"deu": 415665.52,
+"inm": 6,
+"viv": 3,
+"veh": 3,
+"irpf": 13796.54
+}
+}
+],
+"congreso/maria-jose-rodriguez-de-millan-parro": [
+{
+"f": "2022-07-28",
+"t": 0,
+"u": "https://www.senado.es/legis14/publicaciones/pdf/senado/bocg/BOCG_D_14_372_3336.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "salario",
+"d": "Salario bruto anual por cuenta ajena",
+"v": 28000.0
+}
+],
+"civ": "Soltera",
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": null,
+"inm": 0,
+"viv": 0,
+"veh": 0,
+"irpf": null
+}
+}
+],
+"congreso/juan-bravo-baena": [
+{
+"f": "2022-07-29",
+"t": 0,
+"u": "https://www.senado.es/legis14/publicaciones/pdf/senado/bocg/BOCG_D_14_372_3347.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "salario",
+"d": "Rendimiento del trabajo",
+"v": 125040.53
+}
+],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"garaje": 2
+},
+"p": "Jaén",
+"y": 2003,
+"h": "compraventa",
+"d": "Pleno dominio"
+}
+],
+"val": [
+{
+"d": "Acciones de BBVA",
+"v": 5037.23
+}
+],
+"otros": [
+{
+"d": "Plan de pensiones",
+"v": 3172.21
+}
+],
+"veh": [
+{
+"d": "Volvo XC90",
+"y": 2019
+}
+],
+"pre": [
+{
+"d": "Bankinter",
+"y": 2001,
+"c": 71000.0,
+"p": 26002.23
+},
+{
+"d": "BBVA",
+"y": 2021,
+"c": 25000.0,
+"p": 21998.68
+}
+],
+"dep": {
+"d": "Cuentas bancarias",
+"v": 13215.99
+},
+"irpf": 42581.42
+},
+"m": {
+"dep": 13215.99,
+"inv": 8209.44,
+"deu": 48000.91,
+"inm": 2,
+"viv": 0,
+"veh": 1,
+"irpf": 42581.42
+}
+}
+],
+"congreso/francisco-jose-alcaraz-martos": [
+{
+"f": "2019-02-11",
+"t": 0,
+"u": "https://www.senado.es/legis12/publicaciones/pdf/senado/bocg/BOCG_D_12_342_2602.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "salario",
+"d": "Rendimiento neto de actividad económica",
+"v": 7743.07
+}
+],
+"civ": "Divorciado",
+"s": {
+"inm": [
+{
+"t": {
+"terreno": 1
+},
+"p": "Jaén",
+"l": "Torredonjimeno",
+"y": 1989,
+"h": "herencia",
+"d": "Propiedad",
+"q": "Parcela"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Jaén",
+"l": "Torredonjimeno",
+"y": 1999,
+"h": "herencia",
+"d": "Propiedad"
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Mobil home",
+"v": 80000.0
+},
+{
+"d": "Plan de pensiones",
+"v": 8567.0
+}
+],
+"veh": [
+{
+"d": "Audi A6",
+"y": 2005
+},
+{
+"d": "Alfa Romeo Giulietta",
+"y": 2014
+},
+{
+"d": "Ford Focus",
+"y": 2019
+}
+],
+"pre": [
+{
+"d": "Hipotecario",
+"y": 2007,
+"c": 76343.65,
+"p": 50535.94
+},
+{
+"d": "Personal",
+"y": 2017,
+"c": 20000.0,
+"p": 11262.14
+},
+{
+"d": "Personal",
+"y": 2019,
+"c": 30000.0,
+"p": 30000.0
+},
+{
+"d": "Personal familiar",
+"y": 2019,
+"c": 6000.0,
+"p": 5100.0
+}
+],
+"dep": null,
+"irpf": 0.0
+},
+"m": {
+"dep": null,
+"inv": 88567.0,
+"deu": 96898.08,
+"inm": 2,
+"viv": 0,
+"veh": 3,
+"irpf": 0.0
+}
+},
+{
+"f": "2019-05-07",
+"t": 0,
+"u": "https://www.senado.es/legis13/publicaciones/pdf/senado/bocg/BOCG_D_13_4_36.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "salario",
+"d": "Rendimiento neto de actividad económica",
+"v": 7743.07
+}
+],
+"civ": "Divorciado",
+"s": {
+"inm": [
+{
+"t": {
+"terreno": 1
+},
+"p": "Jaén",
+"l": "Torredonjimeno",
+"y": 1989,
+"h": "herencia",
+"d": "Propiedad",
+"q": "Parcela"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Jaén",
+"l": "Torredonjimeno",
+"y": 1999,
+"h": "herencia",
+"d": "Propiedad"
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Mobil home",
+"v": 80000.0
+},
+{
+"d": "Plan de pensiones",
+"v": 8567.0
+}
+],
+"veh": [
+{
+"d": "Audi A6",
+"y": 2005
+},
+{
+"d": "Alfa Romeo Giulietta",
+"y": 2014
+},
+{
+"d": "Ford Focus",
+"y": 2019
+}
+],
+"pre": [
+{
+"d": "Hipotecario",
+"y": 2007,
+"c": 76343.65,
+"p": 50004.0
+},
+{
+"d": "Personal",
+"y": 2017,
+"c": 20000.0,
+"p": 10015.0
+},
+{
+"d": "Personal",
+"y": 2019,
+"c": 30000.0,
+"p": 28311.0
+},
+{
+"d": "Personal familiar",
+"y": 2019,
+"c": 6000.0,
+"p": 5100.0
+}
+],
+"dep": null,
+"irpf": 0.0
+},
+"m": {
+"dep": null,
+"inv": 88567.0,
+"deu": 93430.0,
+"inm": 2,
+"viv": 0,
+"veh": 3,
+"irpf": 0.0
+}
+}
+],
+"congreso/antidio-fagundez-campo": [
+{
+"f": "2018-12-17",
+"t": 0,
+"u": "https://www.senado.es/legis12/publicaciones/pdf/senado/bocg/BOCG_D_12_321_2449.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "salario",
+"d": "Salario en una empresa privada",
+"v": 38500.0
+}
+],
+"civ": "Casado",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Zamora",
+"y": 2003,
+"h": "compraventa",
+"d": "Plena propiedad"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Zamora",
+"y": 2008,
+"h": "compraventa",
+"d": "Plena propiedad"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "BMW X5",
+"y": 2012
+}
+],
+"pre": [
+{
+"d": "Vivienda",
+"y": 2003,
+"c": 96161.0,
+"p": 10894.0
+},
+{
+"d": "Vivienda",
+"y": 2008,
+"c": 388000.0,
+"p": 302318.0
+}
+],
+"dep": {
+"d": "Cuentas corrientes",
+"v": 24500.0
+},
+"irpf": 5064.0
+},
+"m": {
+"dep": 24500.0,
+"inv": null,
+"deu": 313212.0,
+"inm": 2,
+"viv": 2,
+"veh": 1,
+"irpf": 5064.0
+}
+},
+{
+"f": "2019-02-27",
+"t": 1,
+"u": "https://www.senado.es/legis12/publicaciones/pdf/senado/bocg/BOCG_D_12_351_2682.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "salario",
+"d": "Salario en una empresa privada",
+"v": 38500.0
+}
+],
+"civ": "Casado",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Zamora",
+"y": 2003,
+"h": "compraventa",
+"d": "Plena propiedad"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Zamora",
+"y": 2008,
+"h": "compraventa",
+"d": "Plena propiedad"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "BMW X5",
+"y": 2012
+}
+],
+"pre": [
+{
+"d": "Vivienda",
+"y": 2003,
+"c": 96161.0,
+"p": 10894.0
+},
+{
+"d": "Vivienda",
+"y": 2008,
+"c": 388000.0,
+"p": 302318.0
+}
+],
+"dep": {
+"d": "Cuentas corrientes",
+"v": 24500.0
+},
+"irpf": 5064.0
+},
+"m": {
+"dep": 24500.0,
+"inv": null,
+"deu": 313212.0,
+"inm": 2,
+"viv": 2,
+"veh": 1,
+"irpf": 5064.0
+}
+},
+{
+"f": "2019-05-08",
+"t": 0,
+"u": "https://www.senado.es/legis13/publicaciones/pdf/senado/bocg/BOCG_D_13_4_71.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "salario",
+"d": "Salario en una empresa privada",
+"v": 38500.0
+}
+],
+"civ": "Casado",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Zamora",
+"y": 2003,
+"h": "compraventa",
+"d": "Plena propiedad"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Zamora",
+"y": 2008,
+"h": "compraventa",
+"d": "Plena propiedad"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "BMW X5",
+"y": 2012
+}
+],
+"pre": [
+{
+"d": "Vivienda",
+"y": 2003,
+"c": 96161.0,
+"p": 10030.0
+},
+{
+"d": "Vivienda",
+"y": 2008,
+"c": 388000.0,
+"p": 298291.0
+}
+],
+"dep": {
+"d": "Cuentas corrientes",
+"v": 24500.0
+},
+"irpf": 5064.0
+},
+"m": {
+"dep": 24500.0,
+"inv": null,
+"deu": 308321.0,
+"inm": 2,
+"viv": 2,
+"veh": 1,
+"irpf": 5064.0
+}
+}
+],
+"congreso/obdulia-taboadela-alvarez": [
+{
+"f": "2019-05-09",
+"t": 0,
+"u": "https://www.senado.es/legis13/publicaciones/pdf/senado/bocg/BOCG_D_13_4_101.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "salario",
+"d": "Salarios",
+"v": 57624.66
+},
+{
+"k": "intereses",
+"d": "Rendimientos de cuentas, 2018",
+"v": 246.92
+}
+],
+"civ": "Casada",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "A Coruña",
+"y": 2016,
+"h": "compraventa",
+"d": "Pleno dominio"
+}
+],
+"val": [
+{
+"d": "Acciones de Inditex",
+"v": 2011.0
+},
+{
+"d": "Acciones de Banco Santander",
+"v": 8.71
+}
+],
+"otros": [
+{
+"d": "Joyas y relojes",
+"v": 10000.0
+},
+{
+"d": "Plan de pensiones",
+"v": 156.15
+}
+],
+"veh": [
+{
+"d": "Mini Cooper",
+"y": 2017
+}
+],
+"pre": [
+{
+"d": "Préstamo personal de Banco Santander",
+"y": 2016,
+"c": 15000.0,
+"p": 8152.61
+}
+],
+"dep": {
+"d": "Dos cuentas corrientes",
+"v": 5000.0
+},
+"irpf": 14239.27
+},
+"m": {
+"dep": 5000.0,
+"inv": 12175.86,
+"deu": 8152.61,
+"inm": 1,
+"viv": 1,
+"veh": 1,
+"irpf": 14239.27
+}
+}
+],
+"congreso/sergio-carlos-matos-castro": [
+{
+"f": "2019-05-14",
+"t": 0,
+"u": "https://www.senado.es/legis13/publicaciones/pdf/senado/bocg/BOCG_D_13_4_188.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "salario",
+"d": "Ayuntamiento de Santa Cruz de La Palma",
+"v": 40424.78
+},
+{
+"k": "salario",
+"d": "Autoridad Portuaria de Santa Cruz de Tenerife",
+"v": 5607.81
+}
+],
+"civ": "Soltero",
+"s": {
+"inm": [],
+"val": [],
+"otros": [
+{
+"d": "Plan de pensiones",
+"v": 6540.26
+}
+],
+"veh": [
+{
+"d": "Land Rover Freelander",
+"y": 2007
+}
+],
+"pre": [
+{
+"d": "Préstamo",
+"y": 2017,
+"c": 3000.0,
+"p": 784.01
+}
+],
+"dep": {
+"d": "Dos cuentas corrientes, una de ellas al 25 %",
+"v": 2477.73
+},
+"irpf": 10856.17
+},
+"m": {
+"dep": 2477.73,
+"inv": 6540.26,
+"deu": 784.01,
+"inm": 0,
+"viv": 0,
+"veh": 1,
+"irpf": 10856.17
+}
+}
+],
+"andalucia/esperanza-gomez-corona": [
+{
+"f": "2019-02-12",
+"t": 0,
+"u": "https://www.senado.es/legis12/publicaciones/pdf/senado/bocg/BOCG_D_12_346_2615.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "salario",
+"d": "Parlamento de Andalucía",
+"v": 60652.08
+},
+{
+"k": "intereses",
+"d": "Intereses (50 %)",
+"v": 81.1
+},
+{
+"k": "otras",
+"d": "Alquiler de un piso que es suyo al 50 %",
+"v": 6050.0
+}
+],
+"civ": "Divorciada",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Sevilla",
+"y": 2004,
+"pc": 50.0,
+"h": "compraventa",
+"d": "Privativo"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Sevilla",
+"y": 2011,
+"pc": 50.0,
+"h": "compraventa",
+"d": "Ganancial",
+"q": "Casa"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Badajoz",
+"y": 2009,
+"pc": 50.0,
+"h": "compraventa",
+"d": "Ganancial",
+"q": "Casa"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Sevilla",
+"y": 2019,
+"h": "compraventa",
+"d": "Privativo",
+"q": "Casa"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Peugeot 107 de segunda mano",
+"y": 2018
+}
+],
+"pre": [
+{
+"d": "Préstamo hipotecario (al 50 %)",
+"y": 2011,
+"c": 363000.0,
+"p": 162805.0
+},
+{
+"d": "Préstamo hipotecario",
+"y": 2019,
+"c": 269000.0,
+"p": 269000.0
+}
+],
+"dep": {
+"d": "Tres cuentas corrientes, una de ellas al 50 %",
+"v": 46006.08
+},
+"irpf": 14298.44
+},
+"nt": "Avisa de que se divorció en febrero de 2019 y de que aún faltaba repartir los gananciales.",
+"m": {
+"dep": 46006.08,
+"inv": null,
+"deu": 431805.0,
+"inm": 4,
+"viv": 4,
+"veh": 1,
+"irpf": 14298.44
+}
+},
+{
+"f": "2019-05-14",
+"t": 0,
+"u": "https://www.senado.es/legis13/publicaciones/pdf/senado/bocg/BOCG_D_13_4_202.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "salario",
+"d": "Parlamento de Andalucía",
+"v": 60652.08
+},
+{
+"k": "intereses",
+"d": "Intereses (50 %)",
+"v": 81.1
+},
+{
+"k": "otras",
+"d": "Alquiler de un piso que es suyo al 50 %",
+"v": 6050.0
+}
+],
+"civ": "Divorciada",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Sevilla",
+"y": 2004,
+"pc": 50.0,
+"h": "compraventa",
+"d": "Privativo"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Sevilla",
+"y": 2011,
+"pc": 50.0,
+"h": "compraventa",
+"d": "Ganancial",
+"q": "Casa"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Sevilla",
+"y": 2019,
+"h": "compraventa",
+"d": "Privativo",
+"q": "Casa"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Peugeot 107 de segunda mano",
+"y": 2018
+}
+],
+"pre": [
+{
+"d": "Préstamo hipotecario (al 50 %)",
+"y": 2011,
+"c": 363000.0,
+"p": 160914.0
+},
+{
+"d": "Préstamo hipotecario",
+"y": 2019,
+"c": 269000.0,
+"p": 266701.0
+}
+],
+"dep": {
+"d": "Tres cuentas corrientes, una de ellas al 50 %",
+"v": 40265.45
+},
+"irpf": 14298.44
+},
+"m": {
+"dep": 40265.45,
+"inv": null,
+"deu": 427615.0,
+"inm": 3,
+"viv": 3,
+"veh": 1,
+"irpf": 14298.44
+}
+},
+{
+"f": "2019-09-05",
+"t": 1,
+"u": "https://www.senado.es/legis13/publicaciones/pdf/senado/bocg/BOCG_D_13_20_390.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "salario",
+"d": "Parlamento de Andalucía",
+"v": 60652.08
+},
+{
+"k": "intereses",
+"d": "Intereses (50 %)",
+"v": 81.1
+},
+{
+"k": "otras",
+"d": "Alquiler de un piso que es suyo al 50 %",
+"v": 6050.0
+}
+],
+"civ": "Divorciada",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Sevilla",
+"y": 2011,
+"pc": 50.0,
+"h": "compraventa",
+"d": "Ganancial",
+"q": "Casa"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Sevilla",
+"y": 2019,
+"h": "compraventa",
+"d": "Privativo",
+"q": "Casa"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Peugeot 107 de segunda mano",
+"y": 2018
+}
+],
+"pre": [
+{
+"d": "Préstamo hipotecario (al 50 %)",
+"y": 2011,
+"c": 363000.0,
+"p": 160914.0
+},
+{
+"d": "Préstamo hipotecario",
+"y": 2019,
+"c": 269000.0,
+"p": 266701.0
+}
+],
+"dep": {
+"d": "Tres cuentas corrientes, una de ellas al 50 %",
+"v": 40265.45
+},
+"irpf": 14298.44
+},
+"m": {
+"dep": 40265.45,
+"inv": null,
+"deu": 427615.0,
+"inm": 2,
+"viv": 2,
+"veh": 1,
+"irpf": 14298.44
+}
+}
+],
+"congreso/begona-nasarre-oliva": [
+{
+"f": "2016-01-08",
+"t": 0,
+"u": "https://www.senado.es/legis11/publicaciones/pdf/senado/bocg/BOCG_D_11_7_238.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [],
+"civ": "Soltera",
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": {
+"d": "Cuentas en BBVA e Ibercaja",
+"v": 32012.0
+},
+"irpf": null
+},
+"m": {
+"dep": 32012.0,
+"inv": null,
+"deu": null,
+"inm": 0,
+"viv": 0,
+"veh": 0,
+"irpf": null
+}
+},
+{
+"f": "2016-06-03",
+"t": 2,
+"u": "https://www.senado.es/legis11/publicaciones/pdf/senado/bocg/BOCG_D_11_44_492.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "salario",
+"d": "Cortes de Aragón",
+"v": 21690.0
+}
+],
+"civ": "Soltera",
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": {
+"d": "Cuentas en BBVA e Ibercaja",
+"v": 42895.0
+},
+"irpf": null
+},
+"m": {
+"dep": 42895.0,
+"inv": null,
+"deu": null,
+"inm": 0,
+"viv": 0,
+"veh": 0,
+"irpf": null
+}
+},
+{
+"f": "2016-07-05",
+"t": 0,
+"u": "https://www.senado.es/legis12/publicaciones/pdf/senado/bocg/BOCG_D_12_4_65.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "salario",
+"d": "Retribuciones salariales",
+"v": 26567.56
+}
+],
+"civ": "Soltera",
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": {
+"d": "Cuentas en BBVA e Ibercaja",
+"v": 44080.0
+},
+"irpf": 4037.64
+},
+"m": {
+"dep": 44080.0,
+"inv": null,
+"deu": null,
+"inm": 0,
+"viv": 0,
+"veh": 0,
+"irpf": 4037.64
+}
+}
+],
+"congreso/tomas-cabezon-casas": [
+{
+"f": "2015-12-28",
+"t": 0,
+"u": "https://www.senado.es/legis11/publicaciones/pdf/senado/bocg/BOCG_D_11_7_29.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [],
+"civ": "Soltero",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Soria",
+"y": 2010,
+"h": "compraventa",
+"d": "Pleno dominio",
+"q": "Vivienda habitual"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Soria",
+"y": 2012,
+"h": "compraventa",
+"d": "Pleno dominio"
+}
+],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [
+{
+"d": "Préstamo hipotecario de la vivienda habitual",
+"y": 2010,
+"c": 170000.0,
+"p": 133000.0
+}
+],
+"dep": {
+"d": "Caja Rural",
+"v": 6000.0
+},
+"irpf": -87.04
+},
+"m": {
+"dep": 6000.0,
+"inv": null,
+"deu": 133000.0,
+"inm": 2,
+"viv": 1,
+"veh": 0,
+"irpf": -87.04
+}
+},
+{
+"f": "2016-01-27",
+"t": 1,
+"u": "https://www.senado.es/legis11/publicaciones/pdf/senado/bocg/BOCG_D_11_10_310.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "salario",
+"d": "Sin decir de dónde",
+"v": 39762.2
+}
+],
+"civ": "Soltero",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Soria",
+"y": 2010,
+"h": "compraventa",
+"d": "Pleno dominio",
+"q": "Vivienda habitual"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Soria",
+"y": 2012,
+"h": "compraventa",
+"d": "Pleno dominio"
+}
+],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [
+{
+"d": "Préstamo hipotecario de la vivienda habitual",
+"y": 2010,
+"c": 170000.0,
+"p": 133000.0
+}
+],
+"dep": {
+"d": "Caja Rural",
+"v": 6000.0
+},
+"irpf": -87.04
+},
+"m": {
+"dep": 6000.0,
+"inv": null,
+"deu": 133000.0,
+"inm": 2,
+"viv": 1,
+"veh": 0,
+"irpf": -87.04
+}
+},
+{
+"f": "2016-07-06",
+"t": 0,
+"u": "https://www.senado.es/legis12/publicaciones/pdf/senado/bocg/BOCG_D_12_4_114.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "salario",
+"d": "Diputación Provincial de Soria",
+"v": 23554.47
+},
+{
+"k": "salario",
+"d": "Ayuntamiento de Soria",
+"v": 3430.26
+},
+{
+"k": "otras",
+"d": "Prestación por desempleo",
+"v": 9658.59
+}
+],
+"civ": "Soltero",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Soria",
+"y": 2010,
+"h": "compraventa",
+"d": "Pleno dominio",
+"q": "Vivienda habitual"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Soria",
+"y": 2012,
+"h": "compraventa",
+"d": "Pleno dominio"
+}
+],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [
+{
+"d": "Préstamo hipotecario de la vivienda habitual",
+"y": 2010,
+"c": 170000.0,
+"p": 130000.0
+}
+],
+"dep": {
+"d": "Caja Rural",
+"v": 13000.0
+},
+"irpf": -87.04
+},
+"m": {
+"dep": 13000.0,
+"inv": null,
+"deu": 130000.0,
+"inm": 2,
+"viv": 1,
+"veh": 0,
+"irpf": -87.04
+}
+}
+],
+"andalucia/maria-beatriz-jurado-fernandez-de-cordoba": [
+{
+"f": "2011-12-01",
+"t": 0,
+"u": "https://www.senado.es/legis10/publicaciones/pdf/senado/bocg/BOCG_D_10_8_172.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "salario",
+"d": "Asesora jurídica del Grupo Popular en el Ayuntamiento de Córdoba",
+"v": 38235.74
+},
+{
+"k": "intereses",
+"d": "Rendimiento del capital mobiliario",
+"v": 9.63
+}
+],
+"civ": "Casada",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Córdoba",
+"y": 2008,
+"pc": 50.0,
+"h": "compraventa",
+"d": "Pleno dominio",
+"q": "Unifamiliar"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Volkswagen Polo",
+"y": 2007
+}
+],
+"pre": [
+{
+"d": "Préstamo hipotecario de Cajasur (compartido al 50 %)",
+"y": 2002,
+"c": 306375.0,
+"p": 248970.03
+},
+{
+"d": "Préstamo de Cajasur",
+"y": 2008,
+"c": 30000.0,
+"p": 9435.79
+}
+],
+"dep": {
+"d": "Cuenta corriente",
+"v": 807.12
+},
+"irpf": 6149.4
+},
+"m": {
+"dep": 807.12,
+"inv": null,
+"deu": 258405.82,
+"inm": 1,
+"viv": 1,
+"veh": 1,
+"irpf": 6149.4
+}
+},
+{
+"f": "2016-01-04",
+"t": 0,
+"u": "https://www.senado.es/legis11/publicaciones/pdf/senado/bocg/BOCG_D_11_7_117.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [],
+"civ": "Casada",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Córdoba",
+"y": 2008,
+"pc": 50.0,
+"h": "compraventa",
+"d": "Pleno dominio",
+"q": "Unifamiliar"
+}
+],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [
+{
+"d": "Préstamo hipotecario de Cajasur (compartido al 50 %)",
+"y": 2002,
+"c": 306375.0,
+"p": 225854.75
+}
+],
+"dep": {
+"d": "Cuenta corriente (compartida al 50 %)",
+"v": 27000.0
+},
+"irpf": 6149.4
+},
+"m": {
+"dep": 27000.0,
+"inv": null,
+"deu": 225854.75,
+"inm": 1,
+"viv": 1,
+"veh": 0,
+"irpf": 6149.4
+}
+},
+{
+"f": "2016-07-07",
+"t": 0,
+"u": "https://www.senado.es/legis12/publicaciones/pdf/senado/bocg/BOCG_D_12_4_131.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [],
+"civ": "Casada",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Córdoba",
+"y": 2008,
+"pc": 50.0,
+"h": "compraventa",
+"d": "Pleno dominio",
+"q": "Unifamiliar"
+}
+],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [
+{
+"d": "Préstamo hipotecario de Cajasur (compartido al 50 %)",
+"y": 2002,
+"c": 306375.0,
+"p": 222046.0
+}
+],
+"dep": {
+"d": "Cuenta corriente (compartida al 50 %)",
+"v": 21000.0
+},
+"irpf": 6149.4
+},
+"m": {
+"dep": 21000.0,
+"inv": null,
+"deu": 222046.0,
+"inm": 1,
+"viv": 1,
+"veh": 0,
+"irpf": 6149.4
+}
+},
+{
+"f": "2016-11-02",
+"t": 1,
+"u": "https://www.senado.es/legis12/publicaciones/pdf/senado/bocg/BOCG_D_12_32_373.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [],
+"civ": "Casada",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Córdoba",
+"y": 2008,
+"pc": 50.0,
+"h": "compraventa",
+"d": "Pleno dominio",
+"q": "Unifamiliar"
+}
+],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [
+{
+"d": "Préstamo hipotecario de Cajasur (compartido al 50 %)",
+"y": 2002,
+"c": 306375.0,
+"p": 222046.0
+}
+],
+"dep": {
+"d": "Cuenta corriente (compartida al 50 %)",
+"v": 21000.0
+},
+"irpf": 6149.4
+},
+"nt": "Solo cambia una explicación: entraron en esa hipoteca en 2008, cuando ya la tenía la dueña anterior de la casa.",
+"m": {
+"dep": 21000.0,
+"inv": null,
+"deu": 222046.0,
+"inm": 1,
+"viv": 1,
+"veh": 0,
+"irpf": 6149.4
+}
+}
+],
+"andalucia/juan-manuel-moreno-bonilla": [
+{
+"f": "2014-06-03",
+"t": 0,
+"u": "https://www.senado.es/legis10/publicaciones/pdf/senado/bocg/BOCG_D_10_361_2484.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "salario",
+"d": "Secretario de Estado de Servicios Sociales e Igualdad",
+"v": 104432.51
+},
+{
+"k": "intereses",
+"d": "Rendimientos de cuentas, depósitos y activos financieros",
+"v": -2657.44
+}
+],
+"civ": "Casado",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Málaga",
+"y": 1999,
+"h": "compraventa",
+"d": "Pleno dominio"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Málaga",
+"y": 2001,
+"h": "compraventa",
+"d": "Pleno dominio"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Madrid",
+"y": 2005,
+"pc": 50.0,
+"h": "compraventa",
+"d": "Pleno dominio"
+},
+{
+"t": {
+"terreno": 1
+},
+"p": "Málaga",
+"y": 2009,
+"h": "herencia",
+"d": "Pleno dominio",
+"q": "Finca de regadío",
+"s": "r"
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Plan de pensiones",
+"v": 9750.0
+}
+],
+"veh": [],
+"pre": [
+{
+"d": "Crédito hipotecario de Banco Santander (50 %)",
+"y": 2005,
+"c": 338000.0,
+"p": 29570.0
+},
+{
+"d": "Crédito personal de Banco Santander (50 %)",
+"y": 2012,
+"c": 49000.0,
+"p": 40082.0
+}
+],
+"dep": {
+"d": "Tres cuentas corrientes",
+"v": 13063.0
+},
+"irpf": 36127.29
+},
+"m": {
+"dep": 13063.0,
+"inv": 9750.0,
+"deu": 69652.0,
+"inm": 4,
+"viv": 2,
+"veh": 0,
+"irpf": 36127.29
+}
+},
+{
+"f": "2014-06-04",
+"t": 1,
+"u": "https://www.senado.es/legis10/publicaciones/pdf/senado/bocg/BOCG_D_10_366_2511.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "salario",
+"d": "Secretario de Estado de Servicios Sociales e Igualdad",
+"v": 104432.51
+},
+{
+"k": "intereses",
+"d": "Rendimientos de cuentas, depósitos y activos financieros",
+"v": -2657.44
+}
+],
+"civ": "Casado",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Málaga",
+"y": 1999,
+"h": "compraventa",
+"d": "Pleno dominio"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Málaga",
+"y": 2001,
+"h": "compraventa",
+"d": "Pleno dominio"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Madrid",
+"y": 2005,
+"pc": 50.0,
+"h": "compraventa",
+"d": "Pleno dominio"
+},
+{
+"t": {
+"terreno": 1
+},
+"p": "Málaga",
+"y": 2009,
+"h": "herencia",
+"d": "Pleno dominio",
+"q": "Finca de regadío",
+"s": "r"
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Plan de pensiones",
+"v": 9750.0
+}
+],
+"veh": [],
+"pre": [
+{
+"d": "Crédito hipotecario de Banco Santander (50 %)",
+"y": 2005,
+"c": 338000.0,
+"p": 29570.0
+},
+{
+"d": "Crédito personal de Banco Santander (50 %)",
+"y": 2012,
+"c": 49000.0,
+"p": 40082.0
+}
+],
+"dep": {
+"d": "Tres cuentas corrientes",
+"v": 13063.0
+},
+"irpf": 36127.29
+},
+"nt": "Es una corrección que solo repite dos inmuebles, el apartamento de Madrid y la finca rústica, para aclarar que la finca está en Cártama. El resto lo tomamos de la declaración del día anterior.",
+"m": {
+"dep": 13063.0,
+"inv": 9750.0,
+"deu": 69652.0,
+"inm": 4,
+"viv": 2,
+"veh": 0,
+"irpf": 36127.29
+}
+},
+{
+"f": "2015-07-07",
+"t": 0,
+"u": "https://www.senado.es/legis10/publicaciones/pdf/senado/bocg/BOCG_D_10_566_3837.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "salario",
+"d": "Secretario de Estado de Servicios Sociales e Igualdad y Partido Popular",
+"v": 41669.77
+},
+{
+"k": "intereses",
+"d": "Rendimientos de cuentas, depósitos y activos financieros",
+"v": 71.92
+}
+],
+"civ": "Casado",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Málaga",
+"y": 1999,
+"h": "compraventa",
+"d": "Pleno dominio"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Málaga",
+"y": 2001,
+"h": "compraventa",
+"d": "Pleno dominio"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Madrid",
+"y": 2005,
+"pc": 50.0,
+"h": "compraventa",
+"d": "Pleno dominio"
+},
+{
+"t": {
+"local": 1
+},
+"p": "Málaga",
+"y": 2014,
+"pc": 50.0,
+"h": "herencia",
+"d": "Nuda propiedad"
+},
+{
+"t": {
+"terreno": 1
+},
+"p": "Málaga",
+"l": "Cártama",
+"y": 2009,
+"h": "herencia",
+"d": "Pleno dominio",
+"q": "Finca rústica",
+"s": "r"
+},
+{
+"t": {
+"otro": 1
+},
+"p": "Málaga",
+"l": "Cártama",
+"y": 2014,
+"pc": 50.0,
+"h": "herencia",
+"d": "Nuda propiedad",
+"q": "Inmueble rústico",
+"s": "r"
+},
+{
+"t": {
+"otro": 1
+},
+"p": "Málaga",
+"l": "Cártama",
+"y": 2014,
+"pc": 50.0,
+"h": "herencia",
+"d": "Nuda propiedad",
+"q": "Industrial"
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Plan de pensiones",
+"v": 11908.0
+}
+],
+"veh": [],
+"pre": [
+{
+"d": "Crédito hipotecario de Banco Santander (50 %)",
+"y": 2005,
+"c": 338000.0,
+"p": 18360.0
+},
+{
+"d": "Crédito personal de Banco Santander (50 %)",
+"y": 2012,
+"c": 49000.0,
+"p": 32241.0
+}
+],
+"dep": {
+"d": "Tres cuentas corrientes",
+"v": 8931.0
+},
+"irpf": 22640.99
+},
+"m": {
+"dep": 8931.0,
+"inv": 11908.0,
+"deu": 50601.0,
+"inm": 7,
+"viv": 2,
+"veh": 0,
+"irpf": 22640.99
+}
+},
+{
+"f": "2016-01-12",
+"t": 0,
+"u": "https://www.senado.es/legis11/publicaciones/pdf/senado/bocg/BOCG_D_11_7_285.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "intereses",
+"d": "Rendimientos de cuentas, depósitos y activos financieros",
+"v": 71.92
+}
+],
+"civ": "Casado",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Málaga",
+"y": 1999,
+"h": "compraventa",
+"d": "Pleno dominio"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Málaga",
+"y": 2001,
+"h": "compraventa",
+"d": "Pleno dominio"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Madrid",
+"y": 2005,
+"pc": 50.0,
+"h": "compraventa",
+"d": "Pleno dominio"
+},
+{
+"t": {
+"local": 1
+},
+"p": "Málaga",
+"y": 2014,
+"pc": 50.0,
+"h": "herencia",
+"d": "Nuda propiedad"
+},
+{
+"t": {
+"terreno": 1
+},
+"p": "Málaga",
+"l": "Cártama",
+"y": 2009,
+"h": "herencia",
+"d": "Pleno dominio",
+"q": "Finca rústica",
+"s": "r"
+},
+{
+"t": {
+"otro": 1
+},
+"p": "Málaga",
+"l": "Cártama",
+"y": 2014,
+"pc": 50.0,
+"h": "herencia",
+"d": "Nuda propiedad",
+"q": "Inmueble rústico",
+"s": "r"
+},
+{
+"t": {
+"otro": 1
+},
+"p": "Málaga",
+"l": "Cártama",
+"y": 2014,
+"pc": 50.0,
+"h": "herencia",
+"d": "Nuda propiedad",
+"q": "Industrial"
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Plan de pensiones",
+"v": 12642.0
+}
+],
+"veh": [],
+"pre": [
+{
+"d": "Crédito hipotecario de Banco Santander (50 %)",
+"y": 2005,
+"c": 338000.0,
+"p": 13137.0
+},
+{
+"d": "Crédito personal de Banco Santander (50 %)",
+"y": 2012,
+"c": 49000.0,
+"p": 28788.0
+}
+],
+"dep": {
+"d": "Tres cuentas corrientes",
+"v": 12549.0
+},
+"irpf": 22640.99
+},
+"m": {
+"dep": 12549.0,
+"inv": 12642.0,
+"deu": 41925.0,
+"inm": 7,
+"viv": 2,
+"veh": 0,
+"irpf": 22640.99
+}
+},
+{
+"f": "2016-07-12",
+"t": 0,
+"u": "https://www.senado.es/legis12/publicaciones/pdf/senado/bocg/BOCG_D_12_4_264.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "intereses",
+"d": "Rendimientos de cuentas, depósitos y activos financieros",
+"v": 47.31
+}
+],
+"civ": "Casado",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Málaga",
+"y": 1999,
+"h": "compraventa",
+"d": "Pleno dominio"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Málaga",
+"y": 2001,
+"h": "compraventa",
+"d": "Pleno dominio"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Madrid",
+"y": 2005,
+"pc": 50.0,
+"h": "compraventa",
+"d": "Pleno dominio"
+},
+{
+"t": {
+"local": 1
+},
+"p": "Málaga",
+"y": 2014,
+"pc": 50.0,
+"h": "herencia",
+"d": "Nuda propiedad"
+},
+{
+"t": {
+"terreno": 1
+},
+"p": "Málaga",
+"l": "Cártama",
+"y": 2009,
+"h": "herencia",
+"d": "Pleno dominio",
+"q": "Finca rústica",
+"s": "r"
+},
+{
+"t": {
+"otro": 1
+},
+"p": "Málaga",
+"l": "Cártama",
+"y": 2014,
+"pc": 50.0,
+"h": "herencia",
+"d": "Nuda propiedad",
+"q": "Inmueble rústico",
+"s": "r"
+},
+{
+"t": {
+"otro": 1
+},
+"p": "Málaga",
+"l": "Cártama",
+"y": 2014,
+"pc": 50.0,
+"h": "herencia",
+"d": "Nuda propiedad",
+"q": "Industrial"
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Plan de pensiones",
+"v": 13520.0
+}
+],
+"veh": [],
+"pre": [
+{
+"d": "Crédito hipotecario de Banco Santander (50 %)",
+"y": 2005,
+"c": 338000.0,
+"p": 7895.0
+},
+{
+"d": "Crédito personal de Banco Santander (50 %)",
+"y": 2012,
+"c": 49000.0,
+"p": 25276.0
+}
+],
+"dep": {
+"d": "Tres cuentas corrientes en Santander e ING",
+"v": 14289.0
+},
+"irpf": 22640.99
+},
+"m": {
+"dep": 14289.0,
+"inv": 13520.0,
+"deu": 33171.0,
+"inm": 7,
+"viv": 2,
+"veh": 0,
+"irpf": 22640.99
+}
+}
+],
+"andalucia/maria-dolores-lopez-gabarro": [
+{
+"f": "2016-01-12",
+"t": 0,
+"u": "https://www.senado.es/legis11/publicaciones/pdf/senado/bocg/BOCG_D_11_7_286.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "salario",
+"d": "Renta bruta de 2014",
+"v": 52419.83
+},
+{
+"k": "intereses",
+"d": "Cuentas bancarias",
+"v": 1362.17
+}
+],
+"civ": "Soltera",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Huelva",
+"y": 2008,
+"h": "compraventa",
+"d": "Pleno dominio"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Seat Exeo",
+"y": 2010
+}
+],
+"pre": [
+{
+"d": "Préstamo hipotecario de la vivienda habitual",
+"y": 2008,
+"c": 280000.0,
+"p": 255050.98
+}
+],
+"dep": {
+"d": "Cuenta corriente y otra compartida al 25 %",
+"v": 163492.18
+},
+"irpf": null
+},
+"m": {
+"dep": 163492.18,
+"inv": null,
+"deu": 255050.98,
+"inm": 1,
+"viv": 1,
+"veh": 1,
+"irpf": null
+}
+},
+{
+"f": "2016-07-18",
+"t": 0,
+"u": "https://www.senado.es/legis12/publicaciones/pdf/senado/bocg/BOCG_D_12_4_249.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "salario",
+"d": "Renta neta de 2015",
+"v": 57856.5
+},
+{
+"k": "intereses",
+"d": "Cuentas bancarias",
+"v": 15.35
+}
+],
+"civ": "Soltera",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Huelva",
+"y": 2008,
+"h": "compraventa",
+"d": "Pleno dominio"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Seat Exeo",
+"y": 2010
+}
+],
+"pre": [
+{
+"d": "Préstamo hipotecario de la vivienda habitual",
+"y": 2008,
+"c": 280000.0,
+"p": 253017.75
+}
+],
+"dep": {
+"d": "Cuenta corriente y otra compartida al 25 %",
+"v": 189983.92
+},
+"irpf": null
+},
+"m": {
+"dep": 189983.92,
+"inv": null,
+"deu": 253017.75,
+"inm": 1,
+"viv": 1,
+"veh": 1,
+"irpf": null
+}
+}
+],
+"andalucia/antonio-martin-iglesias": [
+{
+"f": "2017-10-09",
+"t": 0,
+"u": "https://www.senado.es/legis12/publicaciones/pdf/senado/bocg/BOCG_D_12_159_1319.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "otras",
+"d": "Rentas de inmuebles, 2016",
+"v": 857.7
+}
+],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"local": 2
+},
+"p": "Sevilla",
+"y": 2007,
+"pc": 16.66,
+"h": "herencia",
+"d": "8,33 % en pleno dominio y 8,33 % en nuda propiedad"
+},
+{
+"t": {
+"local": 2
+},
+"p": "Sevilla",
+"y": 2007,
+"pc": 16.66,
+"h": "herencia",
+"d": "8,33 % en pleno dominio y 8,33 % en nuda propiedad"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Sevilla",
+"y": 2007,
+"pc": 16.66,
+"h": "herencia",
+"d": "8,33 % en pleno dominio y 8,33 % en nuda propiedad",
+"q": "Casa"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Sevilla",
+"l": "Palomares del Río",
+"y": 2007,
+"pc": 16.66,
+"h": "herencia",
+"d": "8,33 % en pleno dominio y 8,33 % en nuda propiedad",
+"q": "Casa"
+},
+{
+"t": {
+"local": 1
+},
+"p": "Sevilla",
+"l": "Mairena del Aljarafe",
+"y": 2007,
+"pc": 16.66,
+"h": "herencia",
+"d": "8,33 % en pleno dominio y 8,33 % en nuda propiedad",
+"q": "Nave"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Sevilla",
+"d": "Derecho de uso"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Sevilla",
+"l": "Sanlúcar la Mayor",
+"y": 2006,
+"pc": 50.0,
+"d": "Ganancial"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Sevilla",
+"y": 1999,
+"d": "Privativo"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Sevilla",
+"y": 2017,
+"q": "De una sociedad suya",
+"s": "s"
+}
+],
+"val": [
+{
+"d": "Participaciones de Oymtk Turistic, S.L.",
+"v": 35000.0
+},
+{
+"d": "Participaciones de Martín Iglesias, S.L.",
+"v": 39455.84
+}
+],
+"otros": [],
+"veh": [
+{
+"d": "Citroën C4 Grand Picasso",
+"y": 2011
+},
+{
+"d": "Moto Yamaha Cygnus 125",
+"y": 2005
+},
+{
+"d": "Moto SYM 125",
+"y": 2012
+}
+],
+"pre": [],
+"dep": {
+"d": "Cuentas corrientes",
+"v": 33762.5
+},
+"irpf": 415.73
+},
+"m": {
+"dep": 33762.5,
+"inv": 74455.84,
+"deu": null,
+"inm": 11,
+"viv": 4,
+"veh": 3,
+"irpf": 415.73
+}
+}
+],
+"andalucia/antonio-sanz-cabello": [
+{
+"f": "2012-05-28",
+"t": 0,
+"u": "https://www.senado.es/legis10/publicaciones/pdf/senado/bocg/BOCG_D_10_61_495.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Cádiz",
+"y": 2001,
+"pc": 50.0,
+"h": "compraventa",
+"d": "Pleno dominio"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Cádiz",
+"y": 2003,
+"pc": 50.0,
+"h": "compraventa",
+"d": "Pleno dominio"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Cádiz",
+"y": 2001,
+"pc": 50.0,
+"h": "compraventa",
+"d": "Pleno dominio"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Cádiz",
+"y": 1975,
+"pc": 16.67,
+"h": "herencia",
+"d": "Nuda propiedad"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Cádiz",
+"y": 1978,
+"pc": 16.67,
+"h": "herencia",
+"d": "Nuda propiedad"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Cádiz",
+"y": 1997,
+"pc": 16.67,
+"h": "herencia",
+"d": "Nuda propiedad"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Volkswagen Sharan",
+"y": 2007
+},
+{
+"d": "Skoda Fabia",
+"y": 2010
+}
+],
+"pre": [
+{
+"d": "Préstamo hipotecario (50 %)",
+"y": 2003,
+"c": 72121.0,
+"p": 60780.78
+},
+{
+"d": "Préstamo hipotecario (50 %)",
+"y": 2001,
+"c": 60101.21,
+"p": 17150.18
+}
+],
+"dep": {
+"d": "Dos cuentas corrientes (50 %)",
+"v": 17597.06
+},
+"irpf": 14269.64
+},
+"m": {
+"dep": 17597.06,
+"inv": null,
+"deu": 77930.96,
+"inm": 6,
+"viv": 4,
+"veh": 2,
+"irpf": 14269.64
+}
+},
+{
+"f": "2018-07-05",
+"t": 0,
+"u": "https://www.senado.es/legis12/publicaciones/pdf/senado/bocg/BOCG_D_12_269_2095.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "salario",
+"d": "Delegado del Gobierno en Andalucía",
+"v": 96701.0
+}
+],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Cádiz",
+"y": 2001,
+"pc": 50.0,
+"d": "Ganancial"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Cádiz",
+"l": "El Puerto de Santa María",
+"y": 2003,
+"pc": 50.0,
+"d": "Ganancial"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Cádiz",
+"y": 2001,
+"pc": 50.0,
+"d": "Ganancial"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Cádiz",
+"l": "Jerez de la Frontera",
+"y": 1978,
+"pc": 16.67,
+"h": "herencia",
+"d": "Usufructo"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Cádiz",
+"l": "Jerez de la Frontera",
+"y": 1978,
+"pc": 16.67,
+"h": "herencia",
+"d": "Usufructo"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Cádiz",
+"y": 1972,
+"pc": 16.67,
+"h": "herencia",
+"d": "Usufructo"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Volkswagen Sharan 2.0",
+"y": 2007
+},
+{
+"d": "Skoda Fabia",
+"y": 2016
+}
+],
+"pre": [
+{
+"d": "Préstamo hipotecario de Bankinter",
+"y": 2003,
+"c": 144242.0,
+"p": 95926.0
+}
+],
+"dep": {
+"d": "Tres cuentas corrientes",
+"v": 43000.0
+},
+"irpf": 30031.0
+},
+"m": {
+"dep": 43000.0,
+"inv": null,
+"deu": 95926.0,
+"inm": 6,
+"viv": 4,
+"veh": 2,
+"irpf": 30031.0
+}
+}
+],
+"andalucia/maria-rocio-diaz-jimenez": [
+{
+"f": "2016-01-07",
+"t": 0,
+"u": "https://www.senado.es/legis11/publicaciones/pdf/senado/bocg/BOCG_D_11_7_197.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "salario",
+"d": "Concejala del Ayuntamiento de Granada",
+"v": 48973.28
+}
+],
+"civ": "Casada",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Granada",
+"y": 2014,
+"h": "compraventa",
+"d": "Pleno dominio"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Volkswagen Passat",
+"y": 2010
+}
+],
+"pre": [
+{
+"d": "Préstamo hipotecario de Caja Rural de Granada",
+"y": 2014,
+"c": 240000.0,
+"p": 233117.59
+},
+{
+"d": "Préstamo privado de un familiar",
+"y": 2014,
+"c": 57000.0,
+"p": 56500.0
+}
+],
+"dep": {
+"d": "Cuentas corrientes",
+"v": 8968.22
+},
+"irpf": 45361.64
+},
+"nt": "Avisa de que en mayo de 2015 vendió una cochera por 18.000 €, de los que ese día cobró 3.000 y el resto lo cobraría a razón de 3.000 al año.",
+"m": {
+"dep": 8968.22,
+"inv": null,
+"deu": 289617.59,
+"inm": 1,
+"viv": 1,
+"veh": 1,
+"irpf": 45361.64
+}
+},
+{
+"f": "2016-01-27",
+"t": 1,
+"u": "https://www.senado.es/legis11/publicaciones/pdf/senado/bocg/BOCG_D_11_10_331.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "salario",
+"d": "Concejala del Ayuntamiento de Granada",
+"v": 48973.28
+}
+],
+"civ": "Casada",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Granada",
+"y": 2014,
+"h": "compraventa",
+"d": "Pleno dominio"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Volkswagen Passat",
+"y": 2010
+}
+],
+"pre": [
+{
+"d": "Préstamo hipotecario de Caja Rural de Granada",
+"y": 2014,
+"c": 240000.0,
+"p": 233117.59
+},
+{
+"d": "Préstamo privado de un familiar",
+"y": 2014,
+"c": 57000.0,
+"p": 56500.0
+}
+],
+"dep": {
+"d": "Cuentas corrientes",
+"v": 8968.22
+},
+"irpf": 45361.64
+},
+"nt": "Corrige lo que pagó de IRPF.",
+"m": {
+"dep": 8968.22,
+"inv": null,
+"deu": 289617.59,
+"inm": 1,
+"viv": 1,
+"veh": 1,
+"irpf": 45361.64
+}
+}
+],
+"congreso/carmen-funez-de-gregorio": [
+{
+"f": "2011-12-05",
+"t": 0,
+"u": "https://www.senado.es/legis10/publicaciones/pdf/senado/bocg/BOCG_D_10_8_243.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [],
+"civ": "Soltera",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Ciudad Real",
+"y": 1999,
+"d": "Pleno dominio"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Madrid",
+"y": 2005,
+"d": "Pleno dominio"
+}
+],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [
+{
+"d": "Préstamo hipotecario de Banesto",
+"y": 1999,
+"c": 108182.18,
+"p": 70840.85
+},
+{
+"d": "Préstamo hipotecario",
+"y": 2005,
+"c": 374500.0,
+"p": 305435.85
+}
+],
+"dep": {
+"d": "Cuenta corriente y cartilla de ahorro",
+"v": 8383.51
+},
+"irpf": 11773.95
+},
+"m": {
+"dep": 8383.51,
+"inv": null,
+"deu": 376276.7,
+"inm": 2,
+"viv": 2,
+"veh": 0,
+"irpf": 11773.95
+}
+}
+],
+"andalucia/catalina-montserrat-garcia-carrasco": [
+{
+"f": "2012-06-05",
+"t": 0,
+"u": "https://www.senado.es/legis10/publicaciones/pdf/senado/bocg/BOCG_D_10_67_540.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "otras",
+"d": "Plan de pensiones",
+"v": 2056.36
+}
+],
+"civ": "Separada",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Jaén",
+"y": 2003,
+"h": "compraventa",
+"d": "Pleno dominio"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Jaén",
+"y": 2005,
+"h": "compraventa",
+"d": "Pleno dominio"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Granada",
+"y": 2006,
+"h": "compraventa",
+"d": "Pleno dominio"
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Seguro de vida",
+"v": 54000.0,
+"n": "seguro"
+}
+],
+"veh": [
+{
+"d": "Hyundai Elantra",
+"y": 2005
+}
+],
+"pre": [
+{
+"d": "Préstamo hipotecario de Caja Granada",
+"y": 2006,
+"c": 100800.0,
+"p": 92831.17
+},
+{
+"d": "Préstamo hipotecario de Caja Granada",
+"y": 2005,
+"c": 54000.0,
+"p": 40225.12
+},
+{
+"d": "Préstamo hipotecario de Unicaja",
+"y": 2003,
+"c": 89293.11,
+"p": 65995.26
+}
+],
+"dep": {
+"d": "Cuentas bancarias",
+"v": 9068.02
+},
+"irpf": 5096.2
+},
+"m": {
+"dep": 9068.02,
+"inv": null,
+"deu": 199051.55,
+"inm": 3,
+"viv": 3,
+"veh": 1,
+"irpf": 5096.2
+}
+}
+],
+"cataluna/ester-capella-i-farre": [
+{
+"f": "2013-01-30",
+"t": 0,
+"u": "https://www.senado.es/legis10/publicaciones/pdf/senado/bocg/BOCG_D_10_149_1108.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "salario",
+"d": "Gerente del Institut Municipal d’Educació, Ayuntamiento de Barcelona",
+"v": 64663.05
+}
+],
+"civ": "Separada",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Barcelona",
+"y": 2002,
+"pc": 50.0,
+"h": "compraventa",
+"d": "Proindiviso"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Lleida",
+"l": "La Pobla de Segur",
+"y": 1994,
+"pc": 33.33,
+"h": "herencia",
+"d": "Nuda propiedad"
+}
+],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [
+{
+"d": "Hipoteca de una vivienda unifamiliar (50 %)",
+"y": 2002,
+"c": 163000.0,
+"p": 110000.0
+}
+],
+"dep": {
+"d": "Cuentas, depósitos al 50 % y plan de pensiones",
+"v": 13811.71
+},
+"irpf": 13452.34
+},
+"m": {
+"dep": 13811.71,
+"inv": null,
+"deu": 110000.0,
+"inm": 2,
+"viv": 2,
+"veh": 0,
+"irpf": 13452.34
+}
+}
+],
+"andalucia/mario-jesus-jimenez-diaz": [
+{
+"f": "2013-09-17",
+"t": 0,
+"u": "https://www.senado.es/legis10/publicaciones/pdf/senado/bocg/BOCG_D_10_239_1774.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "salario",
+"d": "Parlamento de Andalucía",
+"v": 54460.0
+}
+],
+"civ": "Divorciado",
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Volvo XC90 de 2005",
+"y": 2011
+}
+],
+"pre": [
+{
+"d": "Préstamo personal",
+"y": 2011,
+"c": 18000.0,
+"p": 13434.28
+},
+{
+"d": "Pensión de alimentos (22.388 € al año)",
+"p": null
+}
+],
+"dep": {
+"d": "Cuentas corrientes o de ahorro",
+"v": 31200.0
+},
+"irpf": 11089.01
+},
+"m": {
+"dep": 31200.0,
+"inv": null,
+"deu": 13434.28,
+"inm": 0,
+"viv": 0,
+"veh": 1,
+"irpf": 11089.01
+}
+}
+],
+"andalucia/maria-jesus-montero-cuadrado": [
+{
+"f": "2026-07-27",
+"t": 0,
+"u": "https://www.senado.es/legis15/publicaciones/pdf/senado/bocg/BOCG_D_15_447_3755.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "salario",
+"d": "Salario bruto de un mes como portavoz socialista en el Parlamento de Andalucía",
+"v": 5070.86
+},
+{
+"k": "otras",
+"d": "Alquiler de un local, al año",
+"v": 4500.0
+}
+],
+"civ": "Casada",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Sevilla",
+"y": 2006,
+"pc": 50.0,
+"h": "compraventa",
+"d": "Pleno dominio"
+},
+{
+"t": {
+"local": 1
+},
+"p": "Sevilla",
+"y": 2004,
+"pc": 50.0,
+"h": "compraventa",
+"d": "Pleno dominio"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Sevilla",
+"y": 2004,
+"pc": 50.0,
+"h": "compraventa",
+"d": "Pleno dominio"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Sevilla",
+"y": 2004,
+"pc": 50.0,
+"h": "compraventa",
+"d": "Pleno dominio"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Sevilla",
+"y": 2006,
+"pc": 50.0,
+"h": "compraventa",
+"d": "Pleno dominio"
+}
+],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [
+{
+"d": "Hipoteca",
+"y": 2004,
+"c": 88808.0,
+"p": 31214.04
+},
+{
+"d": "Hipoteca",
+"y": 2006,
+"c": 240000.0,
+"p": 39714.48
+}
+],
+"dep": {
+"d": "Cuentas bancarias",
+"v": 93946.0
+},
+"irpf": 31134.09
+},
+"m": {
+"dep": 93946.0,
+"inv": null,
+"deu": 70928.52,
+"inm": 5,
+"viv": 3,
+"veh": 0,
+"irpf": 31134.09
+}
+}
+],
+"congreso/ester-munoz-de-la-iglesia": [
+{
+"f": "2015-12-29",
+"t": 0,
+"u": "https://www.senado.es/web/actividadparlamentaria/iniciativas/detalleiniciativa/index.html?legis=11&id1=502&id2=000047",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "salario",
+"d": "Salario bruto anual del Partido Popular",
+"v": 30944.52
+},
+{
+"k": "intereses",
+"d": "Cuenta de ahorro",
+"v": 0.05
+}
+],
+"civ": "Soltera",
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Moto Motormanía Bella 125 de segunda mano",
+"y": 2012
+}
+],
+"pre": [],
+"dep": {
+"d": "Cuentas bancarias a 31-12-2014",
+"v": 1787.26
+},
+"irpf": 5569.98
+},
+"m": {
+"dep": 1787.26,
+"inv": null,
+"deu": null,
+"inm": 0,
+"viv": 0,
+"veh": 1,
+"irpf": 5569.98
+}
+},
+{
+"f": "2016-07-04",
+"t": 0,
+"u": "https://www.senado.es/legis12/publicaciones/pdf/senado/bocg/BOCG_D_12_4_27.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "salario",
+"d": "Partido Popular",
+"v": 31735.18
+},
+{
+"k": "intereses",
+"d": "Intereses de cuentas",
+"v": 0.04
+}
+],
+"civ": "Soltera",
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Volkswagen Scirocco 1.4 TSI de segunda mano",
+"y": 2016
+}
+],
+"pre": [],
+"dep": {
+"d": "Cuentas corrientes",
+"v": 1576.59
+},
+"irpf": 5551.38
+},
+"m": {
+"dep": 1576.59,
+"inv": null,
+"deu": null,
+"inm": 0,
+"viv": 0,
+"veh": 1,
+"irpf": 5551.38
+}
+}
+],
+"congreso/maribel-vaquero-montero": [
+{
+"f": "2019-05-16",
+"t": 0,
+"u": "https://www.senado.es/legis13/publicaciones/pdf/senado/bocg/BOCG_D_13_4_225.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "salario",
+"d": "Diputación Foral de Gipuzkoa",
+"v": 54789.84
+},
+{
+"k": "otras",
+"d": "Asistencia a plenos",
+"v": 5550.0
+}
+],
+"civ": "Casada",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Gipuzkoa",
+"y": 2015,
+"pc": 50.0,
+"h": "compraventa",
+"d": "Propiedad"
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Seguro de vida",
+"v": 45000.0,
+"n": "seguro"
+}
+],
+"veh": [
+{
+"d": "Audi A4 Avant 2.0 TDI de 2008",
+"y": 2013
+}
+],
+"pre": [
+{
+"d": "Préstamo hipotecario de Kutxabank",
+"y": 2015,
+"c": 76036.22,
+"p": 57702.97
+}
+],
+"dep": {
+"d": "Plan de ahorro y cinco cuentas corrientes",
+"v": 50346.3
+},
+"irpf": 14165.71
+},
+"m": {
+"dep": 50346.3,
+"inv": null,
+"deu": 57702.97,
+"inm": 1,
+"viv": 1,
+"veh": 1,
+"irpf": 14165.71
+}
+},
+{
+"f": "2019-11-21",
+"t": 0,
+"u": "https://www.senado.es/legis14/publicaciones/pdf/senado/bocg/BOCG_D_14_6_171.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "salario",
+"d": "Diputación Foral de Gipuzkoa",
+"v": 40183.16
+},
+{
+"k": "otras",
+"d": "Asistencia a plenos",
+"v": 5940.0
+}
+],
+"civ": "Casada",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Gipuzkoa",
+"y": 2015,
+"pc": 50.0,
+"h": "compraventa",
+"d": "Propiedad"
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Seguro de vida",
+"v": 45000.0,
+"n": "seguro"
+}
+],
+"veh": [
+{
+"d": "Audi A4 Avant 2.0 TDI de 2008",
+"y": 2013
+}
+],
+"pre": [
+{
+"d": "Préstamo hipotecario de Kutxabank",
+"y": 2015,
+"c": 76036.22,
+"p": 56249.74
+}
+],
+"dep": {
+"d": "Plan de ahorro y cinco cuentas corrientes",
+"v": 64985.36
+},
+"irpf": 14165.71
+},
+"m": {
+"dep": 64985.36,
+"inv": null,
+"deu": 56249.74,
+"inm": 1,
+"viv": 1,
+"veh": 1,
+"irpf": 14165.71
+}
+},
+{
+"f": "2021-09-22",
+"t": 1,
+"u": "https://www.senado.es/legis14/publicaciones/pdf/senado/bocg/BOCG_D_14_237_2264.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "salario",
+"d": "Diputación Foral de Gipuzkoa",
+"v": 40183.16
+},
+{
+"k": "otras",
+"d": "Asistencia a plenos",
+"v": 5940.0
+}
+],
+"civ": "Casada",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Gipuzkoa",
+"y": 2015,
+"pc": 50.0,
+"h": "compraventa",
+"d": "Propiedad"
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Seguro de vida",
+"v": 45000.0,
+"n": "seguro"
+}
+],
+"veh": [
+{
+"d": "Audi A4 Allroad de 2015",
+"y": 2021
+}
+],
+"pre": [
+{
+"d": "Préstamo hipotecario de Kutxabank",
+"y": 2015,
+"c": 76036.22,
+"p": 56249.74
+}
+],
+"dep": {
+"d": "Plan de ahorro y cinco cuentas corrientes",
+"v": 64985.36
+},
+"irpf": 14165.71
+},
+"m": {
+"dep": 64985.36,
+"inv": null,
+"deu": 56249.74,
+"inm": 1,
+"viv": 1,
+"veh": 1,
+"irpf": 14165.71
+}
+},
+{
+"f": "2023-06-12",
+"t": 2,
+"u": "https://www.senado.es/legis14/publicaciones/pdf/senado/bocg/BOCG_D_14_510_4285.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [],
+"civ": "Casada",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Gipuzkoa",
+"y": 2015,
+"pc": 50.0,
+"h": "compraventa",
+"d": "Propiedad"
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Plan de pensiones",
+"v": 7552.56
+}
+],
+"veh": [
+{
+"d": "Audi A4 Allroad de 2015",
+"y": 2021
+}
+],
+"pre": [
+{
+"d": "Préstamo hipotecario de Kutxabank",
+"y": 2015,
+"c": 76036.22,
+"p": 35433.92
+}
+],
+"dep": {
+"d": "Plan de ahorro y cuentas corrientes",
+"v": 89502.48
+},
+"irpf": 14165.71
+},
+"m": {
+"dep": 89502.48,
+"inv": 7552.56,
+"deu": 35433.92,
+"inm": 1,
+"viv": 1,
+"veh": 1,
+"irpf": 14165.71
 }
 }
 ],
