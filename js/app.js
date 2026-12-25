@@ -215,7 +215,7 @@ function ficha(id, i) {
   <p class="note">El sueldo de diputado no aparece aquí porque lo publica el Congreso aparte y el formulario pide no incluirlo.</p>
   ${evolucion(r)}
   <section><div class="hd"><h2>Documentos oficiales</h2></div><ul class="docs">${r.docs.map(x => `<li><a href="${FUENTE}${x.u}" target="_blank" rel="noopener"><i>${ico('pdf')}</i><span><b>${T_DOC[x.t]}</b><small>${fecha(x.f)}${x.r ? '. Una hoja que remite a la declaración de la legislatura nueva' : x.falta ? '. Publicada sin las páginas 2 y 4' : x.obs ? '. Incluye observaciones del diputado' : ''}</small></span><span class="go">Abrir PDF</span></a></li>`).join('')}</ul></section>
-  <section><button class="btn sec" id="comp">${ico('compartir')}Compartir esta ficha</button></section>`, quieto);
+  <section><div class="acts"><a class="btn" href="${FUENTE}/es/busqueda-de-diputados?p_p_id=diputadomodule&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_diputadomodule_mostrarFicha=true&codParlamentario=${r.co}&idLegislatura=XV&mostrarAgenda=false" target="_blank" rel="noopener">Ver su página y su foto en el Congreso</a><button class="btn sec" id="comp">${ico('compartir')}Compartir esta ficha</button></div></section>`, quieto);
   $('.back').onclick = () => prev ? history.back() : location.hash = '#/';
   $$('.dates button').forEach(b => b.onclick = () => ficha(id, +b.dataset.j));
   $('#comp').onclick = async e => { const u = location.href.split('#')[0] + '#/d/' + r.id; try { if (navigator.share) await navigator.share({ title: `Qué tiene ${r.n}`, url: u }); else { await navigator.clipboard.writeText(u); e.target.textContent = 'Enlace copiado'; } } catch { } };

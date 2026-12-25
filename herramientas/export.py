@@ -86,7 +86,7 @@ for x in sorted(I,key=lambda x:x['c']):
     ape,nom=[s.strip() for s in o['NOMBRE'].split(',')]
     sl=re.sub(r'[^a-z0-9]+','-',na(f'{nom} {ape}').lower()).strip('-'); assert sl not in slugs; slugs.add(sl)
     pt=PART.get(o['FORMACIONELECTORAL'],'PSOE'); g=GR[o['GRUPOPARLAMENTARIO']]
-    r={'id':sl,'n':f'{nom} {ape}','ap':ape,'pt':pt,'g':g,'pr':CIR(o['CIRCUNSCRIPCION']),'a':iso(o['FECHACONDICIONPLENA']),'b':iso(o['FECHABAJA']),'docs':[]}
+    r={'id':sl,'co':x['c'],'n':f'{nom} {ape}','ap':ape,'pt':pt,'g':g,'pr':CIR(o['CIRCUNSCRIPCION']),'a':iso(o['FECHACONDICIONPLENA']),'b':iso(o['FECHABAJA']),'docs':[]}
     if o['FORMACIONELECTORAL'] not in PART and o['FORMACIONELECTORAL']!='PSOE': r['fe']=o['FORMACIONELECTORAL'].replace('Psde','PSde')
     if iso(o['FECHABAJA']) in('2026-10-06','2026-12-23'): r['fin']=1
     if x['c'] in REP: r['xvi']=1

@@ -89,6 +89,7 @@ section{margin-top:34px}.hd{display:flex;justify-content:space-between;align-ite
 .sum{font:700 22px/1 var(--h);white-space:nowrap}.none{color:var(--mut);background:var(--card);border-radius:18px;padding:15px}
 .evo{display:grid;gap:12px}.evo .panel{padding:15px 16px 10px}.evo svg{width:100%;height:auto;display:block;overflow:visible;margin-top:6px}.evo svg text{font:500 12px var(--f);fill:var(--mut)}.evo svg text.b{font:700 14px var(--h);fill:var(--ink)}
 .docs{list-style:none;margin:0;padding:0;background:var(--card);border-radius:22px;overflow:hidden}.docs li+li{border-top:1px solid var(--line)}.docs a{display:flex;gap:13px;align-items:center;padding:14px 16px;text-decoration:none}.docs a:hover{background:var(--soft)}.docs i{color:var(--brand)}.docs i svg{width:30px;height:30px}.docs b{display:block;font-weight:600}.docs small{color:var(--mut);display:block;line-height:1.35}.docs .go{margin-left:auto;color:var(--brand);font-weight:600;white-space:nowrap}
+.acts{display:flex;flex-wrap:wrap;gap:10px}
 .prose{max-width:66ch}.prose h2{margin:34px 0 10px}.prose p,.prose li{margin:0 0 10px}.prose ul{padding-left:20px}.prose .btn{margin:4px 8px 4px 0}
 footer{margin-top:44px;color:var(--mut);font-size:14px;border-top:1px solid var(--line);padding-top:16px}
 @media (min-width:820px){
