@@ -57,7 +57,7 @@ const I = {
 };
 const ico = n => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${I[n] || I.otro}</svg>`;
 const TIPO = { vivienda: ['vivienda', 'viviendas'], garaje: ['garaje', 'garajes'], trastero: ['trastero', 'trasteros'], local: ['local, oficina o nave', 'locales, oficinas o naves'], terreno: ['terreno o finca', 'terrenos o fincas'], otro: ['otro inmueble', 'otros inmuebles'] };
-const PART = { CUP: '#c9a100', Adelante: '#0f8f7a', 'Por Andalucía': '#d6246e', Sumar: '#d6246e', Comuns: '#a02c8f', 'EH Bildu': '#7a9b16', BNG: '#5f9fd4', ERC: '#c98a00', PSOE: '#d8232a', PSC: '#d8232a', PNV: '#1c7a3e', Junts: '#12918a', CCa: '#c4a000', NC: '#5f9e1c', ASG: '#e0592a', AHI: '#3f8fbf', 'No adscrita': '#7a7a86', UPN: '#2a4b9b', PP: '#1668c7', VOX: '#4a9a1f', 'Aliança': '#0f3f73' };
+const PART = { CUP: '#c9a100', Adelante: '#0f8f7a', 'Por Andalucía': '#d6246e', Sumar: '#d6246e', Comunes: '#a02c8f', 'EH Bildu': '#7a9b16', BNG: '#5f9fd4', ERC: '#c98a00', PSOE: '#d8232a', PSC: '#d8232a', PNV: '#1c7a3e', Junts: '#12918a', CCa: '#c4a000', NC: '#5f9e1c', ASG: '#e0592a', AHI: '#3f8fbf', 'No adscrita': '#7a7a86', UPN: '#2a4b9b', PP: '#1668c7', VOX: '#4a9a1f', 'Aliança': '#0f3f73' };
 let ORDEN = [];
 
 let D = [], porId = new Map();
