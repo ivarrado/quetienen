@@ -17163,6 +17163,886 @@
 }
 }
 ],
+"congreso/gabriel-cruz-santana": [
+{
+"f": "2015-06-13",
+"ft": "mandato 2015-2019",
+"t": 0,
+"u": "http://www.huelva.es/portal/sites/default/files/documentos/transparencia/e_altos_cargos/registro_pag._web_gabriel_cruz.pdf",
+"oi": "local",
+"o": "Ayuntamiento de Huelva",
+"oc": "Ayto. Huelva",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Huelva",
+"y": 2002,
+"pc": 50.0,
+"d": "Pleno dominio",
+"vc": 40373.0
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Mutualidad de la Abogacía",
+"v": 35828.52
+}
+],
+"veh": [
+{
+"d": "Citroën DS4 HDi 90 Design",
+"y": 2013
+},
+{
+"d": "Citroën C3 1.1 Attraction",
+"y": 2011
+}
+],
+"pre": [
+{
+"d": "Banco Pastor",
+"p": 106020.92
+},
+{
+"d": "Banque PSA Finance",
+"p": 3231.0
+},
+{
+"d": "Banque PSA Finance",
+"p": 15656.22
+}
+],
+"dep": {
+"d": "Banco Pastor, Caja Rural y La Caixa",
+"v": 1466.77
+},
+"irpf": null
+},
+"m": {
+"dep": 1466.77,
+"inv": 35828.52,
+"deu": 124908.14,
+"inm": 1,
+"viv": 1,
+"veh": 2,
+"irpf": null
+}
+},
+{
+"f": "2016-10-06",
+"t": 1,
+"u": "http://www.huelva.es/portal/sites/default/files/documentos/transparencia/e_altos_cargos/modif._6-10-16_registro_gabriel_cruz.pdf",
+"oi": "local",
+"o": "Ayuntamiento de Huelva",
+"oc": "Ayto. Huelva",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Huelva",
+"y": 2004,
+"pc": 50.0,
+"d": "Pleno dominio",
+"vc": 40373.0
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Mutualidad de la Abogacía",
+"v": 41837.55
+}
+],
+"veh": [
+{
+"d": "Citroën DS4 HDi 90 Design",
+"y": 2013
+},
+{
+"d": "Citroën C3 1.1 Attraction",
+"y": 2011
+}
+],
+"pre": [
+{
+"d": "Banco Popular",
+"p": 100451.1
+},
+{
+"d": "Banque PSA Finance",
+"p": 11017.34
+}
+],
+"dep": {
+"d": "Banco Popular, Caja Rural y La Caixa",
+"v": 3048.78
+},
+"irpf": null
+},
+"m": {
+"dep": 3048.78,
+"inv": 41837.55,
+"deu": 111468.44,
+"inm": 1,
+"viv": 1,
+"veh": 2,
+"irpf": null
+}
+},
+{
+"f": "2017-12-27",
+"t": 1,
+"u": "http://www.huelva.es/portal/sites/default/files/documentos/transparencia/e_altos_cargos/modif._27-12-17-registro_gabriel_cruz.pdf",
+"oi": "local",
+"o": "Ayuntamiento de Huelva",
+"oc": "Ayto. Huelva",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Huelva",
+"y": 2004,
+"pc": 50.0,
+"d": "Pleno dominio",
+"vc": 40373.0
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Mutualidad de la Abogacía",
+"v": 47273.42
+}
+],
+"veh": [
+{
+"d": "Citroën DS4 HDi 90 Design",
+"y": 2013
+},
+{
+"d": "Citroën C3 1.1 Attraction",
+"y": 2011
+}
+],
+"pre": [
+{
+"d": "Banco Popular",
+"p": 94920.79
+},
+{
+"d": "Banque PSA Finance",
+"p": 6958.32
+}
+],
+"dep": {
+"d": "Banco Popular, Caja Rural y La Caixa",
+"v": 12954.99
+},
+"irpf": null
+},
+"m": {
+"dep": 12954.99,
+"inv": 47273.42,
+"deu": 101879.11,
+"inm": 1,
+"viv": 1,
+"veh": 2,
+"irpf": null
+}
+},
+{
+"f": "2019-06-04",
+"t": 2,
+"u": "http://www.huelva.es/portal/sites/default/files/documentos/transparencia/c_relevancia_juridica/registro_de_intereses_gabriel_cruz_cese.pdf",
+"oi": "local",
+"o": "Ayuntamiento de Huelva",
+"oc": "Ayto. Huelva",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Huelva",
+"y": 2004,
+"pc": 50.0,
+"d": "Pleno dominio",
+"vc": 59864.98
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Mutualidad de la Abogacía",
+"v": 52840.0
+}
+],
+"veh": [
+{
+"d": "Citroën DS4 HDi 90 Design",
+"y": 2013
+}
+],
+"pre": [
+{
+"d": "Banco Popular",
+"p": 87465.02
+},
+{
+"d": "Banque PSA Finance",
+"p": 1734.0
+}
+],
+"dep": {
+"d": "Banco Popular, Caja Rural y La Caixa",
+"v": 9083.29
+},
+"irpf": null
+},
+"m": {
+"dep": 9083.29,
+"inv": 52840.0,
+"deu": 89199.02,
+"inm": 1,
+"viv": 1,
+"veh": 1,
+"irpf": null
+}
+},
+{
+"f": "2019-06-15",
+"ft": "junio de 2019",
+"t": 0,
+"u": "http://www.huelva.es/portal/sites/default/files/documentos/transparencia/e_altos_cargos/registro_de_intereses_gabriel_cruz_toma_de_posesion.pdf",
+"oi": "local",
+"o": "Ayuntamiento de Huelva",
+"oc": "Ayto. Huelva",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Huelva",
+"y": 2004,
+"pc": 50.0,
+"d": "Pleno dominio",
+"vc": 59864.98
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Mutualidad de la Abogacía",
+"v": 52840.0
+}
+],
+"veh": [
+{
+"d": "Citroën DS4 HDi 90 Design",
+"y": 2013
+}
+],
+"pre": [
+{
+"d": "Banco Popular",
+"p": 87465.02
+},
+{
+"d": "Banque PSA Finance",
+"p": 1734.0
+}
+],
+"dep": {
+"d": "Banco Popular, Caja Rural y La Caixa",
+"v": 9083.29
+},
+"irpf": null
+},
+"m": {
+"dep": 9083.29,
+"inv": 52840.0,
+"deu": 89199.02,
+"inm": 1,
+"viv": 1,
+"veh": 1,
+"irpf": null
+}
+},
+{
+"f": "2020-10-30",
+"t": 1,
+"u": "http://www.huelva.es/portal/sites/default/files/documentos/transparencia/e_altos_cargos/registro_de_intereses_gabriel_cruz_ano_2020.pdf",
+"oi": "local",
+"o": "Ayuntamiento de Huelva",
+"oc": "Ayto. Huelva",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Huelva",
+"y": 2004,
+"pc": 50.0,
+"d": "Pleno dominio",
+"vc": 59864.98
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Mutualidad de la Abogacía",
+"v": 59362.64
+}
+],
+"veh": [
+{
+"d": "Citroën DS4 HDi 90 Design",
+"y": 2013
+}
+],
+"pre": [
+{
+"d": "Banco Popular",
+"p": 80241.69
+}
+],
+"dep": {
+"d": "Banco Santander y Caja Rural",
+"v": 14951.12
+},
+"irpf": null
+},
+"m": {
+"dep": 14951.12,
+"inv": 59362.64,
+"deu": 80241.69,
+"inm": 1,
+"viv": 1,
+"veh": 1,
+"irpf": null
+}
+},
+{
+"f": "2023-06-09",
+"t": 2,
+"u": "http://www.huelva.es/portal/sites/default/files/documentos/transparencia/a_institucional_organizativa/registro_de_intereses_gabriel_cruz_cese_1.pdf",
+"oi": "local",
+"o": "Ayuntamiento de Huelva",
+"oc": "Ayto. Huelva",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Huelva",
+"y": 2004,
+"pc": 50.0,
+"d": "Pleno dominio",
+"vc": 59864.98
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Mutualidad de la Abogacía",
+"v": 70585.36
+}
+],
+"veh": [
+{
+"d": "Citroën DS4 HDi 90 Design",
+"y": 2013
+}
+],
+"pre": [
+{
+"d": "Banco Santander",
+"p": 66600.08
+}
+],
+"dep": {
+"d": "Banco Santander y Caja Rural",
+"v": 11471.52
+},
+"irpf": null
+},
+"m": {
+"dep": 11471.52,
+"inv": 70585.36,
+"deu": 66600.08,
+"inm": 1,
+"viv": 1,
+"veh": 1,
+"irpf": null
+}
+},
+{
+"f": "2023-06-09",
+"t": 0,
+"u": "http://www.huelva.es/portal/sites/default/files/documentos/transparencia/e_altos_cargos/d_declaraciones_bienes/2023-2027/registro_de_intereses_gabriel_cruz_toma_de_posesion.pdf",
+"oi": "local",
+"o": "Ayuntamiento de Huelva",
+"oc": "Ayto. Huelva",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Huelva",
+"y": 2004,
+"pc": 50.0,
+"d": "Pleno dominio",
+"vc": 59864.98
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Mutualidad de la Abogacía",
+"v": 70585.36
+}
+],
+"veh": [
+{
+"d": "Citroën DS4 HDi 90 Design",
+"y": 2013
+}
+],
+"pre": [
+{
+"d": "Banco Santander",
+"p": 66600.08
+}
+],
+"dep": {
+"d": "Banco Santander y Caja Rural",
+"v": 11471.52
+},
+"irpf": null
+},
+"m": {
+"dep": 11471.52,
+"inv": 70585.36,
+"deu": 66600.08,
+"inm": 1,
+"viv": 1,
+"veh": 1,
+"irpf": null
+}
+},
+{
+"f": "2025-10-24",
+"t": 1,
+"u": "http://www.huelva.es/portal/sites/default/files/documentos/registro_de_intereses_gabriel_cruz_modificacion_2025.pdf",
+"oi": "local",
+"o": "Ayuntamiento de Huelva",
+"oc": "Ayto. Huelva",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Huelva",
+"y": 2004,
+"pc": 50.0,
+"d": "Pleno dominio",
+"vc": 59864.98
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Mutualidad de la Abogacía",
+"v": 84295.0
+}
+],
+"veh": [
+{
+"d": "Citroën DS4 HDi 90 Design",
+"y": 2013
+}
+],
+"pre": [
+{
+"d": "Banco Santander",
+"p": 53737.55
+}
+],
+"dep": {
+"d": "Banco Santander y Caja Rural",
+"v": 231.41
+},
+"irpf": null
+},
+"m": {
+"dep": 231.41,
+"inv": 84295.0,
+"deu": 53737.55,
+"inm": 1,
+"viv": 1,
+"veh": 1,
+"irpf": null
+}
+}
+],
+"andalucia/francisco-jose-balufo-avila": [
+{
+"f": "2019-06-03",
+"t": 0,
+"u": "http://www.huelva.es/portal/sites/default/files/documentos/transparencia/e_altos_cargos/registro_de_intereses_francisco_balufo_toma_de_posesion.pdf",
+"oi": "local",
+"o": "Ayuntamiento de Huelva",
+"oc": "Ayto. Huelva",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Huelva",
+"y": 2009,
+"pc": 100.0,
+"d": "Pleno dominio",
+"vc": 57352.82
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Volkswagen Passat Variant",
+"y": 2014
+}
+],
+"pre": [
+{
+"d": "Hipoteca de BBVA",
+"p": 166633.83
+},
+{
+"d": "Volkswagen Finance",
+"p": 373.93
+},
+{
+"d": "Pensión de alimentos (5.040 € al año)",
+"p": null
+}
+],
+"dep": {
+"d": "BBVA y cuenta de ahorro en Openbank",
+"v": 25184.1
+},
+"irpf": null
+},
+"m": {
+"dep": 25184.1,
+"inv": null,
+"deu": 167007.76,
+"inm": 1,
+"viv": 1,
+"veh": 1,
+"irpf": null
+}
+},
+{
+"f": "2020-10-28",
+"t": 1,
+"u": "http://www.huelva.es/portal/sites/default/files/documentos/transparencia/e_altos_cargos/registro_de_intereses_francisco_balufo_ano_2020.pdf",
+"oi": "local",
+"o": "Ayuntamiento de Huelva",
+"oc": "Ayto. Huelva",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Huelva",
+"y": 2009,
+"pc": 100.0,
+"d": "Pleno dominio",
+"vc": 57352.82
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Volkswagen Passat Variant",
+"y": 2014
+}
+],
+"pre": [
+{
+"d": "Hipoteca de BBVA",
+"p": 154600.63
+},
+{
+"d": "Pensión de alimentos (5.040 € al año)",
+"p": null
+}
+],
+"dep": {
+"d": "BBVA y cuenta de ahorro en Openbank",
+"v": 45929.65
+},
+"irpf": null
+},
+"m": {
+"dep": 45929.65,
+"inv": null,
+"deu": 154600.63,
+"inm": 1,
+"viv": 1,
+"veh": 1,
+"irpf": null
+}
+},
+{
+"f": "2022-06-14",
+"t": 1,
+"u": "http://www.huelva.es/portal/sites/default/files/documentos/transparencia/e_altos_cargos/registro_de_intereses_francisco_balufo_ano_2022.pdf",
+"oi": "local",
+"o": "Ayuntamiento de Huelva",
+"oc": "Ayto. Huelva",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Huelva",
+"y": 2009,
+"pc": 100.0,
+"d": "Pleno dominio",
+"vc": 57352.82
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Volkswagen Passat Variant",
+"y": 2014
+}
+],
+"pre": [
+{
+"d": "Hipoteca de BBVA",
+"p": 142795.69
+},
+{
+"d": "Pensión de alimentos (5.040 € al año)",
+"p": null
+}
+],
+"dep": {
+"d": "BBVA y cuenta de ahorro en Openbank",
+"v": 54147.06
+},
+"irpf": null
+},
+"m": {
+"dep": 54147.06,
+"inv": null,
+"deu": 142795.69,
+"inm": 1,
+"viv": 1,
+"veh": 1,
+"irpf": null
+}
+},
+{
+"f": "2023-05-31",
+"t": 2,
+"u": "https://www.huelva.es/portal/documentos/registro-de-intereses-de-actividades-y-de-bienes-de-francisco-josé-balufo-ávila",
+"oi": "local",
+"o": "Ayuntamiento de Huelva",
+"oc": "Ayto. Huelva",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Huelva",
+"y": 2009,
+"pc": 100.0,
+"d": "Pleno dominio",
+"vc": 57352.82
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Volkswagen Passat Variant",
+"y": 2014
+}
+],
+"pre": [
+{
+"d": "Hipoteca de BBVA",
+"p": 135943.04
+},
+{
+"d": "Pensión de alimentos (5.040 € al año)",
+"p": null
+}
+],
+"dep": {
+"d": "BBVA y cuenta de ahorro en Openbank",
+"v": 64154.78
+},
+"irpf": null
+},
+"m": {
+"dep": 64154.78,
+"inv": null,
+"deu": 135943.04,
+"inm": 1,
+"viv": 1,
+"veh": 1,
+"irpf": null
+}
+},
+{
+"f": "2023-06-09",
+"t": 0,
+"u": "http://www.huelva.es/portal/sites/default/files/documentos/transparencia/e_altos_cargos/d_declaraciones_bienes/2023-2027/registro_de_intereses_francisco_balufo_toma_de_posesion.pdf",
+"oi": "local",
+"o": "Ayuntamiento de Huelva",
+"oc": "Ayto. Huelva",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Huelva",
+"y": 2009,
+"pc": 100.0,
+"d": "Pleno dominio",
+"vc": 57352.82
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Volkswagen Passat Variant",
+"y": 2014
+}
+],
+"pre": [
+{
+"d": "Hipoteca de BBVA",
+"p": 135943.04
+},
+{
+"d": "Pensión de alimentos (5.040 € al año)",
+"p": null
+}
+],
+"dep": {
+"d": "BBVA y cuenta de ahorro en Openbank",
+"v": 64154.78
+},
+"irpf": null
+},
+"m": {
+"dep": 64154.78,
+"inv": null,
+"deu": 135943.04,
+"inm": 1,
+"viv": 1,
+"veh": 1,
+"irpf": null
+}
+},
+{
+"f": "2025-10-22",
+"t": 1,
+"u": "http://www.huelva.es/portal/sites/default/files/documentos/registro_de_intereses_francisco_balufo_modificacion_2025.pdf",
+"oi": "local",
+"o": "Ayuntamiento de Huelva",
+"oc": "Ayto. Huelva",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Huelva",
+"y": 2009,
+"pc": 100.0,
+"d": "Pleno dominio",
+"vc": 57352.82
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Volkswagen Passat Variant",
+"y": 2014
+}
+],
+"pre": [
+{
+"d": "Hipoteca de BBVA",
+"p": 60416.16
+},
+{
+"d": "Pensión de alimentos (5.040 € al año)",
+"p": null
+}
+],
+"dep": {
+"d": "BBVA y cuenta de ahorro en Openbank",
+"v": 47970.99
+},
+"irpf": null
+},
+"m": {
+"dep": 47970.99,
+"inv": null,
+"deu": 60416.16,
+"inm": 1,
+"viv": 1,
+"veh": 1,
+"irpf": null
+}
+}
+],
 "andalucia/fernando-carlos-lopez-gil": [
 {
 "f": "2019-09-12",

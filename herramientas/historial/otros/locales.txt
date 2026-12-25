@@ -355,3 +355,94 @@ V 2022;Moto
 I v+g;;2003;50;;;Con hipoteca
 I v;;2007;50;;;Con hipoteca
 V 2012;Kia Sportage
+=Ayuntamiento de Huelva|Ayto. Huelva|http://www.huelva.es/portal/sites/default/files/documentos/
+@congreso/gabriel-cruz-santana
+#2015-06-13~mandato 2015-2019|0|transparencia/e_altos_cargos/registro_pag._web_gabriel_cruz.pdf
+I v;Huelva;2002;50;;Pleno dominio;;;40373
+C Banco Pastor, Caja Rural y La Caixa=1466.77
+O Mutualidad de la Abogacía=35828.52
+V 2013;Citroën DS4 HDi 90 Design
+V 2011;Citroën C3 1.1 Attraction
+P Banco Pastor;;;106020.92
+P Banque PSA Finance;;;3231
+P Banque PSA Finance;;;15656.22
+#2016-10-06|1|transparencia/e_altos_cargos/modif._6-10-16_registro_gabriel_cruz.pdf
+=
+-ICOP
+I v;Huelva;2004;50;;Pleno dominio;;;40373
+C Banco Popular, Caja Rural y La Caixa=3048.78
+O Mutualidad de la Abogacía=41837.55
+P Banco Popular;;;100451.10
+P Banque PSA Finance;;;11017.34
+#2017-12-27|1|transparencia/e_altos_cargos/modif._27-12-17-registro_gabriel_cruz.pdf
+=
+-COP
+C Banco Popular, Caja Rural y La Caixa=12954.99
+O Mutualidad de la Abogacía=47273.42
+P Banco Popular;;;94920.79
+P Banque PSA Finance;;;6958.32
+#2019-06-04|2|transparencia/c_relevancia_juridica/registro_de_intereses_gabriel_cruz_cese.pdf
+=
+-ICOVP
+I v;Huelva;2004;50;;Pleno dominio;;;59864.98
+C Banco Popular, Caja Rural y La Caixa=9083.29
+O Mutualidad de la Abogacía=52840
+V 2013;Citroën DS4 HDi 90 Design
+P Banco Popular;;;87465.02
+P Banque PSA Finance;;;1734
+#2019-06-15~junio de 2019|0|transparencia/e_altos_cargos/registro_de_intereses_gabriel_cruz_toma_de_posesion.pdf
+=
+#2020-10-30|1|transparencia/e_altos_cargos/registro_de_intereses_gabriel_cruz_ano_2020.pdf
+=
+-COP
+C Banco Santander y Caja Rural=14951.12
+O Mutualidad de la Abogacía=59362.64
+P Banco Popular;;;80241.69
+#2023-06-09|2|transparencia/a_institucional_organizativa/registro_de_intereses_gabriel_cruz_cese_1.pdf
+=
+-COP
+C Banco Santander y Caja Rural=11471.52
+O Mutualidad de la Abogacía=70585.36
+P Banco Santander;;;66600.08
+#2023-06-09|0|transparencia/e_altos_cargos/d_declaraciones_bienes/2023-2027/registro_de_intereses_gabriel_cruz_toma_de_posesion.pdf
+=
+#2025-10-24|1|registro_de_intereses_gabriel_cruz_modificacion_2025.pdf
+=
+-COP
+C Banco Santander y Caja Rural=231.41
+O Mutualidad de la Abogacía=84295
+P Banco Santander;;;53737.55
+@andalucia/francisco-jose-balufo-avila
+#2019-06-03|0|transparencia/e_altos_cargos/registro_de_intereses_francisco_balufo_toma_de_posesion.pdf
+I v;Huelva;2009;100;;Pleno dominio;;;57352.82
+C BBVA y cuenta de ahorro en Openbank=25184.10
+V 2014;Volkswagen Passat Variant
+P Hipoteca de BBVA;;;166633.83
+P Volkswagen Finance;;;373.93
+P Pensión de alimentos (5.040 € al año);;;
+#2020-10-28|1|transparencia/e_altos_cargos/registro_de_intereses_francisco_balufo_ano_2020.pdf
+=
+-CP
+C BBVA y cuenta de ahorro en Openbank=45929.65
+P Hipoteca de BBVA;;;154600.63
+P Pensión de alimentos (5.040 € al año);;;
+#2022-06-14|1|transparencia/e_altos_cargos/registro_de_intereses_francisco_balufo_ano_2022.pdf
+=
+-CP
+C BBVA y cuenta de ahorro en Openbank=54147.06
+P Hipoteca de BBVA;;;142795.69
+P Pensión de alimentos (5.040 € al año);;;
+#2023-05-31|2|https://www.huelva.es/portal/documentos/registro-de-intereses-de-actividades-y-de-bienes-de-francisco-josé-balufo-ávila
+=
+-CP
+C BBVA y cuenta de ahorro en Openbank=64154.78
+P Hipoteca de BBVA;;;135943.04
+P Pensión de alimentos (5.040 € al año);;;
+#2023-06-09|0|transparencia/e_altos_cargos/d_declaraciones_bienes/2023-2027/registro_de_intereses_francisco_balufo_toma_de_posesion.pdf
+=
+#2025-10-22|1|registro_de_intereses_francisco_balufo_modificacion_2025.pdf
+=
+-CP
+C BBVA y cuenta de ahorro en Openbank=47970.99
+P Hipoteca de BBVA;;;60416.16
+P Pensión de alimentos (5.040 € al año);;;

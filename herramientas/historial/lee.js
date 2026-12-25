@@ -29,3 +29,17 @@ window.VP = async (L, W = 500) => {
 };
 // enlaces a documentos dentro de una página de la misma web
 window.EN = async (u, rx = '\\.(pdf|docx?|odt)|download|descarg') => { const d = new DOMParser().parseFromString(await (await fetch(u)).text(), 'text/html'); return [...d.querySelectorAll('a[href],iframe[src],embed[src],object[data]')].map(a => [a.textContent.trim().slice(0, 50), new URL(a.getAttribute('href') || a.getAttribute('src') || a.getAttribute('data'), u).href]).filter(x => new RegExp(rx, 'i').test(x[1])) };
+// DI({persona:[urls en orden]}): la primera entera y de las siguientes solo lo que cambia
+window.DI = async (G, corta = 230) => {
+  const N = s => s.replace(/\|/g, ' ').replace(/\s+/g, ' ').trim(), le = s => s.replace(/[^a-zñáéíóú]/gi, '').toLowerCase(), A = [], F = {};
+  for (const [per, us] of Object.entries(G)) for (const u of us) { let s; try { s = await LT(u) } catch (e) { s = 'x\n' + e } A.push([per, u, s.split('\n').slice(1).join(' / ').split(' / ').map(x => N(x.replace(/^\[\d+\] /, ''))).filter(Boolean)]) }
+  for (const a of A) for (const l of new Set(a[2])) F[l] = (F[l] || 0) + 1;
+  const o = []; let prev, pp;
+  for (const [per, u, L] of A) {
+    const M = L.filter(l => !(A.length > 2 && F[l] >= A.length * .7 && !/\d{3}|%/.test(l)) && l.length < corta && !/^(www\.|https?:|P[aá]gina|Fdo|En cumplimiento|Apellido|Nombre|Clase|\(\d\))|7\/1985|7\/85|bajo su resp/.test(l));
+    if (per !== pp) { o.push('### ' + per); prev = null }
+    const mas = prev ? M.filter(l => !prev.includes(l)) : M, me = prev ? prev.filter(l => !M.includes(l) && !mas.some(x => le(x) === le(l))) : [];
+    o.push('= ' + decodeURIComponent(u.split('/').pop()) + ' [' + L.join('').length + ']: ' + (prev ? '+ ' : '') + mas.join(' / ') + (me.length ? ' − ' + me.join(' / ') : '')); prev = M; pp = per;
+  }
+  return o.join('\n');
+};
