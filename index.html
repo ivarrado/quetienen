@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Qué tienen los políticos: bienes y sueldos declarados</title>
-<meta name="description" content="Casas, dinero en cuentas, inversiones, préstamos y sueldos de los diputados del Congreso y de los parlamentos de Andalucía y Cataluña, con el documento oficial de cada declaración.">
+<meta name="description" content="Casas, dinero en cuentas, inversiones, préstamos y sueldos de los diputados del Congreso, de la Casa Real y de los parlamentos de Andalucía y Cataluña, con el documento oficial de cada declaración.">
 <link rel="canonical" href="https://ivarrado.me/quetienen/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://ivarrado.me/quetienen/">
@@ -19,13 +19,13 @@
 <link rel="preload" href="fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/onest.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="data/congreso-15.json" as="fetch" crossorigin>
-<link rel="stylesheet" href="css/app.css?v=972baaa5">
+<link rel="stylesheet" href="css/app.css?v=bf130a45">
 </head>
 <body>
 <a class="skip" href="#main">Saltar al contenido</a>
 <header class="top">
   <a class="brand" href="#/" aria-label="Qué tienen, inicio"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 15 16 5l11 10v11a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2z" fill="var(--brand)"/><path d="M13.2 14.2a2.9 2.9 0 1 1 4.3 2.5c-1 .6-1.5 1.1-1.5 2.2" fill="none" stroke="#fff" stroke-width="2.3" stroke-linecap="round"/><circle cx="16" cy="22.8" r="1.5" fill="#fff"/></svg><span>quetienen</span></a>
-  <label class="scope"><span class="vh">Institución</span><select id="inst"><option value="congreso">Congreso</option><option value="andalucia">Parlamento andaluz</option><option value="cataluna">Parlamento catalán</option></select></label>
+  <label class="scope"><span class="vh">Institución</span><select id="inst"><option value="congreso">Congreso</option><option value="andalucia">Parlamento andaluz</option><option value="cataluna">Parlamento catalán</option><option value="casareal">Casa Real</option></select></label>
 </header>
 <main id="main" tabindex="-1"><div class="loading" role="status">Cargando las declaraciones…</div></main>
 <nav class="tabs" aria-label="Apartados">
@@ -37,6 +37,6 @@
 </nav>
 <div class="sheet" id="sheet" hidden></div>
 <noscript><p style="padding:20px">Esta web necesita JavaScript. Las declaraciones originales están en <a href="https://www.congreso.es/es/busqueda-de-diputados">congreso.es</a>.</p></noscript>
-<script src="js/app.js?v=972baaa5" type="module"></script>
+<script src="js/app.js?v=bf130a45" type="module"></script>
 </body>
 </html>

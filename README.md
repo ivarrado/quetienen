@@ -2,7 +2,7 @@
 
 Los bienes que declaran los políticos españoles y lo que cobran: casas, dinero en cuentas, inversiones, préstamos y sueldo.
 
-Por ahora: Congreso de los Diputados (2023 a 2026) Parlamento de Andalucía (desde 2026) y Parlament de Catalunya (desde 2024).
+Por ahora: Congreso de los Diputados (2023 a 2026) Parlamento de Andalucía (desde 2026), Parlament de Catalunya (desde 2024) y Casa Real (2026).
 
 **Web:** https://ivarrado.me/quetienen/
 

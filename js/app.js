@@ -14,6 +14,7 @@ const INST = [
     sueldo: 'Lo que cobró del Parlament en todo 2025, antes de impuestos: sueldo e indemnización para gastos.',
     sin: n => `${n} no salen: están en el Govern y los paga la Generalitat, entraron con 2025 ya empezado o no tienen el dato publicado.`,
     que_cat: 'Suma del valor de todos sus inmuebles. El formulario pide el valor catastral o el precio de compra, el que sea más alto, así que no se puede comparar con el de otros parlamentos.' },
+  { id: 'casareal', n: 'Casa Real', c: 'Casa Real', an: '2026', fuente: 'https://www.casareal.es', pagina: () => casaReal() },
 ];
 let K = INST[0], FUENTE = K.fuente;
 const h = (p = '') => '#/' + (K === INST[0] ? '' : K.id + '/') + p;
@@ -311,6 +312,21 @@ function csv() {
   const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob(['\ufeff' + f.map(l => l.map(c).join(';')).join('\r\n')], { type: 'text/csv' })); a.download = `quetienen-${K.id}.csv`; a.click();
 }
 
+function casaReal() { // una sola página: publican pocas cifras y todas caben aquí
+  const FAM = [['El Rey', 290000, 'Felipe VI'], ['La Reina', 160000, 'Letizia'], ['La Reina Sofía', 131000, 'Madre del Rey']];
+  const CAR = [['Jefe de la Casa', 178915.94], ['Secretaria general', 157658.5], ['Jefe del Cuarto Militar', 135859.76], ['Jefe del Gabinete de Planificación y Coordinación', 127125.7], ['Jefe del Servicio de Seguridad', 126719.01], ['Jefe de la unidad A.I.S.', 126419.1], ['Jefe de Protocolo', 126164.92], ['Jefa de la Secretaría de la Reina', 124806.1], ['Consejera diplomática', 122972.45], ['Directora de Comunicación', 122886.1], ['Interventora', 122886.1]];
+  const filas = L => `<ul class="pagos">${L.map(([t, v, q]) => `<li><span><b>${t}</b>${q ? `<small>${q}</small>` : ''}</span><strong>${eur(v)}</strong><i style="width:${v / FAM[0][1] * 100}%"></i></li>`).join('')}</ul>`;
+  const din = 2267942.8, arte = 305450, tot = din + arte, W = FUENTE + '/ES/Transparencia/informacioneconomica/Ejercicio2026/Paginas/', C = FUENTE + '/sitios/listasaux/Documents/Comunicados/20220425_';
+  const doc = (t, q, u) => `<li><a href="${u}" target="_blank" rel="noopener"><i>${ico('pdf')}</i><span><b>${t}</b><small>${q}</small></span><span class="go">Abrir</span></a></li>`;
+  pinta('inicio', 'Casa Real', `<h1>¿Qué tiene y qué cobra<br>la Casa Real?</h1><p class="lead">Lo que cobran este año el Rey, las dos reinas y los altos cargos de la Casa, y el patrimonio que hizo público el Rey.</p>
+  <section><div class="hd"><h2>Lo que cobran en 2026</h2></div>${filas(FAM)}<p class="note">Cantidad presupuestada para todo el año, antes de impuestos. Solo publican lo que cobran estas tres personas de la familia.</p></section>
+  <section><div class="hd"><h2>El patrimonio del Rey</h2><span class="sum">${eur(tot)}</span></div>
+  <div class="panel"><div class="track"><span style="width:${din / tot * 100}%;background:var(--cta)"></span><span style="width:${arte / tot * 100}%;background:var(--veh)"></span></div>
+  <ul class="nom"><li><i style="background:var(--cta)"></i><span><b>Cuentas e inversiones</b><small>Lo publican en una sola cifra, sin separar</small></span><span class="v">${eur2(din)}</span></li><li><i style="background:var(--veh)"></i><span><b>Arte, antigüedades y joyas</b><small>De carácter personal, según tasación</small></span><span class="v">${eur2(arte)}</span></li></ul></div>
+  <p class="note">Es de abril de 2022, el único que hemos encontrado en su web. Dice que sale sobre todo de lo que ha cobrado desde 1998: 4.275.796,94 € antes de impuestos. En la web no aparece el patrimonio de las dos reinas.</p></section>
+  <section><div class="hd"><h2>Los altos cargos de la Casa</h2></div>${filas(CAR)}<p class="note">Presupuestado para 2026, antes de impuestos y con la antigüedad incluida. Las barras usan la misma escala que las de arriba.</p></section>
+  <section><div class="hd"><h2>Documentos oficiales</h2></div><ul class="docs">${doc('Retribuciones de la Familia Real', 'Año 2026', W + 'retribuciones-de-familia-real.aspx')}${doc('Retribuciones de los altos cargos', 'Año 2026', W + 'retribuciones-de-altos-cargos.aspx')}${doc('Patrimonio del Rey', '25 de abril de 2022. Nota con el detalle', C + 'nota_adjunta_comunicado.pdf')}${doc('Comunicado sobre el patrimonio', '25 de abril de 2022', C + 'comunicado.pdf')}</ul></section>`);
+}
 function sueldoAnual(r, s) { // parlamentos que publican lo cobrado en el año entero
   if (s.o === 'gov') return `<section class="sue"><div class="hd"><h2>Lo que cobra</h2></div><p class="none">Está en el Govern: en ${s.y} no cobró nada del Parlament. Su sueldo lo paga la Generalitat.</p></section>`;
   const P = [['Sueldo', s.r, 'cta', 'Con los complementos por sus cargos'], ['Indemnización para gastos', s.i, 'veh', 'Para viajes y desplazamientos. No paga impuestos']].filter(x => x[1]);
@@ -355,7 +371,7 @@ function datosAndalucia() {
 /* ---------- navegación ---------- */
 let prev = false, ultimo = '';
 function pinta(tab, titulo, html, quieto) {
-  const y = scrollY; $('#main').innerHTML = html + `<footer>Hecho por <a href="https://ivarrado.me/">ivarrado</a> con los datos publicados por el ${K.n}. No es una web oficial.</footer>`;
+  const y = scrollY; $('#main').innerHTML = html + `<footer>Hecho por <a href="https://ivarrado.me/">ivarrado</a> con los datos publicados por ${K.pagina ? "la" : "el"} ${K.n}. No es una web oficial.</footer>`;
   document.title = tab === 'inicio' && titulo.startsWith('Qué') ? 'Qué tienen los diputados' : `${titulo} | quetienen`;
   $$('.tabs a').forEach(a => a.dataset.t === tab ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
   scrollTo(0, quieto ? y : 0);
@@ -364,6 +380,7 @@ const pos = {};
 async function ruta() {
   cierra(); if (ultimo) prev = true; const hh = decodeURIComponent(location.hash.slice(1)) || '/', p = hh.split('/').filter(Boolean);
   const k = INST.find((x, i) => i && x.id === p[0]) || INST[0]; if (k !== INST[0]) p.shift();
+  document.body.classList.toggle('solo', !!k.pagina); if (k.pagina) { K = k; FUENTE = k.fuente; D = []; $('#inst').value = k.id; $('.brand').href = h(); k.pagina(); ultimo = hh; return; }
   if (k !== K || !D.length) { $('#inst').value = k.id; $('#main').ariaBusy = 'true'; try { await carga(k); } catch (e) { console.error(e); $('#main').innerHTML = '<div class="loading">No se han podido cargar los datos. Comprueba la conexión.<br><button class="btn" id="otra">Volver a intentarlo</button></div>'; $('#otra').onclick = ruta; D = []; return; } finally { $('#main').ariaBusy = null; } if ((decodeURIComponent(location.hash.slice(1)) || '/') !== hh) return; }
   ({ hemiciclo, partidos, inmuebles, datos }[p[0]] || (p[0] === 'd' ? () => ficha(p[1]) : inicio))();
   if (pos[hh] && volviendo) scrollTo(0, pos[hh]); volviendo = false; ultimo = hh;
