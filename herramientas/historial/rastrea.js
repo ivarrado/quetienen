@@ -2,7 +2,7 @@
 window.RA = async (rx, seg = 34, ini = []) => {
   const nz = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase(), dec = s => { try { return decodeURIComponent(s) } catch { return s } };
   const VA = /transpar|corporaci|concejal|regidor|alcald|pleno|gobierno|govern|institucion|cargos|carrecs|electos|bienes|bens|interes|declaraci|organiz|publicidad.activa|cabildo|consejer|diputad|equipo|ayuntamiento|ajuntament|consistori/;
-  const HIT = /(declaraci|registre?|registro).{0,70}(bienes|bens|interes|patrimon)|bienes.{0,40}(activid|patrimon)|patrimonials?\b.*(declar|registr)/;
+  const HIT = /(declaraci|registre?|registro).{0,70}(bienes|bens|interes|patrimon)|(bienes|bens)\b.{0,40}(activid|activit|patrimon|carrec|cargos|interes|inter[e]ssos|dret|derech)|(activi\w+|interes\w*|patrimon\w*).{0,25}\b(bienes|bens)\b|patrimonials?\b.*(declar|registr)/;
   const t0 = Date.now(), vis = new Set(), cola = [...ini.map(u => [-3, u]), [0, location.href]], H = new Map(), ext = new Map(); let n = 0, er = 0;
   const una = async ([p, u]) => {
     n++; let h; try { const r = await fetch(u, { signal: AbortSignal.timeout(9000) }); if (!/html/.test(r.headers.get('content-type') || 'html')) return; h = await r.text() } catch { er++; return }

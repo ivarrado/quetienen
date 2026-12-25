@@ -476,3 +476,13 @@ C Todas las cuentas=26500
 V 2023;Audi Q5
 P Préstamo hipotecario;;;85000
 N Ella misma avisa de que el saldo de las cuentas y el del préstamo no están actualizados.
+=Ayuntamiento de Alcalá de Guadaíra|Ayto. Alcalá|https://ciudadalcala.sedelectronica.es/preview-document/
+@andalucia/sandra-gonzalez-garcia
+#2019-06-12|0|2e575b18-39cd-4ff7-8adf-41c15ba497ef
+I o;;;;;;No dice de qué tipo;;112294.29
+V 2000;Toyota Avensis;2500
+#2023-06-15|2|896b2085-254f-4bb2-b462-9c8eaae3951c
+I o;;2005;;;;No dice de qué tipo;;82468.91
+C Cuenta en ING, saldo medio de 2022=3200
+V 2006;Toyota Avensis 2.2 D
+P Préstamo de Unicaja (50 %);2008;87500;75000

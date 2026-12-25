@@ -1,4 +1,4 @@
-# Cuántos de los 466 en activo están ya comprobados. Un cargo está cerrado si tiene su declaración puesta o si su institución está en SIN (mirada y no la publica).
+# Cuántos de los 466 en activo están ya comprobados. Un cargo solo está cerrado si tiene su declaración puesta o si está en sin.json, donde se apunta qué se miró en la web de esa institución para saber que no la publica.
 import json,re,os,unicodedata,collections
 R=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..'); D=R+'/data/'
 nz=lambda s:re.sub(r'[^a-z]+',' ',unicodedata.normalize('NFD',s).encode('ascii','ignore').decode().lower()).strip()

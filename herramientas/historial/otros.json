@@ -10641,6 +10641,60 @@
 }
 }
 ],
+"cataluna/silvia-orriols-serra": [
+{
+"f": "2025-06-01",
+"t": 1,
+"u": "https://ripoll.cat/wp-content/uploads/2025/06/Silvia-Orriols-Serra-BCA.pdf",
+"oi": "local",
+"o": "Ajuntament de Ripoll",
+"oc": "Aj. Ripoll",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"y": 2019,
+"pc": 100.0,
+"h": "compra"
+},
+{
+"t": {
+"vivienda": 1
+},
+"y": 2007,
+"pc": 50.0,
+"h": "compra"
+}
+],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [
+{
+"d": "Hipotecas y préstamos",
+"p": 132000.0
+}
+],
+"dep": {
+"d": "Todas las cuentas, solo su parte",
+"v": 5500.0
+},
+"irpf": null
+},
+"m": {
+"dep": 5500.0,
+"inv": null,
+"deu": 132000.0,
+"inm": 2,
+"viv": 2,
+"veh": 0,
+"irpf": null
+}
+}
+],
 "cataluna/eva-m-menor-cantador": [
 {
 "f": "2023-07-03",
@@ -16454,6 +16508,98 @@
 "deu": 45000.0,
 "inm": 1,
 "viv": 1,
+"veh": 1,
+"irpf": null
+}
+},
+{
+"f": "2019-06-12",
+"t": 0,
+"u": "https://ciudadalcala.sedelectronica.es/preview-document/2e575b18-39cd-4ff7-8adf-41c15ba497ef",
+"oi": "local",
+"o": "Ayuntamiento de Alcalá de Guadaíra",
+"oc": "Ayto. Alcalá",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"otro": 1
+},
+"q": "No dice de qué tipo",
+"vc": 112294.29
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Toyota Avensis",
+"y": 2000,
+"v": 2500.0
+}
+],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": null,
+"inm": 1,
+"viv": 0,
+"veh": 1,
+"irpf": null
+}
+},
+{
+"f": "2023-06-15",
+"t": 2,
+"u": "https://ciudadalcala.sedelectronica.es/preview-document/896b2085-254f-4bb2-b462-9c8eaae3951c",
+"oi": "local",
+"o": "Ayuntamiento de Alcalá de Guadaíra",
+"oc": "Ayto. Alcalá",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"otro": 1
+},
+"y": 2005,
+"q": "No dice de qué tipo",
+"vc": 82468.91
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Toyota Avensis 2.2 D",
+"y": 2006
+}
+],
+"pre": [
+{
+"d": "Préstamo de Unicaja (50 %)",
+"y": 2008,
+"c": 87500.0,
+"p": 75000.0
+}
+],
+"dep": {
+"d": "Cuenta en ING, saldo medio de 2022",
+"v": 3200.0
+},
+"irpf": null
+},
+"m": {
+"dep": 3200.0,
+"inv": null,
+"deu": 75000.0,
+"inm": 1,
+"viv": 0,
 "veh": 1,
 "irpf": null
 }

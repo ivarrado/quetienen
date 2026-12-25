@@ -1,31 +1,4 @@
-[
-"Albi, l'",
-"Alhaurín de la Torre",
-"Begur",
-"Calahorra",
-"Gelida",
-"Huesca",
-"L'Olleria",
-"La Vall d'Uixó",
-"Llavorsí",
-"Logroño",
-"Olleria, l'",
-"Ripoll",
-"San Vicente del Raspeig",
-"Santa Margarida i els Monjos",
-"Seu d'Urgell, la",
-"Sort",
-"Torremolinos",
-"Vall d'Uixó, la",
-"Zamora",
-"andalucia/ana-mestre-garcia Cádiz",
-"andalucia/carolina-espana-reina Málaga",
-"andalucia/jose-antonio-nieto-ballesteros Córdoba",
-"andalucia/jose-ignacio-romani-cantera Cádiz",
-"andalucia/maria-beatriz-jurado-fernandez-de-cordoba Córdoba",
-"andalucia/victor-manuel-gonzalez-garcia Málaga",
-"congreso/elias-bendodo-benasayag Málaga",
-"congreso/raquel-garcia-gomis",
-"l'Albi",
-"la Seu d'Urgell"
-]
+{
+ "cataluna/jordi-munell-i-garcia Ripoll": "ripoll.cat/regidors solo publica la corporación actual (2025); en seu-e.cat no hay ninguna",
+ "congreso/teresa-jorda-i-roura Ripoll": "ripoll.cat/regidors solo publica la corporación actual (2025); en seu-e.cat no hay ninguna"
+}

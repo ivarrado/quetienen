@@ -257,3 +257,10 @@ P Carga de la casa de Sitges;;;298938.37
 I v;Barcelona:Montcada i Reixac;2000;100;compra;;Con hipoteca;;90000
 I v;Barcelona:Montcada i Reixac;2011;50;compra;;Con hipoteca;;240000
 C Cuentas y depósitos=10000
+=Ajuntament de Ripoll|Aj. Ripoll|https://ripoll.cat/wp-content/uploads/
+@cataluna/silvia-orriols-serra
+#2025-06-01|1|2025/06/Silvia-Orriols-Serra-BCA.pdf
+I v;;2019;100;compra
+I v;;2007;50;compra
+C Todas las cuentas, solo su parte=5500
+P Hipotecas y préstamos;;;132000
