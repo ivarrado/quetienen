@@ -15,8 +15,9 @@ BIEN={('María Luisa Del Moral',r'al 50%'),('Jorge Ángel Paradela',r'^Fondo de 
 def pct(t):
     m=re.search(r"(\d+(?:[.,']\d+)?) ?%",t); return float(re.sub("[,']",'.',m[1])) if m else 50.0 if re.search(r'gananc',t,re.I) and not re.search(r'no gananc',t,re.I) else None
 r2=lambda v:round(v+1e-9,2); tot={}
-for a in('congreso-15','andalucia-13','cataluna-15'):
-    f=R+f'/data/{a}.json'; J=json.load(open(f)); N=[0,0,0,0]
+for a in('congreso-15','andalucia-13','cataluna-15','historial'):
+    f=R+f'/data/{a}.json'; J=json.load(open(f)); N=[0,0,0,0]; H=J if a=='historial' else None
+    if H is not None: J=[{'n':v['n'],'docs':v['docs'],'m':{}} for v in H.values()]
     for r in J:
         con=[d for d in r['docs'] if d.get('s')]
         for d in con:
@@ -30,7 +31,7 @@ for a in('congreso-15','andalucia-13','cataluna-15'):
             ent=lambda x,c: x['e'] if 'e' in x else x[c]
             x=s.get('dep')
             if x and x.get('v') is not None and not ya('dep'):
-                x.pop('ns',None); t=x.get('d') or ''; z=[v for (n,y),v in CTA.items() if r['n'].startswith(n) and d['f'].startswith(y)] if a.startswith('congreso') else []
+                x.pop('ns',None); t=x.get('d') or ''; z=[v for (n,y),v in CTA.items() if r['n'].startswith(n) and d['f'].startswith(y)] if a.startswith('congreso') and not d.get('oi') else []
                 if z and z[0] is None: x['ns']=1; N[3]+=1
                 elif z: pon(x,'v',z[0],None,'dep'); N[0]+=1
                 else:
@@ -43,7 +44,8 @@ for a in('congreso-15','andalucia-13','cataluna-15'):
                     pon(x,'p',ent(x,'p')*q/100,q,'deu'); N[1]+=1
             for c in('val','otros'):
                 for x in s.get(c) or []:
-                    if x.get('v') is not None and any(r['n'].startswith(n) and re.search(e,x.get('d') or '') for n,e in BIEN): q=pct(x['d']); pon(x,'v',ent(x,'v')*q/100,q,'inv'); N[2]+=1
+                    q=pct(x.get('d') or '')
+                    if q and x.get('v') is not None and any(r['n'].startswith(n) and re.search(e,x.get('d') or '') for n,e in BIEN): pon(x,'v',ent(x,'v')*q/100,q,'inv'); N[2]+=1
             for x in s.get('veh') or []:
                 q=re.search(r'(\d+) ?%',x.get('d') or '')
                 if q and x.get('v') and int(q[1])<100: pon(x,'v',ent(x,'v')*int(q[1])/100,float(q[1]),None)
@@ -51,4 +53,4 @@ for a in('congreso-15','andalucia-13','cataluna-15'):
                 if abs(v)>.004:
                     d['m'][k]=r2(d['m'][k]+v)
                     if d is con[-1]: r['m'][k]=d['m'][k]
-    json.dump(J,open(f,'w'),ensure_ascii=False,separators=(',',':')); print(a,'cuentas',N[0],'préstamos',N[1],'fondos y otros',N[2],'sin separar',N[3])
+    json.dump(H or J,open(f,'w'),ensure_ascii=False,separators=(',',':')); print(a,'cuentas',N[0],'préstamos',N[1],'fondos y otros',N[2],'sin separar',N[3])

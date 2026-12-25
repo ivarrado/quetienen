@@ -1,0 +1,29 @@
+# Declaraciones anteriores de cada persona, también de otras administraciones -> data/historial.json
+# {institución/id: {n, docs:[{f, t, u (enlace oficial completo), oi (institución), o (de dónde es), s, m}]}}
+# Fuentes en herramientas/historial/: andalucia-12.json (id -> declaraciones ya leídas) y congreso.json (id -> {legislatura: [pdf]}), más las propias fichas de quien está en dos instituciones.
+import copy,json,os,re,unicodedata
+R=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..'); W='https://www.congreso.es'; A='https://www.parlamentodeandalucia.es'
+nz=lambda s:re.sub(r'\s+',' ',re.sub('[^a-z ]+',' ',unicodedata.normalize('NFD',s).encode('ascii','ignore').decode().lower())).strip()
+F={'congreso':('congreso-15',W,'Congreso, XV legislatura'),'andalucia':('andalucia-13',A,'Andalucía, XIII legislatura'),'cataluna':('cataluna-15','https://www.parlament.cat','Cataluña, XV legislatura')}
+J={k:json.load(open(f'{R}/data/{v[0]}.json')) for k,v in F.items()}; H={}; HT=f'{R}/herramientas/historial/'
+def pon(k,r,d): H.setdefault(f"{k}/{r['id']}",{'n':r['n'],'docs':[]})['docs'].append(d)
+P={}
+for k,L in J.items():
+    for r in L: P.setdefault(nz(r['n']),[]).append((k,r))
+OTRO={'Mª':'María'}
+an=json.load(open(HT+'andalucia-12.json')) if os.path.exists(HT+'andalucia-12.json') else {}
+co=json.load(open(HT+'congreso.json')) if os.path.exists(HT+'congreso.json') else {}
+for V in P.values():
+    for k,r in V:
+        for k2,r2 in V: # lo que declaró en la otra institución
+            if k2!=k:
+                for d in r2['docs']: e=copy.deepcopy(d); e['u']=F[k2][1]+e['u']; e['oi'],e['o']=k2,F[k2][2]; pon(k,r,e)
+            if k2=='andalucia':
+                for d in an.get(r2['id'],[]): e=copy.deepcopy(d); e['u']=A+e['u']; e['oi'],e['o']='andalucia','Andalucía, XII legislatura'; pon(k,r,e)
+        for leg,L in (co.get(f"{k}/{r['id']}") or {}).items():
+            for u in L:
+                m=re.search(r'_(\d{3})_e_\d+_(\d{4})(\d\d)(\d\d)',u)
+                if m: pon(k,r,{'f':f'{m[2]}-{m[3]}-{m[4]}','t':{'000':0,'002':2}.get(m[1],1),'u':W+u,'oi':'congreso','o':f'Congreso, {leg} legislatura'})
+for v in H.values(): v['docs'].sort(key=lambda d:d['f'])
+json.dump(H,open(R+'/data/historial.json','w'),ensure_ascii=False,separators=(',',':'))
+print(len(H),'personas',sum(len(v['docs']) for v in H.values()),'documentos',sum('s' in d for v in H.values() for d in v['docs']),'leídos',os.path.getsize(R+'/data/historial.json')//1024,'KB')

@@ -22,8 +22,9 @@ def entero(x):
         elif t=='terreno' and 'vivienda' not in x['t']: v+=k*(float(c['suelo']) if x.get('s')!='r' and re.search(r'solar|urban',q,re.I) else float(c['rustica_valor_miles'])*1000/float(c['rustica_parcelas']) if c['rustica_parcelas'] else va/pa)
     return v or None,0
 def parte(x): return x['pc']/100 if x.get('pc') is not None else .5 if x.get('d')=='gananciales' else 1 # de lo ganancial, la mitad
-for a in('congreso-15','andalucia-13','cataluna-15'):
-    f=R+f'/data/{a}.json'; J=json.load(open(f)); N=[0,0,0]
+for a in('congreso-15','andalucia-13','cataluna-15','historial'):
+    f=R+f'/data/{a}.json'; J=json.load(open(f)); N=[0,0,0]; H=J if a=='historial' else None
+    if H is not None: J=[{'n':v['n'],'docs':v['docs'],'m':{}} for v in H.values()]
     for r in J:
         for k in('cae','caf','cas','can'): r['m'].pop(k,None)
         for d in r['docs']:
@@ -34,6 +35,7 @@ for a in('congreso-15','andalucia-13','cataluna-15'):
                 x['va']=round(v*parte(x),2 if real else None)
                 if parte(x)<1: x['vt']=round(v,2 if real else None)
                 if real: x['vr']=1
+        if H is not None: continue
         L=[d for d in r['docs'] if d.get('s') and d['s'].get('inm') is not None]; I=L[-1]['s']['inm'] if L else []
         if not I: continue
         soc=[x for x in I if x.get('s')=='s' and r['m'].get('inv')]; pro=[x for x in I if x not in soc]; val=[x['va'] for x in pro if x.get('va') is not None]
@@ -43,5 +45,5 @@ for a in('congreso-15','andalucia-13','cataluna-15'):
         sv=cu([x for x in I if x.get('va') is None]); 
         if sv: r['m']['caf']=sv
         N[0]+=len(val); N[1]+=len(soc); N[2]+=len(pro)-len(val)
-    json.dump(J,open(f,'w'),ensure_ascii=False,separators=(',',':')); print(a,'a su nombre',N[0],'de sociedades',N[1],'sin valor',N[2])
-    print('  ',[(r['n'],r['m'].get('cae') or r['m'].get('cat'),r['m'].get('cas'),r['m']['inm']) for r in sorted(J,key=lambda r:-((r['m'].get('cae') or r['m'].get('cat') or 0)+(r['m'].get('cas') or 0)))[:7]])
+    json.dump(H or J,open(f,'w'),ensure_ascii=False,separators=(',',':')); print(a,'a su nombre',N[0],'de sociedades',N[1],'sin valor',N[2])
+    if H is None: print('  ',[(r['n'],r['m'].get('cae') or r['m'].get('cat'),r['m'].get('cas'),r['m']['inm']) for r in sorted(J,key=lambda r:-((r['m'].get('cae') or r['m'].get('cat') or 0)+(r['m'].get('cas') or 0)))[:7]])
