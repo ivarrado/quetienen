@@ -1,0 +1,259 @@
+// Ayuntamientos y diputaciones de Cataluña (portales de seu-e.cat y de cada ayuntamiento). Muchos PDF llevan el DNI en la firma, así que se enlaza la página oficial donde están.
+=Ayuntamiento de Vidreres|Ayto. Vidreres|https://seu-e.cat/ca/web/|https://seu-e.cat/ca/web/vidreres/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes/-/grupPolitic/veureCarrec/10136
+@cataluna/francesc-jesus-becerra-ramirez
+#2026-07-15~julio de 2026|1|-
+!!
+I v;Girona;2016;50;;;Con hipoteca
+I v;Girona;2024;50;;;Con hipoteca
+I l;Girona;2023;;;;Con hipoteca
+I r;Girona;2024;50;;;Solar
+I r;Girona;1999;;;;Solar
+V 2020;Vehículo
+=Ayuntamiento de Manlleu|Ayto. Manlleu|https://seu-e.cat/ca/web/|https://seu-e.cat/ca/web/manlleu/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu
+@cataluna/antoni-poyato-rodriguez
+#2023-06-17~mandato 2023-2027|0|-
+!!
+I v;Barcelona:Manlleu;2022;50;;;Con hipoteca
+I l;Barcelona:Vic;2004
+V 2012;Chevrolet Captiva
+=Ayuntamiento de la Ràpita|Ayto. la Ràpita|https://seu-e.cat/ca/web/|https://seu-e.cat/ca/web/larapita/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu
+@cataluna/albert-salvado-fernandez
+#2023-06-17~mandato 2023-2027|0|-
+!
+I v;Tarragona:La Ràpita;2016;50;;;;;19522.82
+C Cuentas y depósitos=10494.41
+V 2016;BMW 318d GT
+=Ayuntamiento de Castell-Platja d’Aro|Ayto. Platja d’Aro|https://seu-e.cat/ca/web/|https://seu-e.cat/ca/web/castellplatjadaro/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu
+@cataluna/monica-rios-garcia
+#2019-06-15~mandato 2019-2023|0|-
+!!
+I o;Girona:Platja d’Aro;2004;;;;Inmueble urbano. No dice de qué tipo
+V 2016;Smart Forfour
+=Ayuntamiento de Alcarràs|Ayto. Alcarràs|https://seu-e.cat/ca/web/|https://seu-e.cat/ca/web/alcarras/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu
+@cataluna/manel-ezquerra-tomas
+#2023-06-17~mandato 2023-2027|0|-
+!!
+I v;Lleida:Alcarràs;1996;50
+I r;Lleida:Alcarràs;1996;50;;;Finca con edificaciones
+I r;Lleida:Torres de Segre;1999;50;;;Finca. Pone que la compró entre 1996 y 1999
+I r;Lleida:Alcarràs;;100;;;Finca con edificaciones
+I r;Lleida:Alcoletge;2016;50;;;Finca con edificaciones
+V 2000;Nissan
+V 2006;Moto
+N También declara la mitad de una comunidad de bienes, de una sociedad limitada y de una sociedad civil, sin decir cuánto valen.
+=Ayuntamiento de Cervelló|Ayto. Cervelló|https://seu-e.cat/ca/web/|https://seu-e.cat/ca/web/cervello/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu
+@cataluna/jose-ignacio-aparicio-ciria
+#2023-06-10|0|-
+!
+I v;Barcelona:Cervelló;2000;50;;;;;142509.10
+I v;Guadalajara:Cortes de Tajuña;1995;50;;;;;459.98
+A Deuda pública, bonos y similares=32.82
+C Cuentas y depósitos=3602.01
+V 2009;Nissan Pathfinder
+V 2005;BMW GS 650 (moto)
+=Ayuntamiento de Bigues i Riells|Ayto. Bigues i Riells|https://seu-e.cat/ca/web/|https://seu-e.cat/ca/web/biguesiriells/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu
+@cataluna/natalia-fabian-corbacho
+#2023-11-27|0|-
+I v;Barcelona:Bigues i Riells;2019;50;;;;;115681.18
+I v;Barcelona:Mollet del Vallès;1999;25;;;;;41900
+I l;Barcelona:Mollet del Vallès;2005;25;;;;;27426.16
+C Cuentas, depósitos y valores, solo su parte=5315
+P Hipoteca de la vivienda de Bigues i Riells, solo su parte;;;72060.25
+=Ayuntamiento de Castellgalí|Ayto. Castellgalí|https://seu-e.cat/ca/web/|https://seu-e.cat/ca/web/castellgali/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu
+@cataluna/cristofol-gimeno-iglesias
+#2023-06-16|0|-
+!
+I o;Barcelona:Castellgalí;1987;50;compra;;Finca urbana. Con hipoteca;;161450.32
+I o;Barcelona:Castellgalí;2015;100;herencia;;Finca urbana;;22367
+I o;Barcelona:Castellgalí;2015;100;herencia;;Finca urbana;;56323.42
+I g;Barcelona:Castellgalí;2015;100;herencia;;;;6851
+C Cuentas, solo su mitad=14177.50
+V 2019;Nissan Micra 1.6
+=Ayuntamiento de Sant Joan Despí|Ayto. Sant Joan Despí|https://seu-e.cat/ca/web/|https://seu-e.cat/ca/web/santjoandespi/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes/-/grupPolitic/veureCarrec/1918
+@cataluna/mar-besses-casanovas
+#2025-05-29|1|-
+!
+C Cuentas y depósitos=20000
+V 2007;Mazda 3 (comprado en 2025)
+=Ayuntamiento de Lleida|Ayto. Lleida|https://seu-e.cat/ca/web/|https://seu-e.cat/ca/web/lleida/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu
+@cataluna/rosa-jove-i-montanola
+#2023-06-13|0|-
+!
+I v;Lleida:Lleida;2004;50;;;Con hipoteca;;281934.47
+C Cuentas, solo su mitad=8341.16
+#2026-01-29|2|-
+!
+I v;Lleida:Lleida;2004;50;;;Con hipoteca;;281934.47
+C Cuentas, solo su mitad=7920.09
+V 1991;Yamaha SR250 (moto) heredada, solo su parte;62.50
+N También declara el usufructo de 1.532,75 acciones de una sociedad familiar, heredado en 2021, sin decir cuánto valen.
+=Ayuntamiento de Castelldefels|Ayto. Castelldefels|https://seu-e.cat/ca/web/|https://seu-e.cat/ca/web/castelldefels/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes/-/grupPolitic/veureCarrec/142
+@cataluna/manuel-reyes-lopez
+#2023-06-14|0|-
+!
+I v;Barcelona:Castelldefels;2010;;;;Con hipoteca;;215934.52
+I l;Barcelona;2006;;;;;;69996.05
+I l;Barcelona;2019;;;;;;87500
+C Cuentas, solo su parte=40187.02
+A Acciones=31.67
+V 2014;Mini Cooper
+V 2018;Vespa Primavera (moto)
+=Ayuntamiento de Girona|Ayto. Girona|https://seu-e.cat/ca/web/|https://seu-e.cat/ca/web/girona/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu
+@cataluna/m-angels-planas-i-crous
+#2023-06-15|0|-
+!
+I v;Girona;2002;50
+I g;Girona;2015;50
+I v;Girona;2015;50
+C Cuentas, solo su parte=52563
+V 2019;Mazda (comprado en 2021)
+@cataluna/jaume-veray-cama
+#2023-06-15|0|-
+!
+I v;Girona;1996;50
+I v;Girona;2008;20
+I v;Girona;2023;16.66
+I r;Girona;2008;20;;;Terreno rústico;r
+V 2014;Toyota RAV4
+V 1986;Yamaha RD80 (moto)
+=Consejo Comarcal del Maresme|C. C. Maresme|https://seu-e.cat/ca/web/|https://seu-e.cat/ca/web/ccmaresme/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes/-/grupPolitic/veureCarrec/14243
+@cataluna/cristian-escribano-ramirez
+#2023-07-14|0|-
+!
+C Cuenta en CaixaBank=1238
+=Ayuntamiento de la Sénia|Ayto. la Sénia|https://seu-e.cat/ca/web/|https://seu-e.cat/ca/web/lasenia/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes/-/grupPolitic/veureCarrec/16171
+@cataluna/lidia-ferre-ferre
+#2023-06-17~mandato 2023-2027|0|-
+!!
+V 2005;Peugeot 206 X-Line 1.4 HDi
+=Diputación de Tarragona|Dip. Tarragona|https://seu-e.cat/ca/web/|https://seu-e.cat/ca/web/dipta/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu
+@cataluna/pere-lluis-huguet-tous
+#2021-02-26|0|-
+I o;Tarragona;1990;33;compra;;Inmueble urbano;;15707
+I o;Tarragona;1996;50;compra;;Inmueble urbano;;85070
+I o;Tarragona;2002;50;compra;;Inmueble urbano;;139416
+C Dos cuentas en CaixaBank, solo su mitad=3250
+O Plan de pensiones de la Mutualidad de la Abogacía=58795.04
+V 2017;Mercedes GLA 200
+V 2017;Wottan Storm (moto)
+#2023-06-07|2|-
+I o;Tarragona;1990;33;compra;;Inmueble urbano;;16888
+I o;Tarragona;1996;50;compra;;Inmueble urbano;;85070
+I o;Tarragona;2002;50;compra;;Inmueble urbano;;128748
+C Dos cuentas en CaixaBank, solo su mitad=3515.24
+O Plan de pensiones de la Mutualidad de la Abogacía=64190.55
+V 2017;Mercedes GLA 200
+V 2021;Yamaha Tricity (moto)
+=Ayuntamiento de Torredembarra|Ayto. Torredembarra|https://seu-e.cat/ca/web/|https://seu-e.cat/ca/web/torredembarra/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes/-/grupPolitic/veureCarrec/11245
+@cataluna/javier-ramirez-gutierrez
+#2025-06-20|1|-
+* Solo recoge lo que cambió: el 75 % de un inmueble urbano comprado en mayo de 2025
+=Ayuntamiento de Batea|Ayto. Batea|https://seu-e.cat/ca/web/|https://seu-e.cat/ca/web/batea/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes/-/grupPolitic/veureCarrec/8151
+@cataluna/joaquim-paladella-curto
+#2016-06-15~2016|1|https://seu-e.cat/ca/web/batea/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu
+!!
+I r;Tarragona:Batea;;100;;;;r;1049.67
+I r;Tarragona:Batea;;100;;;;r;603.03
+I r;Tarragona:Batea;;100;;;;r;176.99
+I r;Tarragona:Batea;;50;;;;r;353.15
+I r;Tarragona:Batea;;50;;;;r;968.07
+#2023-06-17~mandato 2023-2027|0|-
+!
+I r;Tarragona:Batea;1999;50;compra;;;r
+I r;Tarragona:Batea;1990;50;compra;;;r
+I r*3;Tarragona:Batea;1994;100;;;Tres fincas rústicas;r
+C Cuentas=34000
+O Plan de pensiones=50000
+V 2021;Volkswagen Arteon
+=Ayuntamiento de Salt|Ayto. Salt|https://seu-e.cat/ca/web/|https://seu-e.cat/ca/web/salt/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu
+@cataluna/jordi-vinas-i-xifra
+#2019-06-14|0|-
+!
+I v;Girona;2002;50;compra;;Con hipoteca;;81136.63
+I g;Girona;2002;50;compra;;;;6010.12
+C Tres cuentas en La Caixa, solo su parte=6087.81
+O Plan de pensiones=8000
+V 2013;Ford C-Max
+#2023-06-09|0|-
+!
+I v;Girona;2002;50;compra;;;;81136.63
+I g;Girona;2002;50;compra;;;;6010.12
+C Cuentas en La Caixa, solo su parte=2291.49
+O Planes de pensiones=16884
+O CaixaBank Destí=43074.71
+V 2004;Daewoo Kalos
+#2025-07-01~2025|2|-
+!
+I v;Girona;2002;50;compra;;;;81136.63
+I g;Girona;2002;50;compra;;;;6010.12
+C Tres cuentas, solo su parte=1826.36
+O Otras dos inversiones, con el nombre tapado en el documento=74699.42
+=Ayuntamiento de Vilassar de Mar|Ayto. Vilassar de Mar|https://seu-e.cat/ca/web/|https://seu-e.cat/ca/web/vilassardemar/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu
+@cataluna/laura-martinez-portell
+#2019-06-11|0|-
+I v;Barcelona:Vilassar de Mar;2001;50;compra;;Sin cargas;;175267.17
+C Cuentas y depósitos=115967.06
+V 2009;Kia Sportage
+#2023-06-17|0|-
+I v;Barcelona:Vilassar de Mar;2001;50;compra;;Sin cargas;;175267.17
+C Cuentas y depósitos=161541
+V 2009;Kia Sportage
+#2025-02-11|1|-
+I v;Barcelona:Vilassar de Mar;2001;50;compra;;Sin cargas;;175267.17
+I v;Girona:Calonge i Sant Antoni;2024;100;compra;;Sin cargas;;105000
+I g;Girona:Calonge i Sant Antoni;2024;100;compra;;Sin cargas;;15000
+C Cuentas y depósitos=33208.82
+=Ayuntamiento de Canovelles|Ayto. Canovelles|https://seu-e.cat/ca/web/|https://seu-e.cat/ca/web/canovelles/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu
+@cataluna/guillem-sanchez-prat
+#2023-06-14|0|-
+I v;Barcelona:Canovelles;2011;50;herencia;;Sin cargas;;99448.35
+I g;Barcelona:Canovelles;2011;50;herencia;;Sin cargas;;11325.37
+I v;Granada:Monachil;2022;12.5;herencia;;Sin cargas;;59904.66
+C Cuentas y depósitos=60250
+V 2007;Renault Clio
+#2025-01-29|2|-
+I v;Barcelona:Canovelles;2011;50;herencia;;Sin cargas;;99448.35
+I g;Barcelona:Canovelles;2011;50;herencia;;Sin cargas;;11325.37
+I v;Granada:Monachil;2022;12.5;herencia;;Sin cargas;;59904.66
+C Cuentas y depósitos=55250
+V 2007;Renault Clio
+=Ayuntamiento de Begues|Ayto. Begues|https://seu-e.cat/ca/web/|https://seu-e.cat/ca/web/begues/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu
+@cataluna/merce-esteve-i-pi
+#2016-06-15~junio de 2016|0|-
+!
+I v;Barcelona:Begues;1989;50;compra;;;;60101.21
+I v;Tarragona:El Vendrell;2015;100;;;Por herencia y compra;;37570.96
+C Cuentas y depósitos=5000
+N Al lado de la casa apunta una carga de 1.891 € y al lado del piso otra de 409,36 €, sin decir si es lo que queda por pagar.
+#2019-06-14|0|-
+I v;Barcelona:Begues;1989;50;compra;;;;78444.15
+I r;Barcelona:Begues;2018;100;herencia;;Terreno;;52520.22
+I r;Barcelona:Begues;2019;20;herencia;;Terreno;;29125.25
+I v;Tarragona:El Vendrell;2015;100;;;Por herencia y compra;;25078.21
+I v;Barcelona:Begues;2018;100;herencia;;;;38291.87
+C Cuentas y depósitos=3000
+V 2014;Mini One
+V 2018;Vespa 200 (moto)
+P Carga del piso de El Vendrell;;;44728
+#2023-06-16|0|-
+I v;Barcelona:Begues;1989;50;compra;;;;78444.15
+I r;Barcelona:Begues;2018;75;herencia;;Terreno;;52520.22
+I v;Barcelona:Begues;2018;100;herencia;;;;68870.88
+I v;Tarragona:El Vendrell;2015;100;;;Por herencia y compra;;25078.21
+I v;Barcelona:Begues;2022;50;compra;;;;109452.40
+V 2018;Vespa 200 (moto)
+P Carga del piso de El Vendrell;;;19483.19
+P Carga de la casa de Begues comprada en 2022;;;601000
+=Ayuntamiento de Sitges|Ayto. Sitges|https://seu-e.cat/ca/web/|https://seu-e.cat/ca/web/sitges/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu
+@cataluna/monica-gallardo-montornes
+#2023-06-16|0|-
+I v;Barcelona:Sitges;2007;50;compra;;Valor de escritura;;750828.09
+C Cuentas y depósitos=5767.71
+V 2021;Toyota Yaris
+P Carga de la casa de Sitges;;;298938.37
+@cataluna/eva-garcia-rodriguez
+#2023-06-08|0|-
+!
+I v;Barcelona:Montcada i Reixac;2000;100;compra;;Con hipoteca;;90000
+I v;Barcelona:Montcada i Reixac;2011;50;compra;;Con hipoteca;;240000
+C Cuentas y depósitos=10000

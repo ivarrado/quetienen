@@ -1,7 +1,7 @@
 # Declaraciones en otras instituciones, leídas a mano -> otros.json. Los textos están en otros/*.txt:
 #   =institución|nombre corto|dirección base     @institución de la web/id de la persona     #fecha|0 inicial, 1 cambio, 2 final|documento («-» si lleva datos personales)|estado civil|régimen|irpf
 #   «=» copia la declaración anterior. «*» documento sin datos, con una nota. «+» solo da las sumas: inmuebles|otros bienes|deudas
-#   R renta · I inmueble (tipo;provincia:lugar;año;%;cómo;derecho;nota;s sociedad, r rústica;valor) · C cuentas · A inversiones · O otros (~ seguro) · V vehículo (año;cuál;valor) · P préstamo (cuál;año;concedido;pendiente) · N observaciones
+#   R renta · I inmueble (tipo;provincia:lugar;año;%;cómo;derecho;nota;s sociedad, r rústica;valor) · C cuentas · A inversiones · O otros (~ seguro) · V vehículo (año;cuál;valor) · P préstamo (cuál;año;concedido;pendiente) · N observaciones · ! el formulario no dice cuánto debe · !! ni cuánto debe ni cuánto tiene en cuentas · fecha~texto cuando el día no se sabe
 import json,os,re,glob,copy,urllib.parse
 A=os.path.dirname(os.path.abspath(__file__)); O={}; TI={'v':'vivienda','g':'garaje','t':'trastero','l':'local','r':'terreno','o':'otro'}; n=lambda s:float(s) if s.strip() else None
 def med(s):
@@ -9,7 +9,8 @@ def med(s):
     return {'dep':s['dep'] and s['dep']['v'],'inv':round(sum(inv),2) if inv else None,'deu':round(sum(x['p'] for x in s['pre']),2) or None,'inm':q(),'viv':q('vivienda'),'veh':len(s['veh']),'irpf':s['irpf']}
 def doc(l,org):
     c=(l.split('|')+['']*6)[:6]; f,t,u,civ,reg,irpf=c
-    return {'f':f,'t':int(t),'u':org[3] if u=='-' else u if u.startswith('http') else org[2]+urllib.parse.quote(u),'oi':'local','o':org[0],'oc':org[1],'ren':[],**({'civ':civ} if civ else {}),**({'reg':reg} if reg else {}),'s':{'inm':[],'val':[],'otros':[],'veh':[],'pre':[],'dep':None,'irpf':n(irpf)}}
+    f,_,ft=f.partition('~')
+    return {'f':f,**({'ft':ft} if ft else {}),'t':int(t),'u':org[3] if u=='-' else u if u.startswith('http') else org[2]+urllib.parse.quote(u),'oi':'local','o':org[0],'oc':org[1],'ren':[],**({'civ':civ} if civ else {}),**({'reg':reg} if reg else {}),'s':{'inm':[],'val':[],'otros':[],'veh':[],'pre':[],'dep':None,'irpf':n(irpf)}}
 for F in sorted(glob.glob(A+'/otros/*.txt')):
     org=q=d=None
     for l in open(F,encoding='utf8'):
@@ -21,7 +22,8 @@ for F in sorted(glob.glob(A+'/otros/*.txt')):
             if l[0]=='#': ant=d; d=doc(l[1:],org); O.setdefault(q,[]).append(d); s=d['s']; continue
             if l=='=': d['ren'],d['s']=copy.deepcopy(ant['ren']),copy.deepcopy(ant['s']); continue
             k,r=l[0],l[2:]
-            if k=='*': d['no']=r; del d['s']; d['ren']=[]
+            if k=='!': d['nd']=2 if l=='!!' else 1
+            elif k=='*': d['no']=r; del d['s']; d['ren']=[]
             elif k=='+': a,b,c=r.split('|'); d['sum']=[n(a),n(b),n(c)]; del d['s']
             elif k=='R': c,x=r.split(' ',1); e,v=x.rsplit('=',1); d['ren'].append({'k':{'s':'salario','d':'dividendos','i':'intereses','o':'otras'}[c],'d':e,'v':float(v)})
             elif k=='I':

@@ -1,0 +1,33 @@
+=Diputación de Barcelona|Dip. Barcelona|https://registreinteressos.diba.cat/transparencia/mostra/html/bens/
+@cataluna/eva-m-menor-cantador
+#2023-07-03|0|183
+!
+I v;Barcelona:Badia del Vallès;;50;;;;;37997.95
+C Cuentas y depósitos=1756.35
+#2023-07-13|2|https://transparencia.diba.cat/ca/print/2025
+I v;Barcelona:Badia del Vallès;2001;50;compra;;;;37997.95
+C Cuentas y depósitos=3512.69
+!
+#2024-07-24|2|1381
+!
+I v;Barcelona:Badia del Vallès;;50;;;;;37997.95
+C Cuentas y depósitos=1756.35
+@cataluna/manuel-reyes-lopez
+#2023-07-03|0|241
+!
+I v;Barcelona:Castelldefels;;;;;;;215934
+I l;Barcelona:Viladecans;;;;;;;69996.05
+I l;Barcelona:Castelldefels;;;;;Valor de escritura;;87500
+C Cuentas y depósitos=40187.02
+A Acciones y participaciones=31.67
+V 2014;Mini Cooper
+V 2018;Vespa Primavera (moto)
+#2025-01-27|2|2241
+!
+I v;Barcelona:Castelldefels;;;;;;;215934
+I l;Barcelona:Viladecans;;;;;;;69996.05
+I l;Barcelona:Castelldefels;;;;;Valor de escritura;;87500
+C Cuentas y depósitos=46879.51
+A Acciones y participaciones=48.18
+V 2014;Mini Cooper
+V 2018;Vespa Primavera (moto)
