@@ -155,13 +155,13 @@ const cierra = () => { $('#sheet').hidden = true; $$('.on').forEach(x => x.class
 /* ---------- partidos ---------- */
 let pm = 'cuentas';
 function partidos() {
-  const med = M.filter(m => !m.solo), dib = () => {
+  const A = D.filter(r => r.fin), med = M.filter(m => !m.solo), dib = () => { // A: solo quien tenía el escaño al acabar la legislatura (o lo tiene hoy)
     const m = medida(pm), W = 680, din = m.eje === 'dinero', X0 = 8, X1 = W - 12;
-    const top = Math.max(...D.map(r => m.g(r) ?? 0)), f = din ? v => Math.log10(1 + Math.max(0, v) / 1000) : v => Math.sqrt(v), max = f(top), x = v => X0 + f(v) / max * (X1 - X0);
+    const top = Math.max(...A.map(r => m.g(r) ?? 0)), f = din ? v => Math.log10(1 + Math.max(0, v) / 1000) : v => Math.sqrt(v), max = f(top), x = v => X0 + f(v) / max * (X1 - X0);
     const marcas = (din ? [0, 1e4, 1e5, 1e6] : [0, 1, 5, 10, 20, 50]).filter(v => v <= top);
     const eje = `<svg class="axis" viewBox="0 0 ${W} 20" aria-hidden="true">${marcas.map((v, i) => `<text x="${x(v)}" y="13" style="font-size:18px" text-anchor="${i ? 'middle' : 'start'}">${din ? corto(v) : v}</text>`).join('')}</svg>`;
-    const G = ORDEN.map(p => ({ p, L: D.filter(r => r.pt === p) })).sort((a, b) => b.L.length - a.L.length);
-    pinta('partidos', 'Partidos', `<h1>Partido a partido</h1><p class="lead">Cada punto es un diputado y la raya marca al que queda justo en medio de su partido.</p>
+    const G = ORDEN.map(p => ({ p, L: A.filter(r => r.pt === p) })).filter(g => g.L.length).sort((a, b) => b.L.length - a.L.length);
+    pinta('partidos', 'Partidos', `<h1>Partido a partido</h1><p class="lead">Cada punto es un diputado y la raya marca al que queda justo en medio de su partido. ${K.filtros ? `Solo entran los ${A.length} que tenían el escaño al acabar la legislatura.` : 'Solo entran los que tienen el escaño ahora.'}</p>
     <div id="pc" style="margin-top:14px">${selMedida(med, pm)}</div><div class="panel">${eje}${G.map(({ p, L }) => {
       const V = L.map(r => [r, m.g(r) ?? 0]).sort((a, b) => a[1] - b[1]), md = mediana(V.map(v => v[1])), cub = {}, H = L.length > 60 ? 110 : L.length > 20 ? 72 : 40;
       const ptos = V.map(([r, v]) => { const cx = x(v), b = Math.round(cx / 9), n = cub[b] = (cub[b] || 0) + 1, lado = (n % 2 ? 1 : -1) * Math.floor(n / 2) * 8; return `<circle cx="${cx.toFixed(1)}" cy="${(H / 2 + Math.max(-H / 2 + 6, Math.min(H / 2 - 6, lado))).toFixed(1)}" r="5" fill="${PART[p]}" fill-opacity=".62" data-id="${r.id}"><title>${esc(r.n)}: ${valor(m, m.g(r))}</title></circle>`; }).join('');
