@@ -26,7 +26,7 @@ def hoy(x,f):
     return p*PC[min(max(int(f[:4])-y,0),12)]/100,0
 if __name__=='__main__':
     n=s=0
-    for a in('congreso-15','andalucia-13','cataluna-15','historial'):
+    for a in('congreso-15','andalucia-13','cataluna-15','canarias-11','historial'):
         F=f'{Q}data/{a}.json'; J=json.load(open(F)); L=J if isinstance(J,list) else list(J.values())
         for r in L:
             con=[d for d in r['docs'] if d.get('s')]

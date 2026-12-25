@@ -18,7 +18,7 @@ def pct(t):
 # casado en gananciales (o conquistas, o consorcial aragonés): lo que no es herencia, donación, plan de pensiones ni «100 %» se presume de los dos (art. 1361 del Código Civil) y cuenta la mitad
 SUYO=re.compile(r'pensi[oó]n|jubilaci|\bPPA\b|\bPIAS\b|EPSV|mutualidad|previsi[oó]n|seguro|herenc|heredad|donaci|privativ|no gananc|100 ?%|suya|propi[oa]s?\b|gil pelegr',re.I)
 r2=lambda v:round(v+1e-9,2); tot={}
-for a in('congreso-15','andalucia-13','cataluna-15','historial'):
+for a in('congreso-15','andalucia-13','cataluna-15','canarias-11','historial'):
     f=R+f'/data/{a}.json'; J=json.load(open(f)); N=[0,0,0,0]; H=J if a=='historial' else None
     if H is not None: J=[{'n':v['n'],'docs':v['docs'],'m':{}} for v in H.values()]
     for r in J:

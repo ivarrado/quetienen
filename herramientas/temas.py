@@ -21,6 +21,7 @@ T={
  'senado':(12,12,'#8c1d33','#f8a0b0','#6f1428',W,ESP,12),
  'casareal':(308,308,'#64288c','#d5abf5','#4b1d6d',W,franja(('#e0b43c',1),('#a87a12',1)),8),
  'andalucia':(152,152,'#00703a','#5fd696','#00723b',W,franja(('#00723b',1),(W,1),('#00723b',1)),24),
+ 'canarias':(232,240,'#0a5fb4','#8cc4ff','#0b57a4',W,'linear-gradient(90deg,#ffffff 0 33.3%,#0768a9 33.3% 66.6%,#ffcc00 66.6%)',14),
  'cataluna':(88,28,'#b0101a','#ffcf45','#ffd02e','#3a0a0c',franja(*[(c,1) for c in ['#ffd02e','#d4121c']*4]),32),
 }
 o=[]

@@ -70,7 +70,7 @@ def precio(d,y):
     return b,'coche',int(round(P[int(len(P)*.35)],-2)),fam # versión de gama media-baja: casi nunca dicen el acabado
 if __name__=='__main__':
     O=[]; sin=[]
-    for f,k in(('congreso-15','congreso'),('andalucia-13','andalucia'),('cataluna-15','cataluna')):
+    for f,k in(('congreso-15','congreso'),('andalucia-13','andalucia'),('cataluna-15','cataluna'),('canarias-11','canarias')):
         for r in json.load(open(f'{Q}data/{f}.json')):
             L=[d for d in r['docs'] if d.get('s')]
             for x in (L[-1]['s'].get('veh',[]) if L else []):
