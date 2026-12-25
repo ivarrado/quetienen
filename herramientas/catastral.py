@@ -1,24 +1,47 @@
-# Valor aproximado de los inmuebles donde la institución no lo publica (Congreso): valor catastral medio de su provincia
-# y tipo (Catastro, estadísticas 2026) por la parte que es suya. Escribe m.cae en data/congreso-15.json
+# Valor de cada inmueble, por la parte que es suya.
+# Andalucía y Cataluña: el que declaran (x.vc). Congreso: no se publica, así que se usa el que alguno escribe en la descripción
+# y, si no, el valor catastral medio de su provincia y tipo (Catastro, estadísticas 2026).
+# Escribe en cada inmueble x.va (su parte), x.vt (entero, si solo tiene una parte) y x.vr=1 (lo pone la declaración); y en r.m:
+#   cat / cae = total a su nombre (declarado / aproximado) · cas, can = valor y número de los que son de una sociedad suya, que no se suman
+#   porque ya cuentan en lo que valen sus participaciones · caf = cuántos quedan sin valor
 import csv,json,os,re
 R=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..'); C={r['provincia']:r for r in csv.DictReader(open(R+'/herramientas/catastro-2026.csv'),delimiter=';')}
 n=lambda x:float(x.replace('.','').replace(',','.')); ES=C['España']
 pa=sum(float(r['rustica_parcelas'] or 0) for r in C.values()); va=sum(float(r['rustica_valor_miles'] or 0) for r in C.values())*1000
-def valor(x):
-    if x.get('s')=='s' or x.get('p') in('Extranjero',None): return None # de una sociedad, fuera de España o sin provincia
-    q=(x.get('q') or '')+' '+(x.get('d') or ''); d=re.findall(r'valor catastral:? ?([\d.]+(?:,\d+)?)',q,re.I); f=(x.get('pc') if x.get('pc') is not None else 100)/100
-    if d: return sum(map(n,d))*f # lo escribe él mismo
-    c=C.get(x['p'],ES); v=0
+ESCRITO=r'valor (?:catastral|mercado refer|declaración herederos)\s*[:.]*\s*(\d[\d.]*(?:,\d+)?)'
+def entero(x):
+    if x.get('vc'): return x['vc'],1
+    q=(x.get('q') or '')+' '+(x.get('d') or ''); d=re.findall(ESCRITO,q,re.I)
+    if d: return sum(map(n,d)),1
+    if x.get('p')=='Extranjero': return None,0
+    c=C.get(x.get('p'),ES); v=0
     for t,k in x['t'].items():
         if t=='vivienda': v+=k*float(c['vivienda'])
         elif t in('garaje','trastero'): v+=k*float(c['garaje_trastero'])
         elif t=='local': v+=k*float(c['oficina' if re.search('oficina|despacho',q,re.I) else 'local'])
         elif t=='terreno' and 'vivienda' not in x['t']: v+=k*(float(c['suelo']) if x.get('s')!='r' and re.search(r'solar|urban',q,re.I) else float(c['rustica_valor_miles'])*1000/float(c['rustica_parcelas']) if c['rustica_parcelas'] else va/pa)
-    return v*f if v else None
-f=R+'/data/congreso-15.json'; J=json.load(open(f)); a=b=0
-for r in J:
-    L=[d for d in r['docs'] if d.get('s') and d['s'].get('inm') is not None]; I=L[-1]['s']['inm'] if L else []; V=[valor(x) for x in I]; r['m'].pop('cae',None); r['m'].pop('caf',None)
-    if I: r['m']['cae']=round(sum(v for v in V if v)); k=sum(v is None for v in V); a+=len(V)-k; b+=k
-    if I and k: r['m']['caf']=k # cuántos quedan sin contar
-json.dump(J,open(f,'w'),ensure_ascii=False,separators=(',',':')); print('inmuebles contados',a,'sin contar',b)
-S=sorted(J,key=lambda r:-(r['m'].get('cae') or 0)); print([(r['n'],r['m']['cae'],r['m']['inm']) for r in S[:8]])
+    return v or None,0
+def parte(x): return x['pc']/100 if x.get('pc') is not None else .5 if x.get('d')=='gananciales' else 1 # de lo ganancial, la mitad
+for a in('congreso-15','andalucia-13','cataluna-15'):
+    f=R+f'/data/{a}.json'; J=json.load(open(f)); N=[0,0,0]
+    for r in J:
+        for k in('cae','caf','cas','can'): r['m'].pop(k,None)
+        for d in r['docs']:
+            for x in (d.get('s') or {}).get('inm') or []:
+                for k in('va','vt','vr'): x.pop(k,None)
+                v,real=entero(x)
+                if v is None: continue
+                x['va']=round(v*parte(x),2 if real else None)
+                if parte(x)<1: x['vt']=round(v,2 if real else None)
+                if real: x['vr']=1
+        L=[d for d in r['docs'] if d.get('s') and d['s'].get('inm') is not None]; I=L[-1]['s']['inm'] if L else []
+        if not I: continue
+        soc=[x for x in I if x.get('s')=='s' and r['m'].get('inv')]; pro=[x for x in I if x not in soc]; val=[x['va'] for x in pro if x.get('va') is not None]
+        k='cae' if a.startswith('congreso') else 'cat'; r['m'][k]=round(sum(val),2) if val or k=='cae' else None
+        cu=lambda L: sum(sum(x['t'].values()) for x in L)
+        if soc: r['m']['cas']=round(sum(x.get('va') or 0 for x in soc)); r['m']['can']=cu(soc)
+        sv=cu([x for x in I if x.get('va') is None]); 
+        if sv: r['m']['caf']=sv
+        N[0]+=len(val); N[1]+=len(soc); N[2]+=len(pro)-len(val)
+    json.dump(J,open(f,'w'),ensure_ascii=False,separators=(',',':')); print(a,'a su nombre',N[0],'de sociedades',N[1],'sin valor',N[2])
+    print('  ',[(r['n'],r['m'].get('cae') or r['m'].get('cat'),r['m'].get('cas'),r['m']['inm']) for r in sorted(J,key=lambda r:-((r['m'].get('cae') or r['m'].get('cat') or 0)+(r['m'].get('cas') or 0)))[:7]])

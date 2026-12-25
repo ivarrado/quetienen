@@ -19,6 +19,10 @@ Por ahora: Congreso de los Diputados (2023 a 2026) Parlamento de Andalucía (des
 
 `data/congreso-15.json` sale de las 833 declaraciones de bienes y rentas publicadas en [congreso.es](https://www.congreso.es/es/busqueda-de-diputados). Son documentos escaneados: cada casilla se ha leído con dos lectores de texto distintos y las cifras que no coincidían se han revisado con el documento delante. Si algo no cuadra, vale el PDF oficial.
 
+El valor de los inmuebles (`herramientas/catastral.py`) es el que declaran en Andalucía y Cataluña. El Congreso no lo publica, así que se usa el valor catastral medio por provincia y tipo de las [estadísticas del Catastro](https://www.catastro.hacienda.gob.es/) de 2026 (`herramientas/catastro-2026.csv`). Siempre cuenta solo la parte que es suya.
+
+El precio de los coches es el de un modelo nuevo en las tablas de Hacienda para 2026, [Orden HAC/1501/2025](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26357) (`herramientas/coches`).
+
 El sueldo es un cálculo: las [cuantías oficiales de 2026](https://www.congreso.es/cem/regecodip) aplicadas a los cargos que tenía cada diputado según su ficha del Congreso, en 14 pagas (`herramientas/sueldos.py`). El de los miembros del Gobierno sale de las tablas del Ministerio de Hacienda.
 
 `data/andalucia-13.json` sale de las declaraciones y las nóminas que publica el [Parlamento de Andalucía](https://www.parlamentodeandalucia.es/web/guest/diputados) en la ficha de cada diputado (`herramientas/andalucia`).
