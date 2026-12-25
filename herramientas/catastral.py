@@ -4,7 +4,7 @@
 # Escribe en cada inmueble x.va (su parte), x.vt (entero, si solo tiene una parte) y x.vr=1 (lo pone la declaración); y en r.m:
 #   cat / cae = total a su nombre (declarado / aproximado) · cas, can = valor y número de los que son de una sociedad suya, que no se suman
 #   porque ya cuentan en lo que valen sus participaciones · caf = cuántos quedan sin valor
-import csv,json,os,re
+import csv,json,os,re,sys
 R=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..'); C={r['provincia']:r for r in csv.DictReader(open(R+'/herramientas/catastro-2026.csv'),delimiter=';')}
 n=lambda x:float(x.replace('.','').replace(',','.')); ES=C['España']
 pa=sum(float(r['rustica_parcelas'] or 0) for r in C.values()); va=sum(float(r['rustica_valor_miles'] or 0) for r in C.values())*1000
@@ -21,19 +21,23 @@ def entero(x):
         elif t=='local': v+=k*float(c['oficina' if re.search('oficina|despacho',q,re.I) else 'local'])
         elif t=='terreno' and 'vivienda' not in x['t']: v+=k*(float(c['suelo']) if x.get('s')!='r' and re.search(r'solar|urban',q,re.I) else float(c['rustica_valor_miles'])*1000/float(c['rustica_parcelas']) if c['rustica_parcelas'] else va/pa)
     return v or None,0
-def parte(x): return x['pc']/100 if x.get('pc') is not None else .5 if x.get('d')=='gananciales' else 1 # de lo ganancial, la mitad
+sys.path.insert(0,os.path.dirname(os.path.abspath(__file__))); from regimen import regimen
+def parte(x,gan): # de lo ganancial, la mitad; lo heredado, lo donado y lo de una sociedad no se reparte
+    if x.get('pc') is not None: return x['pc']/100
+    return .5 if x.get('d')=='gananciales' or gan and x.get('s')!='s' and x.get('h') not in('herencia','donación') and x.get('d') not in('nuda propiedad','usufructo') and not re.search('privativ',x.get('q') or '',re.I) else 1
 for a in('congreso-15','andalucia-13','cataluna-15','historial'):
     f=R+f'/data/{a}.json'; J=json.load(open(f)); N=[0,0,0]; H=J if a=='historial' else None
     if H is not None: J=[{'n':v['n'],'docs':v['docs'],'m':{}} for v in H.values()]
     for r in J:
         for k in('cae','caf','cas','can'): r['m'].pop(k,None)
-        for d in r['docs']:
+        for ix,d in enumerate(r['docs']):
+            gan=regimen(r['docs'],ix) and not any(x.get('pc') is not None and x['pc']<100 for x in (d.get('s') or {}).get('inm') or []) # si en otros pone su %, lo que no marca es solo suyo
             for x in (d.get('s') or {}).get('inm') or []:
                 for k in('va','vt','vr'): x.pop(k,None)
                 v,real=entero(x)
                 if v is None: continue
-                x['va']=round(v*parte(x),2 if real else None)
-                if parte(x)<1: x['vt']=round(v,2 if real else None)
+                x['va']=round(v*parte(x,gan),2 if real else None)
+                if parte(x,gan)<1: x['vt']=round(v,2 if real else None)
                 if real: x['vr']=1
         if H is not None: continue
         L=[d for d in r['docs'] if d.get('s') and d['s'].get('inm') is not None]; I=L[-1]['s']['inm'] if L else []

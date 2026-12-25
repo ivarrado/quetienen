@@ -7,10 +7,10 @@ nz=lambda s:re.sub(r'\s+',' ',re.sub('[^a-z ]+',' ',unicodedata.normalize('NFD',
 F={'congreso':('congreso-15',W,'Congreso, XV legislatura'),'andalucia':('andalucia-13',A,'Andalucía, XIII legislatura'),'cataluna':('cataluna-15','https://www.parlament.cat','Cataluña, XV legislatura')}
 J={k:json.load(open(f'{R}/data/{v[0]}.json')) for k,v in F.items()}; H={}; HT=f'{R}/herramientas/historial/'
 def pon(k,r,d): H.setdefault(f"{k}/{r['id']}",{'n':r['n'],'docs':[]})['docs'].append(d)
+IGUAL={'pere lluis huguet tous':'pedro luis huguet tous'} # la misma persona, con el nombre en catalán y en castellano
 P={}
 for k,L in J.items():
-    for r in L: P.setdefault(nz(r['n']),[]).append((k,r))
-OTRO={'Mª':'María'}
+    for r in L: P.setdefault(IGUAL.get(nz(r['n']),nz(r['n'])),[]).append((k,r))
 an=json.load(open(HT+'andalucia-12.json')) if os.path.exists(HT+'andalucia-12.json') else {}
 co=json.load(open(HT+'congreso.json')) if os.path.exists(HT+'congreso.json') else {}
 for V in P.values():
