@@ -335,13 +335,13 @@ const pos = {};
 async function ruta() {
   cierra(); if (ultimo) prev = true; const hh = decodeURIComponent(location.hash.slice(1)) || '/', p = hh.split('/').filter(Boolean);
   const k = INST.find((x, i) => i && x.id === p[0]) || INST[0]; if (k !== INST[0]) p.shift();
-  if (k !== K || !D.length) { try { await carga(k); } catch (e) { console.error(e); return void ($('#main').innerHTML = '<div class="loading">No se han podido cargar los datos. Comprueba la conexión y vuelve a abrir la página.</div>'); } if ((decodeURIComponent(location.hash.slice(1)) || '/') !== hh) return; }
+  if (k !== K || !D.length) { $('#inst').value = k.id; $('#main').ariaBusy = 'true'; try { await carga(k); } catch (e) { console.error(e); $('#main').innerHTML = '<div class="loading">No se han podido cargar los datos. Comprueba la conexión.<br><button class="btn" id="otra">Volver a intentarlo</button></div>'; $('#otra').onclick = ruta; D = []; return; } finally { $('#main').ariaBusy = null; } if ((decodeURIComponent(location.hash.slice(1)) || '/') !== hh) return; }
   ({ hemiciclo, partidos, inmuebles, datos }[p[0]] || (p[0] === 'd' ? () => ficha(p[1]) : inicio))();
   if (pos[hh] && volviendo) scrollTo(0, pos[hh]); volviendo = false; ultimo = hh;
 }
-const cache = {};
+const cache = {}, V = new URL(import.meta.url).search; // la versión va en la dirección, para no mezclar ficheros viejos y nuevos
 async function carga(k) {
-  const L = cache[k.id] ||= await fetch(k.archivo).then(r => { if (!r.ok) throw r.status; return r.json(); });
+  const L = cache[k.id] ||= await fetch(k.archivo + V).then(r => { if (!r.ok) throw r.status; return r.json(); });
   K = k; FUENTE = k.fuente; D = L; porId = new Map(); ORDEN = Object.keys(PART).filter(p => D.some(r => r.pt === p)); M = TM.filter(m => !m.solo_en || m.solo_en === k.id);
   D.forEach(r => { porId.set(r.id, r); r.busca ||= [...plano(`${r.n} ${r.pt} ${r.pr} ${r.g}`).split(/[^a-z0-9]+/), plano(r.pr)]; const e = r.docs.filter(d => d.m && !d.h?.includes('dep') && d.m.dep != null); r.dif = e.length > 1 ? e.at(-1).m.dep - e[0].m.dep : null; });
   Object.assign(est, { p: '', q: '', n: 15 }); if (!M.includes(medida(est.m)) || !M.some(m => m.id === est.m)) est.m = 'cuentas'; if (hm !== 'partido' && !M.some(m => m.id === hm)) hm = 'cuentas'; if (!M.some(m => m.id === pm)) pm = 'cuentas';
@@ -352,6 +352,5 @@ addEventListener('scroll', () => { if (ultimo) pos[ultimo] = scrollY; }, { passi
 document.addEventListener('click', e => { if (e.target.closest('a[href^="#/"]')) volviendo = false; });
 history.scrollRestoration = 'manual';
 $$('[data-i]').forEach(e => e.innerHTML = ico(e.dataset.i));
-$('#inst').innerHTML = INST.map(k => `<option value="${k.id}">${k.c}</option>`).join('');
 $('#inst').onchange = e => { location.hash = '#/' + (e.target.value === INST[0].id ? '' : e.target.value); };
 addEventListener('hashchange', ruta); ruta();

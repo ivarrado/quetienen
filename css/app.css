@@ -108,3 +108,5 @@ footer{margin-top:44px;color:var(--mut);font-size:14px;border-top:1px solid var(
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 @media print{.tabs,.top,.sheet,.pick,.find{display:none}}
+
+#main[aria-busy=true]{opacity:.45;transition:opacity .15s .1s}.loading .btn{margin-top:16px}
