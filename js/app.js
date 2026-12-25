@@ -12,7 +12,7 @@ const INST = [
     lead: n => `Casas, ahorros, inversiones y préstamos que ${n} diputados catalanes declararon al Parlamento al llegar al escaño, casi todos en 2024.`,
     hemi: 'Los diputados que tienen ahora el escaño y su declaración publicada. Toca un escaño para ver de quién es.',
     sueldo: 'Lo que cobró del Parlamento en todo 2025, antes de impuestos: sueldo e indemnización para gastos.',
-    sin: n => `${n} no salen: están en el Gobierno catalán y los paga la Generalitat, entraron con 2025 ya empezado o no tienen el dato publicado.`,
+    sin: n => `${n} no salen: entraron con 2025 ya empezado o no tienen el dato publicado.`,
     que_cat: 'Suma del valor de sus inmuebles. Si solo tienen una parte, cuenta esa parte. El formulario pide el valor catastral o el precio de compra, el que sea más alto, así que no se puede comparar con el de otros parlamentos.' },
   { id: 'canarias', gr: 'Parlamentos autonómicos', l: 'Canarias', n: 'Parlamento de Canarias', c: 'Parlamento canario', an: 'desde 2023', archivo: 'data/canarias-11.json', fuente: 'https://www.parcan.es', fotos: 'fotos/canarias/', aprox: 'el Parlamento de Canarias', faltan: [{ n: 'José Bruno Ramírez Cubas', ap: 'Ramírez Cubas', pt: 'CCa', co: 'f0', id: 'jose-bruno-ramirez-cubas', pr: 'Lanzarote' }], plano: 'La forma de la sala y el sitio de cada grupo son los reales: salen de la <a href="https://www.parcan.es/informacion/salas/pleno/" target="_blank" rel="noopener">foto oficial del salón</a> y de la <a href="https://www.parcan.es/files/pub/bop/9l/2015/012/bo012.pdf" target="_blank" rel="noopener">norma de la Mesa</a>, que pone al Gobierno a un lado con sus grupos detrás y a la oposición enfrente. Arriba está la Mesa. Lo que el Parlamento no publica es la silla exacta de cada uno dentro de su grupo, así que ahí van por orden alfabético. Los vacíos son del Gobierno, de senadores o están libres.', nada: 'Sin sueldo fijo',
     lead: n => `Casas, ahorros, inversiones y préstamos que ${n} diputados canarios declararon al Parlamento de Canarias, casi todos en 2023.`,
@@ -386,7 +386,9 @@ function casaReal() { // una sola página: publican pocas cifras y todas caben a
   <li><a href="https://www.mujerhoy.com/celebrities/realeza/eduardo-diz-monje-jefe-cuarto-militar-rey-felipe-vi-amistad-20251101082448-nt.html">Eduardo Diz Monje, vía Mujer Hoy</a></li></ul></details>`);
 }
 function sueldoAnual(r, s) { // parlamentos que publican lo cobrado en el año entero
-  if (s.o === 'gov') return `<section class="sue"><div class="hd"><h2>Lo que cobra</h2></div><p class="none">Está en el Gobierno catalán: en ${s.y} no cobró nada del Parlamento. Su sueldo lo paga la Generalitat.</p></section>`;
+  if (s.o === 'gov') return `<section class="sue"><div class="hd"><h2>Lo que cobra</h2><span class="sum">${eur(s.a)} en ${s.y}</span></div>
+  <div class="panel"><ul class="nom"><li><i style="background:var(--cta)"></i><span><b>${esc(s.c)}</b><small>Lo paga la Generalitat, en vez del sueldo de diputado</small></span><span class="v">${eur2(s.a)}</span></li></ul></div>
+  <p class="note">Es la cantidad oficial de ${s.y} para ese cargo, antes de impuestos, según la <a href="https://analisi.transparenciacatalunya.cat/d/3b6m-hrxk" target="_blank" rel="noopener">tabla de retribuciones de la Generalitat</a>. Del Parlamento no cobró nada ese año.</p></section>`;
   const P = [['Sueldo', s.r, 'cta', 'Con los complementos por sus cargos'], ['Indemnización para gastos', s.i, 'veh', 'Para viajes y desplazamientos. No paga impuestos']].filter(x => x[1]);
   return `<section class="sue"><div class="hd"><h2>Lo que cobra</h2><span class="sum">${eur(s.a)} en ${s.y}</span></div>
   <div class="panel"><div class="track">${P.map(([, v, c]) => `<span style="width:${v / s.a * 100}%;background:var(--${c})"></span>`).join('')}</div>
@@ -428,7 +430,7 @@ function datosCataluna() {
   <li>El formulario no pregunta en qué provincia está cada inmueble.</li>
   <li>Del dinero en cuentas ponen solo la parte que es suya.</li></ul>
   <h2>Los sueldos</h2><p>Es lo que cada uno cobró del Parlamento en todo 2025, antes de impuestos: el sueldo con sus complementos y la indemnización para gastos. Lo publica el Parlamento cada año antes de abril.</p>
-  <p>Quien está en el Gobierno catalán no cobra del Parlamento, sino de la Generalitat, y ese sueldo aún no está aquí.</p>
+  <p>Quien está en el Gobierno catalán no cobra del Parlamento, sino de la Generalitat: es la cantidad oficial de 2025 para su cargo.</p>
   <h2>Qué falta</h2><p>El Parlamento tiene 135 escaños y aquí hay ${D.length} diputados. Los demás no tienen aún la declaración publicada o su ficha oficial da error.</p>
   <h2>Qué no se muestra</h2><p>No se muestran direcciones, matrículas, lugar de residencia ni datos de familiares.</p>
   <h2>Fotografías</h2><p>Los retratos proceden de las fichas oficiales del <a href="${FUENTE}">Parlamento de Cataluña</a>. Cada ficha enlaza al original.</p>
