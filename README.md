@@ -2,7 +2,7 @@
 
 Los bienes que declaran los políticos españoles y lo que cobran: casas, dinero en cuentas, inversiones, préstamos y sueldo.
 
-Por ahora: Congreso de los Diputados (2023 a 2026) y Parlamento de Andalucía (desde 2026).
+Por ahora: Congreso de los Diputados (2023 a 2026) Parlamento de Andalucía (desde 2026) y Parlament de Catalunya (desde 2024).
 
 **Web:** https://ivarrado.me/quetienen/
 
@@ -22,6 +22,8 @@ Por ahora: Congreso de los Diputados (2023 a 2026) y Parlamento de Andalucía (d
 El sueldo es un cálculo: las [cuantías oficiales de 2026](https://www.congreso.es/cem/regecodip) aplicadas a los cargos que tenía cada diputado según su ficha del Congreso, en 14 pagas (`herramientas/sueldos.py`). El de los miembros del Gobierno sale de las tablas del Ministerio de Hacienda.
 
 `data/andalucia-13.json` sale de las declaraciones y las nóminas que publica el [Parlamento de Andalucía](https://www.parlamentodeandalucia.es/web/guest/diputados) en la ficha de cada diputado (`herramientas/andalucia`).
+
+`data/cataluna-15.json` sale de las declaraciones y las rentas anuales de la ficha de cada diputado en [parlament.cat](https://www.parlament.cat) (`herramientas/cataluna`).
 
 No se incluyen direcciones ni nombres de familiares.
 
