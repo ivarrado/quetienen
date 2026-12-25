@@ -1,5 +1,5 @@
 import cv2,os,re,json,sys,numpy as np
-sys.path.insert(0,'/home/claude/qt'); W='/ruta/de/trabajo/work/'
+sys.path.insert(0,'/ruta/de/trabajo'); W='/ruta/de/trabajo/work/'
 from amt import amounts
 T={**json.load(open(W+'tess2.json')),**json.load(open(W+'tess3.json'))}; R={**json.load(open(W+'rec2.json')),**json.load(open(W+'rec3.json'))}
 from rapidocr_onnxruntime import RapidOCR

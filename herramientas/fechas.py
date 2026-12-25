@@ -1,5 +1,5 @@
 import json,os,re,sys
-sys.path.insert(0,'/home/claude/qt'); import ocr2
+sys.path.insert(0,'/ruta/de/trabajo'); import ocr2
 from multiprocessing import Pool
 W='/ruta/de/trabajo/work/'
 def run(a):

@@ -1,5 +1,5 @@
-import json,re,collections,unicodedata,sys
-sys.path.insert(0,'/home/claude/qt')
+import json,re,collections,unicodedata,sys,copy
+sys.path.insert(0,'/ruta/de/trabajo')
 from amt import parse,NUM,norm
 W='/ruta/de/trabajo/work/'; RAW='/ruta/de/trabajo/raw/'
 T1=json.load(open(W+'tess.json')); T=json.load(open(W+'tess2.json')); R1=json.load(open(W+'rec.json')); R=json.load(open(W+'rec2.json'))
@@ -60,7 +60,7 @@ def safe(s):
     s=FAM.sub(lambda m:(m.group(1) or '')+m.group(2),s)
     if s.isupper() and len(s)>4:
         s=s[0]+s[1:].lower()
-    return s[:160].strip(' ,(-:')
+    s=s.strip(' ,(-:'); return s if len(s)<=240 else s[:239].rsplit(' ',1)[0]+'…'
 N2={'un':1,'una':1,'dos':2,'tres':3,'cuatro':4,'cinco':5,'seis':6,'siete':7,'ocho':8,'diez':10}
 KW=[('garaje',r'garaj\w*|garag\w*|aparcam\w*|parkin\w*|parquin\w*|praking|cocher\w*|plazas? (?:de )?coche'),('trastero',r'traster\w*'),
 ('vivienda',r'viv[iv]?en?d\w*|vivend\w*|vivi?ei?nd\w*|vviend\w*|pisos?|casas?|caser[ií]\w*|apart?amen\w*|chalets?|duplex|aticos?|loft|estudios?|unifamiliar\w*|residencial|adosad\w*|bungal\w*|mobil hou\w*|propiedad horizontal|caravana|residencia|segunda vivienda|atico'),
@@ -102,6 +102,7 @@ def derecho(s):
     for k,rx in (('nuda propiedad','nuda'),('usufructo','usufru'),('derecho de superficie','superficie'),('gananciales','gana[n]?cial|consorcial|conquista'),('multipropiedad','multiprop')):
         if re.search(rx,s): return k
 def year(s,hi=2026):
+    s=re.sub(r'\b([12])\.(\d{3})\b',r'\1\2',s)
     m=re.findall(r'\b(19[3-9]\d|20[0-2]\d)\b',s)
     if m: return int(m[-1]) if int(m[-1])<=hi else None
     m=re.search(r'\b\d{1,2}[-/. ]\d{1,2}[-/. ](\d\d)\b',s)
@@ -122,6 +123,14 @@ def yf(C,p,k):
     f=C.get((p,k))
     if not f: return None
     a=year(T.get(f,'')); b=year(' '.join(x[0] for x in FEC.get(f,[]))); return b if b else a
+def CIV(t):
+    s=low(t)
+    for k,rx in (('Pareja de hecho','pareja de hecho'),('Casado','casa[dst]'),('Viudo','viud'),('Divorciado','divorc'),('Separado','separa'),('Soltero','solte')):
+        if re.search(rx,s): return k
+def REG(t):
+    s=low(t)
+    for k,rx in (('Separación de bienes',r'separa?ci|eparaci|vdepar'),('Gananciales',r'gan[a-z]*l'),('Conquistas','conquist'),('Consorcial aragonés','consorcial')):
+        if re.search(rx,s): return k
 def parse_doc(base,date):
     ty=int(base.split('_')[1]); pre=base+'__'; id2='_'.join(base.split('_')[:2])
     C={}
@@ -196,6 +205,13 @@ if __name__=='__main__':
             d=parse_doc(b,date) if b not in MANUAL else {**parse_doc(b,date),**MANUAL[b]}
             k2='_'.join(b.split('_')[:2])
             if k2 in INM: d['inm']=INM[k2]
+            if k2 in EX and not(k2=='000142_001'):
+                for kk,vv in EX[k2].items(): d[kk]=d[kk]+copy.deepcopy(vv)
+                d['fuera']=1
+            if k2=='000286_001': d['otros']=[OT('Seguro de vida',30287.48)]
+            if k2 in OBL: d['obl']=OBL[k2]
+            if k2=='000089_001': d['inm'][3].update(pc=25,h='herencia',d='nuda propiedad')
+            d['civ']=CIV(T.get(b+'__1__civil.png','')); d['reg']=REG(T.get(b+'__1__regimen.png',''))
             if b in THREE: d['falta']=True
             docs[b]=d
     json.dump(docs,open(W+'docs.json','w'),ensure_ascii=False)

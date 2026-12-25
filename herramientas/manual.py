@@ -27,3 +27,45 @@ INM={
 '000067_000':HH([('u',V,'Lleida','Lleida',2009,50,'compra'),('u',{V:1,G:1,TR:1},'Lleida','Lleida',2016,100,'compra'),('u',V,'Vila-seca','Tarragona',2005,50,'herencia','nuda propiedad')]),
 '000114_000':HH([('u',V,'Asturias','Asturias',2016,50,'compra'),('u',V,'Asturias','Asturias',2018,33.33,'herencia'),('u',V,'Asturias','Asturias',2023,50,'donación','nuda propiedad'),('u',V,'Asturias','Asturias',2023,50,'herencia'),('r',V,'Asturias','Asturias',2023,33.33,'herencia'),('r',{TE:6},'Asturias','Asturias',2023,33.33,'herencia')]),
 }
+# Bienes y deudas anotados fuera de las tablas (observaciones y "otras deudas")
+def PR(d,y,c,p): return {'d':d,'y':y,'c':c,'p':p}
+def OT(d,v): return {'d':d,'v':v,'_c':'','_e':'','_n':1}
+_S='s'
+EX={
+'000014_000':dict(inm=HH([('u',V,'Madrid','Madrid',2019,None,'compra')]+[('u',V,'Madrid','Madrid',2021,None,'compra')]*3+[('u',V,'Madrid','Madrid',2022,None,'compra')]+[('r',TE,'Granada','Granada',2017,None,'herencia','multipropiedad')]*2),pre=[PR('6- Préstamo hipotecario Santander',2022,95000,91025),PR('7- Préstamo hipotecario Santander',2021,60000,56419)]),
+'000335_000':dict(inm=HH([('u',V,'Huelva','Huelva',2001,8.33,'herencia','nuda propiedad'),('u',V,'Huelva','Huelva',2002,16.66,'herencia','nuda propiedad')])),
+'000335_002':dict(inm=HH([('u',V,'Huelva','Huelva',2001,8.33,None),('u',V,'Huelva','Huelva',2001,16.66,None)])),
+'000309_000':dict(inm=HH([('u',TE,'Castropol','Asturias',2019,1.4,'herencia'),('u',TE,'Castropol','Asturias',2000,8,'herencia'),('u',TE,'Castropol','Asturias',2016,50,'compra'),('u',TE,'Castropol','Asturias',2016,50,'compra'),('u',TE,'Castropol','Asturias',2019,8.33,'herencia'),('u',LO,'Madrid','Madrid',2000,25,'herencia')])),
+'000309_001':dict(inm=HH([('u',TE,'Castropol','Asturias',2019,2.8,'herencia'),('u',LO,'Castropol','Asturias',2019,24.99,'herencia'),('u',TE,'Castropol','Asturias',2023,25,'herencia'),('u',V,'Madrid','Madrid',2023,12.5,'herencia')])),
+'000187_000':dict(inm=HH([('u',V,'Ourense','Ourense',2023,50,'compra'),('u',V,'Pereiro de Aguiar','Ourense',2020,None,'herencia'),('r',TE,'Ourense','Ourense',2018,None,'herencia')])),
+'000056_000':dict(inm=HH([('u',V,'Valladolid','Valladolid',2022,None,'compra'),('u',G,'Valladolid','Valladolid',2023,None,'compra')])),
+'000180_000':dict(inm=HH([(_S,LO,'Murcia','Murcia',2022,None,'compra'),(_S,G,'Murcia','Murcia',2022,None,'compra'),(_S,LO,'Murcia','Murcia',2020,None,'compra'),(_S,{G:2},'Murcia','Murcia',2021,None,'compra'),(_S,G,'Murcia','Murcia',2021,None,'compra')]),veh=[{'d':'Range Rover Velar (propiedad de su sociedad)','y':2023}]),
+'000081_000':dict(inm=HH([('u',TR,'Ciudad Real','Ciudad Real',2011,50,'compra')])),
+'000081_002':dict(inm=HH([('u',TR,'Ciudad Real','Ciudad Real',2011,50,'compra')])),
+'000229_000':dict(inm=HH([('u',V,'Las Palmas','Las Palmas',2020,None,'herencia'),('u',G,'Las Palmas','Las Palmas',2020,None,'herencia'),('u',V,'Madrid','Madrid',2021,50,'compra')])),
+'000269_000':dict(inm=HH([('r',TE,'Calanda','Teruel',None,50,'herencia'),('r',TE,'Calanda','Teruel',None,50,'herencia')])),
+'000272_000':dict(inm=HH([(_S,LO,'A Coruña','A Coruña',2020,25,'herencia'),(_S,V,'A Coruña','A Coruña',2020,25,'herencia'),(_S,V,'A Coruña','A Coruña',2020,25,'herencia'),(_S,LO,'A Coruña','A Coruña',2020,25,'herencia'),(_S,LO,'A Coruña','A Coruña',2020,25,'herencia'),(_S,{G:4},'A Coruña','A Coruña',2020,25,'herencia'),(_S,G,'A Coruña','A Coruña',2020,25,'herencia'),(_S,V,'Cacabelos','León',2020,25,'herencia'),(_S,LO,'Cacabelos','León',2020,25,'herencia'),(_S,TE,'Cacabelos','León',2020,25,'herencia'),(_S,{TE:8},'Laracha','A Coruña',2020,25,'herencia'),(_S,TE,'Miño','A Coruña',2020,25,'herencia'),(_S,{'otro':2},'Cambre','A Coruña',2020,25,'herencia'),(_S,TE,'Cambre','A Coruña',2020,25,'herencia')])),
+'000110_000':dict(inm=HH([('u',{V:1,G:2},'Valencia','Valencia',None,50,None,'gananciales')])),
+'000109_000':dict(inm=HH([('u',V,'Salamanca','Salamanca',1991,12.5,'herencia','nuda propiedad')])),
+'000041_000':dict(otros=[OT('Plan de pensiones Universidad de Vigo',9035),OT('Seguro de vida Colegio de Economistas',19437),OT('Seguro de vida AXA',120000)]),
+'000041_002':dict(otros=[OT('Plan de pensiones Universidad de Vigo',11818.07),OT('Seguro de vida Colegio de Economistas',19437),OT('Seguro de vida Generali',120000)]),
+'000009_000':dict(otros=[OT('Plan de pensiones del Congreso (aportación de la institución)',15726.26),OT('Plan de pensiones del Congreso (aportación personal)',8000)]),
+'000003_000':dict(pre=[PR('Cuotas pendientes de un vehículo',None,None,1357.26)]),
+'000042_000':dict(pre=[PR('Retenciones de obra por devolver al contratista',None,None,8500)]),
+'000094_000':dict(pre=[PR('Deuda con una sociedad de estudios jurídicos',None,None,78384.44)]),
+'000117_000':dict(pre=[PR('Financiera Sofinco, compra de vehículo',None,None,34225)]),
+'000192_000':dict(pre=[PR('Financiación de vehículo, VW Finance',2020,14000,None)]),
+'000308_000':dict(pre=[PR('Préstamo personal en Bankinter',2023,15700,15700)]),
+'000361_000':dict(pre=[PR('Carta de deuda Convisur',None,None,12000)]),
+'000361_001':dict(pre=[PR('Carta de deuda Convisur',None,None,1000)]),
+}
+OBL={'000009_000':['Pensión de alimentos y pensión compensatoria'],'000068_002':['Renting de un Ford Puma, 396,35 € al mes'],'000073_000':['Pensión de alimentos, 607,58 € de media'],'000073_002':['Pensión de alimentos, 607,58 € de media'],
+'000090_000':['Pensión de alimentos, 7.200 € al año'],'000090_002':['Pensión de alimentos, 7.200 € al año'],'000092_000':['Pensión de alimentos'],'000117_000':['Pensión de alimentos, 1.500 € al mes'],'000192_001':['Pensión de alimentos'],
+'000221_000':['Pensión de alimentos, 15.600 € al año','Alquiler de una vivienda en Almería, 10.710 € al año'],'000246_000':['Aval a una sociedad participada: 45.000 € concedidos y 36.060,73 € pendientes','Aval a una sociedad participada: 73.000 € concedidos y 50.439,76 € pendientes'],
+'000281_000':['Pensión fijada por sentencia de divorcio, 760 € al mes'],'000147_000':['Carga sobre un piso en Madrid: un alquiler que data de 1960'],'000377_000':['Financiación de un vehículo con Volkswagen Bank, firmada en octubre de 2021']}
+# observaciones que se resumen (ya convertidas en bienes, o con datos de otras personas)
+OBSM={'000014_000':None,'000335_000':None,'000335_002':None,'000309_000':None,'000309_001':None,'000187_000':None,'000056_000':None,'000180_000':None,'000081_000':None,'000081_002':None,'000229_000':None,'000269_000':None,'000272_000':None,'000041_000':None,'000041_002':None,'000009_000':None,'000094_000':None,'000286_001':None,
+'000110_000':'Al estar en régimen de gananciales incluye el 50 % del domicilio familiar, una vivienda con dos plazas de garaje en Valencia.',
+'000142_000':'Dos vehículos, un Mercedes 180 CDI y un BMW 118d, los compró él y los tiene cedidos a sus hijos.',
+'000143_002':'Tiene desde el 29-12-2020 un plan leasing de un Peugeot 508 con opción a compra hasta el 31-12-2024. En el saldo de los depósitos se incluye también dinero de su cónyuge, por estar en gananciales.',
+'000049_002':'Declaración final por cese. Me remito a mi última declaración presentada.','000084_001':'El resto de lo declarado nos remitimos a la anterior declaración.'}

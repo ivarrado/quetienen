@@ -11,7 +11,7 @@ def clean(d):
         keep=[]
         for x in d[k]:
             t=' '.join(str(x.get(q) or '') for q in('_c','c','d','l'))
-            if RX.search(t) or re.search(r'^ *error|se vendi|igual que el|me remito',t,re.I): rem.add(k)
+            if RX.search(t) or re.search(r'^ *error|se vendi|igual que el|me remito|ya no es de mi propiedad',t,re.I): rem.add(k)
             else: keep.append(x)
         d[k]=keep
     if d['dep'] and RX.search(d['dep']['_d']+' '+d['dep']['d']) : rem.add('dep'); 

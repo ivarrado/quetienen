@@ -1,6 +1,7 @@
 import json,re,collections,copy,unicodedata,sys
-sys.path.insert(0,'/home/claude/qt')
+sys.path.insert(0,'/ruta/de/trabajo')
 from merge import *
+from build import safe as SAFE
 O=json.load(open('/ruta/de/trabajo/raw/ods15.json'))
 REP=set(map(int,"1,2,4,9,10,11,15,21,24,25,26,27,28,29,35,38,45,47,48,50,52,53,55,60,61,62,63,64,65,67,70,72,73,78,82,89,93,94,95,96,97,103,104,107,109,110,111,112,114,116,117,118,120,121,123,124,128,130,132,136,139,140,142,148,153,158,159,160,161,164,165,167,168,173,178,180,184,185,187,188,193,194,195,196,199,202,206,208,209,211,214,216,217,218,221,224,229,231,232,233,236,238,239,241,243,245,246,248,249,252,253,256,257,258,263,270,275,277,281,282,283,284,287,291,293,294,299,303,307,309,310,312,314,315,316,317,318,319,320,324,331,334,338,339,344,345,346,347,349,351,354,363,370,373,377,388,389,390,398,400".split(',')))
 na=lambda s:''.join(c for c in unicodedata.normalize('NFD',s) if unicodedata.category(c)!='Mn')
@@ -50,7 +51,7 @@ def doc_out(d):
     o={}
     o['inm']=[]
     for x in d['inm']:
-        p,l=place(x); o['inm'].append({k:v for k,v in {'t':x['t'],'p':p,'l':l,'y':x['y'],'pc':x['pc'],'h':x['h'],'d':x['d'],'s':x['s'] if x['s']!='u' else None}.items() if v is not None})
+        p,l=place(x); o['inm'].append({k:v for k,v in {'t':x['t'],'p':p,'l':l,'y':x['y'],'pc':x['pc'],'h':x['h'],'d':x['d'],'s':x['s'] if x['s']!='u' else None,'q':det(x)}.items() if v is not None})
     o['val']=[{'d':desc(x['d'],'val'),'v':x['v']} for x in d['val'] if not (ONLYNUM.match(x['d']) and x['v'] is None)]
     o['otros']=[]
     for x in d['otros']:
@@ -73,6 +74,27 @@ def doc_out(d):
     o['irpf']=d['irpf']
     if d.get('part'): o['part']=desc(d['part'],'val')
     return o
+exec(open('/ruta/de/trabajo/manual.py').read())
+KEEP=re.compile(r'\bm2\b|hect[aá]rea|\bha\b|valor (catastral|mercado|decl)|ruinas|reconstruir|en alquiler|playa|en construcci|\brural\b|moto\b|hotel|olivar|olivos|vi[ñn]edo|monte|huert|naranjo|regad[ií]o|secano|pastos|encinar|pante[oó]n|chalet|d[uú]plex|[aá]tico|loft|corral|concesi[oó]n|superficie|sociedad|comunidad|portería|agr[ií]cola',re.I)
+def det(x):
+    t=x.get('_c') or ''; t=re.sub(r'\(?\b\d{5}\b\)?','',t)
+    if len(t)<6 or not KEEP.search(t) or re.search(r'U\.ULU|laiasikal|pol[ií]gono \d|poligono:? \d|vivienda habitual|domicilio|me remito|madre|padre|hermano',t,re.I): return None
+    t=desc(SAFE(t),'val'); return t if len(t)>=6 and KEEP.search(t) else None
+BOI=re.compile(r'vend|cancel|pr[eé]stamo|venta|adquis|herencia|incremento|corrig|precio|cuenta de',re.I)
+PROPER='Madrid Murcia Valencia Toledo Salamanca Zaragoza Asturias Castropol Sanxenxo Hita Guadalajara Badalona Bailén Cambrils IRPF PSOE BMW Congreso'.split()
+def obs(d,k2):
+    if k2 in OBSM: return OBSM[k2]
+    s=d['obs']
+    if len(re.sub(r'\W','',s))<8 or re.fullmatch(r'\W*(ninguna|declaraci[oó]n fin de legislatura.*)\W*',s,re.I): return None
+    if RX.search(s) and len(s)<170 and not BOI.search(s): return None
+    if re.search(r'actualizaci[oó]n de la declaraci[oó]n inicial\W*$|sustituye a la|reemplaza a la',s,re.I): return None
+    up=sum(c.isupper() for c in s)/max(1,sum(c.isalpha() for c in s))
+    if up>.6:
+        s=s.lower()
+        for w in PROPER: s=re.sub(rf'\b{w}\b',w,s,flags=re.I)
+        s=re.sub(r'(^|[.:] +)([a-záéíóúñ])',lambda m:m.group(1)+m.group(2).upper(),s)
+    s=re.sub(r'\b\d{4}[ -]?[BCDFGHJKLMNPRSTVWXYZ]{3}\b','',s); s=re.sub(r'\s+',' ',s).strip(' -*'); 
+    return s+('' if s[-1] in '.!?' else '.')
 ADD={('000338_001','inm'),('000338_001','pre'),('000297_001','inm'),('000167_001','veh'),('000167_001','inm'),('000179_001','veh'),('000084_001','inm'),('000192_001','inm'),('000328_001','inm'),('000204_001','veh'),('000373_001','otros'),('000109_001','inm'),('000132_001','inm'),('000130_002','inm'),('000139_001','inm')}
 S2=('inm','val','otros','veh','pre','dep','irpf')
 def units(l,only=None): return sum(n for x in l for t,n in x['t'].items() if only is None or t==only)
@@ -80,6 +102,13 @@ def metr(s):
     inv=[x['v'] for x in s['val'] if x['v']]+[x['v'] for x in s['otros'] if x['v'] and not x.get('n')]
     return {'dep':s['dep']['v'] if s['dep'] else None,'inv':round(sum(inv),2) if inv else None,'deu':round(sum(x.get('p') or 0 for x in s['pre']),2) if any(x.get('p') for x in s['pre']) else None,
             'inm':units(s['inm']),'viv':units(s['inm'],'vivienda'),'veh':len(s['veh']),'irpf':s['irpf']}
+import os
+ECO={}
+if os.path.exists('/ruta/de/trabajo/eco.txt'):
+    for p in open('/ruta/de/trabajo/eco.txt').read().strip().split(';'):
+        c,l=p.split(':'); ECO[int(c)]=[]
+        for u in filter(None,l.split(',')):
+            n,v,g,f=u.split('_'); ECO[int(c)].append({'f':f'{f[:4]}-{f[4:6]}-{f[6:]}','u':f'/docacteco/leg15/{int(n):06d}/{int(n):06d}_{v}_e_{int(g):07d}_{f}.pdf'})
 out=[]; slugs=set(); log=[]
 for x in sorted(I,key=lambda x:x['c']):
     os_=sorted(P[key(x['name'])],key=lambda o:iso(o['FECHAALTAENGRUPOPARLAMENTARIO']) or ''); o=os_[-1]
@@ -90,6 +119,13 @@ for x in sorted(I,key=lambda x:x['c']):
     if o['FORMACIONELECTORAL'] not in PART and o['FORMACIONELECTORAL']!='PSOE': r['fe']=o['FORMACIONELECTORAL'].replace('Psde','PSde')
     if iso(o['FECHABAJA']) in('2026-10-06','2026-12-23'): r['fin']=1
     if x['c'] in REP: r['xvi']=1
+    bio=re.sub(r'[ \t]+',' ',o.get('BIOGRAFIA') or '').strip(); bio=[re.sub(r'\s+',' ',l).strip(' .;') for l in re.split(r'\s*\n\s*|(?<=[a-záéíóú0-9)]{3})\.\s+(?=[A-ZÁÉÍÓÚ])|\s{2,}',bio)]; bio=[l for l in bio if len(l)>2 and not re.match(r'(reside|vive en|domicili)',l,re.I)]
+    # fuera: nombres de familiares y lugar donde vive la familia
+    bio=[re.sub(r'\s*\.?\s*(Residente en|Residencia familiar en|residente en) [^.]*$','',l) for l in bio if not re.search(r'^(Actualmente reside|(Padre|Madre) de [A-ZÁÉÍÓÚ])',l)]
+    fam=lambda l: len(l)<75 and re.match(r'(casad|solter|divorciad|viud|separad|padre|madre|sin hijos|está casad|(un|una|dos|tres|cuatro|cinco|seis|\d) (hij|niñ))',l,re.I) is not None and not re.search(r'licenciad|abogad|empresari|senador|diputad|maestr|ingenier',l,re.I)
+    bio=sorted(bio,key=fam)  # primero la trayectoria
+    if bio: r['bio']=bio
+    if ECO.get(x['c']): r['eco']=ECO[x['c']]
     st=None; src={}
     for fe,u in x['docs']:
         b=u.split('/')[-1][:-4]; d=D[b]; k2='_'.join(b.split('_')[:2]); e={'f':iso(fe),'t':d['tipo'],'u':u}
@@ -119,8 +155,19 @@ for x in sorted(I,key=lambda x:x['c']):
                     new[k]=v
                     if oh: bl.append(k)
                     src[k]=len(r['docs'])
+        if k2=='000187_002': new['inm']=[y for y in new['inm'] if y.get('l')!='Sanxenxo']
+        if k2=='000198_002': new['inm']=[y for y in new['inm'] if not(y.get('p')=='Murcia' and 'vivienda' in y['t'])]
+        if k2=='000108_002': i0=[i for i,y in enumerate(new['inm']) if 'terreno' in y['t']][0]; new['inm']=new['inm'][:i0]+new['inm'][i0+1:]
+        if k2=='000235_002': new['pre']=[]; new['dep']={'d':'Cuentas corrientes o de ahorro','v':95000.0}; her=[h for h in her if h not in('pre','dep')]
+        if b.startswith('000136_001_e') and b.endswith('20260319'): new['inm']=[y for y in st['inm'] if y.get('p')!='Baleares']
         st=new
         e['ren']=so['ren']
+        ob=obs(d,k2)
+        if ob: e['ob']=ob
+        if d.get('obl'): e['obl']=d['obl']
+        if d.get('fuera'): e['fu']=1
+        for q in('civ','reg'):
+            if d.get(q): e[q]=d[q]
         if so.get('part'): st['part']=so['part']
         e['s']={k:copy.deepcopy(st[k]) for k in S2}; e['m']=metr(st)
         if st.get('part'): e['s']['part']=st['part']
@@ -134,7 +181,7 @@ for x in sorted(I,key=lambda x:x['c']):
     if r['docs'][-1].get('r'): r['pend']=1
     out.append(r)
 json.dump(out,open('/ruta/de/trabajo/site/full.json','w'),ensure_ascii=False,separators=(',',':'))
-import os; print(len(out),os.path.getsize('/ruta/de/trabajo/site/full.json')//1024,'KB'); print(collections.Counter(r['pt'] for r in out)); print('finales',sum(1 for r in out if r.get('fin')),collections.Counter(r['pt'] for r in out if r.get('fin')))
+print(len(out),os.path.getsize('/ruta/de/trabajo/site/full.json')//1024,'KB'); print(collections.Counter(r['pt'] for r in out)); print('finales',sum(1 for r in out if r.get('fin')),collections.Counter(r['pt'] for r in out if r.get('fin')))
 import statistics as s
 for k in('dep','inv','deu','inm','viv','veh','irpf'):
     v=[r['m'][k] for r in out if r['m'][k] is not None]; print(k,len(v),'mediana',s.median(v),'suma',round(sum(v)))
