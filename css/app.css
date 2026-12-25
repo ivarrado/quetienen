@@ -139,6 +139,7 @@ html{overflow-x:clip}main::before{content:"";display:block;height:var(--alto,0);
 @media (min-width:820px){.top{grid-template-columns:1fr minmax(0,460px) 1fr;justify-items:stretch;align-items:center;max-width:1080px;margin:0 auto;padding:18px 28px 12px}.brand{justify-self:start}
 #elige{margin:auto;border-radius:28px;padding:0 28px 28px}#elige header{margin:0 -28px;padding:22px 28px 12px}#elige ul{grid-template-columns:repeat(3,1fr)}#elige a:hover{outline:3px solid var(--brand);outline-offset:2px}}
 @media (max-width:360px){.cambia em{font-size:0}}
+@media (min-width:820px){.tabs{max-width:none;margin:0;padding:0 max(24px,calc(50% - 516px))}}
 /* temas: los escribe herramientas/temas.py */
 [data-inst=congreso]{--bg:#f2f6fd;--card:#ffffff;--ink:#101a2d;--mut:#4d586c;--line:#d5deee;--soft:#e4edfb;--brand:#123e8c;--brand-ink:#ffffff;--brand-soft:#d5e4fd;--r1:#cce0fc;--r2:#95bdf8;--r3:#5492ec;--r4:#2463bd;--r5:#0f366d;--hero:#12336b;--hero-ink:#ffffff;--bandera:linear-gradient(#c60b1e 0% 25%,#ffc400 25% 75%,#c60b1e 75% 100%);--alto:12px;--r0:#d2d6de}
 @media (prefers-color-scheme:dark){[data-inst=congreso]{--bg:#0b1423;--card:#162034;--ink:#eaeff7;--mut:#a1abbe;--line:#303d55;--soft:#212e45;--brand:#8fb4ff;--brand-ink:#0b1423;--brand-soft:#263a5f;--r1:#213d66;--r2:#2f5da0;--r3:#4b88e2;--r4:#88b6fa;--r5:#d6e6fe;--r0:#353b45}}
