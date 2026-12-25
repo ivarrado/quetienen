@@ -38,12 +38,12 @@ const ORDEN = Object.keys(PART);
 let D = [], porId = new Map();
 const M = [
   { id: 'cuentas', t: 'Dinero en cuentas', i: 'cuenta', c: 'cta', g: r => r.m.dep, eje: 'dinero', cortes: [10e3, 30e3, 60e3, 150e3], que: 'Saldo de cuentas y depósitos según su última declaración con ese dato.' },
+  { id: 'sueldo', t: 'Sueldo al año', i: 'ingreso', c: 'cta', g: r => r.su.a, eje: 'dinero', ex: true, cortes: [65e3, 90e3, 100e3, 125e3], que: 'Lo que le corresponde cobrar al año antes de impuestos: sueldo base, complementos por sus cargos e indemnización para gastos, con las cuantías oficiales de 2026 y 14 pagas. Quien está en el Gobierno cobra el sueldo de su cargo en vez del de diputado.' },
   { id: 'inversiones', t: 'Inversiones', i: 'inversion', c: 'inv', g: r => r.m.inv, eje: 'dinero', cortes: [10e3, 40e3, 100e3, 300e3], que: 'Acciones, fondos, planes de pensiones, participaciones en empresas y otros bienes con valor. No incluye rentas ni seguros de vida.' },
   { id: 'viviendas', t: 'Viviendas', i: 'vivienda', c: 'inm', g: r => r.m.viv, u: ['vivienda', 'viviendas'], eje: 'cuenta', cortes: [0, 1, 2, 4], que: 'Casas y pisos declarados, también cuando solo tiene una parte.' },
   { id: 'inmuebles', t: 'Todos los inmuebles', i: 'otro', c: 'inm', g: r => r.m.inm, u: ['inmueble', 'inmuebles'], eje: 'cuenta', cortes: [0, 2, 4, 9], que: 'Viviendas, garajes, trasteros, locales y fincas, también cuando solo tiene una parte o son de una sociedad suya. Una herencia repartida entre hermanos puede sumar muchas fincas pequeñas.' },
   { id: 'deudas', t: 'Préstamos pendientes', i: 'deuda', c: 'deu', g: r => r.m.deu, eje: 'dinero', cortes: [25e3, 75e3, 150e3, 300e3], que: 'Lo que falta por pagar de hipotecas y otros préstamos.' },
   { id: 'irpf', t: 'IRPF pagado', i: 'irpf', c: 'veh', g: r => r.m.irpf, eje: 'dinero', cortes: [8e3, 15e3, 20e3, 30e3], que: 'Cuota del IRPF del año anterior a la declaración. Si es negativa, le devolvieron dinero.' },
-  { id: 'sueldo', t: 'Sueldo al año', i: 'ingreso', c: 'cta', g: r => r.su.a, eje: 'dinero', ex: true, cortes: [65e3, 90e3, 100e3, 125e3], que: 'Lo que le corresponde cobrar al año antes de impuestos: sueldo base, complementos por sus cargos e indemnización para gastos, con las cuantías oficiales de 2026 y 14 pagas. Quien está en el Gobierno cobra el sueldo de su cargo en vez del de diputado.' },
   { id: 'crece', t: 'Más ahorro que en 2023', i: 'sube', c: 'cta', g: r => r.dif, eje: 'dinero', solo: true, signo: true, que: 'Diferencia entre el saldo de cuentas de su primera y su última declaración. Puede deberse a una herencia, una venta o un cambio en lo que incluye.' },
 ];
 const medida = id => M.find(m => m.id === id) || M[0];
@@ -67,7 +67,7 @@ function inicio() {
     <div class="fact"><b>${Math.round(dos / D.length * 100)} %</b><span>declara dos viviendas o más</span></div>
     <div class="fact"><b>${Math.round(deuda / D.length * 100)} %</b><span>está pagando una hipoteca u otro préstamo</span></div>
   </div>
-  <section style="margin-top:0"><h2>Quién declara más</h2><div id="rk"></div></section>`);
+  <section style="margin-top:0"><h2>Quién tiene más y quién gana más</h2><div id="rk"></div></section>`);
   buscador(); ranking();
 }
 function ranking() {
