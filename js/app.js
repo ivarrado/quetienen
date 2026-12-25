@@ -49,7 +49,7 @@ const medida = id => M.find(m => m.id === id) || M[0];
 const valor = (m, v, largo) => v == null ? 'No declara' : m.u ? plural(v, ...m.u) : (m.signo && v > 0 ? '+' : '') + (largo ? eur(v) : corto(v));
 
 const ini = r => { const n = r.n.split(' '), a = r.ap.replace(/^(de |del |la |las |los )+/i, ''); return (n[0][0] + a[0]).toUpperCase(); };
-const av = r => `<span class="av" style="background:${PART[r.pt]}" aria-hidden="true">${ini(r)}</span>`;
+const av = r => `<span class="av" style="background:${PART[r.pt]}" aria-hidden="true">${ini(r)}<img src="fotos/${r.co}.jpg" alt="" loading="lazy" decoding="async" onerror="this.remove()"></span>`;
 const sub = r => `${esc(r.pt)}, ${esc(r.pr)}`;
 const est = { m: 'cuentas', p: '', q: '', asc: false, n: 15 };
 
@@ -258,6 +258,7 @@ function datos() {
   <li>Si alguien escribió «me remito a la declaración anterior», se mantiene lo que había declarado y se avisa.</li></ul>
   <h2>Qué falta</h2><p>La XVI Legislatura empezó el 23 de diciembre de 2026 y sus declaraciones aún no estaban publicadas al hacer esta web. ${p} diputados que repiten dejaron como declaración final esa misma, así que se añadirá cuando salga.</p>
   <h2>Qué no se muestra</h2><p>No se muestran direcciones ni nombres de familiares, aunque aparezcan en algún documento: son personas que no tienen un cargo público.</p>
+  <h2>Fotografías</h2><p>Los retratos oficiales de la XV Legislatura son del <a href="${FUENTE}/es/busqueda-de-diputados">Congreso de los Diputados</a> e incluyen fotografías de Verónica Povedano y Eulogio Valdenebro Manso. Las copias proceden de <a href="https://github.com/MarcoAnarmo/CongresoAbierto/tree/4eaaa9fecefeec6be2827db1565c233d87079f52/data/fotos">Congreso Abierto</a> (4 de octubre de 2026) y <a href="https://makespainmakesense.es/politicos/">Make Spain Make Sense</a> (11 de noviembre de 2026). Actualizamos esta colección el 25 de diciembre de 2026.</p>
   <h2>Descargar</h2><p>Puedes usar los datos libremente citando la fuente: Congreso de los Diputados, elaboración de quetienen.</p><p><button class="btn" id="csv">Descargar tabla (CSV)</button><a class="btn sec" href="${INSTITUCION.archivo}" download>Datos completos (JSON)</a></p>
   <h2>¿Ves un error?</h2><p>Escribe a <a href="mailto:yo@ivarrado.me?subject=Error%20en%20quetienen">yo@ivarrado.me</a> con el nombre del diputado y lo que no cuadra.</p></div>`);
   $('#csv').onclick = () => {
