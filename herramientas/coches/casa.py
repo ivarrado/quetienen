@@ -4,7 +4,11 @@ T=json.load(open('tabla.json')); Q='../../'
 def N(x): x=unicodedata.normalize('NFD',x).encode('ascii','ignore').decode().upper(); return re.sub(r'\s+',' ',re.sub(r'[^A-Z0-9 ]',' ',re.sub(r'(?<=[A-Z0-9])[-.](?=[A-Z0-9])','-',x).replace('-','' if 0 else ' '))).strip()
 ALIAS=[(r'VOLKS ?WAGEN|WOLKS ?WAGEN|VOLSWAGEN|VOLSKWAGEN|VOLKSWAGUEN|WOLSWAGEN|VOLWAGEN|\bVW\b','VOLKSWAGEN'),(r'MERCEDES ?BENZ|MERCERDES|MERCEDES','MERCEDES'),(r'HYUNDAY|HYUNDAI|HIUNDAI|HYUNDI','HYUNDAI'),(r'PEUGEOT|PEUGOT|PEUGEUT','PEUGEOT'),(r'PORSHE|PORSCHE','PORSCHE'),(r'CINTROEN|CITROEN','CITROEN'),(r'RENAULT?\b|RENAULT','RENAULT'),(r'BMW ?(?=X\d|\d|I\d|S)|BMW','BMW '),(r'\bRANGE ROVER|LAND ROVER RANGE(?: ROVER)?','LAND ROVER RANGE ROVER'),(r'OPEL','OPEL '),(r'SSANGYONG','SSANYONG'),(r'\bGLA\b','GLA'),(r'\bMINI\b(?! MOTO)|MINI ?COOPER','MINI COOPER'),(r'SKODA','SKODA'),(r'ALFA ?ROMEO','ALFA ROMEO'),(r'SPORTVAN','GOLF SPORTSVAN'),(r'GRAN PICASSO|XARA PICASSO|SXARA','XSARA PICASSO'),(r'BEATLE','BEETLE'),(r'CLIO HIBRIDO|^CLIO','RENAULT CLIO'),(r'COROLA','COROLLA'),(r'X TRAUL','X TRAIL'),(r'C3 AIRCROSS$','CITROEN C3 AIRCROSS')]
 MOTO=re.compile(r'\bMOTO|MOTICIC|CICLOMOTOR|SCOOTER|VESPA|KYMCO|KYMKO|\bSYM\b|HARLEY|YAMAHA|KAWASAKI|DUCATI|PIAGGIO|TRIUMPH|APRIL|DERBI|BENELLI|ENFIELD|HUSQVARNA|\bKTM\b|MONTESA|BULTACO|OSSA|LAMBRETTA|VOGE|BRIXTON|SUPERDINK|\bCBR|\bCB ?\d|FORZA|\bPCX|\bSH ?\d|VAN VAN|BURGMAN|V STROM|ROAD GUIDE|SOFTAIL|SPORTSTER|\bGS\b|R ?1[12]\d0|F ?[78]00|C ?400|C ?650|\d{2,4} ?CC\b|TRICITY|XMAX|X MAX|NMAX|TMAX|T MAX|TRACER|MT ?0|INTEGRA|TRANSALP|AFRICA TWIN|HONDA (?:NC|CB|SH|SCOOP|VISION|VFR|HORNET|SILVER|DEAUVILLE|SHADOW|VARADERO)')
-OTRO=re.compile(r'BARCO|EMBARC|VELERO|TRACTOR|CARAVANA|REMOLQUE|MOBILE HOME|QUAD|\bATV\b|LANCHA|QUICKSILVER|SESSA|SEA REAY|HURTAN|JENAU|JOHN DEERE|SAME SILVER|ZODIAC')
+BARCO=re.compile(r'BARCO|EMBARC|VELERO|LANCHA|QUICKSILVER|SESSA|SEA REAY|SEA RAY|JENAU|JEANNEAU|ZODIAC|BAVARIA')
+OTRO=re.compile(r'TRACTOR|CARAVANA|REMOLQUE|MOBILE HOME|QUAD|\bATV\b|JOHN DEERE|SAME SILVER|CAMPER|BENIMAR')
+# erratas y formas raras de escribir el modelo
+FIX=[(r'Q?G?ASHG?Q?A[IL]\b','QASHQAI'),(r'^TTOY','TOY'),(r'COUNTRY MAN','COUNTRYMAN'),(r'\bWW UP','VOLKSWAGEN UP'),(r'^M\. ?GLA','MERCEDES GLA'),(r'RAVA\b','RAV4'),(r'I-?X35','IX35'),(r'HYUNDAI 110','HYUNDAI I10'),(r'AIGO','AYGO'),(r'TOYOTA LC ?250','TOYOTA LAND CRUISER 250'),(r'TRASFER','TRANSPORTER'),
+ (r'BMW 1\.8 ?D','BMW 118 D'),(r'AUDI 4\.? ?1','AUDI A4 1'),(r'AUDI 3\b','AUDI A3'),(r'SMART TWO','SMART FORTWO'),(r'FOUR FOR\b','FORFOUR'),(r'HYUNDAI!? FASTBACK','HYUNDAI I30 FASTBACK'),(r'^DS ?7','DS DS 7')]
 def toks(x,b):
     x=N(x); 
     if b=='BMW': x=re.sub(r'\b(\d{3}) (I|D|E|DA|IA|XD|TD|CI)\b',r'\1\2',x); x=re.sub(r'\bX ?(\d)\b',r'X\1',x); x=re.sub(r'\b(?:SERIE|SERIES|S) ?(\d)\b',r'SERIE\1',x)
@@ -15,19 +19,24 @@ def toks(x,b):
     if b=='MITSUBISHI': x=x.replace('SPACE STAR','SPACESTAR')
     return x.split()
 B=collections.defaultdict(list)
-for b,m,a,f,mo,cv,p in T: B[N(b)].append((toks(m,N(b)),a,f,p,m))
+for b,m,a,f,mo,cv,p in T:
+    k=toks(m,N(b)); k=k[1:] if len(k)>1 and k[0]==N(b) else k # «MAZDA 2 1.3», «DS 7 …»
+    B[N(b)].append((k,a,f,p,m))
 FA={b:collections.Counter(r[0][0] for r in L if r[0]) for b,L in B.items()}
 CARO=re.compile(r'AMG|MAYBACH|\bRS ?\d|\bS[3-8]\b|\bM[2-8]\b|M[345]0|\bSVR\b|\bSV\b|BRABUS|TURBO S|PLAID|W12|\bR\b|\bN\b|GTI|CUPRA|ABARTH|\bV8\b|POLESTAR|FIRST ED',re.I)
-NO={'Range rover 3.2'} # no hay ninguna versión así: no se sabe cuál es
+NO={'Range rover 3.2','Vehiculo toyota lc 250'} # la tabla no tiene esa versión
 def precio(d,y):
     if d in NO or re.search(r'\b7?19[5-9]\d\b',d): return None,'coche',None,None # clásicos: el precio de nuevo no dice nada
     a=[int(k) for k in re.findall(r'(?<![\d.])(20[0-2]\d)(?!\d)',d)]; y=min(a) if a and min(a)<=2026 else y
+    for a,c in FIX: d=re.sub(a,c,d,flags=re.I)
     x=N(d)
     for a,c in ALIAS: x=re.sub(a,' '+c+' ',x,count=1)
     x=re.sub(r'\s+',' ',x).strip(); b=next((k for k in sorted(B,key=len,reverse=True) if re.search(rf'\b{re.escape(k)}\b',x)),None)
+    if BARCO.search(x): return None,'barco',None,None
     if OTRO.search(x): return None,'otro',None,None
+    if b=='PIAGGIO' or 'PIAGGIO' in x: return 'PIAGGIO','moto',None,None
     if MOTO.search(x) and not (b and b not in('BMW','HONDA','SUZUKI','PEUGEOT') and not re.search('MOTO|SCOOTER|CICLOM',x)): return b,'moto',None,None
-    if not b: return None,'?',None,None
+    if not b: return None,'coche',None,None # «coche», «turismo», sin marca
     v=[t for t in toks(x.replace(b,' ',1),b) if t not in {'MARCA','MODELO','VEHICULO','AUTOMOVIL','AUTO','TURISMO','COCHE','COLOR','PARTICULAR','USADO','SEGUNDA','MANO','PROPIO','CLASICO','TODOTERRENO','SUV'}]; L=B[b]; f=None
     if b=='BMW':
         s=next((t for t in v if re.match(r'SERIE\d$|\d{3}[A-Z]*$|X\d$|Z\d$|I\d$|M\d$|IX\d?$',t)),None)
@@ -47,7 +56,7 @@ def precio(d,y):
         if b=='LEXUS' and v and not set(v)&set(FA[b]):
             z=next((k for t in v for k in FA[b] if k[:2]==t[:2] and len(t)<=5),None)
             if z: v=[z]+v
-        C=[t for t in v if t in FA[b] and FA[b][t]>=1 and not (len(t)==1 and b!='MERCEDES')]
+        C=[t for t in v if t in FA[b] and FA[b][t]>=1 and not (len(t)==1 and b not in('MERCEDES','MAZDA','OMODA','DS'))]
         if C:
             t=C[0]; f=lambda r:r[0][0]==t; fam=t.title() if len(t)>3 and t.isalpha() else t
             if b in('TOYOTA',) and t=='LAND': fam='Land Cruiser'
@@ -66,7 +75,7 @@ if __name__=='__main__':
             L=[d for d in r['docs'] if d.get('s')]
             for x in (L[-1]['s'].get('veh',[]) if L else []):
                 b,t,p,fa=precio(x['d'],x.get('y')); 
-                if t=='coche' and not p or t=='?': sin.append(x['d'][:50])
+                if t=='coche' and not p: sin.append(x['d'][:50])
                 O.append({'k':k,'i':r['id'],'d':x['d'],**({'y':x['y']} if x.get('y') else {}),**({'v':x['v']} if x.get('v') else {}),'c':t,**({'b':b} if b else {}),**({'p':p,'f':fa} if p else {})})
     print(len(O),collections.Counter(o['c'] for o in O),'con precio',sum('p' in o for o in O)); print('SIN',len(sin),sin[:75])
     json.dump(O,open(Q+'data/coches.json','w'),ensure_ascii=False,separators=(',',':'))
