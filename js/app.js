@@ -125,7 +125,7 @@ function buscador() {
 }
 
 /* ---------- hemiciclo ---------- */
-let hm = 'cuentas';
+let hm = 'partido';
 function escanos(n) {
   const F = Math.max(3, Math.round(Math.sqrt(n / 4.3))), r0 = 150, dr = 248 / (F - 1), R = [...Array(F)].map((_, i) => r0 + i * dr), tot = R.reduce((a, b) => a + b, 0); let c = R.map(r => Math.round(n * r / tot)); c[F - 1] += n - c.reduce((a, b) => a + b, 0);
   return R.flatMap((r, i) => [...Array(c[i])].map((_, j) => { const a = Math.PI * (1 - j / (c[i] - 1)); return { x: 420 + r * Math.cos(a), y: 415 - r * Math.sin(a), a, r }; })).sort((p, q) => q.a - p.a || p.r - q.r);
@@ -140,7 +140,7 @@ function cerca(e) { // en el móvil los asientos son pequeños: vale tocar al la
   let m = 16, c = null; $$('.hemi [data-id]').forEach(x => { const b = x.getBoundingClientRect(), d = Math.hypot(b.x + b.width / 2 - e.clientX, b.y + b.height / 2 - e.clientY); if (d < m) { m = d; c = x; } }); return c;
 }
 function hemiciclo() {
-  const L = D.filter(r => r.fin).sort((a, b) => ORDEN.indexOf(a.pt) - ORDEN.indexOf(b.pt)), P = escanos(L.length), med = [...M.filter(m => !m.solo), { id: 'partido', t: 'Partido', i: 'part' }];
+  const L = D.filter(r => r.fin).sort((a, b) => ORDEN.indexOf(a.pt) - ORDEN.indexOf(b.pt)), P = escanos(L.length), med = [{ id: 'partido', t: 'Partido', i: 'part' }, ...M.filter(m => !m.solo)];
   // dentro de cada partido se ordena por la medida para que se vea el reparto
   const dib = () => {
     const m = med.find(x => x.id === hm), S = [...L], cor = m.cortes?.[K.id] || m.cortes, rad = Math.min(20, 248 / (Math.max(3, Math.round(Math.sqrt(L.length / 4.3))) - 1) * .371); if (hm !== 'partido') S.sort((a, b) => ORDEN.indexOf(a.pt) - ORDEN.indexOf(b.pt) || (m.g(b) ?? -1) - (m.g(a) ?? -1));
@@ -428,7 +428,7 @@ async function carga(k) {
   const planos = k.plano ? await (cache.planos ||= fetch('data/escanos.json' + V).then(r => r.json()).catch(() => ({}))) : {};
   K = k; FUENTE = k.fuente; D = L; PL = planos[k.id] || null; porId = new Map(); ORDEN = Object.keys(PART).filter(p => D.some(r => r.pt === p)); M = TM.filter(m => !m.solo_en || m.solo_en.split(' ').includes(k.id)); TM.find(m => m.id === 'sueldo').nada = k.nada || 'No cobra'; TM.find(m => m.id === 'catastral').t = k.tv ? 'Valor de inmuebles' : 'Valor catastral';
   D.forEach(r => { porId.set(r.id, r); r.busca ||= [...plano(`${r.n} ${r.pt} ${r.pr} ${r.g}`).split(/[^a-z0-9]+/), plano(r.pr)]; const e = r.docs.filter(d => d.m && !d.h?.includes('dep') && d.m.dep != null); r.dif = e.length > 1 ? e.at(-1).m.dep - e[0].m.dep : null; });
-  Object.assign(est, { p: '', q: '', n: 15 }); if (!M.includes(medida(est.m)) || !M.some(m => m.id === est.m)) est.m = 'cuentas'; if (hm !== 'partido' && !M.some(m => m.id === hm)) hm = 'cuentas'; if (!M.some(m => m.id === pm)) pm = 'cuentas';
+  Object.assign(est, { p: '', q: '', n: 15 }); if (!M.includes(medida(est.m)) || !M.some(m => m.id === est.m)) est.m = 'cuentas'; if (hm !== 'partido' && !M.some(m => m.id === hm)) hm = 'partido'; if (!M.some(m => m.id === pm)) pm = 'cuentas';
   $$('.tabs a').forEach(a => a.href = h(a.dataset.t === 'inicio' ? '' : a.dataset.t)); $('.brand').href = h(); $('#inst').value = k.id;
 }
 let volviendo = false; addEventListener('popstate', () => volviendo = true);
