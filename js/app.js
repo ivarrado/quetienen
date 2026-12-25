@@ -1,6 +1,16 @@
-// quetienen, por ivarrado. Datos: declaraciones de bienes y rentas publicadas por el Congreso.
-const FUENTE = 'https://www.congreso.es';
-const INSTITUCION = { archivo: 'data/congreso-15.json', cargo: 'diputado', cargos: 'diputados' }; // para añadir otras instituciones más adelante
+// quetienen, por ivarrado. Datos: declaraciones de bienes publicadas por cada institución.
+const INST = [
+  { id: 'congreso', n: 'Congreso de los Diputados', c: 'Congreso', an: '2023 a 2026', archivo: 'data/congreso-15.json', fuente: 'https://www.congreso.es', fotos: 'fotos/', filtros: true,
+    lead: n => `Casas, ahorros, inversiones y préstamos que los ${n} diputados de 2023 a 2026 declararon al Congreso.`,
+    hemi: 'Los 350 diputados que terminaron la legislatura. Toca un escaño para ver de quién es.',
+    sueldo: 'Lo que le corresponde cobrar al año antes de impuestos: sueldo base, complementos por sus cargos e indemnización para gastos, con las cuantías oficiales de 2026 y 14 pagas. Quien está en el Gobierno cobra el sueldo de su cargo en vez del de diputado.' },
+  { id: 'andalucia', n: 'Parlamento de Andalucía', c: 'Parlamento andaluz', an: 'desde 2026', archivo: 'data/andalucia-13.json', fuente: 'https://www.parlamentodeandalucia.es', catastral: true,
+    lead: n => `Casas, ahorros, inversiones y préstamos que ${n} diputados andaluces han declarado al Parlamento de Andalucía desde las elecciones de mayo de 2026.`,
+    hemi: 'Los diputados que ya tienen su declaración publicada. Toca un escaño para ver de quién es.',
+    sueldo: 'Lo que cobra al año antes de impuestos según su última nómina publicada, con dos pagas extra. Quien está en el Gobierno andaluz cobra el sueldo de su cargo en vez del de diputado. No incluye las dietas por desplazamiento.' },
+];
+let K = INST[0], FUENTE = K.fuente;
+const h = (p = '') => '#/' + (K === INST[0] ? '' : K.id + '/') + p;
 const $ = (s, e = document) => e.querySelector(s), $$ = (s, e = document) => [...e.querySelectorAll(s)];
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const plano = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
@@ -32,25 +42,27 @@ const I = {
 };
 const ico = n => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${I[n] || I.otro}</svg>`;
 const TIPO = { vivienda: ['vivienda', 'viviendas'], garaje: ['garaje', 'garajes'], trastero: ['trastero', 'trasteros'], local: ['local, oficina o nave', 'locales, oficinas o naves'], terreno: ['terreno o finca', 'terrenos o fincas'], otro: ['otro inmueble', 'otros inmuebles'] };
-const PART = { Sumar: '#d6246e', 'EH Bildu': '#7a9b16', BNG: '#5f9fd4', ERC: '#c98a00', PSOE: '#d8232a', PNV: '#1c7a3e', Junts: '#12918a', CCa: '#b79500', UPN: '#2a4b9b', PP: '#1668c7', VOX: '#4a9a1f' };
-const ORDEN = Object.keys(PART);
+const PART = { Adelante: '#0f8f7a', 'Por Andalucía': '#d6246e', Sumar: '#d6246e', 'EH Bildu': '#7a9b16', BNG: '#5f9fd4', ERC: '#c98a00', PSOE: '#d8232a', PNV: '#1c7a3e', Junts: '#12918a', CCa: '#b79500', UPN: '#2a4b9b', PP: '#1668c7', VOX: '#4a9a1f' };
+let ORDEN = [];
 
 let D = [], porId = new Map();
-const M = [
+const TM = [
   { id: 'cuentas', t: 'Dinero en cuentas', i: 'cuenta', c: 'cta', g: r => r.m.dep, eje: 'dinero', cortes: [10e3, 30e3, 60e3, 150e3], que: 'Saldo de cuentas y depósitos según su última declaración con ese dato.' },
-  { id: 'sueldo', t: 'Sueldo al año', i: 'ingreso', c: 'cta', g: r => r.su.a, eje: 'dinero', ex: true, cortes: [65e3, 90e3, 100e3, 125e3], que: 'Lo que le corresponde cobrar al año antes de impuestos: sueldo base, complementos por sus cargos e indemnización para gastos, con las cuantías oficiales de 2026 y 14 pagas. Quien está en el Gobierno cobra el sueldo de su cargo en vez del de diputado.' },
+  { id: 'sueldo', t: 'Sueldo al año', i: 'ingreso', c: 'cta', g: r => r.su?.a || null, eje: 'dinero', ex: true, nada: 'No cobra', cortes: { congreso: [65e3, 90e3, 100e3, 125e3], andalucia: [57e3, 60e3, 70e3, 85e3] }, que: () => K.sueldo },
   { id: 'inversiones', t: 'Inversiones', i: 'inversion', c: 'inv', g: r => r.m.inv, eje: 'dinero', cortes: [10e3, 40e3, 100e3, 300e3], que: 'Acciones, fondos, planes de pensiones, participaciones en empresas y otros bienes con valor. No incluye rentas ni seguros de vida.' },
   { id: 'viviendas', t: 'Viviendas', i: 'vivienda', c: 'inm', g: r => r.m.viv, u: ['vivienda', 'viviendas'], eje: 'cuenta', cortes: [0, 1, 2, 4], que: 'Casas y pisos declarados, también cuando solo tiene una parte.' },
   { id: 'inmuebles', t: 'Todos los inmuebles', i: 'otro', c: 'inm', g: r => r.m.inm, u: ['inmueble', 'inmuebles'], eje: 'cuenta', cortes: [0, 2, 4, 9], que: 'Viviendas, garajes, trasteros, locales y fincas, también cuando solo tiene una parte o son de una sociedad suya. Una herencia repartida entre hermanos puede sumar muchas fincas pequeñas.' },
+  { id: 'catastral', t: 'Valor catastral', i: 'otro', c: 'inm', g: r => r.m.cat ?? null, eje: 'dinero', solo_en: 'andalucia', cortes: [40e3, 80e3, 150e3, 250e3], que: 'Suma del valor catastral de todos sus inmuebles, tal como lo declaran. Suele ser bastante menor que el precio de mercado, y a veces solo tienen una parte.' },
   { id: 'deudas', t: 'Préstamos pendientes', i: 'deuda', c: 'deu', g: r => r.m.deu, eje: 'dinero', cortes: [25e3, 75e3, 150e3, 300e3], que: 'Lo que falta por pagar de hipotecas y otros préstamos.' },
-  { id: 'irpf', t: 'IRPF pagado', i: 'irpf', c: 'veh', g: r => r.m.irpf, eje: 'dinero', cortes: [8e3, 15e3, 20e3, 30e3], que: 'Cuota del IRPF del año anterior a la declaración. Si es negativa, le devolvieron dinero.' },
-  { id: 'crece', t: 'Más ahorro que en 2023', i: 'sube', c: 'cta', g: r => r.dif, eje: 'dinero', solo: true, signo: true, que: 'Diferencia entre el saldo de cuentas de su primera y su última declaración. Puede deberse a una herencia, una venta o un cambio en lo que incluye.' },
+  { id: 'irpf', t: 'IRPF pagado', i: 'irpf', c: 'veh', g: r => r.m.irpf, eje: 'dinero', solo_en: 'congreso', cortes: [8e3, 15e3, 20e3, 30e3], que: 'Cuota del IRPF del año anterior a la declaración. Si es negativa, le devolvieron dinero.' },
+  { id: 'crece', t: 'Más ahorro que en 2023', i: 'sube', c: 'cta', g: r => r.dif, eje: 'dinero', solo_en: 'congreso', solo: true, signo: true, que: 'Diferencia entre el saldo de cuentas de su primera y su última declaración. Puede deberse a una herencia, una venta o un cambio en lo que incluye.' },
 ];
+let M = TM;
 const medida = id => M.find(m => m.id === id) || M[0];
-const valor = (m, v, largo) => v == null ? 'No declara' : m.u ? plural(v, ...m.u) : (m.signo && v > 0 ? '+' : '') + (largo || m.ex ? eur(v) : corto(v));
+const valor = (m, v, largo) => v == null ? m.nada || 'No declara' : m.u ? plural(v, ...m.u) : (m.signo && v > 0 ? '+' : '') + (largo || m.ex ? eur(v) : corto(v));
 
 const ini = r => { const n = r.n.split(' '), a = r.ap.replace(/^(de |del |la |las |los )+/i, ''); return (n[0][0] + a[0]).toUpperCase(); };
-const av = r => `<span class="av" style="background:${PART[r.pt]}" aria-hidden="true">${ini(r)}<img src="fotos/${r.co}.jpg" alt="" loading="lazy" decoding="async" onerror="this.remove()"></span>`;
+const av = r => `<span class="av" style="background:${PART[r.pt]}" aria-hidden="true">${ini(r)}${K.fotos ? `<img src="${K.fotos}${r.co}.jpg" alt="" loading="lazy" decoding="async" onerror="this.remove()">` : ''}</span>`;
 const sub = r => `${esc(r.pt)}, ${esc(r.pr)}`;
 const est = { m: 'cuentas', p: '', q: '', asc: false, n: 15 };
 
@@ -59,7 +71,7 @@ function inicio() {
   const casa = D.filter(r => r.m.viv > 0).length, deuda = D.filter(r => r.m.deu > 0).length, dos = D.filter(r => r.m.viv > 1).length;
   pinta('inicio', 'Qué tienen los diputados', `
   <h1>¿Qué tienen los diputados?</h1>
-  <p class="lead">Casas, ahorros, inversiones y préstamos que los ${D.length} diputados de 2023 a 2026 declararon al Congreso.</p>
+  <p class="lead">${K.lead(D.length)}</p>
   <div class="find" role="search"><i>${ico('lupa')}</i><input id="q" type="search" placeholder="Nombre, partido o provincia" aria-label="Buscar por nombre, partido o provincia" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="sug"><div class="sug" id="sug" role="listbox" hidden></div></div>
   <div class="facts">
     <div class="fact"><b>${corto(mediana(D.map(r => r.m.dep)))}</b><span>en cuentas tiene el diputado que queda justo en medio</span></div>
@@ -78,15 +90,16 @@ function ranking() {
   const max = Math.max(1, ...L.map(r => Math.abs(m.g(r)))), sin = D.filter(r => (!est.p || r.pt === est.p) && m.g(r) == null).length;
   caja.innerHTML = selMedida(M, est.m) + `<div class="bar2">
     <select id="fp" aria-label="Partido"><option value="">Todos los partidos</option>${ORDEN.map(p => `<option ${p === est.p ? 'selected' : ''}>${p}</option>`).join('')}</select>
-    <select id="fq" aria-label="Quiénes"><option value="">Todos, 2023 a 2026</option><option value="fin" ${est.q === 'fin' ? 'selected' : ''}>Los 350 del final</option><option value="sigue" ${est.q === 'sigue' ? 'selected' : ''}>Repiten en la nueva legislatura</option></select>
+    ${K.filtros ? `<select id="fq" aria-label="Quiénes"><option value="">Todos, 2023 a 2026</option><option value="fin" ${est.q === 'fin' ? 'selected' : ''}>Los 350 del final</option><option value="sigue" ${est.q === 'sigue' ? 'selected' : ''}>Repiten en la nueva legislatura</option></select>` : ''}
     <select id="fo" aria-label="Orden"><option value="">De más a menos</option><option value="1" ${est.asc ? 'selected' : ''}>De menos a más</option></select></div>
-  <ol class="rank">${L.slice(0, est.n).map((r, i) => { const v = m.g(r); return `<li><a href="#/d/${r.id}"><span class="n">${i + 1}</span>${av(r)}<span class="who"><b>${esc(r.n)}</b><small>${sub(r)}</small></span><span class="v">${valor(m, v)}</span><span class="b" style="width:${Math.max(.8, Math.abs(v) / max * 100)}%;background:var(--${m.c});animation-delay:${Math.min(i, 15) * 18}ms"></span></a></li>`; }).join('') || '<li style="padding:18px">Nadie con estos filtros declara este dato.</li>'}</ol>
+  <ol class="rank">${L.slice(0, est.n).map((r, i) => { const v = m.g(r); return `<li><a href="${h('d/' + r.id)}"><span class="n">${i + 1}</span>${av(r)}<span class="who"><b>${esc(r.n)}</b><small>${sub(r)}</small></span><span class="v">${valor(m, v)}</span><span class="b" style="width:${Math.max(.8, Math.abs(v) / max * 100)}%;background:var(--${m.c});animation-delay:${Math.min(i, 15) * 18}ms"></span></a></li>`; }).join('') || '<li style="padding:18px">Nadie con estos filtros declara este dato.</li>'}</ol>
   ${L.length > est.n ? `<button class="more">Ver ${Math.min(30, L.length - est.n)} más de ${L.length}</button>` : ''}
-  <p class="note">${m.que}${sin && !m.signo && !m.u ? ` ${plural(sin, 'diputado no declara', 'diputados no declaran')} nada en este apartado.` : ''}</p>`;
+  <p class="note">${que(m)}${sin && !m.signo && !m.u ? m.nada ? ` ${plural(sin, 'diputado no cobra', 'diputados no cobran')} sueldo de la cámara.` : ` ${plural(sin, 'diputado no declara', 'diputados no declaran')} nada en este apartado.` : ''}</p>`;
   escuchaMedida(caja, id => { est.m = id; est.n = 15; ranking(); });
-  $('#fp').onchange = e => { est.p = e.target.value; est.n = 15; ranking(); }; $('#fq').onchange = e => { est.q = e.target.value; est.n = 15; ranking(); }; $('#fo').onchange = e => { est.asc = !!e.target.value; est.n = 15; ranking(); };
+  $('#fp').onchange = e => { est.p = e.target.value; est.n = 15; ranking(); }; if ($('#fq')) $('#fq').onchange = e => { est.q = e.target.value; est.n = 15; ranking(); }; $('#fo').onchange = e => { est.asc = !!e.target.value; est.n = 15; ranking(); };
   const b = $('.more', caja); if (b) b.onclick = () => { const y = scrollY; est.n += 30; ranking(); scrollTo(0, y); };
 }
+const que = m => typeof m.que === 'function' ? m.que() : m.que || '';
 const selMedida = (L, act) => `<div class="pick" role="group" aria-label="Qué comparar">${L.map(m => `<button type="button" data-m="${m.id}" aria-pressed="${m.id === act}">${ico(m.i)}${m.t}</button>`).join('')}</div>`;
 function escuchaMedida(c, f) { const p = $('.pick', c), a = $('[aria-pressed=true]', p); if (a) p.scrollLeft = a.offsetLeft - p.clientWidth / 2 + a.clientWidth / 2; $$('button', p).forEach(b => b.onclick = () => f(b.dataset.m)); }
 function buscador() {
@@ -95,7 +108,7 @@ function buscador() {
     const t = plano(q.value.trim()).split(/\s+/).filter(Boolean); k = -1;
     if (!t.length) { s.hidden = true; q.setAttribute('aria-expanded', 'false'); return; }
     const L = D.filter(r => t.every(x => r.busca.some(w => w.startsWith(x))));
-    s.innerHTML = L.length ? L.slice(0, 40).map(r => `<a role="option" href="#/d/${r.id}">${av(r)}<span><b>${esc(r.n)}</b><br><small style="color:var(--mut)">${sub(r)}</small></span></a>`).join('') : '<p>No hay ningún diputado con ese nombre, partido o provincia.</p>';
+    s.innerHTML = L.length ? L.slice(0, 40).map(r => `<a role="option" href="${h('d/' + r.id)}">${av(r)}<span><b>${esc(r.n)}</b><br><small style="color:var(--mut)">${sub(r)}</small></span></a>`).join('') : '<p>No hay ningún diputado con ese nombre, partido o provincia.</p>';
     s.style.maxHeight = '340px'; s.style.overflowY = 'auto'; s.hidden = false; q.setAttribute('aria-expanded', 'true');
   };
   q.oninput = ver; q.onfocus = ver;
@@ -106,26 +119,26 @@ function buscador() {
 /* ---------- hemiciclo ---------- */
 let hm = 'cuentas';
 function escanos(n) {
-  const F = 9, r0 = 150, dr = 31, R = [...Array(F)].map((_, i) => r0 + i * dr), tot = R.reduce((a, b) => a + b, 0); let c = R.map(r => Math.round(n * r / tot)); c[F - 1] += n - c.reduce((a, b) => a + b, 0);
+  const F = Math.max(3, Math.round(Math.sqrt(n / 4.3))), r0 = 150, dr = 248 / (F - 1), R = [...Array(F)].map((_, i) => r0 + i * dr), tot = R.reduce((a, b) => a + b, 0); let c = R.map(r => Math.round(n * r / tot)); c[F - 1] += n - c.reduce((a, b) => a + b, 0);
   return R.flatMap((r, i) => [...Array(c[i])].map((_, j) => { const a = Math.PI * (1 - j / (c[i] - 1)); return { x: 420 + r * Math.cos(a), y: 415 - r * Math.sin(a), a, r }; })).sort((p, q) => q.a - p.a || p.r - q.r);
 }
 function hemiciclo() {
   const L = D.filter(r => r.fin).sort((a, b) => ORDEN.indexOf(a.pt) - ORDEN.indexOf(b.pt)), P = escanos(L.length), med = [...M.filter(m => !m.solo), { id: 'partido', t: 'Partido', i: 'part' }];
   // dentro de cada partido se ordena por la medida para que se vea el reparto
   const dib = () => {
-    const m = med.find(x => x.id === hm), S = [...L]; if (hm !== 'partido') S.sort((a, b) => ORDEN.indexOf(a.pt) - ORDEN.indexOf(b.pt) || (m.g(b) ?? -1) - (m.g(a) ?? -1));
-    const nivel = v => v == null ? 0 : m.u ? (v === 0 ? 0 : 1 + m.cortes.slice(1).filter(c => v > c).length) + (v > 0 ? 0 : 0) : 1 + m.cortes.filter(c => v >= c).length;
+    const m = med.find(x => x.id === hm), S = [...L], cor = m.cortes?.[K.id] || m.cortes, rad = Math.min(20, 248 / (Math.max(3, Math.round(Math.sqrt(L.length / 4.3))) - 1) * .371); if (hm !== 'partido') S.sort((a, b) => ORDEN.indexOf(a.pt) - ORDEN.indexOf(b.pt) || (m.g(b) ?? -1) - (m.g(a) ?? -1));
+    const nivel = v => v == null ? 0 : m.u ? (v === 0 ? 0 : 1 + cor.slice(1).filter(c => v > c).length) : 1 + cor.filter(c => v >= c).length;
     const col = r => hm === 'partido' ? PART[r.pt] : `var(--r${Math.min(5, nivel(m.g(r)))})`;
     const con = hm === 'partido' ? 0 : L.filter(r => m.g(r) != null && (!m.u || m.g(r) > 0)).length;
     let ley;
     if (hm === 'partido') ley = ORDEN.map(p => [PART[p], `${p} (${L.filter(r => r.pt === p).length})`]);
-    else if (m.u) { const c = m.cortes; ley = [['var(--r0)', 'Ninguno'], ...c.slice(1).map((x, i) => { const de = c[i] + 1; return [`var(--r${i + 1})`, de === x ? `${x}` : `De ${de} a ${x}`]; }), [`var(--r${c.length})`, `${c.at(-1) + 1} o más`]]; }
-    else { const c = m.cortes; ley = [['var(--r0)', 'No declara'], ['var(--r1)', `Menos de ${corto(c[0])}`], ...c.slice(1).map((x, i) => [`var(--r${i + 2})`, `Hasta ${corto(x)}`]), ['var(--r5)', `Más de ${corto(c.at(-1))}`]]; }
-    pinta('hemiciclo', 'Hemiciclo', `<h1>El hemiciclo, por lo que declara</h1><p class="lead">Los 350 diputados que terminaron la legislatura. Toca un escaño para ver de quién es.</p>
+    else if (m.u) { const c = cor; ley = [['var(--r0)', 'Ninguno'], ...c.slice(1).map((x, i) => { const de = c[i] + 1; return [`var(--r${i + 1})`, de === x ? `${x}` : `De ${de} a ${x}`]; }), [`var(--r${c.length})`, `${c.at(-1) + 1} o más`]]; }
+    else { const c = cor; ley = [['var(--r0)', m.nada || 'No declara'], ['var(--r1)', `Menos de ${corto(c[0])}`], ...c.slice(1).map((x, i) => [`var(--r${i + 2})`, `Hasta ${corto(x)}`]), ['var(--r5)', `Más de ${corto(c.at(-1))}`]]; }
+    pinta('hemiciclo', 'Hemiciclo', `<h1>El hemiciclo, por lo que declara</h1><p class="lead">${K.hemi}</p>
     <div id="hc" style="margin-top:14px">${selMedida(med, hm)}</div>
-    <div class="panel"><svg class="hemi" viewBox="0 0 840 440" role="group" aria-label="Escaños del Congreso coloreados por ${esc(m.t.toLowerCase())}">${P.map((p, i) => `<circle cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="11.500" style="fill:${col(S[i])}" data-id="${S[i].id}" tabindex="${i % 50 ? -1 : 0}" role="button" aria-label="${esc(S[i].n)}, ${esc(S[i].pt)}${hm === 'partido' ? '' : ', ' + valor(m, m.g(S[i]))}"/>`).join('')}<text x="420" y="386" text-anchor="middle" font-size="52" font-weight="700">${hm === 'partido' ? 350 : con}</text><text x="420" y="412" text-anchor="middle" font-size="19">${hm === 'partido' ? 'escaños' : m.u ? 'declaran alguno' : 'lo declaran'}</text></svg>
+    <div class="panel"><svg class="hemi" viewBox="0 -8 840 448" role="group" aria-label="Escaños coloreados por ${esc(m.t.toLowerCase())}">${P.map((p, i) => `<circle cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="${rad.toFixed(1)}" style="fill:${col(S[i])}" data-id="${S[i].id}" tabindex="${i % 50 ? -1 : 0}" role="button" aria-label="${esc(S[i].n)}, ${esc(S[i].pt)}${hm === 'partido' ? '' : ', ' + valor(m, m.g(S[i]))}"/>`).join('')}<text x="420" y="386" text-anchor="middle" font-size="52" font-weight="700">${hm === 'partido' ? L.length : con}</text><text x="420" y="412" text-anchor="middle" font-size="19">${hm === 'partido' ? 'escaños' : m.u ? 'declaran alguno' : m.nada ? 'lo cobran' : 'lo declaran'}</text></svg>
     <div class="legend">${ley.map(([c, t]) => `<span><i style="background:${c}"></i>${t}</span>`).join('')}</div></div>
-    <p class="note">Los escaños van de izquierda a derecha por partido y, dentro de cada partido, de más a menos. No es el asiento real de cada diputado. ${m.que || ''}</p>`, true);
+    <p class="note">Los escaños van de izquierda a derecha por partido y, dentro de cada partido, de más a menos. No es el asiento real de cada diputado. ${que(m)}</p>`, true);
     escuchaMedida($('#hc'), id => { hm = id; cierra(); dib(); });
     $('.hemi').onclick = e => { const c = e.target.closest('circle'); if (c) abre(porId.get(c.dataset.id), hm === 'partido' ? M[0] : m, c); };
     $('.hemi').onkeydown = e => { const c = e.target.closest('circle'); if (!c) return; const n = e.key === 'ArrowRight' ? c.nextElementSibling : e.key === 'ArrowLeft' ? c.previousElementSibling : null; if (n?.tagName === 'circle') { e.preventDefault(); n.focus(); } if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); c.dispatchEvent(new MouseEvent('click', { bubbles: true })); } };
@@ -134,7 +147,7 @@ function hemiciclo() {
 }
 function abre(r, m, el) {
   $$('.on').forEach(x => x.classList.remove('on')); el?.classList.add('on'); const s = $('#sheet');
-  s.innerHTML = `<div class="r">${av(r)}<div><b>${esc(r.n)}</b><br><small style="color:var(--mut)">${sub(r)}</small></div><button class="x" aria-label="Cerrar">×</button></div><p class="big">${valor(m, m.g(r), true)}</p><small style="color:var(--mut)">${m.t}</small><a class="btn" href="#/d/${r.id}">Ver todo lo que declara</a>`;
+  s.innerHTML = `<div class="r">${av(r)}<div><b>${esc(r.n)}</b><br><small style="color:var(--mut)">${sub(r)}</small></div><button class="x" aria-label="Cerrar">×</button></div><p class="big">${valor(m, m.g(r), true)}</p><small style="color:var(--mut)">${m.t}</small><a class="btn" href="${h('d/' + r.id)}">Ver todo lo que declara</a>`;
   s.hidden = false; s.style.animation = 'none'; s.offsetWidth; s.style.animation = ''; $('.x', s).onclick = cierra;
 }
 const cierra = () => { $('#sheet').hidden = true; $$('.on').forEach(x => x.classList.remove('on')); };
@@ -153,7 +166,7 @@ function partidos() {
       const V = L.map(r => [r, m.g(r) ?? 0]).sort((a, b) => a[1] - b[1]), md = mediana(V.map(v => v[1])), cub = {}, H = L.length > 60 ? 110 : L.length > 20 ? 72 : 40;
       const ptos = V.map(([r, v]) => { const cx = x(v), b = Math.round(cx / 9), n = cub[b] = (cub[b] || 0) + 1, lado = (n % 2 ? 1 : -1) * Math.floor(n / 2) * 8; return `<circle cx="${cx.toFixed(1)}" cy="${(H / 2 + Math.max(-H / 2 + 6, Math.min(H / 2 - 6, lado))).toFixed(1)}" r="5" fill="${PART[p]}" fill-opacity=".62" data-id="${r.id}"><title>${esc(r.n)}: ${valor(m, m.g(r))}</title></circle>`; }).join('');
       return `<div class="prow"><div class="t"><i style="background:${PART[p]}"></i><b>${p}</b><small>${plural(L.length, 'diputado', 'diputados')}</small><em>${m.u ? md.toLocaleString('es-ES') : corto(md)}</em></div><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${p}: la mitad declara ${m.u ? md : corto(md)} o menos">${marcas.map(v => `<line x1="${x(v)}" x2="${x(v)}" y1="0" y2="${H}" stroke="var(--line)"/>`).join('')}${ptos}<line x1="${x(md)}" x2="${x(md)}" y1="2" y2="${H - 2}" stroke="var(--ink)" stroke-width="3.500" stroke-linecap="round"/></svg></div>`; }).join('')}${eje}</div>
-    <p class="note">El número de la derecha es la mediana: la mitad del partido declara menos y la otra mitad, más. Quien no declara nada cuenta como cero. Con pocos diputados, un solo caso cambia mucho el resultado.${din ? ' La escala va de diez en diez veces para que se vean tanto los saldos pequeños como los grandes.' : ''} ${m.que}</p>`, true);
+    <p class="note">El número de la derecha es la mediana: la mitad del partido declara menos y la otra mitad, más. Quien no declara nada cuenta como cero. Con pocos diputados, un solo caso cambia mucho el resultado.${din ? ' La escala va de diez en diez veces para que se vean tanto los saldos pequeños como los grandes.' : ''} ${que(m)}</p>`, true);
     escuchaMedida($('#pc'), id => { pm = id; cierra(); dib(); });
     $$('.prow svg').forEach(s => s.onclick = e => { const c = e.target.closest('circle'); if (c) abre(porId.get(c.dataset.id), m, c); });
   }; dib();
@@ -163,15 +176,15 @@ function partidos() {
 function inmuebles() {
   const T = {}, P = {}, H = {}; let n = 0, parte = 0, conPc = 0;
   D.forEach(r => ult(r).s.inm.forEach(x => { let k = 0; for (const t in x.t) { T[t] = (T[t] || 0) + x.t[t]; k += x.t[t]; } n += k; if (x.p) P[x.p] = (P[x.p] || 0) + k; if (x.h) H[x.h] = (H[x.h] || 0) + 1; if (x.pc) { conPc++; if (x.pc < 100) parte++; } }));
-  const top = Object.entries(P).filter(([p]) => p !== 'Extranjero').sort((a, b) => b[1] - a[1]), mx = top[0][1], hs = Object.entries(H).sort((a, b) => b[1] - a[1]), hx = hs[0][1];
+  const top = Object.entries(P).filter(([p]) => p !== 'Extranjero').sort((a, b) => b[1] - a[1]), mx = top[0][1], hs = Object.entries(H).sort((a, b) => b[1] - a[1]), hx = hs[0]?.[1], hay = Object.values(H).reduce((a, b) => a + b, 0) > n * .3;
   const NH = { compra: 'Comprados', herencia: 'Heredados', 'donación': 'Donados', 'autoconstrucción': 'Construidos por ellos' };
   const barras = L => `<div class="bars">${L.map(([k, v, m]) => `<div><span class="k">${k}</span><span><span class="t" style="display:block;width:${v / m * 100}%"></span></span><span class="q">${nf.format(v)}</span></div>`).join('')}</div>`;
-  pinta('inmuebles', 'Inmuebles', `<h1>${nf.format(n)} casas, garajes, locales y fincas</h1><p class="lead">Lo que suman los ${D.length} diputados en su última declaración. Muchos son solo una parte: en ${Math.round(parte / conPc * 100)} de cada 100 casos en que indican el porcentaje, no son dueños del todo.</p>
+  pinta('inmuebles', 'Inmuebles', `<h1>${nf.format(n)} casas, garajes, locales y fincas</h1><p class="lead">Lo que suman los ${D.length} diputados en su última declaración. ${parte / conPc > .5 ? 'Muchos son solo una parte: en' : 'Algunos son solo una parte: en'} ${Math.round(parte / conPc * 100)} de cada 100 casos en que indican el porcentaje, no son dueños del todo.</p>
   <section><div class="types">${['vivienda', 'garaje', 'trastero', 'local', 'terreno', 'otro'].map(t => `<div>${ico(t)}<b>${nf.format(T[t] || 0)}</b><span>${TIPO[t][1]}</span></div>`).join('')}</div></section>
-  <div class="cols"><section><div class="hd"><h2>Dónde están</h2></div><div class="panel" id="pv">${barras(top.slice(0, 12).map(([k, v]) => [k, v, mx]))}<button class="more">Ver las ${top.length} provincias</button></div><p class="note">${plural(P.Extranjero || 0, 'está', 'están')} en el extranjero. Hay más donde hay más diputados.</p></section>
-  <section><div class="hd"><h2>Cómo los consiguieron</h2></div><div class="panel">${barras(hs.map(([k, v]) => [NH[k], v, hx]))}</div><p class="note">Cuenta cada línea de la declaración en la que lo indican.</p>
-  <div class="hd" style="margin-top:30px"><h2>Quién declara más viviendas</h2></div><ol class="rank">${[...D].sort((a, b) => b.m.viv - a.m.viv).slice(0, 5).map((r, i) => `<li><a href="#/d/${r.id}"><span class="n">${i + 1}</span>${av(r)}<span class="who"><b>${esc(r.n)}</b><small>${sub(r)}</small></span><span class="v">${r.m.viv}</span></a></li>`).join('')}</ol></section></div>`);
-  $('#pv .more').onclick = () => { $('#pv').innerHTML = barras(top.map(([k, v]) => [k, v, mx])); };
+  <div class="cols"><section><div class="hd"><h2>Dónde están</h2></div><div class="panel" id="pv">${barras(top.slice(0, 12).map(([k, v]) => [k, v, mx]))}${top.length > 12 ? `<button class="more">Ver las ${top.length} provincias</button>` : ''}</div><p class="note">${P.Extranjero ? `${plural(P.Extranjero, 'está', 'están')} en el extranjero. ` : ''}Hay más donde hay más diputados.</p></section>
+  <section>${hay ? `<div class="hd"><h2>Cómo los consiguieron</h2></div><div class="panel">${barras(hs.map(([k, v]) => [NH[k], v, hx]))}</div><p class="note">Cuenta cada línea de la declaración en la que lo indican.</p>` : ''}
+  <div class="hd"${hay ? ' style="margin-top:30px"' : ''}><h2>Quién declara más viviendas</h2></div><ol class="rank">${[...D].sort((a, b) => b.m.viv - a.m.viv).slice(0, 5).map((r, i) => `<li><a href="${h('d/' + r.id)}"><span class="n">${i + 1}</span>${av(r)}<span class="who"><b>${esc(r.n)}</b><small>${sub(r)}</small></span><span class="v">${r.m.viv}</span></a></li>`).join('')}</ol></section></div>`);
+  if ($('#pv .more')) $('#pv .more').onclick = () => { $('#pv').innerHTML = barras(top.map(([k, v]) => [k, v, mx])); };
 }
 
 /* ---------- ficha ---------- */
@@ -187,7 +200,7 @@ function ficha(id, i) {
   const lista = a => a.length > 1 ? a.slice(0, -1).join(', ') + ' y ' + a.at(-1) : a[0];
   const antes = r.docs.slice(0, j + 1).filter(x => x.m).reverse(), GEN = { Casado: 'Casado/a', Soltero: 'Soltero/a', Divorciado: 'Divorciado/a', Viudo: 'Viudo/a', Separado: 'Separado/a' };
   const civ = k => { const v = antes.find(x => x[k])?.[k]; return GEN[v] || v; };
-  const oficial = `${FUENTE}/es/busqueda-de-diputados?p_p_id=diputadomodule&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_diputadomodule_mostrarFicha=true&codParlamentario=${r.co}&idLegislatura=XV&mostrarAgenda=false`;
+  const oficial = K.id === 'andalucia' ? `${FUENTE}/webdinamica/portal-web-parlamento/composicionyfuncionamiento/organosparlamentarios/pleno.do?codmie=${r.co}&nlegis=13&codorg=3` : `${FUENTE}/es/busqueda-de-diputados?p_p_id=diputadomodule&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_diputadomodule_mostrarFicha=true&codParlamentario=${r.co}&idLegislatura=XV&mostrarAgenda=false`;
   const avisos = [];
   if (d.fu) avisos.push('No le cabía todo en las tablas y puso parte de sus bienes o deudas en otros apartados del documento. Están incluidos aquí.');
   if (d.falta) avisos.push('El Congreso publicó este documento sin las páginas 2 y 4. Los inmuebles, cuentas y préstamos que ves son los de su declaración anterior.');
@@ -203,9 +216,9 @@ function ficha(id, i) {
   const NR = { salario: 'Sueldo u honorarios', dividendos: 'Dividendos', intereses: 'Intereses', otras: 'Otros ingresos' };
   const ing = d.ren.map(x => it('ingreso', x.d || NR[x.k], NR[x.k], x.v != null ? eur(x.v) + (x.per ? '<small>al mes</small>' : '') : null, 'cta')).join('') + raros.map(x => it(x.n === 'seguro' ? 'deuda' : 'ingreso', x.d, x.n === 'seguro' ? 'Seguro de vida: es la cobertura, no dinero ahorrado' : 'Lo puso en «otros bienes, rentas o derechos»', x.v != null ? eur(x.v) : null, 'veh')).join('');
   pinta('inicio', r.n, `<button class="back">${ico('atras')}Volver</button>
-  <div class="head">${av(r)}<div><h1>${esc(r.n)}</h1><p>${esc(r.pt)}${r.fe && r.fe !== r.pt ? ` (${esc(r.fe)})` : ''}, escaño por ${esc(r.pr)}</p>${r.xvi ? '<span class="tag">Repite en la legislatura nueva</span>' : ''}</div></div>
+  <div class="head">${av(r)}<div><h1>${esc(r.n)}</h1><p>${esc(r.pt)}${r.fe && r.fe !== r.pt ? ` (${esc(r.fe)})` : ''}, escaño por ${esc(r.pr)}</p>${r.xvi ? '<span class="tag">Repite en la legislatura nueva</span>' : ''}${(r.tb || []).map(([i, d, t]) => `<a class="tag" href="#/${i === INST[0].id ? '' : i + '/'}d/${d}">También: ${esc(t)}</a>`).join('')}</div></div>
   <div class="quien">${r.bio ? `<ul class="bio">${r.bio.map((b, n) => `<li${n > 2 ? ' hidden' : ''}>${esc(b)}</li>`).join('')}</ul>${r.bio.length > 3 ? '<button type="button" class="lnk" id="bio">Ver toda su biografía</button>' : ''}` : ''}
-    <dl><div><dt>Grupo</dt><dd>${esc(r.g)}</dd></div><div><dt>En el escaño</dt><dd>${r.a ? `Del ${fecha(r.a)}` : ''}${r.b ? ` al ${fecha(r.b)}` : ''}</dd></div>${civ('civ') ? `<div><dt>Estado civil</dt><dd>${civ('civ')}</dd></div>` : ''}${civ('reg') && /Casad|Pareja/.test(civ('civ') || '') ? `<div><dt>Régimen económico</dt><dd>${civ('reg')}</dd></div>` : ''}</dl>
+    <dl><div><dt>Grupo</dt><dd>${esc(r.g)}</dd></div><div><dt>En el escaño</dt><dd>${r.a ? `${r.b ? 'Del' : 'Desde el'} ${fecha(r.a)}` : ''}${r.b ? ` al ${fecha(r.b)}` : ''}</dd></div>${civ('civ') ? `<div><dt>Estado civil</dt><dd>${civ('civ')}</dd></div>` : ''}${civ('reg') && /Casad|Pareja/.test(civ('civ') || '') ? `<div><dt>Régimen económico</dt><dd>${civ('reg')}</dd></div>` : ''}</dl>
     <a class="btn sec" href="${oficial}" target="_blank" rel="noopener">Ver su página y su foto</a></div>
   ${sueldo(r)}
   <div class="hd dec"><h2>Lo que declara tener</h2></div>
@@ -214,34 +227,36 @@ function ficha(id, i) {
   <div class="panel bal"><div><div class="l"><span>Dinero e inversiones</span><b>${eur(activo || null)}</b></div><div class="track">${m.dep ? `<span style="width:${m.dep / mx * 100}%;background:var(--cta)"></span>` : ''}${m.inv ? `<span style="width:${m.inv / mx * 100}%;background:var(--inv)"></span>` : ''}</div>
     <div class="l" style="margin-top:14px"><span>Préstamos pendientes</span><b>${eur(m.deu)}</b></div><div class="track">${m.deu ? `<span style="width:${m.deu / mx * 100}%;background:var(--deu)"></span>` : ''}</div>
     <div class="keys"><span><i style="background:var(--cta)"></i>Cuentas</span><span><i style="background:var(--inv)"></i>Inversiones</span><span><i style="background:var(--deu)"></i>Préstamos</span></div></div>
-    <div><div class="l"><span>Inmuebles y vehículos</span><b>${m.inm + m.veh || 'Ninguno'}</b></div><div class="pict">${pic}</div>${m.inm ? '<p class="note" style="margin-top:9px">La declaración no dice cuánto valen los inmuebles.</p>' : ''}</div></div>
-  ${sec('Inmuebles', m.inm ? plural(m.inm, 'inmueble', 'inmuebles') : '', s.inm.map(x => `<li class="it"><span class="ic">${ico(Object.keys(x.t).sort((a, b) => Object.keys(TIPO).indexOf(a) - Object.keys(TIPO).indexOf(b))[0])}</span><span><b>${nombreInm(Object.fromEntries(Object.entries(x.t).sort((a, b) => Object.keys(TIPO).indexOf(a[0]) - Object.keys(TIPO).indexOf(b[0]))))}</b><small>${[x.l && x.p && x.p !== 'Extranjero' ? `${esc(x.l)} (${esc(x.p)})` : esc(x.l || x.p || ''), x.y ? `desde ${x.y}` : ''].filter(Boolean).join(', ')}</small><small>${[x.h ? { compra: 'Por compra', herencia: 'Por herencia', 'donación': 'Por donación', 'autoconstrucción': 'Autoconstrucción' }[x.h] : '', x.d ? { 'nuda propiedad': 'nuda propiedad, sin derecho a usarlo', usufructo: 'usufructo, solo el uso', gananciales: 'bien ganancial', multipropiedad: 'propiedad compartida', 'derecho de superficie': 'derecho de superficie' }[x.d] : '', x.s === 's' ? 'a través de una sociedad' : ''].filter(Boolean).join(', ').replace(/^./, c => c.toUpperCase())}</small>${x.q ? `<small class="q">${esc(x.q)}</small>` : ''}</span>${x.pc ? donut(x.pc) : '<span></span>'}</li>`).join(''), 'No declara ningún inmueble.', 'two')}
+    <div><div class="l"><span>Inmuebles y vehículos</span><b>${m.inm + m.veh || 'Ninguno'}</b></div><div class="pict">${pic}</div>${m.cat ? `<p class="note" style="margin-top:9px">Valor catastral de los inmuebles: ${eur(m.cat)}</p>` : m.inm && !K.catastral ? '<p class="note" style="margin-top:9px">La declaración no dice cuánto valen los inmuebles.</p>' : ''}</div></div>
+  ${sec('Inmuebles', m.inm ? plural(m.inm, 'inmueble', 'inmuebles') : '', s.inm.map(x => `<li class="it"><span class="ic">${ico(Object.keys(x.t).sort((a, b) => Object.keys(TIPO).indexOf(a) - Object.keys(TIPO).indexOf(b))[0])}</span><span><b>${nombreInm(Object.fromEntries(Object.entries(x.t).sort((a, b) => Object.keys(TIPO).indexOf(a[0]) - Object.keys(TIPO).indexOf(b[0]))))}</b><small>${[x.l && x.p && x.p !== 'Extranjero' ? `${esc(x.l)} (${esc(x.p)})` : esc(x.l || x.p || ''), x.y ? `desde ${x.y}` : ''].filter(Boolean).join(', ')}</small><small>${[x.h ? { compra: 'Por compra', herencia: 'Por herencia', 'donación': 'Por donación', 'autoconstrucción': 'Autoconstrucción' }[x.h] : '', x.d ? { 'nuda propiedad': 'nuda propiedad, sin derecho a usarlo', usufructo: 'usufructo, solo el uso', gananciales: 'bien ganancial', multipropiedad: 'propiedad compartida', 'derecho de superficie': 'derecho de superficie' }[x.d] : '', x.s === 's' ? 'a través de una sociedad' : ''].filter(Boolean).join(', ').replace(/^./, c => c.toUpperCase())}</small>${x.q ? `<small class="q">${esc(x.q)}</small>` : ''}${x.vc ? `<small class="q">Valor catastral: ${eur(x.vc)}</small>` : ''}</span>${x.pc ? donut(x.pc) : '<span></span>'}</li>`).join(''), 'No declara ningún inmueble.', 'two')}
   ${sec('Dinero en cuentas', eur(m.dep), s.dep ? it('cuenta', s.dep.d || 'Cuentas y depósitos', comparado(M[0], m.dep), null, 'cta') : '', 'No declara dinero en cuentas.')}
   ${sec('Inversiones y otros bienes', m.inv ? eur(m.inv) : '', inv.map(x => it('inversion', x.d || 'Sin descripción', '', x.v != null ? eur(x.v) : 'Sin valor', 'inv')).join(''), 'No declara acciones, fondos ni planes de pensiones.', 'two')}
   ${s.part ? `<p class="note">Sociedades participadas por las suyas: ${esc(s.part)}</p>` : ''}
-  ${sec('Vehículos', '', s.veh.map(x => it('coche', x.d || 'Vehículo', x.y ? `Desde ${x.y}` : '', null, 'veh')).join(''), 'No declara ningún vehículo.', 'two')}
+  ${sec('Vehículos', '', s.veh.map(x => it('coche', x.d || 'Vehículo', x.y ? `Desde ${x.y}` : '', x.v != null ? eur(x.v) : null, 'veh')).join(''), K.catastral ? 'No declara ninguno que valga más de 6.000 €.' : 'No declara ningún vehículo.', 'two')}
   ${sec('Préstamos', m.deu ? eur(m.deu) : '', s.pre.map(x => { const pag = x.c && x.p != null && x.p <= x.c ? (1 - x.p / x.c) * 100 : null; return it('deuda', x.d || 'Préstamo', x.y ? `Desde ${x.y}` : '', x.p != null ? eur(x.p) : 'Sin dato', 'deu', pag != null ? `<div class="pg"><div role="img" aria-label="Pagado el ${Math.round(pag)} %"><i style="width:${pag}%"></i></div><p>Pagado el ${Math.round(pag)} % de ${eur(x.c)}</p></div>` : x.n ? `<div class="pg"><p>Pone ${eur(x.c)} concedidos y más pendiente que eso. Parece una errata del documento.</p></div>` : ''); }).join(''), 'No declara préstamos.', 'two')}
   ${d.obl ? `<h3 style="margin:18px 0 10px">Otras obligaciones</h3><ul class="items two">${d.obl.map(x => it('deuda', x, '', null, 'deu')).join('')}</ul>` : ''}
-  ${sec('Ingresos e impuestos', '', ing + (m.irpf != null ? it('irpf', m.irpf < 0 ? 'IRPF: le devolvieron' : 'IRPF pagado', 'Del año anterior a la declaración', eur(Math.abs(m.irpf)), 'veh') : ''), 'No declara otros ingresos.', 'two')}
-  <p class="note">El sueldo de diputado está arriba, aparte, porque el formulario pide no incluirlo.</p>
+  ${K.catastral && !ing ? '' : sec(K.catastral ? 'Seguros de vida y otros' : 'Ingresos e impuestos', '', ing + (m.irpf != null ? it('irpf', m.irpf < 0 ? 'IRPF: le devolvieron' : 'IRPF pagado', 'Del año anterior a la declaración', eur(Math.abs(m.irpf)), 'veh') : ''), 'No declara otros ingresos.', 'two')}
+  ${K.catastral ? '' : '<p class="note">El sueldo de diputado está arriba, aparte, porque el formulario pide no incluirlo.</p>'}
   ${evolucion(r)}
   ${r.docs.some(x => x.ob) ? `<section><div class="hd"><h2>Lo que explica</h2></div>${r.docs.filter(x => x.ob).map(x => `<blockquote class="panel"><p>${esc(x.ob)}</p><cite>Observaciones de la declaración del ${fecha(x.f)}</cite></blockquote>`).join('')}</section>` : ''}
   <section><div class="hd"><h2>Documentos oficiales</h2></div><ul class="docs">${r.docs.map(x => `<li><a href="${FUENTE}${x.u}" target="_blank" rel="noopener"><i>${ico('pdf')}</i><span><b>${T_DOC[x.t]}</b><small>${fecha(x.f)}${x.r ? '. Una hoja que remite a la declaración de la legislatura nueva' : x.falta ? '. Publicada sin las páginas 2 y 4' : x.obs ? '. Incluye observaciones del diputado' : ''}</small></span><span class="go">Abrir PDF</span></a></li>`).join('')}${(r.eco || []).map(x => `<li><a href="${FUENTE}${x.u}" target="_blank" rel="noopener"><i>${ico('pdf')}</i><span><b>Intereses económicos</b><small>${fecha(x.f)}. Trabajos anteriores, regalos, donaciones y otros intereses</small></span><span class="go">Abrir PDF</span></a></li>`).join('')}</ul></section>
   <section><div class="acts"><button class="btn sec" id="comp">${ico('compartir')}Compartir esta ficha</button></div></section>`, quieto);
   const bb = $('#bio'); if (bb) bb.onclick = () => { $$('.bio li').forEach(l => l.hidden = false); bb.remove(); };
-  $('.back').onclick = () => prev ? history.back() : location.hash = '#/';
+  $('.back').onclick = () => prev ? history.back() : location.hash = h();
   $$('.dates button').forEach(b => b.onclick = () => ficha(id, +b.dataset.j));
-  $('#comp').onclick = async e => { const u = location.href.split('#')[0] + '#/d/' + r.id; try { if (navigator.share) await navigator.share({ title: `Qué tiene ${r.n}`, url: u }); else { await navigator.clipboard.writeText(u); e.target.textContent = 'Enlace copiado'; } } catch { } };
+  $('#comp').onclick = async e => { const u = location.href.split('#')[0] + h('d/' + r.id); try { if (navigator.share) await navigator.share({ title: `Qué tiene ${r.n}`, url: u }); else { await navigator.clipboard.writeText(u); e.target.textContent = 'Enlace copiado'; } } catch { } };
 }
 const eur2 = v => v.toLocaleString('es-ES', { minimumFractionDigits: 2, maximumFractionDigits: 2, useGrouping: 'always' }) + ' €';
 function sueldo(r) {
-  const s = r.su, P = [...(s.g ? [[s.g[0], s.g[1], 'cta', 'Lo paga el Gobierno, en vez del sueldo de diputado']] : [['Sueldo base', s.b, 'cta', 'Igual para todos los diputados']]), ...(s.c || []).map(([t, v]) => [t, v, 'inv', 'Complemento por el cargo']), ['Indemnización para gastos', s.i, 'veh', `${r.pr === 'Madrid' ? 'Menor por tener el escaño por Madrid' : 'Mayor por tener el escaño fuera de Madrid'}. No paga impuestos`]];
+  const s = r.su; if (!s) return ''; const AND = K.id === 'andalucia';
+  if (s.no) return `<section class="sue"><div class="hd"><h2>Lo que cobra</h2></div><p class="none">Según su nómina de ${MES[+s.f.slice(5, 7) - 1]}, no cobra sueldo del Parlamento.</p></section>`;
+  const P = [...(s.g ? [[s.g[0], s.g[1], 'cta', `Lo paga ${AND ? 'la Junta' : 'el Gobierno'}, en vez del sueldo de diputado`]] : [['Sueldo base', s.b, 'cta', 'Igual para todos los diputados']]), ...(s.c || []).map(([t, v]) => [t, v, 'inv', t.startsWith('Antig') ? 'Se la pagan por sus años de servicio' : 'Complemento por el cargo']), ...(s.i ? [['Indemnización para gastos', s.i, 'veh', `${r.pr === 'Madrid' ? 'Menor por tener el escaño por Madrid' : 'Mayor por tener el escaño fuera de Madrid'}. No paga impuestos`]] : [])];
   const antes = s.f < '2026';
   return `<section class="sue"><div class="hd"><h2>Lo que cobra</h2><span class="sum">${eur(s.a)} al año</span></div>
-  <div class="panel"><div class="l"><span>${s.g ? 'Cada mes' : 'En cada una de las 14 pagas'}</span><b>${eur(s.t)}</b></div><div class="track">${P.map(([, v, c]) => `<span style="width:${v / s.t * 100}%;background:var(--${c})"></span>`).join('')}</div>
+  <div class="panel"><div class="l"><span>${AND ? s.np === 12 ? 'Cada mes, en 12 pagas' : 'Cada mes, más dos pagas extra' : s.g ? 'Cada mes' : 'En cada una de las 14 pagas'}</span><b>${eur(s.t)}</b></div><div class="track">${P.map(([, v, c]) => `<span style="width:${v / s.t * 100}%;background:var(--${c})"></span>`).join('')}</div>
   <ul class="nom">${P.map(([t, v, c, q]) => `<li><i style="background:var(--${c})"></i><span><b>${esc(t)}</b><small>${q}</small></span><span class="v">${eur2(v)}</span></li>`).join('')}</ul>
-  ${s.h ? `<details><summary>${plural(s.h.length, 'cargo con complemento', 'cargos con complemento')} en la legislatura</summary><ul>${s.h.map(([t, a, b]) => `<li>${esc(t)}<small>${mesAnio(a)} a ${mesAnio(b).toLowerCase()}</small></li>`).join('')}</ul></details>` : ''}</div>
-  <p class="note">Antes de impuestos, con los cargos que tenía el ${fecha(s.f)}${antes ? ', al dejar el escaño, y las cuantías de 2026 (entonces eran algo menores)' : ' y las cuantías de 2026'}. Es un cálculo con las <a href="${FUENTE}/cem/regecodip" target="_blank" rel="noopener">cantidades oficiales</a>, no su nómina.${s.g ? ' El sueldo del Gobierno son 12 pagas al año; la indemnización se cuenta en 14.' : ''}</p></section>`;
+  ${s.h ? `<details><summary>${plural(s.h.length, 'cargo con complemento', 'cargos con complemento')} en la legislatura</summary><ul>${s.h.map(([t, a, b]) => `<li>${esc(t)}<small>${b ? `${mesAnio(a)} a ${mesAnio(b).toLowerCase()}` : `Desde ${mesAnio(a).toLowerCase()}`}</small></li>`).join('')}</ul></details>` : ''}</div>
+  ${AND ? `<p class="note">${s.g ? 'Cantidad oficial de 2026 para ese cargo, antes de impuestos.' : `Es lo que pone en su nómina de ${MES[+s.f.slice(5, 7) - 1]}, que publica el Parlamento, antes de impuestos.${s.n ? ` Ese mes le quedaron ${eur2(s.n)} netos.` : ''} Aparte cobra dietas por desplazamiento.`}</p>` : `<p class="note">Antes de impuestos, con los cargos que tenía el ${fecha(s.f)}${antes ? ', al dejar el escaño, y las cuantías de 2026 (entonces eran algo menores)' : ' y las cuantías de 2026'}. Es un cálculo con las <a href="${FUENTE}/cem/regecodip" target="_blank" rel="noopener">cantidades oficiales</a>, no su nómina.${s.g ? ' El sueldo del Gobierno son 12 pagas al año; la indemnización se cuenta en 14.' : ''}</p>`}</section>`;
 }
 function evolucion(r) {
   const P = r.docs.filter(d => d.m); if (P.length < 2) return r.pend ? '' : `<section><div class="hd"><h2>Cómo ha cambiado</h2></div><p class="none">Solo hay una declaración publicada, así que todavía no se puede comparar.</p></section>`;
@@ -255,10 +270,11 @@ function evolucion(r) {
   const hueco = P.some(d => d.h?.length);
   return `<section><div class="hd"><h2>Cómo ha cambiado</h2></div>${G ? `<div class="evo">${G}</div>` : ''}${hueco ? '<p class="note">Un punto hueco indica que en ese documento no repitió el dato y se mantiene el anterior.</p>' : ''}</section>`;
 }
-const noHay = () => pinta('inicio', 'No encontrado', '<h1>Esta ficha no existe</h1><p class="lead">Puede que el enlace esté mal copiado. Búscalo por su nombre en el inicio.</p><p style="margin-top:18px"><a class="btn" href="#/">Ir al buscador</a></p>');
+const noHay = () => pinta('inicio', 'No encontrado', '<h1>Esta ficha no existe</h1><p class="lead">Puede que el enlace esté mal copiado. Búscalo por su nombre en el inicio.</p><p style="margin-top:18px"><a class="btn" href="${h()}">Ir al buscador</a></p>');
 
 /* ---------- los datos ---------- */
 function datos() {
+  if (K.id === 'andalucia') return datosAndalucia();
   const n = D.reduce((a, r) => a + r.docs.length, 0), p = D.filter(r => r.pend).length;
   pinta('datos', 'Los datos', `<div class="prose"><h1>De dónde sale todo esto</h1><p class="lead">De las ${n} declaraciones de bienes y rentas que el Congreso ha publicado de los ${D.length} diputados de la XV Legislatura.</p>
   <h2>Cómo se han leído</h2><p>El Congreso las publica escaneadas, una por una y sin una tabla con los datos. Un programa ha leído cada casilla con dos lectores distintos y las cifras en las que no coincidían se han revisado mirando el documento. Aun así puede quedar algún error: por eso cada ficha enlaza al PDF oficial, que es el que vale.</p>
@@ -279,36 +295,63 @@ function datos() {
   <h2>Qué falta</h2><p>La XVI Legislatura empezó el 23 de diciembre de 2026 y sus declaraciones aún no estaban publicadas al hacer esta web. ${p} diputados que repiten dejaron como declaración final esa misma, así que se añadirá cuando salga.</p>
   <h2>Qué no se muestra</h2><p>No se muestran direcciones ni nombres de familiares, aunque aparezcan en algún documento: son personas que no tienen un cargo público.</p>
   <h2>Fotografías</h2><p>Los retratos oficiales de la XV Legislatura son del <a href="${FUENTE}/es/busqueda-de-diputados">Congreso de los Diputados</a> e incluyen fotografías de Verónica Povedano y Eulogio Valdenebro Manso. Las copias proceden de <a href="https://github.com/MarcoAnarmo/CongresoAbierto/tree/4eaaa9fecefeec6be2827db1565c233d87079f52/data/fotos">Congreso Abierto</a> (4 de octubre de 2026) y <a href="https://makespainmakesense.es/politicos/">Make Spain Make Sense</a> (11 de noviembre de 2026). Actualizamos esta colección el 25 de diciembre de 2026.</p>
-  <h2>Descargar</h2><p>Puedes usar los datos libremente citando la fuente: Congreso de los Diputados, elaboración de quetienen.</p><p><button class="btn" id="csv">Descargar tabla (CSV)</button><a class="btn sec" href="${INSTITUCION.archivo}" download>Datos completos (JSON)</a></p>
+  <h2>Descargar</h2><p>Puedes usar los datos libremente citando la fuente: Congreso de los Diputados, elaboración de quetienen.</p><p><button class="btn" id="csv">Descargar tabla (CSV)</button><a class="btn sec" href="${K.archivo}" download>Datos completos (JSON)</a></p>
   <h2>¿Ves un error?</h2><p>Escribe a <a href="mailto:yo@ivarrado.me?subject=Error%20en%20quetienen">yo@ivarrado.me</a> con el nombre del diputado y lo que no cuadra.</p></div>`);
-  $('#csv').onclick = () => {
-    const c = v => v == null ? '' : typeof v === 'number' ? String(v).replace('.', ',') : `"${String(v).replace(/"/g, '""')}"`;
-    const f = [['Diputado', 'Partido', 'Grupo', 'Provincia', 'Fecha', 'Tipo', 'Cuentas', 'Inversiones', 'Préstamos pendientes', 'Inmuebles', 'Viviendas', 'Vehículos', 'IRPF', 'Cobra al mes (cálculo)', 'Cobra al año (cálculo)', 'PDF'], ...D.flatMap(r => r.docs.filter(d => d.m).map(d => [r.n, r.pt, r.g, r.pr, d.f, T_DOC[d.t], d.m.dep, d.m.inv, d.m.deu, d.m.inm, d.m.viv, d.m.veh, d.m.irpf, r.su.t, r.su.a, FUENTE + d.u]))];
-    const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob(['\ufeff' + f.map(l => l.map(c).join(';')).join('\r\n')], { type: 'text/csv' })); a.download = 'quetienen-congreso-2023-2026.csv'; a.click();
-  };
+  $('#csv').onclick = csv;
+}
+function csv() {
+  const c = v => v == null ? '' : typeof v === 'number' ? String(v).replace('.', ',') : `"${String(v).replace(/"/g, '""')}"`;
+  const f = [['Diputado', 'Partido', 'Grupo', 'Provincia', 'Fecha', 'Tipo', 'Cuentas', 'Inversiones', 'Préstamos pendientes', 'Inmuebles', 'Viviendas', 'Vehículos', 'IRPF', 'Cobra al mes (cálculo)', 'Cobra al año (cálculo)', 'PDF'], ...D.flatMap(r => r.docs.filter(d => d.m).map(d => [r.n, r.pt, r.g, r.pr, d.f, T_DOC[d.t], d.m.dep, d.m.inv, d.m.deu, d.m.inm, d.m.viv, d.m.veh, d.m.irpf, r.su?.t, r.su?.a, FUENTE + d.u]))];
+  const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob(['\ufeff' + f.map(l => l.map(c).join(';')).join('\r\n')], { type: 'text/csv' })); a.download = `quetienen-${K.id}.csv`; a.click();
+}
+
+function datosAndalucia() {
+  const n = D.reduce((a, r) => a + r.docs.length, 0);
+  pinta('datos', 'Los datos', `<div class="prose"><h1>De dónde sale todo esto</h1><p class="lead">De las ${n} declaraciones de actividades, bienes e intereses y las nóminas que publica el Parlamento de Andalucía en la ficha de cada diputado.</p>
+  <h2>Las declaraciones</h2><p>Son documentos con texto, no escaneados, así que un programa los lee directamente. La lectura se comprueba línea a línea: si algo no encaja, se mira a mano. Aun así, si algo no cuadra, vale el PDF oficial que hay en cada ficha.</p><ul>
+  <li>Es lo que declara cada diputado. El Parlamento no comprueba si es correcto.</li>
+  <li>Los inmuebles llevan su valor catastral, que suele ser bastante menor que el precio de mercado. Cuando solo tienen una parte, unos ponen el valor entero y otros solo el de su parte.</li>
+  <li>Con los préstamos pasa igual: donde pone «50 %», no siempre queda claro si la cifra es el préstamo entero o solo su mitad. Se deja la que escribieron.</li>
+  <li>Solo tienen que declarar los vehículos y otros bienes que valgan más de 6.000 €, y los seguros de vida de más de 30.000 €.</li>
+  <li>Algunos ponen varias cosas en una sola línea, y así aparecen.</li></ul>
+  <h2>Los sueldos</h2><p>Salen de la última nómina mensual que publica el Parlamento. Para el total del año se suman las dos pagas extra, de junio y diciembre. No incluyen las dietas semanales por desplazamiento, de 200 a 500 € según la distancia, que no aparecen en la nómina.</p>
+  <p>Quien está en el Gobierno andaluz no cobra del Parlamento. Su sueldo es el que fija la <a href="https://www.juntadeandalucia.es/boja/2026/14/48" target="_blank" rel="noopener">resolución oficial de 2026</a> para su cargo, sin contar la antigüedad.</p>
+  <h2>Qué falta</h2><p>Faltan los diputados que han entrado hace poco y aún no tienen su declaración publicada.</p>
+  <h2>Qué no se muestra</h2><p>No se muestran direcciones ni nombres de familiares, aunque aparezcan en algún documento.</p>
+  <h2>Descargar</h2><p>Puedes usar los datos libremente citando la fuente: Parlamento de Andalucía, elaboración de quetienen.</p><p><button class="btn" id="csv">Descargar tabla (CSV)</button><a class="btn sec" href="${K.archivo}" download>Datos completos (JSON)</a></p>
+  <h2>¿Ves un error?</h2><p>Escribe a <a href="mailto:yo@ivarrado.me?subject=Error%20en%20quetienen">yo@ivarrado.me</a> con el nombre del diputado y lo que no cuadra.</p></div>`);
+  $('#csv').onclick = csv;
 }
 
 /* ---------- navegación ---------- */
 let prev = false, ultimo = '';
 function pinta(tab, titulo, html, quieto) {
-  const y = scrollY; $('#main').innerHTML = html + `<footer>Hecho por <a href="https://ivarrado.me/">ivarrado</a> con los datos publicados por el Congreso de los Diputados. No es una web oficial.</footer>`;
+  const y = scrollY; $('#main').innerHTML = html + `<footer>Hecho por <a href="https://ivarrado.me/">ivarrado</a> con los datos publicados por el ${K.n}. No es una web oficial.</footer>`;
   document.title = tab === 'inicio' && titulo.startsWith('Qué') ? 'Qué tienen los diputados' : `${titulo} | quetienen`;
   $$('.tabs a').forEach(a => a.dataset.t === tab ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
   scrollTo(0, quieto ? y : 0);
 }
 const pos = {};
-function ruta() {
-  cierra(); if (ultimo) prev = true; const h = decodeURIComponent(location.hash.slice(1)) || '/', p = h.split('/').filter(Boolean);
+async function ruta() {
+  cierra(); if (ultimo) prev = true; const hh = decodeURIComponent(location.hash.slice(1)) || '/', p = hh.split('/').filter(Boolean);
+  const k = INST.find((x, i) => i && x.id === p[0]) || INST[0]; if (k !== INST[0]) p.shift();
+  if (k !== K || !D.length) { try { await carga(k); } catch (e) { console.error(e); return void ($('#main').innerHTML = '<div class="loading">No se han podido cargar los datos. Comprueba la conexión y vuelve a abrir la página.</div>'); } if ((decodeURIComponent(location.hash.slice(1)) || '/') !== hh) return; }
   ({ hemiciclo, partidos, inmuebles, datos }[p[0]] || (p[0] === 'd' ? () => ficha(p[1]) : inicio))();
-  if (pos[h] && volviendo) scrollTo(0, pos[h]); volviendo = false; ultimo = h;
+  if (pos[hh] && volviendo) scrollTo(0, pos[hh]); volviendo = false; ultimo = hh;
+}
+const cache = {};
+async function carga(k) {
+  const L = cache[k.id] ||= await fetch(k.archivo).then(r => { if (!r.ok) throw r.status; return r.json(); });
+  K = k; FUENTE = k.fuente; D = L; porId = new Map(); ORDEN = Object.keys(PART).filter(p => D.some(r => r.pt === p)); M = TM.filter(m => !m.solo_en || m.solo_en === k.id);
+  D.forEach(r => { porId.set(r.id, r); r.busca ||= [...plano(`${r.n} ${r.pt} ${r.pr} ${r.g}`).split(/[^a-z0-9]+/), plano(r.pr)]; const e = r.docs.filter(d => d.m && !d.h?.includes('dep') && d.m.dep != null); r.dif = e.length > 1 ? e.at(-1).m.dep - e[0].m.dep : null; });
+  Object.assign(est, { p: '', q: '', n: 15 }); if (!M.includes(medida(est.m)) || !M.some(m => m.id === est.m)) est.m = 'cuentas'; if (hm !== 'partido' && !M.some(m => m.id === hm)) hm = 'cuentas'; if (!M.some(m => m.id === pm)) pm = 'cuentas';
+  $$('.tabs a').forEach(a => a.href = h(a.dataset.t === 'inicio' ? '' : a.dataset.t)); $('.brand').href = h(); $('#inst').value = k.id;
 }
 let volviendo = false; addEventListener('popstate', () => volviendo = true);
 addEventListener('scroll', () => { if (ultimo) pos[ultimo] = scrollY; }, { passive: true });
 document.addEventListener('click', e => { if (e.target.closest('a[href^="#/"]')) volviendo = false; });
 history.scrollRestoration = 'manual';
 $$('[data-i]').forEach(e => e.innerHTML = ico(e.dataset.i));
-try {
-  D = await fetch(INSTITUCION.archivo).then(r => { if (!r.ok) throw r.status; return r.json(); });
-  D.forEach(r => { porId.set(r.id, r); r.busca = [...plano(`${r.n} ${r.pt} ${r.pr} ${r.g}`).split(/[^a-z0-9]+/), plano(r.pr)]; const e = r.docs.filter(d => d.m && !d.h?.includes('dep') && d.m.dep != null); r.dif = e.length > 1 ? e.at(-1).m.dep - e[0].m.dep : null; });
-  addEventListener('hashchange', ruta); ruta();
-} catch (e) { console.error(e); $('#main').innerHTML = '<div class="loading">No se han podido cargar los datos. Comprueba la conexión y vuelve a abrir la página.</div>'; }
+$('#inst').innerHTML = INST.map(k => `<option value="${k.id}">${k.c}</option>`).join('');
+$('#inst').onchange = e => { location.hash = '#/' + (e.target.value === INST[0].id ? '' : e.target.value); };
+addEventListener('hashchange', ruta); ruta();

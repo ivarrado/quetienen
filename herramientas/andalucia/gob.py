@@ -1,0 +1,2 @@
+_P=('Presidencia de la Junta de Andalucía',92208.84,12); _V=('Vicepresidencia de la Junta de Andalucía',89442.50,14); _C=('Consejería de la Junta de Andalucía',88059.44,14)
+GOB={'Juan Manuel Moreno Bonilla':_P,'Antonio Sanz Cabello':_V,'Manuel Gavira Florentino':_V,'Carolina España Reina':_V,'Ramón Fernández-Pacheco Monterreal':_C,'Rocío Pilar Blanco Eguren':_C,'María Dolores López Gabarro':_C,'María Rocío Díaz Jiménez':_C,'Jorge Ángel Paradela Gutiérrez':_C,'Patricia del Pozo Fernández':_C,'José Antonio Nieto Ballesteros':_C}

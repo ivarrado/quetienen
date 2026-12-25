@@ -1,6 +1,8 @@
 # quetienen
 
-Los bienes que declararon los diputados del Congreso entre 2023 y 2026 (XV Legislatura): casas, dinero en cuentas, inversiones, préstamos y cómo han cambiado.
+Los bienes que declaran los políticos españoles y lo que cobran: casas, dinero en cuentas, inversiones, préstamos y sueldo.
+
+Por ahora: Congreso de los Diputados (2023 a 2026) y Parlamento de Andalucía (desde 2026).
 
 **Web:** https://ivarrado.me/quetienen/
 
@@ -18,6 +20,8 @@ Los bienes que declararon los diputados del Congreso entre 2023 y 2026 (XV Legis
 `data/congreso-15.json` sale de las 833 declaraciones de bienes y rentas publicadas en [congreso.es](https://www.congreso.es/es/busqueda-de-diputados). Son documentos escaneados: cada casilla se ha leído con dos lectores de texto distintos y las cifras que no coincidían se han revisado con el documento delante. Si algo no cuadra, vale el PDF oficial.
 
 El sueldo es un cálculo: las [cuantías oficiales de 2026](https://www.congreso.es/cem/regecodip) aplicadas a los cargos que tenía cada diputado según su ficha del Congreso, en 14 pagas (`herramientas/sueldos.py`). El de los miembros del Gobierno sale de las tablas del Ministerio de Hacienda.
+
+`data/andalucia-13.json` sale de las declaraciones y las nóminas que publica el [Parlamento de Andalucía](https://www.parlamentodeandalucia.es/web/guest/diputados) en la ficha de cada diputado (`herramientas/andalucia`).
 
 No se incluyen direcciones ni nombres de familiares.
 
