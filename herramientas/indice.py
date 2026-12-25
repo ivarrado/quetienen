@@ -4,6 +4,7 @@ R=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..'); O=[]
 J=open(R+'/js/app.js').read(); INST=re.findall(r"\{ id: '(\w+)',[^\n]*?archivo: '(data/[\w-]+\.json)'",J)
 for k,f in INST:
     for r in json.load(open(f'{R}/{f}')):
+        if r.get('falta'): continue
         m=r['m']; su=r.get('su') or {}
         O.append({'k':k,'i':r['id'],'c':r['co'],'n':r['n'],'a':r['ap'],'t':r['pt'],'r':r['pr'],'f':r.get('fin',0),'m':[m.get(x) for x in('dep','inv','deu','inm','viv','veh')]+[None if su.get('p') else su.get('a') or None,m.get('cat',m.get('cae')) if m.get('cat') is not None else m.get('cae'),m.get('vh')]+([m['otr']] if m.get('otr') is not None else [])})
 i=J.index('  const FAM = [['); 

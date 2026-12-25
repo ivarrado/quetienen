@@ -12881,3242 +12881,148 @@
 }
 }
 ],
-"congreso/alberto-nunez-feijoo": [
+"galicia/maria-encarnacion-amigo-diaz": [
 {
-"f": "2013-03-04",
-"t": 1,
-"u": "https://www.parlamentodegalicia.es/sitios/web/transparencia/DeclaracionsDeBens/N%C3%BA%C3%B1ez%20Feijoo%2C%20Alberto_090004542.pdf",
-"oi": "local",
-"o": "Parlamento de Galicia",
-"oc": "Parl. Galicia",
-"ren": [
-{
-"k": "salario",
-"d": "Xunta de Galicia",
-"v": 76765.0
-},
-{
-"k": "dividendos",
-"d": "Dividendos de Telefónica",
-"v": 114.0
-},
-{
-"k": "intereses",
-"d": "Intereses de depósitos bancarios",
-"v": 3459.78
-},
-{
-"k": "otras",
-"d": "Alquiler de un inmueble",
-"v": 10800.0
-}
-],
-"civ": "Soltero",
-"s": {
-"inm": [
-{
-"t": {
-"vivienda": 1
-},
-"p": "Madrid",
-"y": 2001,
-"h": "compra"
-},
-{
-"t": {
-"vivienda": 1
-},
-"p": "Pontevedra",
-"l": "Vigo",
-"y": 2001,
-"h": "compra"
-},
-{
-"t": {
-"garaje": 1
-},
-"p": "Pontevedra",
-"l": "Vigo",
-"y": 2001,
-"h": "compra"
-},
-{
-"t": {
-"terreno": 1
-},
-"p": "A Coruña",
-"y": 1992,
-"h": "compra",
-"q": "Finca rústica",
-"s": "r"
-},
-{
-"t": {
-"terreno": 1
-},
-"p": "Pontevedra",
-"l": "Moaña",
-"y": 2007,
-"h": "compra",
-"q": "Finca urbana"
-}
-],
-"val": [
-{
-"d": "75 acciones de Telefónica",
-"v": 828.0
-}
-],
-"otros": [
-{
-"d": "Planes de pensiones",
-"v": 89604.26
-}
-],
-"veh": [
-{
-"d": "Citroën C-Crosser",
-"y": 2011
-}
-],
-"pre": [
-{
-"d": "Préstamo hipotecario de la vivienda",
-"y": 2001,
-"c": 270000.0,
-"p": 76726.56
-}
-],
-"dep": {
-"d": "Depósito a plazo fijo y cuenta corriente",
-"v": 122277.96
-},
-"irpf": 21434.24
-},
-"m": {
-"dep": 122277.96,
-"inv": 90432.26,
-"deu": 76726.56,
-"inm": 5,
-"viv": 2,
-"veh": 1,
-"irpf": 21434.24
-}
-},
-{
-"f": "2016-10-19",
+"f": "2020-10-30",
 "t": 0,
-"u": "https://www.parlamentodegalicia.es/sitios/web/transparencia/DeclaracionsDeBens/100000282.pdf",
+"u": "https://www.parlamentodegalicia.gal/sitios/web/transparencia/DeclaracionsDeBens/110000327.pdf",
 "oi": "local",
-"o": "Parlamento de Galicia",
-"oc": "Parl. Galicia",
+"o": "Parlamento de Galicia, XI legislatura",
+"oc": "Galicia, XI",
 "ren": [
 {
 "k": "salario",
-"d": "Xunta de Galicia",
-"v": 75340.98
-},
-{
-"k": "dividendos",
-"d": "Dividendos de Telefónica",
-"v": 31.2
-},
-{
-"k": "intereses",
-"d": "Intereses de depósitos bancarios",
-"v": 2036.75
-},
-{
-"k": "otras",
-"d": "Alquiler de un inmueble",
-"v": 10800.0
+"d": "Sergas, consultas privadas y Ayuntamiento de Lugo",
+"v": 90700.34
 }
 ],
-"civ": "Soltero",
+"civ": "Viudo",
 "s": {
 "inm": [
 {
 "t": {
 "vivienda": 1
 },
-"p": "Madrid",
-"y": 2001,
+"p": "Lugo",
+"l": "Lugo",
+"y": 1994,
+"pc": 100.0,
 "h": "compra",
-"vc": 188067.23
+"q": "Vivienda habitual",
+"vc": 93028.52
+},
+{
+"t": {
+"garaje": 2
+},
+"p": "Lugo",
+"l": "Lugo",
+"y": 1994,
+"pc": 100.0,
+"h": "compra",
+"vc": 5667.91
 },
 {
 "t": {
 "vivienda": 1
 },
 "p": "Pontevedra",
-"l": "Vigo",
-"y": 2001,
+"l": "Sanxenxo",
+"y": 2003,
+"pc": 100.0,
 "h": "compra",
-"vc": 39462.6
+"vc": 79349.48
 },
 {
 "t": {
-"garaje": 1
+"garaje": 2
 },
 "p": "Pontevedra",
-"l": "Vigo",
-"y": 2001,
+"l": "Sanxenxo",
+"y": 2003,
+"pc": 100.0,
 "h": "compra",
-"vc": 4091.02
+"q": "No pone el valor"
 },
 {
 "t": {
 "vivienda": 1
 },
-"p": "Pontevedra",
-"l": "Moaña",
-"y": 2016,
-"h": "compra",
-"q": "En construcción. Valor catastral pendiente"
-},
-{
-"t": {
-"terreno": 1
-},
-"p": "A Coruña",
-"l": "Ames",
-"y": 1992,
-"h": "compra",
-"q": "Finca rústica. Valor catastral pendiente",
-"s": "r"
-}
-],
-"val": [
-{
-"d": "75 acciones de Telefónica",
-"v": 664.8
-}
-],
-"otros": [
-{
-"d": "Planes de pensiones",
-"v": 143264.64
-}
-],
-"veh": [
-{
-"d": "Citroën C-Crosser",
-"y": 2011
-}
-],
-"pre": [
-{
-"d": "Préstamo hipotecario de la vivienda",
-"y": 2001,
-"c": 270000.0,
-"p": 31905.77
-}
-],
-"dep": {
-"d": "Depósito a plazo fijo y cuenta corriente",
-"v": 174350.0
-},
-"irpf": 20121.88
-},
-"m": {
-"dep": 174350.0,
-"inv": 143929.44,
-"deu": 31905.77,
-"inm": 5,
-"viv": 3,
-"veh": 1,
-"irpf": 20121.88
-}
-},
-{
-"f": "2016-10-24",
-"t": 2,
-"u": "https://www.parlamentodegalicia.es/sitios/web/transparencia/DeclaracionsDeBens/N%C3%BA%C3%B1ez%20Feij%C3%B3o%2C%20Alberto_100000449.pdf",
-"oi": "local",
-"o": "Parlamento de Galicia",
-"oc": "Parl. Galicia",
-"ren": [
-{
-"k": "salario",
-"d": "Xunta de Galicia",
-"v": 75340.98
-},
-{
-"k": "dividendos",
-"d": "Dividendos de Telefónica",
-"v": 31.2
-},
-{
-"k": "intereses",
-"d": "Intereses de depósitos bancarios",
-"v": 2036.75
-},
-{
-"k": "otras",
-"d": "Alquiler de un inmueble",
-"v": 10800.0
-}
-],
-"civ": "Soltero",
-"s": {
-"inm": [
-{
-"t": {
-"vivienda": 1
-},
-"p": "Madrid",
-"y": 2001,
-"h": "compra",
-"vc": 188067.23
-},
-{
-"t": {
-"vivienda": 1
-},
-"p": "Pontevedra",
-"l": "Vigo",
-"y": 2001,
-"h": "compra",
-"vc": 39462.6
-},
-{
-"t": {
-"garaje": 1
-},
-"p": "Pontevedra",
-"l": "Vigo",
-"y": 2001,
-"h": "compra",
-"vc": 4091.02
-},
-{
-"t": {
-"vivienda": 1
-},
-"p": "Pontevedra",
-"l": "Moaña",
-"y": 2016,
-"h": "compra",
-"q": "En construcción. Valor catastral pendiente"
-},
-{
-"t": {
-"terreno": 1
-},
-"p": "A Coruña",
-"l": "Ames",
-"y": 1992,
-"h": "compra",
-"q": "Finca rústica. Valor catastral pendiente",
-"s": "r"
-}
-],
-"val": [
-{
-"d": "75 acciones de Telefónica",
-"v": 664.8
-}
-],
-"otros": [
-{
-"d": "Planes de pensiones",
-"v": 143264.64
-}
-],
-"veh": [
-{
-"d": "Citroën C-Crosser",
-"y": 2011
-}
-],
-"pre": [
-{
-"d": "Préstamo hipotecario de la vivienda",
-"y": 2001,
-"c": 270000.0,
-"p": 31905.77
-}
-],
-"dep": {
-"d": "Depósito a plazo fijo y cuenta corriente",
-"v": 174350.0
-},
-"irpf": 20121.88
-},
-"m": {
-"dep": 174350.0,
-"inv": 143929.44,
-"deu": 31905.77,
-"inm": 5,
-"viv": 3,
-"veh": 1,
-"irpf": 20121.88
-}
-},
-{
-"f": "2019-07-26",
-"t": 1,
-"u": "https://www.parlamentodegalicia.es/sitios/web/transparencia/DeclaracionsDeBens/100052975.pdf",
-"oi": "local",
-"o": "Parlamento de Galicia",
-"oc": "Parl. Galicia",
-"ren": [
-{
-"k": "salario",
-"d": "Xunta de Galicia",
-"v": 81124.08
-},
-{
-"k": "dividendos",
-"d": "Dividendos de Telefónica",
-"v": 33.2
-},
-{
-"k": "otras",
-"d": "Alquiler de un inmueble",
-"v": 12300.0
-}
-],
-"civ": "Soltero",
-"s": {
-"inm": [
-{
-"t": {
-"vivienda": 1
-},
-"p": "Madrid",
-"y": 2001,
-"h": "compra",
-"vc": 188067.23
-},
-{
-"t": {
-"vivienda": 1
-},
-"p": "Pontevedra",
-"l": "Vigo",
-"y": 2001,
-"h": "compra",
-"vc": 39462.0
-},
-{
-"t": {
-"garaje": 1
-},
-"p": "Pontevedra",
-"l": "Vigo",
-"y": 2001,
-"h": "compra",
-"vc": 4091.02
-},
-{
-"t": {
-"vivienda": 1
-},
-"p": "Pontevedra",
-"l": "Moaña",
-"y": 2017,
-"h": "compra",
-"q": "Valor catastral pendiente"
-},
-{
-"t": {
-"terreno": 1
-},
-"p": "A Coruña",
-"l": "Ames",
-"y": 1992,
-"h": "compra",
-"q": "Finca rústica. Valor catastral pendiente",
-"s": "r"
-}
-],
-"val": [
-{
-"d": "75 acciones de Telefónica",
-"v": 590.25
-}
-],
-"otros": [
-{
-"d": "Planes de pensiones",
-"v": 165651.0
-}
-],
-"veh": [],
-"pre": [
-{
-"d": "Préstamo de la vivienda",
-"y": 2001,
-"c": 270000.0,
-"p": 5007.0
-},
-{
-"d": "Préstamo de la vivienda",
-"y": 2018,
-"c": 238000.0,
-"p": 238000.0
-}
-],
-"dep": {
-"d": "Depósitos",
-"v": 118735.0
-},
-"irpf": 22064.71
-},
-"m": {
-"dep": 118735.0,
-"inv": 166241.25,
-"deu": 243007.0,
-"inm": 5,
-"viv": 3,
-"veh": 0,
-"irpf": 22064.71
-}
-},
-{
-"f": "2020-08-04",
-"t": 2,
-"u": "https://www.parlamentodegalicia.es/sitios/web/transparencia/DeclaracionsDeBens/110000360.pdf",
-"oi": "local",
-"o": "Parlamento de Galicia",
-"oc": "Parl. Galicia",
-"ren": [
-{
-"k": "salario",
-"d": "Xunta de Galicia",
-"v": 83381.52
-},
-{
-"k": "dividendos",
-"d": "Dividendos de Telefónica",
-"v": 33.2
-},
-{
-"k": "intereses",
-"d": "Intereses",
-"v": 26.25
-},
-{
-"k": "otras",
-"d": "Alquiler de un inmueble",
-"v": 12600.0
-}
-],
-"civ": "Soltero",
-"s": {
-"inm": [
-{
-"t": {
-"vivienda": 1
-},
-"p": "Madrid",
-"y": 2001,
-"h": "compra",
-"vc": 188067.23
-},
-{
-"t": {
-"vivienda": 1
-},
-"p": "Pontevedra",
-"l": "Vigo",
-"y": 2001,
-"h": "compra",
-"vc": 39462.0
-},
-{
-"t": {
-"garaje": 1
-},
-"p": "Pontevedra",
-"l": "Vigo",
-"y": 2001,
-"h": "compra",
-"vc": 4091.02
-},
-{
-"t": {
-"vivienda": 1
-},
-"p": "Pontevedra",
-"l": "Moaña",
-"y": 2017,
-"h": "compra",
-"q": "Valor catastral pendiente"
-},
-{
-"t": {
-"terreno": 1
-},
-"p": "A Coruña",
-"l": "Ames",
-"y": 1992,
-"h": "compra",
-"q": "Finca rústica. Valor catastral pendiente",
-"s": "r"
-}
-],
-"val": [
-{
-"d": "75 acciones de Telefónica",
-"v": 325.0
-}
-],
-"otros": [
-{
-"d": "Planes de pensiones",
-"v": 175797.0
-}
-],
-"veh": [],
-"pre": [
-{
-"d": "Préstamo de la vivienda",
-"y": 2018,
-"c": 238000.0,
-"p": 238000.0
-}
-],
-"dep": {
-"d": "Depósitos",
-"v": 143796.0
-},
-"irpf": 22928.73
-},
-"m": {
-"dep": 143796.0,
-"inv": 176122.0,
-"deu": 238000.0,
-"inm": 5,
-"viv": 3,
-"veh": 0,
-"irpf": 22928.73
-}
-},
-{
-"f": "2020-08-04",
-"t": 0,
-"u": "https://www.parlamentodegalicia.es/sitios/web/transparencia/DeclaracionsDeBens/110000361.pdf",
-"oi": "local",
-"o": "Parlamento de Galicia",
-"oc": "Parl. Galicia",
-"ren": [
-{
-"k": "salario",
-"d": "Xunta de Galicia",
-"v": 83381.52
-},
-{
-"k": "dividendos",
-"d": "Dividendos de Telefónica",
-"v": 33.2
-},
-{
-"k": "intereses",
-"d": "Intereses",
-"v": 26.25
-},
-{
-"k": "otras",
-"d": "Alquiler de un inmueble",
-"v": 12600.0
-}
-],
-"civ": "Soltero",
-"s": {
-"inm": [
-{
-"t": {
-"vivienda": 1
-},
-"p": "Madrid",
-"y": 2001,
-"h": "compra",
-"vc": 188067.23
-},
-{
-"t": {
-"vivienda": 1
-},
-"p": "Pontevedra",
-"l": "Vigo",
-"y": 2001,
-"h": "compra",
-"vc": 39462.0
-},
-{
-"t": {
-"garaje": 1
-},
-"p": "Pontevedra",
-"l": "Vigo",
-"y": 2001,
-"h": "compra",
-"vc": 4091.02
-},
-{
-"t": {
-"vivienda": 1
-},
-"p": "Pontevedra",
-"l": "Moaña",
-"y": 2017,
-"h": "compra",
-"q": "Valor catastral pendiente"
-},
-{
-"t": {
-"terreno": 1
-},
-"p": "A Coruña",
-"l": "Ames",
-"y": 1992,
-"h": "compra",
-"q": "Finca rústica. Valor catastral pendiente",
-"s": "r"
-}
-],
-"val": [
-{
-"d": "75 acciones de Telefónica",
-"v": 325.0
-}
-],
-"otros": [
-{
-"d": "Planes de pensiones",
-"v": 175797.0
-}
-],
-"veh": [],
-"pre": [
-{
-"d": "Préstamo de la vivienda",
-"y": 2018,
-"c": 238000.0,
-"p": 238000.0
-}
-],
-"dep": {
-"d": "Depósitos",
-"v": 143796.0
-},
-"irpf": 22928.73
-},
-"m": {
-"dep": 143796.0,
-"inv": 176122.0,
-"deu": 238000.0,
-"inm": 5,
-"viv": 3,
-"veh": 0,
-"irpf": 22928.73
-}
-},
-{
-"f": "2022-06-06",
-"t": 2,
-"u": "https://www.parlamentodegalicia.es/sitios/web/transparencia/DeclaracionsDeBens/110035645.pdf",
-"oi": "local",
-"o": "Parlamento de Galicia",
-"oc": "Parl. Galicia",
-"ren": [
-{
-"k": "salario",
-"d": "Xunta de Galicia",
-"v": 85601.86
-},
-{
-"k": "intereses",
-"d": "Rendimientos del capital mobiliario",
-"v": 705.29
-},
-{
-"k": "otras",
-"d": "Alquiler de un inmueble",
-"v": 5119.24
-},
-{
-"k": "otras",
-"d": "Ganancias patrimoniales",
-"v": 183861.65
-}
-],
-"civ": "Soltero",
-"s": {
-"inm": [
-{
-"t": {
-"vivienda": 1
-},
-"p": "Madrid",
-"y": 2001,
-"h": "compra",
-"vc": 188067.23
-},
-{
-"t": {
-"vivienda": 1
-},
-"p": "Pontevedra",
-"l": "Vigo",
-"y": 2001,
-"h": "compra",
-"vc": 39462.0
-},
-{
-"t": {
-"garaje": 1
-},
-"p": "Pontevedra",
-"l": "Vigo",
-"y": 2001,
-"h": "compra",
-"vc": 4091.02
-},
-{
-"t": {
-"terreno": 1
-},
-"p": "A Coruña",
-"l": "Ames",
-"y": 1992,
-"h": "compra",
-"q": "Finca rústica. Valor catastral pendiente",
-"s": "r"
-}
-],
-"val": [
-{
-"d": "97 acciones de Telefónica",
-"v": 455.0
-},
-{
-"d": "2.500 acciones de Inditex",
-"v": 51050.0
-}
-],
-"otros": [
-{
-"d": "Planes de pensiones",
-"v": 190547.0
-},
-{
-"d": "Fondo de inversión Abanca",
-"v": 481500.0
-}
-],
-"veh": [],
-"pre": [],
-"dep": {
-"d": "Depósitos",
-"v": 207420.0
-},
-"irpf": 69231.43
-},
-"m": {
-"dep": 207420.0,
-"inv": 723552.0,
-"deu": null,
-"inm": 4,
-"viv": 2,
-"veh": 0,
-"irpf": 69231.43
-}
-},
-{
-"f": "2022-05-25",
-"t": 0,
-"u": "https://www.senado.es/legis14/publicaciones/pdf/senado/bocg/BOCG_D_14_341_3104.PDF",
-"oi": "local",
-"o": "Senado",
-"oc": "Senado",
-"ren": [
-{
-"k": "salario",
-"d": "Rendimientos del trabajo",
-"v": 85601.86
-},
-{
-"k": "intereses",
-"d": "Rendimientos del capital mobiliario",
-"v": 705.29
-},
-{
-"k": "otras",
-"d": "Rendimientos de bienes inmuebles",
-"v": 5119.24
-},
-{
-"k": "otras",
-"d": "Ganancias patrimoniales",
-"v": 183861.65
-}
-],
-"civ": "Soltero",
-"s": {
-"inm": [
-{
-"t": {
-"vivienda": 1
-},
-"p": "Madrid",
-"y": 2001,
-"h": "compraventa",
-"d": "Pleno dominio"
-},
-{
-"t": {
-"vivienda": 1
-},
-"p": "Pontevedra",
-"l": "Vigo",
-"y": 2001,
-"h": "compraventa",
-"d": "Pleno dominio"
-},
-{
-"t": {
-"garaje": 1
-},
-"p": "Pontevedra",
-"l": "Vigo",
-"y": 2001,
-"h": "compraventa",
-"d": "Pleno dominio"
-},
-{
-"t": {
-"terreno": 1
-},
-"p": "A Coruña",
-"l": "Ames",
-"y": 1992,
-"h": "compraventa",
-"d": "Pleno dominio",
-"q": "Finca rústica",
-"s": "r"
-}
-],
-"val": [
-{
-"d": "97 acciones de Telefónica",
-"v": 455.0
-},
-{
-"d": "2.500 acciones de Inditex",
-"v": 51050.0
-},
-{
-"d": "Fondo de inversión de Abanca",
-"v": 481500.0
-}
-],
-"otros": [
-{
-"d": "Plan de pensiones",
-"v": 190547.0
-}
-],
-"veh": [],
-"pre": [],
-"dep": {
-"d": "Cuenta corriente y depósito a plazo",
-"v": 207420.0
-},
-"irpf": 69291.43
-},
-"m": {
-"dep": 207420.0,
-"inv": 723552.0,
-"deu": null,
-"inm": 4,
-"viv": 2,
-"veh": 0,
-"irpf": 69291.43
-}
-},
-{
-"f": "2013-02-22",
-"t": 1,
-"u": "https://www.xunta.gal/dog/Publicados/2013/20130222/AnuncioCA01-210213-0002_gl.html",
-"oi": "local",
-"o": "Xunta de Galicia",
-"oc": "Xunta",
-"ren": [],
-"sum": [
-151223.39,
-426157.85,
-76727.0
-]
-},
-{
-"f": "2017-03-31",
-"t": 0,
-"u": "https://www.xunta.gal/dog/Publicados/2017/20170331/AnuncioCA01-290317-0001_gl.html",
-"oi": "local",
-"o": "Xunta de Galicia",
-"oc": "Xunta",
-"ren": [],
-"sum": [
-231620.85,
-330720.44,
-31905.77
-]
-},
-{
-"f": "2021-05-14",
-"t": 0,
-"u": "https://www.xunta.gal/dog/Publicados/2021/20210514/AnuncioG0597-070521-0001_gl.html",
-"oi": "local",
-"o": "Xunta de Galicia",
-"oc": "Xunta",
-"ren": [],
-"sum": [
-232092.25,
-319841.7,
-238000.0
-]
-}
-],
-"congreso/francisco-jose-conde-lopez": [
-{
-"f": "2016-10-19",
-"t": 0,
-"u": "https://www.parlamentodegalicia.es/sitios/web/transparencia/DeclaracionsDeBens/100000274.pdf",
-"oi": "local",
-"o": "Parlamento de Galicia",
-"oc": "Parl. Galicia",
-"ren": [
-{
-"k": "salario",
-"d": "Sueldo de conselleiro",
-"v": 60878.52
-},
-{
-"k": "salario",
-"d": "Asistencias a Xesgalicia",
-"v": 5180.11
-},
-{
-"k": "salario",
-"d": "Asistencias al Igape",
-"v": 2932.37
-},
-{
-"k": "intereses",
-"d": "Rendimientos del capital mobiliario",
-"v": 166.14
-}
-],
-"civ": "Casado",
-"reg": "Gananciales",
-"s": {
-"inm": [
-{
-"t": {
-"vivienda": 1
-},
-"p": "Madrid",
-"y": 2014,
+"p": "Lugo",
+"l": "Lugo",
+"y": 2010,
 "pc": 50.0,
-"h": "compra",
-"vc": 167772.4
-}
-],
-"val": [],
-"otros": [
-{
-"d": "Plan de pensiones",
-"v": 13775.06
-},
-{
-"d": "Seguro de vida",
-"v": 150000.0,
-"n": "seguro"
-}
-],
-"veh": [
-{
-"d": "Rover 400",
-"y": 1998,
-"v": 1160.0
-},
-{
-"d": "Volkswagen Touran",
-"y": 2009,
-"v": 9750.0
-}
-],
-"pre": [
-{
-"d": "Préstamo hipotecario",
-"y": 2016,
-"c": 260000.0,
-"p": 253870.0
-}
-],
-"dep": {
-"d": "Cuentas corrientes",
-"v": 5868.48
-},
-"irpf": 18300.84
-},
-"nt": "Las cifras son el valor total, sin tener en cuenta el régimen de gananciales.",
-"m": {
-"dep": 5868.48,
-"inv": 13775.06,
-"deu": 253870.0,
-"inm": 1,
-"viv": 1,
-"veh": 2,
-"irpf": 18300.84
-}
-},
-{
-"f": "2020-08-06",
-"t": 2,
-"u": "https://www.parlamentodegalicia.es/sitios/web/transparencia/DeclaracionsDeBens/110000396.pdf",
-"oi": "local",
-"o": "Parlamento de Galicia",
-"oc": "Parl. Galicia",
-"ren": [
-{
-"k": "salario",
-"d": "Sueldo de conselleiro",
-"v": 66988.98
-},
-{
-"k": "salario",
-"d": "Asistencias a Xesgalicia",
-"v": 5180.11
-},
-{
-"k": "salario",
-"d": "Asistencias al Igape",
-"v": 5445.83
-},
-{
-"k": "otras",
-"d": "Imputación de renta inmobiliaria",
-"v": 922.75
-}
-],
-"civ": "Casado",
-"reg": "Gananciales",
-"s": {
-"inm": [
-{
-"t": {
-"vivienda": 1
-},
-"p": "Madrid",
-"y": 2014,
-"pc": 50.0,
-"h": "compra",
-"vc": 167772.4
-}
-],
-"val": [],
-"otros": [],
-"veh": [
-{
-"d": "Rover 400",
-"y": 1998,
-"v": 1130.0
-},
-{
-"d": "Volkswagen Touran",
-"y": 2009,
-"v": 2522.0
-}
-],
-"pre": [
-{
-"d": "Préstamo hipotecario",
-"y": 2014,
-"c": 260000.0,
-"p": 220582.29
-}
-],
-"dep": {
-"d": "Cuentas corrientes",
-"v": 5199.17
-},
-"irpf": 22442.79
-},
-"nt": "Las cifras son el valor total, sin tener en cuenta el régimen de gananciales. Tiene pendiente de repartir una herencia, con una base de 151.741,22 €.",
-"m": {
-"dep": 5199.17,
-"inv": null,
-"deu": 220582.29,
-"inm": 1,
-"viv": 1,
-"veh": 2,
-"irpf": 22442.79
-}
-},
-{
-"f": "2020-08-06",
-"t": 0,
-"u": "https://www.parlamentodegalicia.es/sitios/web/transparencia/DeclaracionsDeBens/110000398.pdf",
-"oi": "local",
-"o": "Parlamento de Galicia",
-"oc": "Parl. Galicia",
-"ren": [
-{
-"k": "salario",
-"d": "Sueldo de conselleiro",
-"v": 66988.98
-},
-{
-"k": "salario",
-"d": "Asistencias a Xesgalicia",
-"v": 5180.11
-},
-{
-"k": "salario",
-"d": "Asistencias al Igape",
-"v": 5445.83
-},
-{
-"k": "otras",
-"d": "Imputación de renta inmobiliaria",
-"v": 922.75
-}
-],
-"civ": "Casado",
-"reg": "Gananciales",
-"s": {
-"inm": [
-{
-"t": {
-"vivienda": 1
-},
-"p": "Madrid",
-"y": 2014,
-"pc": 50.0,
-"h": "compra",
-"vc": 167772.4
-}
-],
-"val": [],
-"otros": [],
-"veh": [
-{
-"d": "Rover 400",
-"y": 1998,
-"v": 1130.0
-},
-{
-"d": "Volkswagen Touran",
-"y": 2009,
-"v": 2522.0
-}
-],
-"pre": [
-{
-"d": "Préstamo hipotecario",
-"y": 2014,
-"c": 260000.0,
-"p": 220582.29
-}
-],
-"dep": {
-"d": "Cuentas corrientes",
-"v": 5199.17
-},
-"irpf": 22442.79
-},
-"m": {
-"dep": 5199.17,
-"inv": null,
-"deu": 220582.29,
-"inm": 1,
-"viv": 1,
-"veh": 2,
-"irpf": 22442.79
-}
-},
-{
-"f": "2013-02-22",
-"t": 1,
-"u": "https://www.xunta.gal/dog/Publicados/2013/20130222/AnuncioCA01-210213-0002_gl.html",
-"oi": "local",
-"o": "Xunta de Galicia",
-"oc": "Xunta",
-"ren": [],
-"sum": [
-72746.41,
-28066.16,
-3250.0
-]
-},
-{
-"f": "2016-02-12",
-"t": 0,
-"u": "https://www.xunta.gal/dog/Publicados/2016/20160212/AnuncioCA01-030216-0002_gl.html",
-"oi": "local",
-"o": "Xunta de Galicia",
-"oc": "Xunta",
-"ren": [],
-"sum": [
-83886.2,
-26130.85,
-126935.0
-]
-},
-{
-"f": "2017-03-31",
-"t": 0,
-"u": "https://www.xunta.gal/dog/Publicados/2017/20170331/AnuncioCA01-290317-0001_gl.html",
-"oi": "local",
-"o": "Xunta de Galicia",
-"oc": "Xunta",
-"ren": [],
-"sum": [
-83886.2,
-24552.99,
-123805.12
-]
-},
-{
-"f": "2021-05-14",
-"t": 0,
-"u": "https://www.xunta.gal/dog/Publicados/2021/20210514/AnuncioG0597-070521-0001_gl.html",
-"oi": "local",
-"o": "Xunta de Galicia",
-"oc": "Xunta",
-"ren": [],
-"sum": [
-83886.2,
-23625.54,
-109977.41
-]
-}
-],
-"congreso/jose-ramon-gomez-besteiro": [
-{
-"f": "2024-03-08",
-"t": 0,
-"u": "https://www.parlamentodegalicia.es/sitios/web/transparencia/DeclaracionsDeBens/120000136.pdf",
-"oi": "local",
-"o": "Parlamento de Galicia",
-"oc": "Parl. Galicia",
-"ren": [
-{
-"k": "salario",
-"d": "Honorarios",
-"v": 15900.0
-},
-{
-"k": "salario",
-"d": "Sueldos",
-"v": 41899.0
-}
-],
-"civ": "Casado",
-"reg": "Separación de bienes",
-"s": {
-"inm": [
-{
-"t": {
-"vivienda": 1
-},
-"p": "Lugo",
-"y": 2023,
-"pc": 33.0,
-"h": "herencia"
-},
-{
-"t": {
-"vivienda": 1
-},
-"p": "Lugo",
-"y": 2005,
-"h": "compra",
-"d": "gananciales"
-},
-{
-"t": {
-"vivienda": 1
-},
-"p": "Lugo",
-"y": 2013,
-"h": "herencia",
-"d": "nuda propiedad"
-},
-{
-"t": {
-"otro": 1
-},
-"p": "Lugo",
-"y": 2013,
 "h": "herencia",
 "d": "nuda propiedad",
-"q": "Almacén"
+"vc": 29829.9
 },
 {
 "t": {
+"vivienda": 1,
 "terreno": 1
 },
 "p": "Lugo",
-"y": 2013,
+"l": "Cervantes",
+"y": 2010,
 "h": "herencia",
 "d": "nuda propiedad",
-"q": "Solar"
+"q": "Casa y varias fincas. No pone el valor",
+"s": "r"
 }
 ],
-"val": [],
-"otros": [
+"val": [
 {
-"d": "Fondo acumulado en la Mutualidad de la Abogacía",
-"v": 47388.89
+"d": "Acciones de Pharma Mar",
+"v": 19923.8
+},
+{
+"d": "Acciones de Telefónica",
+"v": 1759.56
+},
+{
+"d": "Participación en Finca Cabanas Antiguas, en nuda propiedad",
+"v": 34578.0
+},
+{
+"d": "Participación del 14,3 % en Densiscan",
+"v": 7300.3
 }
 ],
-"veh": [
-{
-"d": "Vespa Piaggio 125",
-"y": 2011
-}
-],
-"pre": [],
-"dep": {
-"d": "Cuatro cuentas corrientes",
-"v": 265196.19
-},
-"irpf": 12690.77
-},
-"m": {
-"dep": 265196.19,
-"inv": 47388.89,
-"deu": null,
-"inm": 5,
-"viv": 3,
-"veh": 1,
-"irpf": 12690.77
-}
-}
-],
-"congreso/manuel-lago-penas": [
-{
-"f": "2016-10-11",
-"t": 0,
-"u": "https://www.parlamentodegalicia.es/sitios/web/transparencia/DeclaracionsDeBens/100000113.pdf",
-"oi": "local",
-"o": "Parlamento de Galicia",
-"oc": "Parl. Galicia",
-"ren": [
-{
-"k": "salario",
-"d": "Rendimiento neto del trabajo",
-"v": 57107.05
-},
-{
-"k": "intereses",
-"d": "Intereses de cuentas",
-"v": 178.14
-}
-],
-"civ": "Casado",
-"reg": "Gananciales",
-"s": {
-"inm": [
-{
-"t": {
-"vivienda": 1
-},
-"p": "A Coruña",
-"y": 1992,
-"h": "compra",
-"d": "gananciales",
-"vc": 66077.59
-},
-{
-"t": {
-"vivienda": 1
-},
-"p": "Lugo",
-"y": 2010,
-"h": "compra",
-"d": "gananciales",
-"q": "Casa",
-"vc": 4665.12
-}
-],
-"val": [],
-"otros": [
-{
-"d": "Fondo colectivo de pensiones",
-"v": 1632.7
-}
-],
-"veh": [
-{
-"d": "BMW Serie 2 Active Tourer",
-"y": 2016
-}
-],
-"pre": [],
-"dep": {
-"d": "Cuentas corrientes y de ahorro",
-"v": 75493.41
-},
-"irpf": 15825.47
-},
-"m": {
-"dep": 75493.41,
-"inv": 1632.7,
-"deu": null,
-"inm": 2,
-"viv": 2,
-"veh": 1,
-"irpf": 15825.47
-}
-},
-{
-"f": "2020-01-27",
-"t": 2,
-"u": "https://www.parlamentodegalicia.es/sitios/web/transparencia/DeclaracionsDeBens/100062571.pdf",
-"oi": "local",
-"o": "Parlamento de Galicia",
-"oc": "Parl. Galicia",
-"ren": [
-{
-"k": "intereses",
-"d": "Intereses de cuentas",
-"v": 125.32
-}
-],
-"civ": "Casado",
-"reg": "Gananciales",
-"s": {
-"inm": [
-{
-"t": {
-"vivienda": 1
-},
-"p": "A Coruña",
-"y": 1992,
-"h": "compra",
-"d": "gananciales",
-"vc": 66077.59
-},
-{
-"t": {
-"vivienda": 1
-},
-"p": "Lugo",
-"y": 2010,
-"h": "compra",
-"d": "gananciales",
-"q": "Casa",
-"vc": 4665.12
-}
-],
-"val": [],
 "otros": [],
 "veh": [
 {
-"d": "BMW Serie 2 Active Tourer",
-"y": 2016
-}
-],
-"pre": [],
-"dep": {
-"d": "Cuentas corrientes y de ahorro",
-"v": 113656.0
-},
-"irpf": null
-},
-"m": {
-"dep": 113656.0,
-"inv": null,
-"deu": null,
-"inm": 2,
-"viv": 2,
-"veh": 1,
-"irpf": null
-}
-}
-],
-"congreso/patricia-otero-rodriguez": [
-{
-"f": "2018-08-22",
-"t": 0,
-"u": "https://www.parlamentodegalicia.gal/Transparencia/DeclaracionsDeBens",
-"oi": "local",
-"o": "Parlamento de Galicia",
-"oc": "Parl. Galicia",
-"ren": [
-{
-"k": "salario",
-"d": "Dedicación parcial en el Ayuntamiento de Burela",
-"v": 12345.16
-},
-{
-"k": "otras",
-"d": "Rendimientos netos",
-"v": 2092.09
-}
-],
-"civ": "Soltero",
-"s": {
-"inm": [],
-"val": [],
-"otros": [],
-"veh": [
-{
-"d": "Volkswagen Golf FSI 1.6",
-"y": 2006
+"d": "BMW X5",
+"y": 2013
 }
 ],
 "pre": [
 {
-"d": "Préstamo empresarial BBVA",
+"d": "Hipoteca de la vivienda habitual",
+"y": 2012,
+"c": 120000.0,
+"p": 67380.18
+},
+{
+"d": "Crédito del ICO",
 "y": 2017,
-"c": 20000.0,
-"p": 17466.55
+"c": 60000.0,
+"p": 30898.7
 }
 ],
 "dep": {
 "d": "Cuentas corrientes",
-"v": 2272.55
+"v": 40471.76
 },
-"irpf": 582.94
+"irpf": 13406.86
 },
 "m": {
-"dep": 2272.55,
-"inv": null,
-"deu": 17466.55,
-"inm": 0,
-"viv": 0,
+"dep": 40471.76,
+"inv": 63561.66,
+"deu": 98278.88,
+"inm": 9,
+"viv": 4,
 "veh": 1,
-"irpf": 582.94
-}
-},
-{
-"f": "2019-06-13",
-"t": 1,
-"u": "https://www.parlamentodegalicia.es/sitios/web/transparencia/DeclaracionsDeBens/100051456.pdf",
-"oi": "local",
-"o": "Parlamento de Galicia",
-"oc": "Parl. Galicia",
-"ren": [],
-"no": "Solo comunica un préstamo personal nuevo: 26.221 €, y le quedaban 23.260,14 €"
-},
-{
-"f": "2020-03-10",
-"t": 2,
-"u": "https://www.parlamentodegalicia.es/sitios/web/transparencia/DeclaracionsDeBens/100063705E.pdf",
-"oi": "local",
-"o": "Parlamento de Galicia",
-"oc": "Parl. Galicia",
-"ren": [],
-"civ": "Soltero",
-"s": {
-"inm": [],
-"val": [],
-"otros": [],
-"veh": [
-{
-"d": "Volkswagen Golf FSI 1.6",
-"y": 2006
-}
-],
-"pre": [
-{
-"d": "Préstamo BBVA",
-"y": 2017,
-"c": 20000.0,
-"p": 12444.93
-},
-{
-"d": "Préstamo BBVA",
-"y": 2018,
-"c": 26221.0,
-"p": 18657.96
-}
-],
-"dep": {
-"d": "Cuenta corriente BBVA",
-"v": 3027.15
-},
-"irpf": 1149.66
-},
-"m": {
-"dep": 3027.15,
-"inv": null,
-"deu": 31102.89,
-"inm": 0,
-"viv": 0,
-"veh": 1,
-"irpf": 1149.66
-}
-},
-{
-"f": "2020-08-05",
-"t": 0,
-"u": "https://www.parlamentodegalicia.es/sitios/web/transparencia/DeclaracionsDeBens/110000392.pdf",
-"oi": "local",
-"o": "Parlamento de Galicia",
-"oc": "Parl. Galicia",
-"ren": [],
-"no": "No se ha podido pasar aquí: el documento oficial está mal grabado"
-},
-{
-"f": "2022-02-14",
-"t": 1,
-"u": "https://www.parlamentodegalicia.es/sitios/web/transparencia/DeclaracionsDeBens/110030518.pdf",
-"oi": "local",
-"o": "Parlamento de Galicia",
-"oc": "Parl. Galicia",
-"ren": [],
-"no": "Solo comunica la compra de un Audi Q3 Sportback financiado (51.317,88 €) y lo que le quedaba de dos préstamos (5.982,33 € y 5.993,42 €)"
-},
-{
-"f": "2024-03-11",
-"t": 2,
-"u": "https://www.parlamentodegalicia.es/sitios/web/transparencia/DeclaracionsDeBens/120000177.pdf",
-"oi": "local",
-"o": "Parlamento de Galicia",
-"oc": "Parl. Galicia",
-"ren": [],
-"civ": "Soltero",
-"s": {
-"inm": [],
-"val": [],
-"otros": [],
-"veh": [
-{
-"d": "Audi Q3 Sportback",
-"y": 2021
-}
-],
-"pre": [],
-"dep": {
-"d": "Cuenta corriente",
-"v": 4593.85
-},
-"irpf": 9853.68
-},
-"nt": "El coche lo financia con Volkswagen Bank a 4 años, con opción de futuro. No pone cuánto debe.",
-"m": {
-"dep": 4593.85,
-"inv": null,
-"deu": null,
-"inm": 0,
-"viv": 0,
-"veh": 1,
-"irpf": 9853.68
-}
-}
-],
-"congreso/alvaro-perez-lopez": [
-{
-"f": "2016-10-19",
-"t": 0,
-"u": "https://www.parlamentodegalicia.es/sitios/web/transparencia/DeclaracionsDeBens/100000283.pdf",
-"oi": "local",
-"o": "Parlamento de Galicia",
-"oc": "Parl. Galicia",
-"ren": [
-{
-"k": "salario",
-"d": "Xunta de Galicia",
-"v": 52835.0
-},
-{
-"k": "salario",
-"d": "Sogama",
-"v": 2805.0
-}
-],
-"civ": "Casado",
-"reg": "Gananciales",
-"s": {
-"inm": [
-{
-"t": {
-"vivienda": 1
-},
-"p": "A Coruña",
-"y": 2006,
-"pc": 50.0,
-"h": "compra",
-"vc": 47127.24
-},
-{
-"t": {
-"garaje": 1
-},
-"p": "A Coruña",
-"y": 2006,
-"pc": 50.0,
-"h": "compra",
-"vc": 4527.0
-}
-],
-"val": [
-{
-"d": "Acciones de Telefónica y del R. C. Deportivo",
-"v": 6723.0
-}
-],
-"otros": [],
-"veh": [
-{
-"d": "Opel Astra",
-"y": 2013,
-"v": 9184.0
-}
-],
-"pre": [
-{
-"d": "Préstamo hipotecario Santander (50 %)",
-"y": 2006,
-"c": 220000.0,
-"p": 70937.0
-}
-],
-"dep": {
-"d": "Cuenta corriente, ganancial al 50 %",
-"v": 9582.0
-},
-"irpf": 12394.77
-},
-"m": {
-"dep": 9582.0,
-"inv": 6723.0,
-"deu": 70937.0,
-"inm": 2,
-"viv": 1,
-"veh": 1,
-"irpf": 12394.77
-}
-},
-{
-"f": "2016-11-23",
-"t": 2,
-"u": "https://www.parlamentodegalicia.es/sitios/web/transparencia/DeclaracionsDeBens/100001533.pdf",
-"oi": "local",
-"o": "Parlamento de Galicia",
-"oc": "Parl. Galicia",
-"ren": [
-{
-"k": "salario",
-"d": "Xunta de Galicia",
-"v": 52835.0
-},
-{
-"k": "salario",
-"d": "Sogama",
-"v": 2805.0
-}
-],
-"civ": "Casado",
-"reg": "Gananciales",
-"s": {
-"inm": [
-{
-"t": {
-"vivienda": 1
-},
-"p": "A Coruña",
-"y": 2006,
-"pc": 50.0,
-"h": "compra",
-"vc": 47127.24
-},
-{
-"t": {
-"garaje": 1
-},
-"p": "A Coruña",
-"y": 2006,
-"pc": 50.0,
-"h": "compra",
-"vc": 4527.0
-}
-],
-"val": [
-{
-"d": "Acciones de Telefónica y del R. C. Deportivo",
-"v": 6341.22
-}
-],
-"otros": [],
-"veh": [
-{
-"d": "Opel Astra",
-"y": 2013,
-"v": 9184.0
-}
-],
-"pre": [
-{
-"d": "Préstamo hipotecario Santander (50 %)",
-"y": 2006,
-"c": 220000.0,
-"p": 70387.02
-}
-],
-"dep": {
-"d": "Cuenta corriente, ganancial al 50 %",
-"v": 7225.16
-},
-"irpf": 12394.77
-},
-"m": {
-"dep": 7225.16,
-"inv": 6341.22,
-"deu": 70387.02,
-"inm": 2,
-"viv": 1,
-"veh": 1,
-"irpf": 12394.77
-}
-},
-{
-"f": "2021-12-21",
-"t": 2,
-"u": "https://www.parlamentodegalicia.es/sitios/web/transparencia/DeclaracionsDeBens/110026372.pdf",
-"oi": "local",
-"o": "Parlamento de Galicia",
-"oc": "Parl. Galicia",
-"ren": [
-{
-"k": "salario",
-"d": "Xunta de Galicia",
-"v": 58728.58
-},
-{
-"k": "salario",
-"d": "Sogama",
-"v": 2550.0
-},
-{
-"k": "salario",
-"d": "Xesgalicia",
-"v": 5180.11
-},
-{
-"k": "dividendos",
-"d": "Dividendos de Telefónica",
-"v": 300.8
-}
-],
-"civ": "Casado",
-"reg": "Gananciales",
-"s": {
-"inm": [
-{
-"t": {
-"vivienda": 1
-},
-"p": "A Coruña",
-"y": 2006,
-"pc": 50.0,
-"h": "compra",
-"vc": 47127.24
-},
-{
-"t": {
-"garaje": 1
-},
-"p": "A Coruña",
-"y": 2006,
-"pc": 50.0,
-"h": "compra",
-"vc": 4527.0
-}
-],
-"val": [
-{
-"d": "Acciones de Telefónica y del R. C. Deportivo",
-"v": 3016.73
-}
-],
-"otros": [],
-"veh": [
-{
-"d": "Opel Astra",
-"y": 2013,
-"v": 4592.0
-}
-],
-"pre": [
-{
-"d": "Préstamo hipotecario Santander (50 %)",
-"y": 2006,
-"c": 220000.0,
-"p": 57332.2
-}
-],
-"dep": {
-"d": "Cuenta corriente, ganancial al 50 %",
-"v": 25390.0
-},
-"irpf": 15158.27
-},
-"m": {
-"dep": 25390.0,
-"inv": 3016.73,
-"deu": 57332.2,
-"inm": 2,
-"viv": 1,
-"veh": 1,
-"irpf": 15158.27
-}
-},
-{
-"f": "2016-12-05",
-"t": 2,
-"u": "https://www.xunta.gal/dog/Publicados/2016/20161205/AnuncioCA01-231116-0002_gl.html",
-"oi": "local",
-"o": "Xunta de Galicia",
-"oc": "Xunta",
-"ren": [],
-"sum": [
-25827.12,
-17481.86,
-35606.67
-]
-},
-{
-"f": "2016-12-23",
-"t": 0,
-"u": "https://www.xunta.gal/dog/Publicados/2016/20161223/AnuncioCA01-151216-0001_gl.html",
-"oi": "local",
-"o": "Xunta de Galicia",
-"oc": "Xunta",
-"ren": [],
-"sum": [
-25827.12,
-14829.97,
-35193.51
-]
-},
-{
-"f": "2020-08-21",
-"t": 2,
-"u": "https://www.xunta.gal/dog/Publicados/2020/20200821/AnuncioCA01-310720-0001_gl.html",
-"oi": "local",
-"o": "Xunta de Galicia",
-"oc": "Xunta",
-"ren": [],
-"sum": [
-25827.12,
-19207.65,
-28954.34
-]
-},
-{
-"f": "2021-01-29",
-"t": 0,
-"u": "https://www.xunta.gal/dog/Publicados/2021/20210129/AnuncioG0597-140121-0006_gl.html",
-"oi": "local",
-"o": "Xunta de Galicia",
-"oc": "Xunta",
-"ren": [],
-"sum": [
-25827.12,
-18007.7,
-28666.1
-]
-},
-{
-"f": "2024-10-31",
-"t": 2,
-"u": "https://www.xunta.gal/dog/Publicados/2024/20241031/AnuncioG0597-251024-0003_gl.html",
-"oi": "local",
-"o": "Xunta de Galicia",
-"oc": "Xunta",
-"ren": [],
-"sum": [
-26534.02,
-23080.87,
-20244.03
-]
-}
-],
-"congreso/pedro-puy-fraga": [
-{
-"f": "2013-03-04",
-"t": 1,
-"u": "https://www.parlamentodegalicia.es/sitios/web/transparencia/DeclaracionsDeBens/Puy%20Fraga%2C%20Pedro_090004550.pdf",
-"oi": "local",
-"o": "Parlamento de Galicia",
-"oc": "Parl. Galicia",
-"ren": [
-{
-"k": "salario",
-"d": "Trienios de la Universidad de Santiago",
-"v": 3950.94
-},
-{
-"k": "intereses",
-"d": "Intereses de cuentas bancarias",
-"v": 407.7
-}
-],
-"civ": "Casado",
-"reg": "Separación de bienes",
-"s": {
-"inm": [
-{
-"t": {
-"vivienda": 1
-},
-"p": "A Coruña",
-"y": 1998,
-"pc": 66.0,
-"h": "compra",
-"q": "Vivienda unifamiliar con finca. Compra y autoconstrucción"
-}
-],
-"val": [
-{
-"d": "Plan de pensiones",
-"v": 6543.96
-}
-],
-"otros": [],
-"veh": [
-{
-"d": "Renault Scenic 1.9",
-"y": 2006
-},
-{
-"d": "Moto Sanglas 400",
-"y": 1992
-}
-],
-"pre": [
-{
-"d": "Préstamo hipotecario",
-"y": 1999,
-"c": 180303.63,
-"p": 53542.45
-}
-],
-"dep": {
-"d": "Depósito a plazo y cuenta de ahorro",
-"v": 20763.77
-},
-"irpf": 5960.16
-},
-"m": {
-"dep": 20763.77,
-"inv": 6543.96,
-"deu": 53542.45,
-"inm": 1,
-"viv": 1,
-"veh": 2,
-"irpf": 5960.16
-}
-},
-{
-"f": "2016-10-19",
-"t": 0,
-"u": "https://www.parlamentodegalicia.es/sitios/web/transparencia/DeclaracionsDeBens/100000285.pdf",
-"oi": "local",
-"o": "Parlamento de Galicia",
-"oc": "Parl. Galicia",
-"ren": [
-{
-"k": "salario",
-"d": "Trienios de la Universidad de Santiago",
-"v": 4515.36
-}
-],
-"civ": "Casado",
-"reg": "Separación de bienes",
-"s": {
-"inm": [
-{
-"t": {
-"vivienda": 1
-},
-"p": "A Coruña",
-"y": 1998,
-"pc": 66.0,
-"h": "compra",
-"q": "Vivienda unifamiliar con finca. Compra y autoconstrucción",
-"vc": 133818.94
-}
-],
-"val": [],
-"otros": [],
-"veh": [
-{
-"d": "Renault Scenic",
-"y": 2015
-},
-{
-"d": "Moto Sanglas 400",
-"y": 1992
-}
-],
-"pre": [
-{
-"d": "Préstamo con garantía hipotecaria Abanca",
-"y": 1999,
-"c": 180303.63,
-"p": 23965.29
-}
-],
-"dep": {
-"d": "Cuenta de ahorro y plan de pensiones de la universidad",
-"v": 28250.33
-},
-"irpf": 14075.78
-},
-"m": {
-"dep": 28250.33,
-"inv": null,
-"deu": 23965.29,
-"inm": 1,
-"viv": 1,
-"veh": 2,
-"irpf": 14075.78
-}
-},
-{
-"f": "2016-10-24",
-"t": 2,
-"u": "https://www.parlamentodegalicia.es/sitios/web/transparencia/DeclaracionsDeBens/Puy%20Fraga%2C%20Pedro_100000450.pdf",
-"oi": "local",
-"o": "Parlamento de Galicia",
-"oc": "Parl. Galicia",
-"ren": [
-{
-"k": "salario",
-"d": "Trienios de la Universidad de Santiago",
-"v": 4515.36
-}
-],
-"civ": "Casado",
-"reg": "Separación de bienes",
-"s": {
-"inm": [
-{
-"t": {
-"vivienda": 1
-},
-"p": "A Coruña",
-"y": 1998,
-"pc": 66.0,
-"h": "compra",
-"q": "Vivienda unifamiliar con finca. Compra y autoconstrucción",
-"vc": 133818.94
-}
-],
-"val": [],
-"otros": [],
-"veh": [
-{
-"d": "Renault Scenic",
-"y": 2015
-},
-{
-"d": "Moto Sanglas 400",
-"y": 1992
-}
-],
-"pre": [
-{
-"d": "Préstamo con garantía hipotecaria Abanca",
-"y": 1999,
-"c": 180303.63,
-"p": 23965.29
-}
-],
-"dep": {
-"d": "Cuenta de ahorro y plan de pensiones de la universidad",
-"v": 28250.33
-},
-"irpf": 14075.78
-},
-"m": {
-"dep": 28250.33,
-"inv": null,
-"deu": 23965.29,
-"inm": 1,
-"viv": 1,
-"veh": 2,
-"irpf": 14075.78
-}
-},
-{
-"f": "2019-02-15",
-"t": 1,
-"u": "https://www.parlamentodegalicia.es/sitios/web/transparencia/DeclaracionsDeBens/100046397.pdf",
-"oi": "local",
-"o": "Parlamento de Galicia",
-"oc": "Parl. Galicia",
-"ren": [],
-"no": "Solo comunica que hereda el 9,747 % de una vivienda con finca en A Coruña, con un valor catastral de 184.541,63 €"
-},
-{
-"f": "2020-06-01",
-"t": 1,
-"u": "https://www.parlamentodegalicia.es/sitios/web/transparencia/DeclaracionsDeBens/100064293.pdf",
-"oi": "local",
-"o": "Parlamento de Galicia",
-"oc": "Parl. Galicia",
-"ren": [],
-"no": "Solo comunica que vende un Renault Scenic por 1.000 € y compra un Audi Q5 por 27.200 €, de ellos 14.000 € financiados"
-},
-{
-"f": "2020-07-28",
-"t": 0,
-"u": "https://www.parlamentodegalicia.es/sitios/web/transparencia/DeclaracionsDeBens/110000156.pdf",
-"oi": "local",
-"o": "Parlamento de Galicia",
-"oc": "Parl. Galicia",
-"ren": [
-{
-"k": "salario",
-"d": "Trienios de funcionario de la universidad",
-"v": 6001.71
-}
-],
-"civ": "Casado",
-"reg": "Separación de bienes",
-"s": {
-"inm": [
-{
-"t": {
-"vivienda": 1
-},
-"p": "A Coruña",
-"y": 1998,
-"pc": 66.0,
-"h": "compra",
-"q": "Vivienda unifamiliar con finca. Compra y autoconstrucción",
-"vc": 133818.94
-},
-{
-"t": {
-"vivienda": 1
-},
-"p": "A Coruña",
-"y": 2019,
-"pc": 9.747,
-"h": "herencia",
-"q": "Vivienda unifamiliar con finca",
-"vc": 184541.63
-}
-],
-"val": [],
-"otros": [],
-"veh": [
-{
-"d": "Audi Q5 Advanced",
-"y": 2020
-}
-],
-"pre": [
-{
-"d": "Préstamo con garantía hipotecaria",
-"y": 1999,
-"c": 180303.63,
-"p": 10768.28
-},
-{
-"d": "Financiación del coche con VW Finance",
-"y": 2020,
-"c": 14000.0,
-"p": 14000.0
-}
-],
-"dep": {
-"d": "Cuenta de ahorro y plan de pensiones de la universidad",
-"v": 37982.16
-},
-"irpf": 15421.27
-},
-"m": {
-"dep": 37982.16,
-"inv": null,
-"deu": 24768.28,
-"inm": 2,
-"viv": 2,
-"veh": 1,
-"irpf": 15421.27
-}
-},
-{
-"f": "2020-07-30",
-"t": 2,
-"u": "https://www.parlamentodegalicia.es/sitios/web/transparencia/DeclaracionsDeBens/110000192.pdf",
-"oi": "local",
-"o": "Parlamento de Galicia",
-"oc": "Parl. Galicia",
-"ren": [
-{
-"k": "salario",
-"d": "Trienios de funcionario de la universidad",
-"v": 6001.71
-}
-],
-"civ": "Casado",
-"reg": "Separación de bienes",
-"s": {
-"inm": [
-{
-"t": {
-"vivienda": 1
-},
-"p": "A Coruña",
-"y": 1998,
-"pc": 66.0,
-"h": "compra",
-"q": "Vivienda unifamiliar con finca. Compra y autoconstrucción",
-"vc": 133818.94
-},
-{
-"t": {
-"vivienda": 1
-},
-"p": "A Coruña",
-"y": 2019,
-"pc": 9.747,
-"h": "herencia",
-"q": "Vivienda unifamiliar con finca",
-"vc": 184541.63
-}
-],
-"val": [],
-"otros": [],
-"veh": [
-{
-"d": "Audi Q5 Advanced",
-"y": 2020
-}
-],
-"pre": [
-{
-"d": "Préstamo con garantía hipotecaria",
-"y": 1999,
-"c": 180303.63,
-"p": 10768.28
-},
-{
-"d": "Financiación del coche con VW Finance",
-"y": 2020,
-"c": 14000.0,
-"p": 14000.0
-}
-],
-"dep": {
-"d": "Cuenta de ahorro y plan de pensiones de la universidad",
-"v": 37982.16
-},
-"irpf": 15421.27
-},
-"m": {
-"dep": 37982.16,
-"inv": null,
-"deu": 24768.28,
-"inm": 2,
-"viv": 2,
-"veh": 1,
-"irpf": 15421.27
-}
-}
-],
-"congreso/rosa-quintana-carballo": [
-{
-"f": "2016-10-19",
-"t": 0,
-"u": "https://www.parlamentodegalicia.es/sitios/web/transparencia/DeclaracionsDeBens/100000286.pdf",
-"oi": "local",
-"o": "Parlamento de Galicia",
-"oc": "Parl. Galicia",
-"ren": [
-{
-"k": "salario",
-"d": "Percepciones de tipo salarial",
-"v": 66605.12
-}
-],
-"civ": "Casado",
-"reg": "Separación de bienes",
-"s": {
-"inm": [
-{
-"t": {
-"vivienda": 1
-},
-"p": "A Coruña",
-"y": 1994,
-"q": "Casa",
-"vc": 22991.3
-},
-{
-"t": {
-"vivienda": 1
-},
-"p": "A Coruña",
-"y": 2008,
-"pc": 50.0,
-"q": "Apartamento",
-"vc": 17122.75
-},
-{
-"t": {
-"vivienda": 1
-},
-"p": "A Coruña",
-"y": 2009,
-"pc": 50.0,
-"q": "Apartamento",
-"vc": 11863.74
-}
-],
-"val": [],
-"otros": [],
-"veh": [
-{
-"d": "Volkswagen Golf",
-"y": 2014
-}
-],
-"pre": [
-{
-"d": "Préstamo hipotecario de vivienda",
-"y": 2008,
-"c": 77000.0,
-"p": 64763.54
-},
-{
-"d": "Préstamo hipotecario de vivienda",
-"y": 2009,
-"c": 76972.1,
-"p": 61278.6
-}
-],
-"dep": {
-"d": "Cuentas corrientes y de ahorro",
-"v": 36000.0
-},
-"irpf": 19700.15
-},
-"m": {
-"dep": 36000.0,
-"inv": null,
-"deu": 126042.14,
-"inm": 3,
-"viv": 3,
-"veh": 1,
-"irpf": 19700.15
-}
-},
-{
-"f": "2019-03-07",
-"t": 1,
-"u": "https://www.parlamentodegalicia.es/sitios/web/transparencia/DeclaracionsDeBens/100047422.pdf",
-"oi": "local",
-"o": "Parlamento de Galicia",
-"oc": "Parl. Galicia",
-"ren": [],
-"no": "Solo comunica una herencia en Ourense: la mitad de una vivienda y de un garaje (54.532,54 € y 10.002,63 € de valor catastral), siete fincas rústicas pequeñas en nuda propiedad y 906 acciones del Banco Popular (764,66 €)"
-},
-{
-"f": "2020-07-31",
-"t": 0,
-"u": "https://www.parlamentodegalicia.es/sitios/web/transparencia/DeclaracionsDeBens/110000287.pdf",
-"oi": "local",
-"o": "Parlamento de Galicia",
-"oc": "Parl. Galicia",
-"ren": [
-{
-"k": "salario",
-"d": "Percepciones de tipo salarial",
-"v": 71984.72
-}
-],
-"civ": "Casado",
-"reg": "Separación de bienes",
-"s": {
-"inm": [
-{
-"t": {
-"vivienda": 1
-},
-"p": "A Coruña",
-"y": 1994,
-"q": "Casa",
-"vc": 22991.3
-},
-{
-"t": {
-"vivienda": 1
-},
-"p": "A Coruña",
-"y": 2008,
-"pc": 50.0,
-"q": "Apartamento",
-"vc": 17122.75
-},
-{
-"t": {
-"vivienda": 1
-},
-"p": "A Coruña",
-"y": 2009,
-"pc": 50.0,
-"q": "Apartamento",
-"vc": 11863.74
-}
-],
-"val": [],
-"otros": [],
-"veh": [],
-"pre": [
-{
-"d": "Préstamo hipotecario de vivienda",
-"y": 2008,
-"c": 77000.0,
-"p": 57332.15
-},
-{
-"d": "Préstamo hipotecario de vivienda",
-"y": 2009,
-"c": 76972.1,
-"p": 45578.36
-}
-],
-"dep": {
-"d": "Cuentas corrientes y de ahorro",
-"v": 24172.28
-},
-"irpf": 20054.98
-},
-"nt": "Adjunta los documentos del impuesto de sucesiones de una herencia.",
-"m": {
-"dep": 24172.28,
-"inv": null,
-"deu": 102910.51,
-"inm": 3,
-"viv": 3,
-"veh": 0,
-"irpf": 20054.98
-}
-},
-{
-"f": "2016-02-12",
-"t": 0,
-"u": "https://www.xunta.gal/dog/Publicados/2016/20160212/AnuncioCA01-030216-0002_gl.html",
-"oi": "local",
-"o": "Xunta de Galicia",
-"oc": "Xunta",
-"ren": [],
-"sum": [
-37484.54,
-17255.25,
-66089.31
-]
-},
-{
-"f": "2017-03-31",
-"t": 0,
-"u": "https://www.xunta.gal/dog/Publicados/2017/20170331/AnuncioCA01-290317-0001_gl.html",
-"oi": "local",
-"o": "Xunta de Galicia",
-"oc": "Xunta",
-"ren": [],
-"sum": [
-37484.54,
-47859.0,
-63021.07
-]
-},
-{
-"f": "2021-05-14",
-"t": 0,
-"u": "https://www.xunta.gal/dog/Publicados/2021/20210514/AnuncioG0597-070521-0001_gl.html",
-"oi": "local",
-"o": "Xunta de Galicia",
-"oc": "Xunta",
-"ren": [],
-"sum": [
-51977.79,
-26172.28,
-50865.96
-]
-}
-],
-"congreso/miguel-tellado-filgueira": [
-{
-"f": "2013-03-04",
-"t": 1,
-"u": "https://www.parlamentodegalicia.es/sitios/web/transparencia/DeclaracionsDeBens/Tellado%20Filgueira%2C%20Miguel_090004557.pdf",
-"oi": "local",
-"o": "Parlamento de Galicia",
-"oc": "Parl. Galicia",
-"ren": [
-{
-"k": "salario",
-"d": "Sueldo de la Xunta de Galicia, de enero a junio",
-"v": 18461.0
-},
-{
-"k": "salario",
-"d": "Sueldo del Ayuntamiento de Ferrol, de junio a diciembre",
-"v": 18846.0
-},
-{
-"k": "intereses",
-"d": "Intereses de cuentas",
-"v": 0.52
-}
-],
-"civ": "Casado",
-"reg": "Gananciales",
-"s": {
-"inm": [
-{
-"t": {
-"vivienda": 1
-},
-"p": "A Coruña",
-"d": "gananciales"
-},
-{
-"t": {
-"garaje": 1
-},
-"p": "A Coruña",
-"d": "gananciales"
-}
-],
-"val": [],
-"otros": [],
-"veh": [
-{
-"d": "Citroën C4 Picasso",
-"y": 2008
-},
-{
-"d": "Peugeot 207",
-"y": 2012
-}
-],
-"pre": [
-{
-"d": "Préstamo hipotecario de la vivienda habitual, Bankia",
-"y": 2008,
-"c": 133991.0,
-"p": 120697.0
-}
-],
-"dep": {
-"d": "Cuentas corrientes y de ahorro",
-"v": 6932.0
-},
-"irpf": 11141.48
-},
-"m": {
-"dep": 6932.0,
-"inv": null,
-"deu": 120697.0,
-"inm": 2,
-"viv": 1,
-"veh": 2,
-"irpf": 11141.48
-}
-},
-{
-"f": "2016-10-19",
-"t": 0,
-"u": "https://www.parlamentodegalicia.es/sitios/web/transparencia/DeclaracionsDeBens/100000290.pdf",
-"oi": "local",
-"o": "Parlamento de Galicia",
-"oc": "Parl. Galicia",
-"ren": [
-{
-"k": "salario",
-"d": "Nómina del Parlamento de Galicia",
-"v": 52972.0
-},
-{
-"k": "intereses",
-"d": "Intereses de cuentas",
-"v": 47.19
-}
-],
-"civ": "Casado",
-"reg": "Gananciales",
-"s": {
-"inm": [
-{
-"t": {
-"vivienda": 1
-},
-"p": "A Coruña",
-"y": 2004,
-"d": "gananciales",
-"vc": 86152.13
-},
-{
-"t": {
-"garaje": 1
-},
-"p": "A Coruña",
-"y": 2004,
-"d": "gananciales",
-"vc": 12342.23
-}
-],
-"val": [],
-"otros": [],
-"veh": [
-{
-"d": "Citroën C4 Picasso",
-"y": 2008
-},
-{
-"d": "Peugeot 207",
-"y": 2012
-}
-],
-"pre": [
-{
-"d": "Préstamo hipotecario",
-"y": 2008,
-"c": 133991.0,
-"p": 105389.0
-}
-],
-"dep": {
-"d": "Cuentas corrientes y plan de pensiones",
-"v": 35854.0
-},
-"irpf": null
-},
-"m": {
-"dep": 35854.0,
-"inv": null,
-"deu": 105389.0,
-"inm": 2,
-"viv": 1,
-"veh": 2,
-"irpf": null
-}
-},
-{
-"f": "2016-10-24",
-"t": 2,
-"u": "https://www.parlamentodegalicia.es/sitios/web/transparencia/DeclaracionsDeBens/Tellado%20Filgueira%2C%20Miguel%20Angel_100000453.pdf",
-"oi": "local",
-"o": "Parlamento de Galicia",
-"oc": "Parl. Galicia",
-"ren": [
-{
-"k": "salario",
-"d": "Nómina del Parlamento de Galicia",
-"v": 52972.0
-},
-{
-"k": "intereses",
-"d": "Intereses de cuentas",
-"v": 47.19
-}
-],
-"civ": "Casado",
-"reg": "Gananciales",
-"s": {
-"inm": [
-{
-"t": {
-"vivienda": 1
-},
-"p": "A Coruña",
-"y": 2004,
-"d": "gananciales",
-"vc": 86152.13
-},
-{
-"t": {
-"garaje": 1
-},
-"p": "A Coruña",
-"y": 2004,
-"d": "gananciales",
-"vc": 12342.23
-}
-],
-"val": [],
-"otros": [],
-"veh": [
-{
-"d": "Citroën C4 Picasso",
-"y": 2008
-},
-{
-"d": "Peugeot 207",
-"y": 2012
-}
-],
-"pre": [
-{
-"d": "Préstamo hipotecario",
-"y": 2008,
-"c": 133991.0,
-"p": 105389.0
-}
-],
-"dep": {
-"d": "Cuentas corrientes y plan de pensiones",
-"v": 35854.0
-},
-"irpf": null
-},
-"m": {
-"dep": 35854.0,
-"inv": null,
-"deu": 105389.0,
-"inm": 2,
-"viv": 1,
-"veh": 2,
-"irpf": null
-}
-},
-{
-"f": "2018-09-10",
-"t": 1,
-"u": "https://www.parlamentodegalicia.es/sitios/web/transparencia/DeclaracionsDeBens/100036288.pdf",
-"oi": "local",
-"o": "Parlamento de Galicia",
-"oc": "Parl. Galicia",
-"ren": [],
-"no": "Solo comunica que cambia el Citroën C4 Picasso por un Citroën C4 SpaceTourer y pide un préstamo de 15.127,15 €"
-},
-{
-"f": "2020-07-30",
-"t": 2,
-"u": "https://www.parlamentodegalicia.es/sitios/web/transparencia/DeclaracionsDeBens/110000210.pdf",
-"oi": "local",
-"o": "Parlamento de Galicia",
-"oc": "Parl. Galicia",
-"ren": [],
-"civ": "Casado",
-"reg": "Gananciales",
-"s": {
-"inm": [
-{
-"t": {
-"vivienda": 1
-},
-"p": "A Coruña",
-"y": 2004,
-"d": "gananciales",
-"vc": 86152.13
-},
-{
-"t": {
-"garaje": 1
-},
-"p": "A Coruña",
-"y": 2004,
-"d": "gananciales",
-"vc": 12342.23
-}
-],
-"val": [],
-"otros": [],
-"veh": [
-{
-"d": "Citroën C4 SpaceTourer",
-"y": 2018
-},
-{
-"d": "Peugeot 207",
-"y": 2012
-}
-],
-"pre": [
-{
-"d": "Préstamo hipotecario",
-"y": 2008,
-"c": 133991.0,
-"p": 88280.0
-},
-{
-"d": "Préstamo personal",
-"y": 2018,
-"c": 15127.15,
-"p": 11983.0
-}
-],
-"dep": {
-"d": "Cuentas corrientes y plan de pensiones",
-"v": 24200.0
-},
-"irpf": null
-},
-"m": {
-"dep": 24200.0,
-"inv": null,
-"deu": 100263.0,
-"inm": 2,
-"viv": 1,
-"veh": 2,
-"irpf": null
-}
-},
-{
-"f": "2020-07-30",
-"t": 0,
-"u": "https://www.parlamentodegalicia.es/sitios/web/transparencia/DeclaracionsDeBens/110000213.pdf",
-"oi": "local",
-"o": "Parlamento de Galicia",
-"oc": "Parl. Galicia",
-"ren": [],
-"civ": "Casado",
-"reg": "Gananciales",
-"s": {
-"inm": [
-{
-"t": {
-"vivienda": 1
-},
-"p": "A Coruña",
-"y": 2004,
-"d": "gananciales",
-"vc": 86152.13
-},
-{
-"t": {
-"garaje": 1
-},
-"p": "A Coruña",
-"y": 2004,
-"d": "gananciales",
-"vc": 12342.23
-}
-],
-"val": [],
-"otros": [],
-"veh": [
-{
-"d": "Citroën C4 SpaceTourer",
-"y": 2018
-},
-{
-"d": "Peugeot 207",
-"y": 2012
-}
-],
-"pre": [
-{
-"d": "Préstamo hipotecario",
-"y": 2008,
-"c": 133991.0,
-"p": 88280.0
-},
-{
-"d": "Préstamo personal",
-"y": 2018,
-"c": 15127.15,
-"p": 11983.0
-}
-],
-"dep": {
-"d": "Cuentas corrientes y plan de pensiones",
-"v": 24200.0
-},
-"irpf": null
-},
-"m": {
-"dep": 24200.0,
-"inv": null,
-"deu": 100263.0,
-"inm": 2,
-"viv": 1,
-"veh": 2,
-"irpf": null
-}
-},
-{
-"f": "2022-06-20",
-"t": 2,
-"u": "https://www.parlamentodegalicia.es/sitios/web/transparencia/DeclaracionsDeBens/110036230.pdf",
-"oi": "local",
-"o": "Parlamento de Galicia",
-"oc": "Parl. Galicia",
-"ren": [],
-"civ": "Casado",
-"reg": "Gananciales",
-"s": {
-"inm": [
-{
-"t": {
-"vivienda": 1
-},
-"p": "A Coruña",
-"y": 2004,
-"pc": 50.0,
-"h": "compra",
-"vc": 86152.13
-},
-{
-"t": {
-"garaje": 1
-},
-"p": "A Coruña",
-"y": 2004,
-"pc": 50.0,
-"h": "compra",
-"vc": 12342.23
-},
-{
-"t": {
-"vivienda": 1
-},
-"p": "A Coruña",
-"y": 2022,
-"pc": 7.0,
-"h": "herencia",
-"vc": 3482.14
-}
-],
-"val": [],
-"otros": [],
-"veh": [
-{
-"d": "Citroën C4 SpaceTourer",
-"y": 2018
-},
-{
-"d": "Peugeot 207",
-"y": 2012
-}
-],
-"pre": [
-{
-"d": "Préstamo hipotecario",
-"y": 2008,
-"c": 133991.0,
-"p": 78000.0
-},
-{
-"d": "Préstamo personal",
-"y": 2018,
-"c": 15127.15,
-"p": 10000.0
-}
-],
-"dep": {
-"d": "Cuentas corrientes y plan de pensiones",
-"v": 19400.0
-},
-"irpf": null
-},
-"m": {
-"dep": 19400.0,
-"inv": null,
-"deu": 88000.0,
-"inm": 3,
-"viv": 2,
-"veh": 2,
-"irpf": null
-}
-},
-{
-"f": "2022-05-25",
-"t": 0,
-"u": "https://www.senado.es/legis14/publicaciones/pdf/senado/bocg/BOCG_D_14_341_3105.PDF",
-"oi": "local",
-"o": "Senado",
-"oc": "Senado",
-"ren": [
-{
-"k": "salario",
-"d": "Diputado en el Parlamento de Galicia",
-"v": 52685.0
-}
-],
-"civ": "Casado",
-"reg": "Gananciales",
-"s": {
-"inm": [
-{
-"t": {
-"vivienda": 1
-},
-"p": "A Coruña",
-"l": "Ferrol",
-"y": 2004,
-"pc": 50.0,
-"h": "compraventa",
-"q": "Vivienda habitual"
-},
-{
-"t": {
-"garaje": 1
-},
-"p": "A Coruña",
-"l": "Ferrol",
-"y": 2004,
-"pc": 50.0,
-"h": "compraventa"
-},
-{
-"t": {
-"vivienda": 1
-},
-"p": "A Coruña",
-"l": "Ferrol",
-"y": 2022,
-"pc": 7.0,
-"h": "herencia"
-}
-],
-"val": [],
-"otros": [],
-"veh": [
-{
-"d": "Peugeot 207",
-"y": 2012
-},
-{
-"d": "Citroën C4 SpaceTourer",
-"y": 2018
-}
-],
-"pre": [
-{
-"d": "Préstamo para la vivienda",
-"y": 2008,
-"c": 133000.0,
-"p": 78000.0
-},
-{
-"d": "Préstamo personal",
-"y": 2018,
-"c": 15127.0,
-"p": 10000.0
-}
-],
-"dep": {
-"d": "Cuentas corrientes y planes de pensiones",
-"v": 19400.0
-},
-"irpf": 11498.0
-},
-"m": {
-"dep": 19400.0,
-"inv": null,
-"deu": 88000.0,
-"inm": 3,
-"viv": 2,
-"veh": 2,
-"irpf": 11498.0
+"irpf": 13406.86
 }
 }
 ],
@@ -20526,6 +17432,162 @@
 }
 }
 ],
+"congreso/alberto-nunez-feijoo": [
+{
+"f": "2022-05-25",
+"t": 0,
+"u": "https://www.senado.es/legis14/publicaciones/pdf/senado/bocg/BOCG_D_14_341_3104.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "salario",
+"d": "Rendimientos del trabajo",
+"v": 85601.86
+},
+{
+"k": "intereses",
+"d": "Rendimientos del capital mobiliario",
+"v": 705.29
+},
+{
+"k": "otras",
+"d": "Rendimientos de bienes inmuebles",
+"v": 5119.24
+},
+{
+"k": "otras",
+"d": "Ganancias patrimoniales",
+"v": 183861.65
+}
+],
+"civ": "Soltero",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Madrid",
+"y": 2001,
+"h": "compraventa",
+"d": "Pleno dominio"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Pontevedra",
+"l": "Vigo",
+"y": 2001,
+"h": "compraventa",
+"d": "Pleno dominio"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Pontevedra",
+"l": "Vigo",
+"y": 2001,
+"h": "compraventa",
+"d": "Pleno dominio"
+},
+{
+"t": {
+"terreno": 1
+},
+"p": "A Coruña",
+"l": "Ames",
+"y": 1992,
+"h": "compraventa",
+"d": "Pleno dominio",
+"q": "Finca rústica",
+"s": "r"
+}
+],
+"val": [
+{
+"d": "97 acciones de Telefónica",
+"v": 455.0
+},
+{
+"d": "2.500 acciones de Inditex",
+"v": 51050.0
+},
+{
+"d": "Fondo de inversión de Abanca",
+"v": 481500.0
+}
+],
+"otros": [
+{
+"d": "Plan de pensiones",
+"v": 190547.0
+}
+],
+"veh": [],
+"pre": [],
+"dep": {
+"d": "Cuenta corriente y depósito a plazo",
+"v": 207420.0
+},
+"irpf": 69291.43
+},
+"m": {
+"dep": 207420.0,
+"inv": 723552.0,
+"deu": null,
+"inm": 4,
+"viv": 2,
+"veh": 0,
+"irpf": 69291.43
+}
+},
+{
+"f": "2013-02-22",
+"t": 1,
+"u": "https://www.xunta.gal/dog/Publicados/2013/20130222/AnuncioCA01-210213-0002_gl.html",
+"oi": "local",
+"o": "Xunta de Galicia",
+"oc": "Xunta",
+"ren": [],
+"sum": [
+151223.39,
+426157.85,
+76727.0
+]
+},
+{
+"f": "2017-03-31",
+"t": 0,
+"u": "https://www.xunta.gal/dog/Publicados/2017/20170331/AnuncioCA01-290317-0001_gl.html",
+"oi": "local",
+"o": "Xunta de Galicia",
+"oc": "Xunta",
+"ren": [],
+"sum": [
+231620.85,
+330720.44,
+31905.77
+]
+},
+{
+"f": "2021-05-14",
+"t": 0,
+"u": "https://www.xunta.gal/dog/Publicados/2021/20210514/AnuncioG0597-070521-0001_gl.html",
+"oi": "local",
+"o": "Xunta de Galicia",
+"oc": "Xunta",
+"ren": [],
+"sum": [
+232092.25,
+319841.7,
+238000.0
+]
+}
+],
 "congreso/maria-mercedes-fernandez-gonzalez": [
 {
 "f": "2019-11-18",
@@ -23424,6 +20486,100 @@
 "viv": 2,
 "veh": 2,
 "irpf": 10700.62
+}
+}
+],
+"congreso/miguel-tellado-filgueira": [
+{
+"f": "2022-05-25",
+"t": 0,
+"u": "https://www.senado.es/legis14/publicaciones/pdf/senado/bocg/BOCG_D_14_341_3105.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "salario",
+"d": "Diputado en el Parlamento de Galicia",
+"v": 52685.0
+}
+],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "A Coruña",
+"l": "Ferrol",
+"y": 2004,
+"pc": 50.0,
+"h": "compraventa",
+"q": "Vivienda habitual"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "A Coruña",
+"l": "Ferrol",
+"y": 2004,
+"pc": 50.0,
+"h": "compraventa"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "A Coruña",
+"l": "Ferrol",
+"y": 2022,
+"pc": 7.0,
+"h": "herencia"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Peugeot 207",
+"y": 2012
+},
+{
+"d": "Citroën C4 SpaceTourer",
+"y": 2018
+}
+],
+"pre": [
+{
+"d": "Préstamo para la vivienda",
+"y": 2008,
+"c": 133000.0,
+"p": 78000.0
+},
+{
+"d": "Préstamo personal",
+"y": 2018,
+"c": 15127.0,
+"p": 10000.0
+}
+],
+"dep": {
+"d": "Cuentas corrientes y planes de pensiones",
+"v": 19400.0
+},
+"irpf": 11498.0
+},
+"m": {
+"dep": 19400.0,
+"inv": null,
+"deu": 88000.0,
+"inm": 3,
+"viv": 2,
+"veh": 2,
+"irpf": 11498.0
 }
 }
 ],
@@ -26404,6 +23560,180 @@
 "veh": 1,
 "irpf": 14165.71
 }
+}
+],
+"congreso/francisco-jose-conde-lopez": [
+{
+"f": "2013-02-22",
+"t": 1,
+"u": "https://www.xunta.gal/dog/Publicados/2013/20130222/AnuncioCA01-210213-0002_gl.html",
+"oi": "local",
+"o": "Xunta de Galicia",
+"oc": "Xunta",
+"ren": [],
+"sum": [
+72746.41,
+28066.16,
+3250.0
+]
+},
+{
+"f": "2016-02-12",
+"t": 0,
+"u": "https://www.xunta.gal/dog/Publicados/2016/20160212/AnuncioCA01-030216-0002_gl.html",
+"oi": "local",
+"o": "Xunta de Galicia",
+"oc": "Xunta",
+"ren": [],
+"sum": [
+83886.2,
+26130.85,
+126935.0
+]
+},
+{
+"f": "2017-03-31",
+"t": 0,
+"u": "https://www.xunta.gal/dog/Publicados/2017/20170331/AnuncioCA01-290317-0001_gl.html",
+"oi": "local",
+"o": "Xunta de Galicia",
+"oc": "Xunta",
+"ren": [],
+"sum": [
+83886.2,
+24552.99,
+123805.12
+]
+},
+{
+"f": "2021-05-14",
+"t": 0,
+"u": "https://www.xunta.gal/dog/Publicados/2021/20210514/AnuncioG0597-070521-0001_gl.html",
+"oi": "local",
+"o": "Xunta de Galicia",
+"oc": "Xunta",
+"ren": [],
+"sum": [
+83886.2,
+23625.54,
+109977.41
+]
+}
+],
+"congreso/rosa-quintana-carballo": [
+{
+"f": "2016-02-12",
+"t": 0,
+"u": "https://www.xunta.gal/dog/Publicados/2016/20160212/AnuncioCA01-030216-0002_gl.html",
+"oi": "local",
+"o": "Xunta de Galicia",
+"oc": "Xunta",
+"ren": [],
+"sum": [
+37484.54,
+17255.25,
+66089.31
+]
+},
+{
+"f": "2017-03-31",
+"t": 0,
+"u": "https://www.xunta.gal/dog/Publicados/2017/20170331/AnuncioCA01-290317-0001_gl.html",
+"oi": "local",
+"o": "Xunta de Galicia",
+"oc": "Xunta",
+"ren": [],
+"sum": [
+37484.54,
+47859.0,
+63021.07
+]
+},
+{
+"f": "2021-05-14",
+"t": 0,
+"u": "https://www.xunta.gal/dog/Publicados/2021/20210514/AnuncioG0597-070521-0001_gl.html",
+"oi": "local",
+"o": "Xunta de Galicia",
+"oc": "Xunta",
+"ren": [],
+"sum": [
+51977.79,
+26172.28,
+50865.96
+]
+}
+],
+"congreso/alvaro-perez-lopez": [
+{
+"f": "2016-12-05",
+"t": 2,
+"u": "https://www.xunta.gal/dog/Publicados/2016/20161205/AnuncioCA01-231116-0002_gl.html",
+"oi": "local",
+"o": "Xunta de Galicia",
+"oc": "Xunta",
+"ren": [],
+"sum": [
+25827.12,
+17481.86,
+35606.67
+]
+},
+{
+"f": "2016-12-23",
+"t": 0,
+"u": "https://www.xunta.gal/dog/Publicados/2016/20161223/AnuncioCA01-151216-0001_gl.html",
+"oi": "local",
+"o": "Xunta de Galicia",
+"oc": "Xunta",
+"ren": [],
+"sum": [
+25827.12,
+14829.97,
+35193.51
+]
+},
+{
+"f": "2020-08-21",
+"t": 2,
+"u": "https://www.xunta.gal/dog/Publicados/2020/20200821/AnuncioCA01-310720-0001_gl.html",
+"oi": "local",
+"o": "Xunta de Galicia",
+"oc": "Xunta",
+"ren": [],
+"sum": [
+25827.12,
+19207.65,
+28954.34
+]
+},
+{
+"f": "2021-01-29",
+"t": 0,
+"u": "https://www.xunta.gal/dog/Publicados/2021/20210129/AnuncioG0597-140121-0006_gl.html",
+"oi": "local",
+"o": "Xunta de Galicia",
+"oc": "Xunta",
+"ren": [],
+"sum": [
+25827.12,
+18007.7,
+28666.1
+]
+},
+{
+"f": "2024-10-31",
+"t": 2,
+"u": "https://www.xunta.gal/dog/Publicados/2024/20241031/AnuncioG0597-251024-0003_gl.html",
+"oi": "local",
+"o": "Xunta de Galicia",
+"oc": "Xunta",
+"ren": [],
+"sum": [
+26534.02,
+23080.87,
+20244.03
+]
 }
 ],
 "congreso/marta-varela-pazos": [

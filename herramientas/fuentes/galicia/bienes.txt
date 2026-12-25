@@ -1,0 +1,866 @@
+// Declaraciones de los diputados gallegos. Las leyó un programa del texto de los PDF; lo irregular se resolvió mirando el documento.
+=Parlamento de Galicia, XII legislatura|Galicia|https://www.parlamentodegalicia.gal/sitios/web/transparencia/DeclaracionsDeBens/|https://www.parlamentodegalicia.gal/Transparencia/DeclaracionsDeBens
+@jesus-maria-fernandez-rosende
+#2024-06-10|0|120005553.pdf|||5352.66
+R s Nómina=33400.56
+I v+g;A Coruña:;2001;;compra;;;;59139.45
+C Cuentas=20000
+V 2009;Citroën
+V 2011;Kia
+V 2009;Embarcación Maryland
+P Hipoteca;;282618.36;187854.9
+P Préstamo personal;2017;6000;2815.27
+P Préstamo personal;2020;27158.44;20260.18
+@diego-calvo-pouso
+#2024-03-14|0|120000264.pdf|||20051.05
+R s Vicepresidente de la Xunta de Galicia=72303.12
+R s Autoridad Portuaria de Vilagarcía=200
+R s Autoridad Portuaria de La Coruña=5235.16
+I v;A Coruña:;2017;;compra;;;;116585.19
+I v;A Coruña:Narón;2021;;compra;;El 2,5 % por herencia;;52174
+I r;A Coruña:Narón;2021;;compra;;El 2,5 % por herencia;r;9131
+I r;A Coruña:San Sadurniño;2021;;compra;;;r;1823
+C Cuentas=25692
+A 154 participaciones, el 1 % de Cmarlin IV, S.L.=99998.36
+V 2020;Audi A4
+V 2003;Embarcación Quicksilver 6m
+P Hipoteca de Abanca;2024;325000;142762
+#2025-09-23|1|120034659E.pdf|||
+=
+-A
+N Comunica que ha vendido por 161.092,42 € sus participaciones en Cmarlin IV, S.L.
+#2026-02-05|1|120049636E.pdf|||
+=
+N Solo comunica un cambio que no afecta a sus bienes.
+@ana-ponton-mondelo
+#2024-03-13|0|120000221.pdf|Soltero||10292.54
+I v+g;:;2012;;;;;;85837.74
+C Cuentas=41950
+A Acciones de Sermos Galiza, S.A.=1000
+A Fondo de inversión=12000
+V 2003;Seat Ibiza
+V 2009;Renault Megane
+P Hipoteca de Kutxabank;2012;137000;82369.54
+@iago-tabares-perez-pineiro
+#2024-03-06|0|120000095.pdf|Casado|Gananciales|14336.44
+R s Retribuciones del Parlamento=5130.12
+R d Alquiler=2095.6
+R i Rendimientos del capital mobiliario=1133.18
+I v;Ourense:;2017;;;;;;78439.55
+I l;Ourense:;2011;;herencia;;;;66799.12
+I v;Ourense:;2004;;compra;;;s;89446.67
+C Cuentas=176385.18
+A Deuda pública, ganancial=100000
+A Acciones cotizadas, gananciales=48336.78
+A 2.166 participaciones de Convinte 2, S.L.=55536.24
+V 2021;Seat Ateca
+V 2013;Honda PCX
+P Crédito de Volkswagen Bank;;10500;2526.63
+@roman-rodriguez-gonzalez
+#2024-03-14|0|120000283.pdf|Casado|Gananciales|22183.19
+R s Consejero de Cultura, Educación, Formación Profesional y Universidades=76987.12
+I v;A Coruña:;2004;;compra;;;;48684.5
+I v;Pontevedra:;2021;;compra;;;;68097
+I r;Pontevedra:;2010;;herencia;;;r;2998
+I r;Pontevedra:;2010;;herencia;;;r;7347
+C Cuentas=81250.8
+A 122 acciones de Telefónica=926.26
+A 213 acciones del Banco Santander=607.67
+A Plan de pensiones=34893.29
+V 2008;Audi A4 2.0 TDI 143 DPF Quattro
+P Hipoteca de Abanca;2011;190000;18745.17
+@paula-prado-del-rio
+#2024-03-13|0|120000214.pdf|Casado|Separación de bienes|12020.68
+R o Alquiler de una vivienda (50 %)=6000
+R o Alquiler de una plaza de garaje (50 %)=840
+I v;A Coruña:;2019;50;;;;;141000.42
+I g;A Coruña:;2004;50;;;;;8087.17
+I v;A Coruña:;2018;;donación;;;;34634.17
+C Cuentas=21924.19
+A 8 acciones del Obradoiro CAB (50 %)=1000
+P Hipoteca;2019;180000;136299.29
+#2024-07-03|1|120006572.pdf|||
+=
+-I
+I v;A Coruña:;2019;50;compra;;;;141000.42
+I v;A Coruña:;2018;;donación;;;;34634.17
+N Comunica que ha vendido la plaza de garaje; su mitad fueron 17.500 €.
+@alfonso-rueda-valenzuela
+#2024-03-13|0|120000224.pdf|Casado|Gananciales|29899.92
+R s Presidente de la Xunta de Galicia=82843.56
+R s Trienios=5906.7
+R s Consejo de administración de Reganosa=4800
+R s Consejo de administración de la Autoridad Portuaria de Vigo=3500
+I v;Pontevedra:;2005;50;compra;;;;75620.37
+I t;Pontevedra:;2005;50;compra;;;;6375.9
+I g;Pontevedra:;2005;50;compra;;;;5885.45
+I g;Pontevedra:;2005;50;compra;;;;5885.45
+C Cuentas (50 %)=55000
+A Acciones de Banco Santander, Telefónica, Fluidra, Almirall, Aena y Falcon (50 %)=13000
+V 2015;Moto BMW R 1200 RT
+V 2016;Opel Mokka 1.6
+P Hipoteca de la vivienda;2005;150000;55000
+P Préstamo personal;2020;30000;13000
+@raquel-arias-rodriguez
+#2024-03-15|0|120000298.pdf|Casado|Gananciales|13669.71
+I r;Lugo:;1990;;compra;;;r;2.99
+I r;Lugo:;1990;;compra;;;r;29.62
+I r;Lugo:;1990;;compra;;;r;4.95
+I r;Lugo:;2023;;compra;;;r;13.24
+I v;Lugo:;1990;;compra;;;;33233.26
+I g;Lugo:;1990;;compra;;;;10637.25
+I v;Lugo:;2008;;compra;;;;25308.36
+I r;Lugo:;2023;;compra;;;;3270
+C Cuentas corrientes=4377
+A Planes de pensiones y seguro de vida=86949
+V 2007;Opel Vectra
+V 2017;BMW X3
+V 2018;Fiat 500
+@maria-montserrat-prado-cores
+#2024-03-13|0|120000239.pdf|Casado|Gananciales|23134.61
+I v;Pontevedra:;2000;;;;;;57734.87
+C Cuentas (50 %)=149463.14
+A Acciones de Nós Diario=1000
+V 2017;Renault Kadjar
+@jose-alberto-pazos-counago
+#2024-03-13|0|120000236.pdf|Casado|Gananciales|15944.77
+I l;Pontevedra:;2004;;compra;;;;11716.29
+I v+g;Pontevedra:;2007;;compra;;;;8228.49
+I g;Pontevedra:;1997;6.67;compra;;;;4030
+I g;Pontevedra:;1997;60;compra;;;;10075
+I g;Pontevedra:;1997;10;compra;;;;2015
+I r;Pontevedra:;2002;;compra;;No pone el valor;r;
+C Cuentas (50 %)=40646.52
+V 2003;Rover 420 Sdi
+V 2012;Audi A4
+V 2018;Fiat 500-X
+P Hipoteca;2007;109000;64166.82
+#2026-07-14|1|120060371E.pdf|||
+=
+C Cuentas (50 %)=89014
+@gonzalo-trenor-lopez
+#2024-03-13|0|120000212.pdf|Pareja de hecho||17130.47
+R s Salario=68068.82
+R d Dividendos=2551.14
+I v;A Coruña:;2022;;;;;;43155.98
+I v;Lugo:;2013;;;;;;22794.86
+C Cuentas=8730.19
+A Acciones=155187.14
+V 2009;Alfa Romeo
+P Hipoteca de Banco Santander;2010;145000;79840.03
+P Hipoteca de Banco Santander;2022;126000;118389.79
+P Hipoteca de Banco Santander;2013;80000;49418.22
+#2025-07-02|1|120028131E.pdf|||
+=
+-IAVP
+R d Dividendos=2551.14
+I v;A Coruña:;2022;;;;;;43155.98
+A Acciones=361985
+V 2024;Audi A5
+P Hipoteca de Banco Santander;2010;145000;79840.03
+P Hipoteca de Banco Santander;2022;126000;118389.79
+@julio-torrado-quintela
+#2026-04-06|0|120054602E.pdf|Casado|Gananciales|-1099.8
+R s Grupo Parlamentario Socialista, cada mes=2500
+R s Universidad de Santiago=1000
+I v;Pontevedra:Vilagarcía de Arousa;2020;;;;;;158000
+C Cuenta=5500
+V 2023;Skoda Kamiq
+N Declara también un préstamo familiar que devuelve a 150 € al mes durante 22 años, sin decir cuánto le queda.
+@olalla-rodil-fernandez
+#2024-03-06|0|120000102.pdf|Soltero||10553.57
+C Cuentas=152998.03
+A 1 acción de Sermos Galiza, S.A.=100
+V 2014;Renault Clio
+@xose-luis-bara-torres
+#2024-03-14|0|120000280.pdf|Casado|Gananciales|12638.76
+I v;Pontevedra:;2021;33.33;herencia;;;;48364.76
+I v;Pontevedra:;2021;33.33;herencia;;;;122026.71
+I r;Pontevedra:;2021;;herencia;;;r;53.83
+I r;Pontevedra:;2021;33.33;herencia;;;r;67.69
+I r;Pontevedra:;2021;33.33;herencia;;;r;161.54
+I r;Pontevedra:;2021;33.33;herencia;;;r;68.69
+I r;Pontevedra:;2021;33.33;herencia;;;r;66.44
+C Cuentas=36915
+V 2018;Nissan Qashqai
+V 2008;Peugeot 309
+@maria-encarnacion-amigo-diaz
+@noa-presas-bergantinos
+@moises-rodriguez-perez
+#2025-10-21|0|120037418E.pdf|Casado|Gananciales|1386.01
+I v;Pontevedra:;;;;;;;78985.25
+I r;Pontevedra:;;;;;No pone el valor;r;
+C Cuentas=78000
+V 2018;Volkswagen Tiguan
+@rosana-perez-fernandez
+#2024-03-11|0|120000157.pdf|Casado|Separación de bienes|11194.26
+R s Trienios como funcionaria de Educación=2023
+I v;A Coruña:;2001;;compra;;;;56196.49
+C Cuentas (50 %)=72841.74
+A Acciones de Sermos Galiza, compradas en 2012=300
+V 2009;Volvo S40 1.6 D Drive
+V 2013;Toyota Yaris Hybrid Active
+V 2021;Volvo S60 2.0 D
+@iria-carreira-pazos
+#2024-03-07|0|120000116.pdf|Soltero||9683.25
+C Cuentas=5118.44
+#2024-04-24|1|120002421.pdf|||
+=
+I v;A Coruña:Arzúa;2024;50;compra;;;;75998.27
+I r;A Coruña:Arzúa;2024;50;compra;;;r;2464
+C Cuentas (50 %)=4846
+P Hipoteca de la vivienda (50 %);2024;128000;128000
+@alexandra-fernandez-gomez
+#2024-03-07|0|120000113.pdf|Soltero||9313.78
+I v;Pontevedra:;2023;100;herencia;;;;60207.93
+I r;Pontevedra:;2023;50;herencia;;;;16454.56
+C Cuentas=107473.55
+V 2017;Opel Astra Sports Tourer, de 2012 y segunda mano
+#2025-06-11|1|120027162E.pdf|||
+=
+-V
+V 2025;BYD Sealion 7
+@carmela-gonzalez-iglesias
+#2024-03-05|0|120000092.pdf|Soltero||10208.37
+R s Trienios de la Consejería de Cultura y Educación=2362
+I v;Pontevedra:;;;donación;nuda propiedad;;;70845.41
+C Cuentas=5254.79
+V 2001;Renault Twingo
+V 2023;Renault Kadjar
+P Préstamo;2023;25000;22717.54
+@mercedes-queixas-zas
+#2024-03-05|0|120000090.pdf|Casado|Gananciales|12295.83
+R s Trienios como funcionaria de Educación=5561.05
+I v;A Coruña:;1998;;;;;;52150.1
+I v;A Coruña:;2010;;;;;;24270.42
+I v;A Coruña:;2018;;herencia;;;;51705.65
+I v;A Coruña:;2018;;herencia;;;;62676.42
+I g;A Coruña:;2018;;herencia;;;;5855.31
+C Cuentas, depósito a plazo y fondo de inversión (50 %)=131252.31
+A 3 acciones de Sermos Galiza=300
+V 2000;Volkswagen Golf
+V 2009;Seat Ibiza, de 2004 y segunda mano
+@ramon-fernandez-alfonzo
+@paulo-rios-santome
+#2024-03-14|0|120000249.pdf|Soltero||9752.97
+C Cuentas=1500
+V 2022;Opel Movano de 2000
+V 2020;Toyota Auris de 2016
+P Préstamo personal de Abanca;2022;15000;11017.22
+P Financiación del vehículo, CaixaBank;2020;15450;5359.2
+@paloma-castro-rey
+#2024-03-11|0|120000169.pdf|Casado|Separación de bienes|
+R o Fondo de renta fija=1626.16
+I v;Pontevedra:;2023;;;;;;76135.71
+I g;Pontevedra:;2023;;;;;;4418.61
+C Cuentas=1272.87
+A Renta fija=4331.08
+V 2017;Volkswagen Golf
+P Hipoteca;;180000;176107
+P Préstamo personal;;24000;16444
+@daniel-castro-garcia
+#2024-03-07|0|120000121.pdf|Soltero||10547.42
+C Cuentas=28790.09
+V 2021;Toyota Corolla híbrido
+#2024-07-17|1|120007182.pdf|||
+=
+-V
+V 2024;Lexus UX 250h
+P Compra del vehículo;2024;24717.6;24717.6
+#2025-12-11|1|120041434E.pdf|||
+=
+I v;Lugo:Ribadeo;2025;100;compra;;;;31417.5
+P Hipoteca;2025;145000;119453
+@noelia-perez-lopez
+#2024-03-15|0|120000308.pdf|||12470.48
+C Cuentas=160000
+V 2004;Renault Clio
+V 2016;Mercedes GLC
+@cristina-sanz-arias
+#2024-03-15|0|120000301.pdf|||13907.91
+R d Participación del 25 % en Sanz y Sanz, C.B.=955.28
+R i Intereses de Banco Sabadell=435.48
+R i Intereses del Banco Santander=25
+R s Parlamento de Galicia, 2022=47866.56
+R s Antigüedad en el IGAPE, 2022=6969.32
+I v;Lugo:;2002;75;;;;;87069.42
+I g;Lugo:;2002;50;;;;;9687.73
+I t;Lugo:;2002;50;;;;;1158.3
+I v;Pontevedra:;2010;100;;;;;29978.5
+I g;Pontevedra:;2010;100;;;;;6329.97
+I l;Lugo:;1985;25;;;Tiene además un 12,5 % en nuda propiedad. No pone el valor;s;
+C Cuentas=30000
+A Letras del Tesoro=123333
+A Nota garantizada del Banco Santander=50000
+A Santander objetivo 19=50000
+V 2020;Jeep Compass
+@borja-verea-fraiz
+#2024-03-14|0|120000262.pdf|Casado|Separación de bienes|
+I v;A Coruña:;2015;50;;;;;15799.1
+I v;A Coruña:;2020;50;;;;;119606.68
+I r;Lugo:;2016;100;;;;r;1957.58
+C Cuentas=13044.89
+P Hipoteca de Banco Santander;2020;112000;102010
+#2026-07-13|1|120060320E.pdf|Divorciado||
+=
+-ICP
+R o Alquiler=5040
+I v;A Coruña:;2015;100;;;;;15799.1
+I r;Lugo:;2016;100;;;;r;1957.58
+C Cuenta corriente=99347
+@carmen-maria-pomar-tojo
+#2024-03-15|0|120000304.pdf||Separación de bienes|12973.96
+I v;A Coruña:;2010;;;;;;47829.74
+C Cuentas, ya con su parte de las compartidas=4000
+#2024-03-19|1|120000332.pdf|||
+=
+-R
+R s Trienios de la Universidad de Santiago=4481.12
+P Hipoteca de Abanca (50 %);2010;150000;110000
+#2026-07-13|1|120060318E.pdf|Divorciado||14009.39
+R s Trienios de la Universidad de Santiago=4500
+I v;A Coruña:;2010;100;;;Tenía la mitad y en 2026 pasó a tenerla entera;;244000
+C Cuenta de ahorro=58360.72
+P Hipoteca de Abanca;2026;150000;150000
+@ruben-lorenzo-gomez
+#2024-03-15|0|120000306.pdf|Divorciado||11708.66
+I v;A Coruña:;2017;;;;;;94908.99
+I r;A Coruña:;2014;;herencia;;;;1791.61
+I o;A Coruña:;2014;;herencia;;;;296.32
+C Cuentas=4550.57
+V 2016;Peugeot 308 SW
+V 2020;Nissan Qashqai
+P Hipoteca de Abanca;2017;124000;0
+P Financiación de PSA;2016;16476.06;1800
+P Préstamo personal de Abanca;2021;40000;25910.9
+#2025-02-04|1|120019313.pdf|Divorciado||12108.57
+I r;A Coruña:;2014;;herencia;;;;1791.61
+I o;A Coruña:;2014;;herencia;;;;296.32
+C Cuentas=6706.69
+V 2016;Peugeot 308 SW
+V 2024;Audi Q3 Sportback
+P Préstamo personal de Abanca;2021;40000;20772.89
+@jose-luis-ferro-iglesias
+#2024-05-10|0|120003614.pdf|Casado|Gananciales|12474.01
+I g;Ourense:;2003;;;;;;6288
+I v;Ourense:;2003;;;;;;28631
+I v;Ourense:;2017;;;;;;17761
+C Cuentas=4397.39
+V 2011;Citroën C5
+P Préstamo personal;2021;12000;5701.93
+P Hipoteca;2003;72000;35358.58
+#2025-09-15|1|120033935E.pdf|||
+=
+V 2025;Peugeot 508
+P Préstamo personal;2025;10000;10000
+@maria-felisa-rodriguez-carrera
+#2024-05-13|0|120003696.pdf|Casado|Gananciales|13766.31
+R s Ayuntamiento de Mos=2085
+R d Dividendos del Banco Santander=36.81
+R o Alquileres (50 %)=15438.96
+I g;Pontevedra:Vigo;2021;12.5;herencia;;;;2309.33
+I r;Pontevedra:Mos;2008;100;herencia;;Fincas rústicas sin valor catastral;r;
+I r;Pontevedra:Mos;2021;12.5;herencia;;Fincas rústicas sin valor catastral;r;
+I v;Pontevedra:Mos;2008;37.5;herencia;;Tiene además un 12,5 % en nuda propiedad;;93908.46
+I l;Pontevedra:Mos;2001;50;autoconstrucción;;;;36788.97
+I l;Pontevedra:Mos;2003;50;autoconstrucción;;;;181586.33
+I r;Pontevedra:Mos;2008;100;herencia;;;;6854.6
+I o;Pontevedra:Vigo;2021;12.5;herencia;;Edificio;;144682.4
+C Cuentas=93093.19
+A Acciones de Banco Santander y participación del 12,5 % en EJ Asesores, S.L.P.=6322.49
+V 2015;Nissan Juke
+V 2015;Seat Leon
+V 2018;Mazda CX-5
+#2026-07-14|1|120060348E.pdf|||
+=
+N Solo comunica un cambio que no afecta a sus bienes.
+@manuel-santos-costa
+#2024-06-10|0|120005539.pdf|Casado|Gananciales|15576.48
+R s Retribuciones=61292.88
+R d Rendimientos de inmuebles atribuidos=1908
+I t*4;Pontevedra:;1996;33;compra;;;;8184.7
+I l*2;Pontevedra:;1996;33;compra;;;;23132
+I v*2;Pontevedra:;2001;33;compra;;;;11218
+I v;Pontevedra:;1996;33;compra;;;;15561
+C Cuentas=13420
+A Fondo de inversión=8474
+V 2009;Ford Mondeo 2.0 TDCI Titanium
+@maria-cristina-fernandez-davila
+#2024-03-06|0|120000100.pdf|Casado|Gananciales|10423.3
+R s Asignación como alcaldesa=34829.38
+R i Intereses de cuentas corrientes=6.94
+R o Alquiler de una vivienda=5400
+I v;Pontevedra:Ponteareas;2008;50;;;;;120548.83
+I v;Pontevedra:Vigo;2010;100;herencia;;;;31198
+I r;Pontevedra:Vigo;2010;50;herencia;;;;4202.47
+I r;Pontevedra:Vigo;2010;100;herencia;;;r;4202.47
+I r;Pontevedra:Vigo;2010;50;herencia;;No pone el valor;r;
+C Cuentas=38223.54
+A Cinco fondos de inversión=27411.08
+V 2016;Citroën C4
+V 2019;Kia Río
+#2025-12-12|1|120041601E.pdf|||
+=
+V 2025;Jaecoo 7
+P Préstamo para el vehículo;2025;30000;30000
+@paula-mouzo-mas
+#2024-05-10|0|120003607.pdf|Casado|Gananciales|2.34
+R s Sueldos=3444.97
+R s Prestación de la Seguridad Social=7052.39
+R d Dividendos=56.57
+R d Pérdidas patrimoniales=-4044.56
+I r;A Coruña:;2017;;;;;;4995
+I v;A Coruña:;;;;;En proceso de documentar. No pone el valor;;
+C Cuentas=18533.97
+A Valor en cartera=8504.19
+V 2019;Citroën Berlingo
+V 2017;Citroën C4
+V 2021;Furgón vivienda Renault Master
+V 2014;Embarcación de lista tercera
+#2026-07-14|1|120060366E.pdf|||
+=
+-A
+I v;A Coruña:;2025;;;;;;40562.27
+A Fondos en MyInvestor=15880.64
+A Inversión en Sego Factoring=26000
+P Hipoteca;2025;40720;39500.38
+@angel-rodriguez-conde
+#2024-06-10|0|120005541.pdf|Casado|Gananciales|8013.09
+C Cuentas=3000
+V 2020;Audi A5
+V 2017;BMW 650GS
+#2025-07-24|1|120029543E.pdf|||
+=
+I v+g;A Coruña:;2024;100;herencia;;;;64327.81
+I t;A Coruña:;2024;;compra;;;;6000
+@katherinie-varela-fernandez
+#2024-06-10|0|120005551.pdf|Soltero||10051.66
+R s Sueldo=16812.12
+R s Dietas y asistencias=3450
+I v;Lugo:;;;compra;;;;18901.18
+I g*2;Lugo:;;;compra;;;;2572.57
+C Cuentas=1750
+V 2020;Ford Puma
+P Hipoteca de Abanca;2017;73071.23;55564.01
+P Póliza de crédito de Abanca;2018;24000;24000
+P Préstamo del coche;2020;17700;9351.07
+@jose-ramon-gomez-besteiro
+#2024-03-08|0|120000136.pdf|Casado|Separación de bienes|12690.77
+R s Honorarios=15900
+R s Sueldos=41899
+I v;Lugo:;2023;33;herencia;;No pone el valor;;
+I v;Lugo:;2005;;compra;;Ganancial. No pone el valor;;
+I v;Lugo:;2013;;herencia;nuda propiedad;No pone el valor;;
+I l;Lugo:;2013;;herencia;nuda propiedad;No pone el valor;;
+I r;Lugo:;2013;;herencia;nuda propiedad;No pone el valor;;
+C Cuentas=265196.19
+V 2011;Vespa Piaggio 125
+@patricia-iglesias-rey
+#2024-03-11|0|120000163.pdf|Casado|Gananciales|111.46
+R s Salario=55948.97
+I o;:;2006;50;compra;;;;128340
+I v;:;2021;50;compra;;;;41200
+C Cuentas (50 %)=24625.62
+V 2011;Vehículo de segunda mano
+P Hipoteca (50 %);2021;35400;30563.12
+#2025-07-17|1|120029022E.pdf|||
+=
+I v;A Coruña:Malpica;2025;50;donación;nuda propiedad;;;24668.97
+I r;A Coruña:Carballo;2025;50;donación;nuda propiedad;;r;7272
+@silvia-longueira-castro
+#2024-03-11|0|120000167.pdf|Divorciado||8846.29
+R s Directora de la Fundación Luis Seoane, cada mes en 14 pagas=2428
+R d Acciones de Telefónica=360
+R o Alquiler de inmuebles=14460
+I r;A Coruña:;2022;;compra;;;r;22050
+I v;A Coruña:;1995;;compra;;;;64695
+I v;A Coruña:;2019;;herencia;;;;35166
+I t;A Coruña:;2019;;herencia;;;;2057
+I v;Barcelona:;2019;;compra;;En comunidad de bienes;;35531
+I v;A Coruña:;2020;;compra;;En comunidad de bienes;;30178
+C Cuenta, plan de pensiones y fondo de inversión, todo junto=75835
+V 2012;Peugeot 308
+P Hipoteca de la segunda vivienda;2022;90000;80657
+P Hipoteca de la vivienda de Barcelona;2019;45000;27500
+P Préstamo personal;2020;23000;8358
+@carlos-lopez-font
+#2024-03-13|0|120000229.pdf|Divorciado||23160.37
+R s Diputación de Pontevedra=50273.23
+R s Ayuntamiento de Vigo=23288.92
+R s Seguridad Social=13056.33
+R s Seguridad Social=20408.31
+R s Consorcio de bomberos de Deza=120.2
+I v;Pontevedra:;2007;50;;;;;27575.83
+C Cuentas=29928
+V 2007;Vehículo
+P Hipoteca de ING;2007;73000;14377
+P Préstamo personal de ING;2021;7500;1766
+@roberto-rodriguez-martinez
+#2024-03-13|0|120000207.pdf|Viudo||9528.42
+R s Ayuntamiento de La Coruña=63031.11
+R s Diputación de La Coruña=22776
+R s Consejo de administración de Emalcsa=1479
+R o Pensión de una mutua=13103.88
+R o Mutualidad General de Procuradores=2026
+I v+g+t;A Coruña:;2015;;compra;;;;69839.18
+C Cuentas corrientes y de ahorro=73507.48
+A 2 acciones del Real Club Deportivo de La Coruña, a precio de compra=120.2
+V 2011;Volkswagen Tiguan (50 %)
+V 2005;Citroën Xsara Picasso (50 %)
+P Hipoteca de Abanca (50 %);2015;245000;188586.52
+#2025-09-15|1|120033937E.pdf|||
+=
+-V
+V 2011;Volkswagen Tiguan 2.0
+@iago-suarez-fernandez
+#2024-03-06|0|120000104.pdf|Soltero||2532
+R s Periodista en Sermos Galiza, S.A.=17508
+C Cuentas=8314
+V 2023;Mitsubishi Space Star Kaiteki
+P Hipoteca de Abanca;2023;15802.01;21243.27
+#2025-06-09|1|120026972E.pdf|||
+=
+V 2025;Opel Astra
+P Compra del Opel Astra;2025;22208.34;22208.34
+@oscar-insua-lema
+#2024-03-15|0|120000291.pdf|Soltero||12048.39
+R s Actividad profesional, neto=33383.6
+C Cuentas=123025.29
+V 2008;Opel Astra 1.7
+V 2021;Moto Peugeot Squab
+#2024-12-30|1|-|||
+=
+-V
+V 2024;BMW X1
+V 2021;Peugeot Squab (motocicleta
+@maria-dolores-hermelo-pineiro
+#2024-03-14|0|120000275.pdf|Casado|Gananciales|3532.96
+R s Sueldo=26999.13
+I v;Pontevedra:;2009;100;;;;;79345.37
+C Cuentas=38054
+A Plan de pensiones=24167.3
+V 2010;Moto Suzuki GSX 1250FA
+V 2018;Mercedes GLC 220 d
+V 2012;Hyundai IX20
+P Hipoteca;2009;125000;82553
+@brais-ruanova-vilas-boas
+#2024-03-12|0|120000192.pdf|Soltero||4906.53
+R s Rendimientos del trabajo=27012.82
+C Cuentas=9010.9
+V 2023;Volkswagen T-ROC
+P Préstamo personal de Abanca;2023;10329.02;10094.41
+@xose-manuel-golpe-acuna
+#2024-03-15|0|120000289.pdf|Casado|Gananciales|4205.72
+R s Diputación de La Coruña=27072.35
+I v;A Coruña:;2001;;;;;;46162.55
+C Cuenta corriente y plan de pensiones, todo junto=82000
+V 2017;Audi A4 B6 1.9 TDI
+V 2023;Peugeot 106 Max 1.1
+V 2024;Peugeot 308 SW 1.5 Hdi
+#2026-06-16|1|120059005E.pdf|||
+=
+-V
+V 2023;Peugeot 106 Max 1.1
+V 2024;Peugeot 308 SW 1.5 HDi
+V 2025;Leapmotor C10 REEV
+@montserrat-valcarcel-armesto
+#2024-03-15|0|120000285.pdf|Casado|Gananciales|12679
+R s Sueldo como empleada pública=54527.99
+R o Dietas y desplazamientos=62.02
+I v;Lugo:;2022;;compra;;;;67587.71
+I l;Lugo:O Incio;1985;;herencia;nuda propiedad;;;4958.7
+I v;Lugo:O Incio;1976;;herencia;nuda propiedad;;;14831.41
+I r*30;Lugo:;;;herencia;nuda propiedad;;r;15423.61
+C Tres cuentas compartidas=62434.39
+A Dos planes de pensiones=11686.73
+A Deuda pública, compartida entre tres personas=14058.43
+A Participación del 11,25 % en XuvenLab, S.L.=3594.24
+V 2018;Volkswagen T-Roc
+V 2012;Audi Q3
+P Compra de vivienda, Banco Santander;2022;60000;44694.69
+@iria-taibo-corsanego
+#2024-03-14|0|120000251.pdf|Soltero||14272.5
+R s Trabajo por cuenta propia: traducción e interpretación=56012.02
+I v+g;A Coruña:;2011;;compra;;;;37140.23
+C Dos cuentas y un plan de ahorro=45277.06
+V 2019;Opel Corsa-E
+P Hipoteca de Abanca;2011;106348.18;58797.5
+@sonia-vidal-lamas
+#2024-03-13|0|120000231.pdf|Casado|Gananciales|1014.98
+R s Rendimientos de titularidad compartida=13710.34
+R o Asistencia a plenos en el Ayuntamiento de Xunqueira de Ambía=330
+I v;Ourense:;2005;;;;;;46069.87
+I o;Ourense:;2017;;;gananciales;Granja de pavos con finca y explotaciones de vacas y caballos;s;117454.67
+C Tres cuentas corrientes=52792.44
+V 2023;Volkswagen Golf VII
+P Préstamo a largo plazo;2017;465000;120337.28
+@secundino-fernandez-fernandez
+#2024-03-11|0|120000166.pdf|Pareja de hecho||9808.87
+R d Dividendos de 2022=1815.51
+R i Intereses de 2022=76.87
+R s Salario=37570.58
+R s Asistencias en el Ayuntamiento de Viana do Bolo=1200
+I v;Lugo:;1993;;herencia;;;;12223.47
+I v;Lugo:;1999;;compra;;;;32139.37
+I v;Ourense:;2019;;compra;;;;17633.05
+I l;Lugo:;2005;;compra;;;;12600.84
+I r;Lugo:;1993;;herencia;;;;3406.68
+I r;Lugo:;1993;;herencia;;;r;146.26
+I r;Lugo:;1993;;herencia;;;r;28.85
+I r;Lugo:;1993;;herencia;;;r;222.82
+I r;Lugo:;1993;;herencia;;;r;39.4
+I r;Lugo:;1993;;herencia;;;r;171.18
+C Cuentas=26982.9
+A Letras del Tesoro=20000
+A Acciones de varias sociedades=101543.1
+A Fondos=23732
+V 2018;Volvo V40 Cross Country
+@ariadna-fernandez-gonzalez
+#2024-03-15|0|120000287.pdf|Soltero||1028.41
+R s Trabajo por cuenta propia=30856.97
+I v;Pontevedra:;2020;100;compra;;;;3069.68
+I v;Pontevedra:;2021;100;compra;;;;51004.93
+I g;Pontevedra:;2021;100;compra;;;;7035.53
+C Cuentas=30302.3
+V 2016;Peugeot Bipper
+V 2022;Mercedes Clase B
+V 2021;Volkswagen Caddy
+P Hipoteca de Abanca;2021;65600;56687.36
+P Financiación de Volkswagen Bank;2021;16431.82;9417.96
+P Financiación de Santander Consumer;2022;25615.94;20675.86
+#2026-07-07|1|120059950E.pdf|||
+=
+-V
+V 2016;Peugeot Bipper
+V 2021;Volkswagen Caddy
+V 2026;Toyota C-hr
+P Compra del vehículo;2026;39546.03;39546.03
+@lara-mendez-lopez
+#2024-03-11|0|120000161.pdf|Casado|Separación de bienes|19498.03
+I v;Lugo:;2021;;;;;;59859.79
+I g;Lugo:;2021;;;;;;5662.6
+C Cuentas=5775.85
+V 2019;Volkswagen Tiguan
+P Hipoteca de Abanca;2021;195000;177214.45
+@armando-ojea-bouzo
+#2024-03-14|0|120000268.pdf|Soltero||4565.39
+C Cuentas=20000
+V 2023;Moto Joyride 300
+V 2023;Moto Aquila 250
+P Préstamo de BBVA;2019;50000;27000
+@enrique-barreiro-sanchez
+#2024-03-15|0|120000312.pdf|Soltero||15162.57
+R s Retribuciones=3000
+R o Actividad empresarial=58864
+I v;Lugo:;2021;50;donación;;;;16174.18
+I r;Lugo:;2021;50;donación;;;r;68802.07
+C Cuentas=75431.19
+A Participación en Seren Natur, S.L.=3000
+V 2015;Volkswagen Tiguan
+P Préstamo de Banco Santander;2018;100000;14823.77
+P Préstamo de Caixa Rural;2021;20000;9947.37
+P Crédito de Caixa Rural;2021;20000;8387.79
+@jose-manuel-mato-diaz
+#2024-03-12|0|120000197.pdf|Casado|Gananciales|10228.84
+R s Pensión de jubilación, 2023=42823.34
+R d Gasóleos Ruxidoira, 2022=2700
+R d Ruxidoira Gasolinera, 2022=1350
+I v;Lugo:;2000;;;;;;204841.23
+I v;Lugo:;1954;50;;;;;45538.55
+I r;Lugo:;1954;50;;;;;38363.22
+I r;Lugo:;2008;;;;;r;7.7
+I r;Lugo:;1995;;;;;r;3.27
+I r;Lugo:;2008;;;;;r;60.12
+I o;Lugo:;1997;;;;;s;28572.24
+I o;Lugo:;1993;;;;;s;99017.94
+C Cuentas, fondos y dividendos (50 %)=467199.23
+A Acciones de Enel=3846.2
+V 1980;Moto Kawasaki KZ400
+V 1995;Mitsubishi Pajero TD
+V 2004;Audi A6 3.0
+@patricia-garcia-gonzalez
+#2024-03-15|0|120000313.pdf|Casado|Gananciales|73807.77
+R s Salarios=63757.68
+R d Dividendos=221691.36
+I v;Pontevedra:;2008;;compra;;;;70880.5
+I g;Pontevedra:;2008;;compra;;;;1669.04
+I r;Pontevedra:;2011;;compra;;;r;55.15
+C Cuentas=3414.59
+A Participación en Green Smart Ventures, S.L.=4601607.1
+A Acciones cotizadas y fondos=352564.58
+V 2023;Audi Q4 Sportback Advanced 50E
+P Hipoteca de Banco Sabadell;2006;300000;164070.55
+P Hipoteca de Banco Sabadell;2007;75000;13178.6
+P Préstamo de Green Smart Venture, S.L.;2020;341321.93;251428.83
+P Póliza de crédito de Banco Mediolanum;;200000;188627.4
+@raul-santamaria-gonzalez
+#2024-03-14|0|120000254.pdf|Soltero||
+R o Premio=100
+C Cuentas=14000
+A PIAS=750
+V 2023;Cupra Formentor R
+#2024-05-29|1|120005006.pdf|Soltero||
+R o Premio=100
+I v;Pontevedra:;2024;;compra;;;;187537.5
+C Cuentas=14000
+A PIAS=750
+V 2023;Cupra Formentor R
+P Hipoteca;2024;204000;204000
+P Préstamo personal;2024;50000;50000
+#2025-07-24|1|120029524E.pdf|||
+=
+-RCAP
+R s Asistencias en el ayuntamiento=4858.88
+R o Premio de un concurso de televisión=520611
+C Cuenta corriente=275000
+A PIAS=1500
+P Hipoteca;2024;204000;190000
+@argimiro-marnotes-fernandez
+#2024-04-19|0|120002204.pdf|Casado|Separación de bienes|16370.49
+R s Trabajo por cuenta ajena=64819.26
+I v;Ourense:;2010;;;;;;38278.18
+I r;Ourense:;2021;;compra;;;;457.01
+I v;Ourense:;1998;25;;;;;11746
+I v;Ourense:;2001;;donación;;;;1452.63
+C Cuentas=20000
+V 2016;Renault Espace
+P Hipoteca (50 %);2011;84750;52875
+P Hipoteca (50 %);2021;30500;27436
+P Hipoteca (50 %);2008;100000;46800
+@cristina-campero-dorado
+#2024-05-10|0|120003600.pdf|Soltero||7021.33
+R s Sueldo y asistencias a plenos=33497.28
+C Cuentas=10000
+V 2018;BMW Serie 1
+V 2017;Moto Vespa 200
+@victor-manuel-baladron-lamas
+#2024-05-10|0|120003592.pdf|Casado|Gananciales|2720.48
+R s Salario=19595.27
+I v;Ourense:;2008;;;;;;34874.58
+I g;Ourense:;2008;;;;;;4499.34
+I g;Ourense:;2008;;;;;;4499.34
+C Cuentas=38613.81
+V 2021;Renault Arkana
+P Financiación del vehículo, RCI Banque;2021;6000;4124.95
+#2025-09-15|1|120033936E.pdf|||
+=
+I l;Ourense:;2024;33;;;En comunidad de bienes;;9054.33
+I l;Ourense:;2024;33;;;En comunidad de bienes;;2859.18
+I v;Ourense:;2024;33;;;En comunidad de bienes;;19322.56
+I v;Ourense:;2024;33;;;En comunidad de bienes;;11790.02
+@nicole-grueira-fernandez
+#2024-05-10|0|120003589.pdf|Soltero||
+C Cuentas=2000
+#2025-12-12|1|120041602E.pdf|||
+=
+V 2025;Audi A3
+P Préstamo de Banco Santander;2025;40000;33250
+@miguel-fidalgo-iglesias
+#2024-05-10|0|120003501.pdf|Casado|Gananciales|12400.15
+R s Rendimientos del trabajo=53253.61
+R d Dividendos de acciones cotizadas=1270.26
+R d Rentas de entidades en atribución=2439.81
+I v;Pontevedra:;2011;;compra;;;;95189.4
+I v;Pontevedra:;2018;25;herencia;;;;29540.75
+I v;Pontevedra:;2018;25;herencia;;;;18571.5
+I v;Ourense:;1999;12.5;herencia;;;;21012
+I l;Ourense:;1999;12.5;herencia;;;;8089
+I g+t;Pontevedra:;2007;25;compra;;;;2650
+C Cuentas=75000
+A Acciones del Ibex=80000
+V 2019;Moto Suzuki Burgman 200
+P Hipoteca de la vivienda habitual;2011;430361.08;131771.77
+#2026-07-13|1|120060319E.pdf|||38079.88
+R d Dividendos=3661.41
+R i Intereses=3017.91
+I v;Pontevedra:;2011;;compra;;;;95189.4
+I v;Pontevedra:;2018;25;herencia;;;;18571.5
+I v;Ourense:;1999;12.5;herencia;;;;21012
+I l;Ourense:;1999;12.5;herencia;;;;8089
+I g+t;Pontevedra:;2007;25;compra;;;;2650
+C Cuentas corrientes=5000
+A Acciones cotizadas=550000
+V 2019;Moto Suzuki Burgman 200
+V 2025;Mini Cooper
+P Hipoteca de la vivienda habitual;2011;430361.08;116063.73
+@juan-manuel-casares-gandara
+#2024-05-10|0|120003546.pdf|Casado|Separación de bienes|14549.41
+R o Alquiler de un inmueble=8160
+I v;Ourense:;1999;100;;;;;93556.18
+I g;Ourense:;1999;100;;;;;9175.94
+I v;Ourense:;2016;50;;;;;167625.14
+I g;Ourense:;2016;50;;;;;11631.53
+C Cuentas corrientes=14793.96
+P Hipoteca;2016;130021.21;37691.1
+@miguel-angel-viso-dieguez
+#2024-06-10|0|120005549.pdf|Casado|Gananciales|9400.83
+R s Sueldo del Senado=25901.01
+R s Sueldo del Fogga=14783.17
+R i Intereses=39.18
+I v;Ourense:;2005;;compra;;;;68196.49
+I v;Ourense:;2024;;compra;;;s;37661.25
+C Cuentas=81976.86
+V 2011;Mercedes Clase C 270CDI
+V 2021;Mercedes Clase C 250 CDI
+V 2016;Moto BMW 800 ST-F
+P Hipoteca de CaixaBank;2005;121320;12810.06
+@cecilia-vazquez-suarez
+#2024-06-10|0|120005555.pdf|Soltero||7042.26
+R s Sueldos=35703
+I v;A Coruña:;2009;;compra;;;;40905.45
+I t;A Coruña:;2013;;compra;;;;4315.28
+C Cuentas=2052.54
+A Acciones de Banco Santander y Prisa=553.75
+V 2011;BMW 320 D
+P Hipoteca de CaixaBank;2009;100800;50557.21
+P Préstamo personal;2021;6100;3052.41
+@maria-magdalena-perez-millares
+#2025-02-05|0|120019421.pdf|Casado|Gananciales|2203.13
+R s Retribuciones=23559.57
+I r;A Coruña:;2020;50;compra;;;;7371
+I r;A Coruña:;2020;50;compra;;;r;35.85
+I r;A Coruña:;2020;50;compra;;;r;126.91
+I r;A Coruña:;2020;50;compra;;;r;507.83
+I r;A Coruña:;2021;50;compra;;;r;54.09
+I r;A Coruña:;2024;50;compra;;;r;564.01
+C Cuentas=50000
+A 11.132 acciones de TMC the metals company=19086.83
+@aitor-bouza-manso
+#2025-09-15|0|120033896E.pdf|Soltero||6781.3
+R s Salario=27807.91
+C Cuentas=23607.79
+V 2018;Seat Arona
+P Hipoteca de Abanca (33 %);2016;237000;171411.57
+#2026-01-29|1|120048540E.pdf|||
+=
+-V
+#2026-04-09|1|120054841E.pdf|||
+=
+N Comunica además que tiene el 25 % de otra cuenta, con 1.628,32 €.
+@saleta-chao-rivas
+#2025-10-13|0|120036633E.pdf|Soltero||7331.06
+C Cuentas=10160
+V 2021;Peugeot 208 de 2017
+@maria-nazaret-cendan-gayoso
+#2026-01-15|0|120045626E.pdf|Soltero||9163.76
+R s Sueldo neto=36181.92
+R d Dividendos=8102.98
+R i Intereses=-166.08
+R i Rendimientos de deuda pública=-169.92
+C Cuentas=37911.82
+A Acciones cotizadas=249132.38
+A Más acciones cotizadas=16048
+A Fondos de inversión=16351.6
+@jose-luis-novo-teijeiro
+#2026-05-15|0|120057496E.pdf|Casado|Separación de bienes|0
+R s Jubilación=24440.36
+R o Alquiler=4500
+I l;Lugo:;;100;;;;;10211.4
+I v;Lugo:;;25;;;;;19819.37
+I l;Lugo:;;25;;;;;5438.13
+I r;Lugo:;;100;;;;r;8390
+I r;Lugo:;;25;;;;r;30000
+C Cuentas en CaixaBank y Abanca=10721.61
+A Acciones de Mapfre=95.82
+V 2024;Cupra Formentor
+P Préstamo personal;2024;19500;11847.84

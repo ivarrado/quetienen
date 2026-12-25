@@ -2,7 +2,7 @@
 # Andalucía: lo que declaran. Resto: precio nuevo de Hacienda (Orden HAC/1501/2025, anexo I) por el porcentaje que le queda según los años que tiene (anexo IV).
 # No cuentan los de una sociedad, los de renting, los clásicos ni los que no dicen el modelo.
 import json,re,sys,os
-sys.path.insert(0,'..'); from regimen import regimen; from casa import precio,Q
+sys.path.insert(0,'..'); from regimen import regimen; from casa import precio,Q; from lista import DET
 PC=[100,84,67,56,47,39,34,28,24,19,17,13,10]
 CC=[(50,950),(75,1150),(125,1600),(150,1700),(200,1900),(250,2250),(350,3100),(450,3800),(550,4150),(750,6700),(1000,10000),(1200,12550),(9999,15500)]
 def cc(d):
@@ -26,7 +26,7 @@ def hoy(x,f):
     return p*PC[min(max(int(f[:4])-y,0),12)]/100,0
 if __name__=='__main__':
     n=s=0
-    for a in('congreso-15','andalucia-13','cataluna-15','canarias-11','historial'):
+    for a in(*DET,'historial'):
         F=f'{Q}data/{a}.json'; J=json.load(open(F)); L=J if isinstance(J,list) else list(J.values())
         for r in L:
             con=[d for d in r['docs'] if d.get('s')]

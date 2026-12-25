@@ -3,7 +3,7 @@
 # No toca: porcentajes de una sociedad (el valor ya es el de sus participaciones) ni los importes que ya son solo su parte.
 # Se puede repetir: parte siempre del importe entero.
 import json,os,re,sys
-sys.path.insert(0,os.path.dirname(os.path.abspath(__file__))); from regimen import regimen
+sys.path.insert(0,os.path.dirname(os.path.abspath(__file__))); from regimen import regimen; from lista import DET,APROX
 R=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..')
 # cuentas del Congreso con varias líneas, leídas en el PDF: (nombre, fecha) -> su parte. None = el documento no las separa
 CTA={('Tomás Cabezón','2023'):27103/2+71035+23500,('Juan Carlos Jerez','2023'):12496.76/2+8778.58,('Juan Carlos Jerez','2026'):56416.68/2,('Maribel García López','2023'):10631.78+1750.23/2,
@@ -17,8 +17,9 @@ def pct(t):
     m=re.search(r"(\d+(?:[.,']\d+)?) ?%",t); return float(re.sub("[,']",'.',m[1])) if m else 50.0 if re.search(r'gananc',t,re.I) and not re.search(r'no gananc',t,re.I) else None
 # casado en gananciales (o conquistas, o consorcial aragonés): lo que no es herencia, donación, plan de pensiones ni «100 %» se presume de los dos (art. 1361 del Código Civil) y cuenta la mitad
 SUYO=re.compile(r'pensi[oó]n|jubilaci|\bPPA\b|\bPIAS\b|EPSV|mutualidad|previsi[oó]n|seguro|herenc|heredad|donaci|privativ|no gananc|100 ?%|suya|propi[oa]s?\b|gil pelegr',re.I)
+VIEJAS=('congreso-15','andalucia-13','cataluna-15','canarias-11','historial') # en las demás, «(50 %)» al final de la descripción es siempre la parte que es suya
 r2=lambda v:round(v+1e-9,2); tot={}
-for a in('congreso-15','andalucia-13','cataluna-15','canarias-11','historial'):
+for a in(*DET,'historial'):
     f=R+f'/data/{a}.json'; J=json.load(open(f)); N=[0,0,0,0]; H=J if a=='historial' else None
     if H is not None: J=[{'n':v['n'],'docs':v['docs'],'m':{}} for v in H.values()]
     for r in J:
@@ -57,7 +58,7 @@ for a in('congreso-15','andalucia-13','cataluna-15','canarias-11','historial'):
                 for x in s.get(c) or []:
                     q=pct(x.get('d') or ''); t=x.get('d') or ''
                     if x.get('v') is None or x.get('n') or ya('val'): continue
-                    if q and any(r['n'].startswith(n) and re.search(e,t) for n,e in BIEN): pon(x,'v',ent(x,'v')*q/100,q,'inv'); N[2]+=1
+                    if q and (any(r['n'].startswith(n) and re.search(e,t) for n,e in BIEN) or a not in VIEJAS and re.search(r'\(\d+(,\d+)? %\)$',t)): pon(x,'v',ent(x,'v')*q/100,q,'inv'); N[2]+=1
                     elif gd and q is None and not SUYO.search(t) and not re.search(r'\b(33|50|25|20) ?%.*(600|1\.437)|a tercero|le deben',t): pon(x,'v',ent(x,'v')/2,'g','inv'); N[2]+=1
             for x in s.get('veh') or []:
                 q=re.search(r'(\d+) ?%',x.get('d') or '')

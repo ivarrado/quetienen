@@ -21,11 +21,11 @@ def entero(x):
         elif t=='local': v+=k*float(c['oficina' if re.search('oficina|despacho',q,re.I) else 'local'])
         elif t=='terreno' and 'vivienda' not in x['t']: v+=k*(float(c['suelo']) if x.get('s')!='r' and re.search(r'solar|urban',q,re.I) else float(c['rustica_valor_miles'])*1000/float(c['rustica_parcelas']) if c['rustica_parcelas'] else va/pa)
     return v or None,0
-sys.path.insert(0,os.path.dirname(os.path.abspath(__file__))); from regimen import regimen
+sys.path.insert(0,os.path.dirname(os.path.abspath(__file__))); from regimen import regimen; from lista import DET,APROX
 def parte(x,gan): # de lo ganancial, la mitad; lo heredado, lo donado y lo de una sociedad no se reparte
     if x.get('pc') is not None: return x['pc']/100
     return .5 if x.get('d')=='gananciales' or gan and x.get('s')!='s' and x.get('h') not in('herencia','donación') and (x.get('d') not in('nuda propiedad','usufructo') or x.get('h')=='compra') and not re.search('privativ',x.get('q') or '',re.I) else 1
-for a in('congreso-15','andalucia-13','cataluna-15','canarias-11','historial'):
+for a in(*DET,'historial'):
     f=R+f'/data/{a}.json'; J=json.load(open(f)); N=[0,0,0]; H=J if a=='historial' else None
     if H is not None: J=[{'n':v['n'],'docs':v['docs'],'m':{}} for v in H.values()]
     for r in J:
@@ -43,7 +43,7 @@ for a in('congreso-15','andalucia-13','cataluna-15','canarias-11','historial'):
         L=[d for d in r['docs'] if d.get('s') and d['s'].get('inm') is not None]; I=L[-1]['s']['inm'] if L else []
         if not I: continue
         soc=[x for x in I if x.get('s')=='s' and r['m'].get('inv')]; pro=[x for x in I if x not in soc]; val=[x['va'] for x in pro if x.get('va') is not None]
-        k='cae' if a.startswith(('congreso','canarias')) else 'cat'; r['m'][k]=round(sum(val),2) if val or k=='cae' else None
+        k='cae' if a.startswith(APROX) else 'cat'; r['m'][k]=round(sum(val),2) if val or k=='cae' else None
         cu=lambda L: sum(sum(x['t'].values()) for x in L)
         if soc: r['m']['cas']=round(sum(x.get('va') or 0 for x in soc)); r['m']['can']=cu(soc)
         sv=cu([x for x in I if x.get('va') is None]); 

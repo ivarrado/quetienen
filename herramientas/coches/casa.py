@@ -1,5 +1,6 @@
 # Cruza los vehículos declarados con los precios medios de Hacienda (Orden HAC/1501/2025) -> data/coches.json
-import json,re,unicodedata,statistics,collections,difflib
+import json,re,unicodedata,statistics,collections,difflib,sys
+sys.path.insert(0,'..'); from lista import INST
 T=json.load(open('tabla.json')); Q='../../'
 def N(x): x=unicodedata.normalize('NFD',x).encode('ascii','ignore').decode().upper(); return re.sub(r'\s+',' ',re.sub(r'[^A-Z0-9 ]',' ',re.sub(r'(?<=[A-Z0-9])[-.](?=[A-Z0-9])','-',x).replace('-','' if 0 else ' '))).strip()
 ALIAS=[(r'VOLKS ?WAGEN|WOLKS ?WAGEN|VOLSWAGEN|VOLSKWAGEN|VOLKSWAGUEN|WOLSWAGEN|VOLWAGEN|\bVW\b','VOLKSWAGEN'),(r'MERCEDES ?BENZ|MERCERDES|MERCEDES','MERCEDES'),(r'HYUNDAY|HYUNDAI|HIUNDAI|HYUNDI','HYUNDAI'),(r'PEUGEOT|PEUGOT|PEUGEUT','PEUGEOT'),(r'PORSHE|PORSCHE','PORSCHE'),(r'CINTROEN|CITROEN','CITROEN'),(r'RENAULT?\b|RENAULT','RENAULT'),(r'BMW ?(?=X\d|\d|I\d|S)|BMW','BMW '),(r'\bRANGE ROVER|LAND ROVER RANGE(?: ROVER)?','LAND ROVER RANGE ROVER'),(r'OPEL','OPEL '),(r'SSANGYONG','SSANYONG'),(r'\bGLA\b','GLA'),(r'\bMINI\b(?! MOTO)|MINI ?COOPER','MINI COOPER'),(r'SKODA','SKODA'),(r'ALFA ?ROMEO','ALFA ROMEO'),(r'SPORTVAN','GOLF SPORTSVAN'),(r'GRAN PICASSO|XARA PICASSO|SXARA','XSARA PICASSO'),(r'BEATLE','BEETLE'),(r'CLIO HIBRIDO|^CLIO','RENAULT CLIO'),(r'COROLA','COROLLA'),(r'X TRAUL','X TRAIL'),(r'C3 AIRCROSS$','CITROEN C3 AIRCROSS')]
@@ -70,7 +71,8 @@ def precio(d,y):
     return b,'coche',int(round(P[int(len(P)*.35)],-2)),fam # versión de gama media-baja: casi nunca dicen el acabado
 if __name__=='__main__':
     O=[]; sin=[]
-    for f,k in(('congreso-15','congreso'),('andalucia-13','andalucia'),('cataluna-15','cataluna'),('canarias-11','canarias')):
+    for k,f,_,_,det in INST:
+        if not det: continue
         for r in json.load(open(f'{Q}data/{f}.json')):
             L=[d for d in r['docs'] if d.get('s')]
             for x in (L[-1]['s'].get('veh',[]) if L else []):

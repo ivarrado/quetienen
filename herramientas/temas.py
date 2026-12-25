@@ -23,6 +23,7 @@ T={
  'andalucia':(152,152,'#00703a','#5fd696','#00723b',W,franja(('#00723b',1),(W,1),('#00723b',1)),24),
  'canarias':(232,240,'#0a5fb4','#8cc4ff','#0b57a4',W,'linear-gradient(90deg,#ffffff 0 33.3%,#0768a9 33.3% 66.6%,#ffcc00 66.6%)',14),
  'cataluna':(88,28,'#b0101a','#ffcf45','#ffd02e','#3a0a0c',franja(*[(c,1) for c in ['#ffd02e','#d4121c']*4]),32),
+ 'galicia':(222,226,'#00699e','#7fd0f7','#00699e',W,'linear-gradient(174deg,#ffffff 0 34%,#0099cc 35% 65%,#ffffff 66%)',26),
  'larioja':(18,18,'#a3122b','#ff9aa8','#8e1026',W,franja(('#d4121c',1),(W,1),('#1f8a3b',1),('#ffc400',1)),20),
 }
 o=[]

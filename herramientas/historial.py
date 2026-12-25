@@ -2,9 +2,10 @@
 # {institución/id: {n, docs:[{f, t, u (enlace oficial completo), oi (institución), o (de dónde es), s, m}]}}
 # Fuentes en herramientas/historial/: andalucia-12.json (id -> declaraciones ya leídas) y congreso.json (id -> {legislatura: [pdf]}), más las propias fichas de quien está en dos instituciones.
 import copy,json,os,re,unicodedata
+from lista import INST
 R=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..'); W='https://www.congreso.es'; A='https://www.parlamentodeandalucia.es'
 nz=lambda s:re.sub(r'\s+',' ',re.sub('[^a-z ]+',' ',unicodedata.normalize('NFD',s).encode('ascii','ignore').decode().lower())).strip()
-F={'congreso':('congreso-15',W,'Congreso, XV legislatura'),'andalucia':('andalucia-13',A,'Andalucía, XIII legislatura'),'cataluna':('cataluna-15','https://www.parlament.cat','Cataluña, XV legislatura'),'canarias':('canarias-11','https://www.parcan.es','Canarias, XI legislatura'),'larioja':('larioja-11','https://www.parlamento-larioja.org','La Rioja, XI legislatura')}
+F={i:(a,w,n) for i,a,w,n,_ in INST}
 J={k:json.load(open(f'{R}/data/{v[0]}.json')) for k,v in F.items()}; H={}; HT=f'{R}/herramientas/historial/'
 def pon(k,r,d): H.setdefault(f"{k}/{r['id']}",{'n':r['n'],'docs':[]})['docs'].append(d)
 IGUAL={'pere lluis huguet tous':'pedro luis huguet tous'} # la misma persona, con el nombre en catalán y en castellano
