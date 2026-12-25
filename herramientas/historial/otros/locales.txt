@@ -282,3 +282,76 @@ I v;Sevilla;2002;50;compraventa;Ganancial;Casa
 C Cuentas bancarias=3500
 V 2016;Toyota Avensis;3000
 P Préstamo hipotecario de Unicaja (50 %);;75000;45000
+=Ayuntamiento de Almería|Ayto. Almería|https://www.almeriaciudad.es/uploads/registro-bienes/
+@andalucia/ramon-fernandez-pacheco-monterreal
+#2015-06-10|0|corp15-19/PP_RFPM_Jun_2015.pdf
+I v;Almería;;;;Pleno dominio;;;77304.04
+I v;Murcia;;10;;;;;43780.45
+I v;Murcia;;10;;;;;19827.13
+I v;Murcia;;10;;;;;17183.50
+I l;Murcia;;10;;;;;3139.25
+I o;Murcia;;10;;;No dice de qué tipo;;2685.75
+I o;Murcia;;10;;;No dice de qué tipo;;2661.90
+C Todas las cuentas=1077.30
+A 25 % de Carbora Inversiones 2005, S.L.=750
+A 50 % de Vía Etnea 2007, S.L., sin actividad=1500
+A 10 % de una comunidad de bienes familiar=8927.79
+O Plan de pensiones de La Caixa=3626.04
+O ~Seguro de vida de La Caixa=30000
+O ~Seguro de vida Serviam de La Caixa=108500
+V 2014;Volkswagen Passat Variant 2.0 (50 %);28844
+P Hipoteca abierta de La Caixa;;;211288.30
+#2019-06-07|2|corp15-19/cese/PP_RFPM_Jun_2019-1.pdf
+I v;Almería;;;;Pleno dominio;;;373901.26
+I v;Almería:Roquetas de Mar;;;;Pleno dominio;;;77304.04
+I v;Almería:Roquetas de Mar;;50;;;;;64566.23
+I g;Almería:Roquetas de Mar;;50;;;;;5557.23
+I t;Almería:Roquetas de Mar;;50;;;;;3259.37
+C Todas las cuentas=6480.43
+A Capital social de Cajamar=2013
+O Plan de pensiones de Cajamar=6722.12
+O ~Seguro de vida de Cajamar=365000
+O ~Seguro de vida de Cajasur=108186.81
+V ;Volkswagen Passat;21190
+P Hipoteca de CaixaBank;;;187131.74
+P Hipoteca de Cajamar;;;349480.44
+P Hipoteca de Cajasur;;;95605.36
+#2019-06-07|0|corp19-23/PP_RFPM_Jun_2019.pdf
+=
+@andalucia/manuel-guzman-de-la-roza
+#2015-06-10|0|corp15-19/PP_MGR_Jun_2015-1.pdf
+I v;Almería;;;;Pleno dominio;;;109410.76
+I o;Almería;;;;Pleno dominio;No dice de qué tipo;;12927.01
+C Todas las cuentas=16000
+O Plan de pensiones de La Caixa=3556.06
+O ~Seguro de vida por la hipoteca=141000
+V 2011;Mercedes Clase C;25000
+P Hipoteca de La Caixa;;;134425.39
+P Préstamo personal de La Caixa;;;10943.54
+#2019-06-12|2|corp15-19/cese/PP_MGR_Jun_2019-1.pdf
+I v;Almería;;;;Pleno dominio;;;100657.89
+I o;Almería;;;;Pleno dominio;No dice de qué tipo;;11892.84
+C Todas las cuentas=35000
+A Fondo de inversión de Cajamar=20568.33
+A Capital social de Cajamar=2013
+O Plan de pensiones de Cajamar=8141.84
+O ~Seguro de vida por la hipoteca=112000
+V 2011;Mercedes Clase C;15000
+P Hipoteca de La Caixa;;;107447.12
+#2019-06-12|0|corp19-23/PP_MGR_Jun_2019.pdf
+=
+=Ayuntamiento de Algeciras|Ayto. Algeciras|https://www.algeciras.es/export/sites/algeciras/.galleries/publicaciones/documentos/|https://www.algeciras.es/es/ayuntamiento/corporacion-municipal/
+@andalucia/maria-pilar-pintor-alonso
+#2023-06-15|0|bienes_Pilar-Pintor_Censurado.pdf
+!!
+I v;Cádiz:Algeciras;2005
+I v;Cádiz:Algeciras;2018
+I v;Madrid;;20;herencia
+V 2021;Vehículo
+V 2022;Moto
+@andalucia/rocio-arrabal-higuera
+#2023-06-12|0|-
+!!
+I v+g;;2003;50;;;Con hipoteca
+I v;;2007;50;;;Con hipoteca
+V 2012;Kia Sportage

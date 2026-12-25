@@ -16459,6 +16459,710 @@
 }
 }
 ],
+"andalucia/ramon-fernandez-pacheco-monterreal": [
+{
+"f": "2015-06-10",
+"t": 0,
+"u": "https://www.almeriaciudad.es/uploads/registro-bienes/corp15-19/PP_RFPM_Jun_2015.pdf",
+"oi": "local",
+"o": "Ayuntamiento de Almería",
+"oc": "Ayto. Almería",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Almería",
+"d": "Pleno dominio",
+"vc": 77304.04
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Murcia",
+"pc": 10.0,
+"vc": 43780.45
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Murcia",
+"pc": 10.0,
+"vc": 19827.13
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Murcia",
+"pc": 10.0,
+"vc": 17183.5
+},
+{
+"t": {
+"local": 1
+},
+"p": "Murcia",
+"pc": 10.0,
+"vc": 3139.25
+},
+{
+"t": {
+"otro": 1
+},
+"p": "Murcia",
+"pc": 10.0,
+"q": "No dice de qué tipo",
+"vc": 2685.75
+},
+{
+"t": {
+"otro": 1
+},
+"p": "Murcia",
+"pc": 10.0,
+"q": "No dice de qué tipo",
+"vc": 2661.9
+}
+],
+"val": [
+{
+"d": "25 % de Carbora Inversiones 2005, S.L.",
+"v": 750.0
+},
+{
+"d": "50 % de Vía Etnea 2007, S.L., sin actividad",
+"v": 1500.0
+},
+{
+"d": "10 % de una comunidad de bienes familiar",
+"v": 8927.79
+}
+],
+"otros": [
+{
+"d": "Plan de pensiones de La Caixa",
+"v": 3626.04
+},
+{
+"d": "Seguro de vida de La Caixa",
+"v": 30000.0,
+"n": "seguro"
+},
+{
+"d": "Seguro de vida Serviam de La Caixa",
+"v": 108500.0,
+"n": "seguro"
+}
+],
+"veh": [
+{
+"d": "Volkswagen Passat Variant 2.0 (50 %)",
+"y": 2014,
+"v": 28844.0
+}
+],
+"pre": [
+{
+"d": "Hipoteca abierta de La Caixa",
+"p": 211288.3
+}
+],
+"dep": {
+"d": "Todas las cuentas",
+"v": 1077.3
+},
+"irpf": null
+},
+"m": {
+"dep": 1077.3,
+"inv": 14803.83,
+"deu": 211288.3,
+"inm": 7,
+"viv": 4,
+"veh": 1,
+"irpf": null
+}
+},
+{
+"f": "2019-06-07",
+"t": 2,
+"u": "https://www.almeriaciudad.es/uploads/registro-bienes/corp15-19/cese/PP_RFPM_Jun_2019-1.pdf",
+"oi": "local",
+"o": "Ayuntamiento de Almería",
+"oc": "Ayto. Almería",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Almería",
+"d": "Pleno dominio",
+"vc": 373901.26
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Almería",
+"l": "Roquetas de Mar",
+"d": "Pleno dominio",
+"vc": 77304.04
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Almería",
+"l": "Roquetas de Mar",
+"pc": 50.0,
+"vc": 64566.23
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Almería",
+"l": "Roquetas de Mar",
+"pc": 50.0,
+"vc": 5557.23
+},
+{
+"t": {
+"trastero": 1
+},
+"p": "Almería",
+"l": "Roquetas de Mar",
+"pc": 50.0,
+"vc": 3259.37
+}
+],
+"val": [
+{
+"d": "Capital social de Cajamar",
+"v": 2013.0
+}
+],
+"otros": [
+{
+"d": "Plan de pensiones de Cajamar",
+"v": 6722.12
+},
+{
+"d": "Seguro de vida de Cajamar",
+"v": 365000.0,
+"n": "seguro"
+},
+{
+"d": "Seguro de vida de Cajasur",
+"v": 108186.81,
+"n": "seguro"
+}
+],
+"veh": [
+{
+"d": "Volkswagen Passat",
+"v": 21190.0
+}
+],
+"pre": [
+{
+"d": "Hipoteca de CaixaBank",
+"p": 187131.74
+},
+{
+"d": "Hipoteca de Cajamar",
+"p": 349480.44
+},
+{
+"d": "Hipoteca de Cajasur",
+"p": 95605.36
+}
+],
+"dep": {
+"d": "Todas las cuentas",
+"v": 6480.43
+},
+"irpf": null
+},
+"m": {
+"dep": 6480.43,
+"inv": 8735.12,
+"deu": 632217.54,
+"inm": 5,
+"viv": 3,
+"veh": 1,
+"irpf": null
+}
+},
+{
+"f": "2019-06-07",
+"t": 0,
+"u": "https://www.almeriaciudad.es/uploads/registro-bienes/corp19-23/PP_RFPM_Jun_2019.pdf",
+"oi": "local",
+"o": "Ayuntamiento de Almería",
+"oc": "Ayto. Almería",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Almería",
+"d": "Pleno dominio",
+"vc": 373901.26
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Almería",
+"l": "Roquetas de Mar",
+"d": "Pleno dominio",
+"vc": 77304.04
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Almería",
+"l": "Roquetas de Mar",
+"pc": 50.0,
+"vc": 64566.23
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Almería",
+"l": "Roquetas de Mar",
+"pc": 50.0,
+"vc": 5557.23
+},
+{
+"t": {
+"trastero": 1
+},
+"p": "Almería",
+"l": "Roquetas de Mar",
+"pc": 50.0,
+"vc": 3259.37
+}
+],
+"val": [
+{
+"d": "Capital social de Cajamar",
+"v": 2013.0
+}
+],
+"otros": [
+{
+"d": "Plan de pensiones de Cajamar",
+"v": 6722.12
+},
+{
+"d": "Seguro de vida de Cajamar",
+"v": 365000.0,
+"n": "seguro"
+},
+{
+"d": "Seguro de vida de Cajasur",
+"v": 108186.81,
+"n": "seguro"
+}
+],
+"veh": [
+{
+"d": "Volkswagen Passat",
+"v": 21190.0
+}
+],
+"pre": [
+{
+"d": "Hipoteca de CaixaBank",
+"p": 187131.74
+},
+{
+"d": "Hipoteca de Cajamar",
+"p": 349480.44
+},
+{
+"d": "Hipoteca de Cajasur",
+"p": 95605.36
+}
+],
+"dep": {
+"d": "Todas las cuentas",
+"v": 6480.43
+},
+"irpf": null
+},
+"m": {
+"dep": 6480.43,
+"inv": 8735.12,
+"deu": 632217.54,
+"inm": 5,
+"viv": 3,
+"veh": 1,
+"irpf": null
+}
+}
+],
+"andalucia/manuel-guzman-de-la-roza": [
+{
+"f": "2015-06-10",
+"t": 0,
+"u": "https://www.almeriaciudad.es/uploads/registro-bienes/corp15-19/PP_MGR_Jun_2015-1.pdf",
+"oi": "local",
+"o": "Ayuntamiento de Almería",
+"oc": "Ayto. Almería",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Almería",
+"d": "Pleno dominio",
+"vc": 109410.76
+},
+{
+"t": {
+"otro": 1
+},
+"p": "Almería",
+"d": "Pleno dominio",
+"q": "No dice de qué tipo",
+"vc": 12927.01
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Plan de pensiones de La Caixa",
+"v": 3556.06
+},
+{
+"d": "Seguro de vida por la hipoteca",
+"v": 141000.0,
+"n": "seguro"
+}
+],
+"veh": [
+{
+"d": "Mercedes Clase C",
+"y": 2011,
+"v": 25000.0
+}
+],
+"pre": [
+{
+"d": "Hipoteca de La Caixa",
+"p": 134425.39
+},
+{
+"d": "Préstamo personal de La Caixa",
+"p": 10943.54
+}
+],
+"dep": {
+"d": "Todas las cuentas",
+"v": 16000.0
+},
+"irpf": null
+},
+"m": {
+"dep": 16000.0,
+"inv": 3556.06,
+"deu": 145368.93,
+"inm": 2,
+"viv": 1,
+"veh": 1,
+"irpf": null
+}
+},
+{
+"f": "2019-06-12",
+"t": 2,
+"u": "https://www.almeriaciudad.es/uploads/registro-bienes/corp15-19/cese/PP_MGR_Jun_2019-1.pdf",
+"oi": "local",
+"o": "Ayuntamiento de Almería",
+"oc": "Ayto. Almería",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Almería",
+"d": "Pleno dominio",
+"vc": 100657.89
+},
+{
+"t": {
+"otro": 1
+},
+"p": "Almería",
+"d": "Pleno dominio",
+"q": "No dice de qué tipo",
+"vc": 11892.84
+}
+],
+"val": [
+{
+"d": "Fondo de inversión de Cajamar",
+"v": 20568.33
+},
+{
+"d": "Capital social de Cajamar",
+"v": 2013.0
+}
+],
+"otros": [
+{
+"d": "Plan de pensiones de Cajamar",
+"v": 8141.84
+},
+{
+"d": "Seguro de vida por la hipoteca",
+"v": 112000.0,
+"n": "seguro"
+}
+],
+"veh": [
+{
+"d": "Mercedes Clase C",
+"y": 2011,
+"v": 15000.0
+}
+],
+"pre": [
+{
+"d": "Hipoteca de La Caixa",
+"p": 107447.12
+}
+],
+"dep": {
+"d": "Todas las cuentas",
+"v": 35000.0
+},
+"irpf": null
+},
+"m": {
+"dep": 35000.0,
+"inv": 30723.17,
+"deu": 107447.12,
+"inm": 2,
+"viv": 1,
+"veh": 1,
+"irpf": null
+}
+},
+{
+"f": "2019-06-12",
+"t": 0,
+"u": "https://www.almeriaciudad.es/uploads/registro-bienes/corp19-23/PP_MGR_Jun_2019.pdf",
+"oi": "local",
+"o": "Ayuntamiento de Almería",
+"oc": "Ayto. Almería",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Almería",
+"d": "Pleno dominio",
+"vc": 100657.89
+},
+{
+"t": {
+"otro": 1
+},
+"p": "Almería",
+"d": "Pleno dominio",
+"q": "No dice de qué tipo",
+"vc": 11892.84
+}
+],
+"val": [
+{
+"d": "Fondo de inversión de Cajamar",
+"v": 20568.33
+},
+{
+"d": "Capital social de Cajamar",
+"v": 2013.0
+}
+],
+"otros": [
+{
+"d": "Plan de pensiones de Cajamar",
+"v": 8141.84
+},
+{
+"d": "Seguro de vida por la hipoteca",
+"v": 112000.0,
+"n": "seguro"
+}
+],
+"veh": [
+{
+"d": "Mercedes Clase C",
+"y": 2011,
+"v": 15000.0
+}
+],
+"pre": [
+{
+"d": "Hipoteca de La Caixa",
+"p": 107447.12
+}
+],
+"dep": {
+"d": "Todas las cuentas",
+"v": 35000.0
+},
+"irpf": null
+},
+"m": {
+"dep": 35000.0,
+"inv": 30723.17,
+"deu": 107447.12,
+"inm": 2,
+"viv": 1,
+"veh": 1,
+"irpf": null
+}
+}
+],
+"andalucia/maria-pilar-pintor-alonso": [
+{
+"f": "2023-06-15",
+"t": 0,
+"u": "https://www.algeciras.es/export/sites/algeciras/.galleries/publicaciones/documentos/bienes_Pilar-Pintor_Censurado.pdf",
+"oi": "local",
+"o": "Ayuntamiento de Algeciras",
+"oc": "Ayto. Algeciras",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Cádiz",
+"l": "Algeciras",
+"y": 2005
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Cádiz",
+"l": "Algeciras",
+"y": 2018
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Madrid",
+"pc": 20.0,
+"h": "herencia"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Vehículo",
+"y": 2021
+},
+{
+"d": "Moto",
+"y": 2022
+}
+],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"nd": 2,
+"m": {
+"dep": null,
+"inv": null,
+"deu": null,
+"inm": 3,
+"viv": 3,
+"veh": 2,
+"irpf": null
+}
+}
+],
+"andalucia/rocio-arrabal-higuera": [
+{
+"f": "2023-06-12",
+"t": 0,
+"u": "https://www.algeciras.es/es/ayuntamiento/corporacion-municipal/",
+"oi": "local",
+"o": "Ayuntamiento de Algeciras",
+"oc": "Ayto. Algeciras",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1,
+"garaje": 1
+},
+"y": 2003,
+"pc": 50.0,
+"q": "Con hipoteca"
+},
+{
+"t": {
+"vivienda": 1
+},
+"y": 2007,
+"pc": 50.0,
+"q": "Con hipoteca"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Kia Sportage",
+"y": 2012
+}
+],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"nd": 2,
+"m": {
+"dep": null,
+"inv": null,
+"deu": null,
+"inm": 3,
+"viv": 2,
+"veh": 1,
+"irpf": null
+}
+}
+],
 "andalucia/fernando-carlos-lopez-gil": [
 {
 "f": "2019-09-12",
