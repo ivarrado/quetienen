@@ -1,6 +1,6 @@
 // quetienen, por ivarrado. Datos: declaraciones de bienes publicadas por cada institución.
 const INST = [
-  { id: 'congreso', n: 'Congreso de los Diputados', c: 'Congreso', an: '2023 a 2026', archivo: 'data/congreso-15.json', fuente: 'https://www.congreso.es', fotos: 'fotos/', filtros: true,
+  { id: 'congreso', n: 'Congreso de los Diputados', c: 'Congreso', an: '2023 a 2026', archivo: 'data/congreso-15.json', fuente: 'https://www.congreso.es', plano: 'Es el asiento que tenía cada diputado al acabar la legislatura, según las votaciones oficiales del Congreso. La forma del salón sale de un <a href="https://commons.wikimedia.org/wiki/File:Congreso_de_los_Diputados_de_la_XV_Legislatura_de_Espa%C3%B1a.svg" target="_blank" rel="noopener">dibujo libre de Wikimedia Commons</a>, porque el Congreso ha retirado su plano. Los vacíos no tenían diputado.', fotos: 'fotos/', filtros: true,
     lead: n => `Casas, ahorros, inversiones y préstamos que los ${n} diputados de 2023 a 2026 declararon al Congreso.`,
     hemi: 'Los 350 diputados que terminaron la legislatura. Toca un escaño para ver de quién es.',
     sueldo: 'Lo que le corresponde cobrar al año antes de impuestos: sueldo base, complementos por sus cargos e indemnización para gastos, con las cuantías oficiales de 2026 y 14 pagas. Quien está en el Gobierno cobra el sueldo de su cargo en vez del de diputado.' },
@@ -134,7 +134,10 @@ function dibujo(S, col, dice, num, txt, que, P, rad) { // con plano oficial, cad
   const t = (x, y, f, g) => `<text x="${x}" y="${y}" text-anchor="middle" font-size="${f}" font-weight="700">${num}</text><text x="${x}" y="${y + g * 1.5}" text-anchor="middle" font-size="${g}">${txt}</text>`, at = i => `style="fill:${col(S[i])}" data-id="${S[i].id}" tabindex="${i % 50 ? -1 : 0}" role="button" aria-label="${dice(i)}"`;
   if (!PL) return `<svg class="hemi" viewBox="0 -8 840 448" role="group" aria-label="Escaños coloreados por ${esc(que)}">${P.map((p, i) => `<circle cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="${rad.toFixed(1)}" ${at(i)}/>`).join('')}${t(420, 386, 52, 19)}</svg>`;
   const [w, hh, rx] = PL.s, en = new Set(S.map(r => PL.d[r.co])), caja = ([x, y], ex) => `<rect x="${(x - w / 2).toFixed(1)}" y="${(y - hh / 2).toFixed(1)}" width="${w}" height="${hh}" rx="${rx}" ${ex}/>`;
-  return `<svg class="hemi plano" viewBox="${PL.v.join(' ')}" role="group" aria-label="Asientos reales coloreados por ${esc(que)}">${PL.a.map((p, i) => en.has(i) ? '' : caja(p, 'class="vac"')).join('')}${S.map((r, i) => PL.d[r.co] == null ? '' : caja(PL.a[PL.d[r.co]], at(i))).join('')}${t(...PL.t)}</svg>`;
+  return `<svg class="hemi plano" style="max-width:${PL.v[2] > PL.v[3] * 1.2 ? 820 : 520}px" viewBox="${PL.v.join(' ')}" role="group" aria-label="Asientos reales coloreados por ${esc(que)}">${PL.a.map((p, i) => en.has(i) ? '' : caja(p, 'class="vac"')).join('')}${S.map((r, i) => PL.d[r.co] == null ? '' : caja(PL.a[PL.d[r.co]], at(i))).join('')}${t(...PL.t)}</svg>`;
+}
+function cerca(e) { // en el móvil los asientos son pequeños: vale tocar al lado
+  let m = 16, c = null; $$('.hemi [data-id]').forEach(x => { const b = x.getBoundingClientRect(), d = Math.hypot(b.x + b.width / 2 - e.clientX, b.y + b.height / 2 - e.clientY); if (d < m) { m = d; c = x; } }); return c;
 }
 function hemiciclo() {
   const L = D.filter(r => r.fin).sort((a, b) => ORDEN.indexOf(a.pt) - ORDEN.indexOf(b.pt)), P = escanos(L.length), med = [...M.filter(m => !m.solo), { id: 'partido', t: 'Partido', i: 'part' }];
@@ -152,9 +155,9 @@ function hemiciclo() {
     <div id="hc" style="margin-top:14px">${selMedida(med, hm)}</div>
     <div class="panel">${dibujo(S, col, i => `${esc(S[i].n)}, ${esc(S[i].pt)}${hm === 'partido' ? '' : ', ' + valor(m, m.g(S[i]))}`, hm === 'partido' ? L.length : con, hm === 'partido' ? 'escaños' : m.u ? 'declaran alguno' : m.nada ? 'lo cobran' : 'lo declaran', m.t.toLowerCase(), P, rad)}
     <div class="legend">${ley.map(([c, t]) => `<span><i style="background:${c}"></i>${t}</span>`).join('')}</div></div>
-    <p class="note">${PL ? 'Es el asiento real de cada diputado, según el plano que publica el parlamento. Los que están vacíos no tienen a nadie o son de alguien sin declaración publicada.' : 'Los escaños van de izquierda a derecha por partido y, dentro de cada partido, de más a menos. No es el asiento real: el Congreso no tiene publicado ahora el plano. Cuando lo saque, se pondrá aquí.'} ${que(m)}</p>`, true);
+    <p class="note">${PL && K.plano !== true ? K.plano : PL ? 'Es el asiento real de cada diputado, según el plano que publica el parlamento. Los que están vacíos no tienen a nadie o son de alguien sin declaración publicada.' : 'Los escaños van de izquierda a derecha por partido y, dentro de cada partido, de más a menos. No es el asiento real de cada uno.'} ${que(m)}</p>`, true);
     escuchaMedida($('#hc'), id => { hm = id; cierra(); dib(); });
-    $('.hemi').onclick = e => { const c = e.target.closest('[data-id]'); if (c) abre(porId.get(c.dataset.id), hm === 'partido' ? M[0] : m, c); };
+    $('.hemi').onclick = e => { const c = e.target.closest('[data-id]') || cerca(e); if (c) abre(porId.get(c.dataset.id), hm === 'partido' ? M[0] : m, c); };
     $('.hemi').onkeydown = e => { const c = e.target.closest('[data-id]'); if (!c) return; const n = e.key === 'ArrowRight' ? c.nextElementSibling : e.key === 'ArrowLeft' ? c.previousElementSibling : null; if (n?.dataset.id) { e.preventDefault(); n.focus(); } if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); c.dispatchEvent(new MouseEvent('click', { bubbles: true })); } };
   };
   dib();
