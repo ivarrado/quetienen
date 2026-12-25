@@ -43,10 +43,11 @@ const M = [
   { id: 'inmuebles', t: 'Todos los inmuebles', i: 'otro', c: 'inm', g: r => r.m.inm, u: ['inmueble', 'inmuebles'], eje: 'cuenta', cortes: [0, 2, 4, 9], que: 'Viviendas, garajes, trasteros, locales y fincas, también cuando solo tiene una parte o son de una sociedad suya. Una herencia repartida entre hermanos puede sumar muchas fincas pequeñas.' },
   { id: 'deudas', t: 'Préstamos pendientes', i: 'deuda', c: 'deu', g: r => r.m.deu, eje: 'dinero', cortes: [25e3, 75e3, 150e3, 300e3], que: 'Lo que falta por pagar de hipotecas y otros préstamos.' },
   { id: 'irpf', t: 'IRPF pagado', i: 'irpf', c: 'veh', g: r => r.m.irpf, eje: 'dinero', cortes: [8e3, 15e3, 20e3, 30e3], que: 'Cuota del IRPF del año anterior a la declaración. Si es negativa, le devolvieron dinero.' },
+  { id: 'sueldo', t: 'Sueldo al mes', i: 'ingreso', c: 'cta', g: r => r.su.t, eje: 'dinero', ex: true, cortes: [5000, 6500, 7000, 8500], que: 'Lo que le corresponde cobrar al mes antes de impuestos: sueldo base, complementos por sus cargos e indemnización para gastos, con las cuantías oficiales de 2026. Quien está en el Gobierno cobra el sueldo de su cargo en vez del de diputado.' },
   { id: 'crece', t: 'Más ahorro que en 2023', i: 'sube', c: 'cta', g: r => r.dif, eje: 'dinero', solo: true, signo: true, que: 'Diferencia entre el saldo de cuentas de su primera y su última declaración. Puede deberse a una herencia, una venta o un cambio en lo que incluye.' },
 ];
 const medida = id => M.find(m => m.id === id) || M[0];
-const valor = (m, v, largo) => v == null ? 'No declara' : m.u ? plural(v, ...m.u) : (m.signo && v > 0 ? '+' : '') + (largo ? eur(v) : corto(v));
+const valor = (m, v, largo) => v == null ? 'No declara' : m.u ? plural(v, ...m.u) : (m.signo && v > 0 ? '+' : '') + (largo || m.ex ? eur(v) : corto(v));
 
 const ini = r => { const n = r.n.split(' '), a = r.ap.replace(/^(de |del |la |las |los )+/i, ''); return (n[0][0] + a[0]).toUpperCase(); };
 const av = r => `<span class="av" style="background:${PART[r.pt]}" aria-hidden="true">${ini(r)}<img src="fotos/${r.co}.jpg" alt="" loading="lazy" decoding="async" onerror="this.remove()"></span>`;
@@ -206,6 +207,8 @@ function ficha(id, i) {
   <div class="quien">${r.bio ? `<ul class="bio">${r.bio.map((b, n) => `<li${n > 2 ? ' hidden' : ''}>${esc(b)}</li>`).join('')}</ul>${r.bio.length > 3 ? '<button type="button" class="lnk" id="bio">Ver toda su biografía</button>' : ''}` : ''}
     <dl><div><dt>Grupo</dt><dd>${esc(r.g)}</dd></div><div><dt>En el escaño</dt><dd>${r.a ? `Del ${fecha(r.a)}` : ''}${r.b ? ` al ${fecha(r.b)}` : ''}</dd></div>${civ('civ') ? `<div><dt>Estado civil</dt><dd>${civ('civ')}</dd></div>` : ''}${civ('reg') && /Casad|Pareja/.test(civ('civ') || '') ? `<div><dt>Régimen económico</dt><dd>${civ('reg')}</dd></div>` : ''}</dl>
     <a class="btn sec" href="${oficial}" target="_blank" rel="noopener">Ver su página y su foto</a></div>
+  ${sueldo(r)}
+  <div class="hd dec"><h2>Lo que declara tener</h2></div>
   <div class="dates" role="group" aria-label="Declaración que se muestra">${con.map(([x, k]) => `<button type="button" data-j="${k}" aria-pressed="${k === j}"><b>${mesAnio(x.f)}</b><small>${T_DOC[x.t].replace('Declaración ', '').replace(/^./, c => c.toUpperCase())}</small></button>`).join('')}</div>
   ${avisos.map(a => `<div class="warn">${ico('info')}<span>${a}</span></div>`).join('')}
   <div class="panel bal"><div><div class="l"><span>Dinero e inversiones</span><b>${eur(activo || null)}</b></div><div class="track">${m.dep ? `<span style="width:${m.dep / mx * 100}%;background:var(--cta)"></span>` : ''}${m.inv ? `<span style="width:${m.inv / mx * 100}%;background:var(--inv)"></span>` : ''}</div>
@@ -220,7 +223,7 @@ function ficha(id, i) {
   ${sec('Préstamos', m.deu ? eur(m.deu) : '', s.pre.map(x => { const pag = x.c && x.p != null && x.p <= x.c ? (1 - x.p / x.c) * 100 : null; return it('deuda', x.d || 'Préstamo', x.y ? `Desde ${x.y}` : '', x.p != null ? eur(x.p) : 'Sin dato', 'deu', pag != null ? `<div class="pg"><div role="img" aria-label="Pagado el ${Math.round(pag)} %"><i style="width:${pag}%"></i></div><p>Pagado el ${Math.round(pag)} % de ${eur(x.c)}</p></div>` : x.n ? `<div class="pg"><p>Pone ${eur(x.c)} concedidos y más pendiente que eso. Parece una errata del documento.</p></div>` : ''); }).join(''), 'No declara préstamos.', 'two')}
   ${d.obl ? `<h3 style="margin:18px 0 10px">Otras obligaciones</h3><ul class="items two">${d.obl.map(x => it('deuda', x, '', null, 'deu')).join('')}</ul>` : ''}
   ${sec('Ingresos e impuestos', '', ing + (m.irpf != null ? it('irpf', m.irpf < 0 ? 'IRPF: le devolvieron' : 'IRPF pagado', 'Del año anterior a la declaración', eur(Math.abs(m.irpf)), 'veh') : ''), 'No declara otros ingresos.', 'two')}
-  <p class="note">El sueldo de diputado no aparece aquí porque lo publica el Congreso aparte y el formulario pide no incluirlo.</p>
+  <p class="note">El sueldo de diputado está arriba, aparte, porque el formulario pide no incluirlo.</p>
   ${evolucion(r)}
   ${r.docs.some(x => x.ob) ? `<section><div class="hd"><h2>Lo que explica</h2></div>${r.docs.filter(x => x.ob).map(x => `<blockquote class="panel"><p>${esc(x.ob)}</p><cite>Observaciones de la declaración del ${fecha(x.f)}</cite></blockquote>`).join('')}</section>` : ''}
   <section><div class="hd"><h2>Documentos oficiales</h2></div><ul class="docs">${r.docs.map(x => `<li><a href="${FUENTE}${x.u}" target="_blank" rel="noopener"><i>${ico('pdf')}</i><span><b>${T_DOC[x.t]}</b><small>${fecha(x.f)}${x.r ? '. Una hoja que remite a la declaración de la legislatura nueva' : x.falta ? '. Publicada sin las páginas 2 y 4' : x.obs ? '. Incluye observaciones del diputado' : ''}</small></span><span class="go">Abrir PDF</span></a></li>`).join('')}${(r.eco || []).map(x => `<li><a href="${FUENTE}${x.u}" target="_blank" rel="noopener"><i>${ico('pdf')}</i><span><b>Intereses económicos</b><small>${fecha(x.f)}. Trabajos anteriores, regalos, donaciones y otros intereses</small></span><span class="go">Abrir PDF</span></a></li>`).join('')}</ul></section>
@@ -229,6 +232,16 @@ function ficha(id, i) {
   $('.back').onclick = () => prev ? history.back() : location.hash = '#/';
   $$('.dates button').forEach(b => b.onclick = () => ficha(id, +b.dataset.j));
   $('#comp').onclick = async e => { const u = location.href.split('#')[0] + '#/d/' + r.id; try { if (navigator.share) await navigator.share({ title: `Qué tiene ${r.n}`, url: u }); else { await navigator.clipboard.writeText(u); e.target.textContent = 'Enlace copiado'; } } catch { } };
+}
+const eur2 = v => v.toLocaleString('es-ES', { minimumFractionDigits: 2, maximumFractionDigits: 2, useGrouping: 'always' }) + ' €';
+function sueldo(r) {
+  const s = r.su, P = [...(s.g ? [[s.g[0], s.g[1], 'cta', 'Lo paga el Gobierno, en vez del sueldo de diputado']] : [['Sueldo base', s.b, 'cta', 'Igual para todos los diputados']]), ...(s.c || []).map(([t, v]) => [t, v, 'inv', 'Complemento por el cargo']), ['Indemnización para gastos', s.i, 'veh', `${r.pr === 'Madrid' ? 'Menor por tener el escaño por Madrid' : 'Mayor por tener el escaño fuera de Madrid'}. No paga impuestos`]];
+  const antes = s.f < '2026';
+  return `<section class="sue"><div class="hd"><h2>Lo que cobra</h2><span class="sum">${eur(s.t)} al mes</span></div>
+  <div class="panel"><div class="track">${P.map(([, v, c]) => `<span style="width:${v / s.t * 100}%;background:var(--${c})"></span>`).join('')}</div>
+  <ul class="nom">${P.map(([t, v, c, q]) => `<li><i style="background:var(--${c})"></i><span><b>${esc(t)}</b><small>${q}</small></span><span class="v">${eur2(v)}</span></li>`).join('')}</ul>
+  ${s.h ? `<details><summary>${plural(s.h.length, 'cargo con complemento', 'cargos con complemento')} en la legislatura</summary><ul>${s.h.map(([t, a, b]) => `<li>${esc(t)}<small>${mesAnio(a)} a ${mesAnio(b).toLowerCase()}</small></li>`).join('')}</ul></details>` : ''}</div>
+  <p class="note">Al mes y antes de impuestos, con los cargos que tenía el ${fecha(s.f)}${antes ? ', al dejar el escaño, y las cuantías de 2026 (entonces eran algo menores)' : ' y las cuantías de 2026'}. Es un cálculo con las <a href="${FUENTE}/cem/regecodip" target="_blank" rel="noopener">cantidades oficiales</a>, no su nómina.</p></section>`;
 }
 function evolucion(r) {
   const P = r.docs.filter(d => d.m); if (P.length < 2) return r.pend ? '' : `<section><div class="hd"><h2>Cómo ha cambiado</h2></div><p class="none">Solo hay una declaración publicada, así que todavía no se puede comparar.</p></section>`;
@@ -256,6 +269,13 @@ function datos() {
   <li>Algunos escriben bienes o deudas en las observaciones porque no les caben en las tablas. También se cuentan.</li>
   <li>Las fechas no son iguales para todos. Quien dejó el escaño en 2023 tiene datos de 2023.</li>
   <li>Si alguien escribió «me remito a la declaración anterior», se mantiene lo que había declarado y se avisa.</li></ul>
+  <h2>Cómo se calcula el sueldo</h2><p>El Congreso publica <a href="${FUENTE}/cem/regecodip" target="_blank" rel="noopener">cuánto paga por cada cargo</a> y, en la ficha de cada diputado, qué cargos ha tenido y cuándo. Aquí se juntan las dos cosas. No es la nómina de nadie: el Congreso no la publica persona a persona.</p><ul>
+  <li>Se usan las cuantías de 2026 y los cargos del último día antes de disolverse el Congreso, o del último día en el escaño.</li>
+  <li>El Congreso dice que los complementos «de cada grupo no son acumulables». Aquí se suma como mucho uno por cargo en la Cámara y otro por comisión, el más alto de cada uno. A la Mesa no se le suman las comisiones en las que está por ser la Mesa.</li>
+  <li>La portavocía sustituta no sale en la tabla oficial, así que no lleva complemento.</li>
+  <li>Una persona no puede cobrar dos sueldos públicos. Quien está en el Gobierno cobra el de su cargo, según las <a href="https://www.sepg.pap.hacienda.gob.es/sitios/sepg/es-ES/CostesPersonal/EstadisticasInformes/Paginas/RetribucionesPersonalFuncionario.aspx" target="_blank" rel="noopener">tablas de Hacienda</a>, sin contar la antigüedad. La indemnización para gastos sí es compatible, y se suma sin saber si alguien ha renunciado a ella.</li>
+  <li>No se calcula el total del año porque el Congreso no dice cuántas pagas son.</li>
+  <li>Tampoco se cuentan los viajes, el taxi (hasta 3.000 € al año) ni lo que cobren de su partido.</li></ul>
   <h2>Qué falta</h2><p>La XVI Legislatura empezó el 23 de diciembre de 2026 y sus declaraciones aún no estaban publicadas al hacer esta web. ${p} diputados que repiten dejaron como declaración final esa misma, así que se añadirá cuando salga.</p>
   <h2>Qué no se muestra</h2><p>No se muestran direcciones ni nombres de familiares, aunque aparezcan en algún documento: son personas que no tienen un cargo público.</p>
   <h2>Fotografías</h2><p>Los retratos oficiales de la XV Legislatura son del <a href="${FUENTE}/es/busqueda-de-diputados">Congreso de los Diputados</a> e incluyen fotografías de Verónica Povedano y Eulogio Valdenebro Manso. Las copias proceden de <a href="https://github.com/MarcoAnarmo/CongresoAbierto/tree/4eaaa9fecefeec6be2827db1565c233d87079f52/data/fotos">Congreso Abierto</a> (4 de octubre de 2026) y <a href="https://makespainmakesense.es/politicos/">Make Spain Make Sense</a> (11 de noviembre de 2026). Actualizamos esta colección el 25 de diciembre de 2026.</p>
@@ -263,7 +283,7 @@ function datos() {
   <h2>¿Ves un error?</h2><p>Escribe a <a href="mailto:yo@ivarrado.me?subject=Error%20en%20quetienen">yo@ivarrado.me</a> con el nombre del diputado y lo que no cuadra.</p></div>`);
   $('#csv').onclick = () => {
     const c = v => v == null ? '' : typeof v === 'number' ? String(v).replace('.', ',') : `"${String(v).replace(/"/g, '""')}"`;
-    const f = [['Diputado', 'Partido', 'Grupo', 'Provincia', 'Fecha', 'Tipo', 'Cuentas', 'Inversiones', 'Préstamos pendientes', 'Inmuebles', 'Viviendas', 'Vehículos', 'IRPF', 'PDF'], ...D.flatMap(r => r.docs.filter(d => d.m).map(d => [r.n, r.pt, r.g, r.pr, d.f, T_DOC[d.t], d.m.dep, d.m.inv, d.m.deu, d.m.inm, d.m.viv, d.m.veh, d.m.irpf, FUENTE + d.u]))];
+    const f = [['Diputado', 'Partido', 'Grupo', 'Provincia', 'Fecha', 'Tipo', 'Cuentas', 'Inversiones', 'Préstamos pendientes', 'Inmuebles', 'Viviendas', 'Vehículos', 'IRPF', 'Cobra al mes (cálculo)', 'PDF'], ...D.flatMap(r => r.docs.filter(d => d.m).map(d => [r.n, r.pt, r.g, r.pr, d.f, T_DOC[d.t], d.m.dep, d.m.inv, d.m.deu, d.m.inm, d.m.viv, d.m.veh, d.m.irpf, r.su.t, FUENTE + d.u]))];
     const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob(['\ufeff' + f.map(l => l.map(c).join(';')).join('\r\n')], { type: 'text/csv' })); a.download = 'quetienen-congreso-2023-2026.csv'; a.click();
   };
 }
@@ -271,7 +291,7 @@ function datos() {
 /* ---------- navegación ---------- */
 let prev = false, ultimo = '';
 function pinta(tab, titulo, html, quieto) {
-  const y = scrollY; $('#main').innerHTML = html + `<footer>Hecho por <a href="https://ivarrado.me/">ivarrado</a> con las declaraciones publicadas por el Congreso de los Diputados. No es una web oficial.</footer>`;
+  const y = scrollY; $('#main').innerHTML = html + `<footer>Hecho por <a href="https://ivarrado.me/">ivarrado</a> con los datos publicados por el Congreso de los Diputados. No es una web oficial.</footer>`;
   document.title = tab === 'inicio' && titulo.startsWith('Qué') ? 'Qué tienen los diputados' : `${titulo} | quetienen`;
   $$('.tabs a').forEach(a => a.dataset.t === tab ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
   scrollTo(0, quieto ? y : 0);

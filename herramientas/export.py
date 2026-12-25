@@ -1,3 +1,4 @@
+import sueldos
 import json,re,collections,copy,unicodedata,sys
 sys.path.insert(0,'/ruta/de/trabajo')
 from merge import *
@@ -125,6 +126,7 @@ for x in sorted(I,key=lambda x:x['c']):
     fam=lambda l: len(l)<75 and re.match(r'(casad|solter|divorciad|viud|separad|padre|madre|sin hijos|está casad|(un|una|dos|tres|cuatro|cinco|seis|\d) (hij|niñ))',l,re.I) is not None and not re.search(r'licenciad|abogad|empresari|senador|diputad|maestr|ingenier',l,re.I)
     bio=sorted(bio,key=fam)  # primero la trayectoria
     if bio: r['bio']=bio
+    r['su']=sueldos.sueldo(r)
     if ECO.get(x['c']): r['eco']=ECO[x['c']]
     st=None; src={}
     for fe,u in x['docs']:
