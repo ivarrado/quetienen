@@ -14,7 +14,7 @@ const INST = [
     sueldo: 'Lo que cobró del Parlament en todo 2025, antes de impuestos: sueldo e indemnización para gastos.',
     sin: n => `${n} no salen: están en el Govern y los paga la Generalitat, entraron con 2025 ya empezado o no tienen el dato publicado.`,
     que_cat: 'Suma del valor de sus inmuebles. Si solo tienen una parte, cuenta esa parte. El formulario pide el valor catastral o el precio de compra, el que sea más alto, así que no se puede comparar con el de otros parlamentos.' },
-  { id: 'canarias', gr: 'Parlamentos autonómicos', l: 'Canarias', n: 'Parlamento de Canarias', c: 'Parlamento canario', an: 'desde 2023', archivo: 'data/canarias-11.json', fuente: 'https://www.parcan.es', aprox: 'el Parlamento de Canarias', faltan: [['José Bruno Ramírez Cubas', 'CCa']], sinplano: ', porque el Parlamento de Canarias no publica dónde se sienta cada diputado', nada: 'Sin sueldo fijo',
+  { id: 'canarias', gr: 'Parlamentos autonómicos', l: 'Canarias', n: 'Parlamento de Canarias', c: 'Parlamento canario', an: 'desde 2023', archivo: 'data/canarias-11.json', fuente: 'https://www.parcan.es', aprox: 'el Parlamento de Canarias', faltan: [['José Bruno Ramírez Cubas', 'CCa']], plano: 'La forma de la sala y el sitio de cada grupo son los reales: salen de la <a href="https://www.parcan.es/informacion/salas/pleno/" target="_blank" rel="noopener">foto oficial del salón</a> y de la <a href="https://www.parcan.es/files/pub/bop/9l/2015/012/bo012.pdf" target="_blank" rel="noopener">norma de la Mesa</a>, que pone al Gobierno a un lado con sus grupos detrás y a la oposición enfrente. Arriba está la Mesa. Lo que el Parlamento no publica es la silla exacta de cada uno dentro de su grupo, así que ahí van por orden alfabético. Los vacíos son del Gobierno, de senadores o están libres.', nada: 'Sin sueldo fijo',
     lead: n => `Casas, ahorros, inversiones y préstamos que ${n} diputados canarios declararon al Parlamento de Canarias, casi todos en 2023.`,
     hemi: 'Los 70 diputados que tienen ahora el escaño. Toca uno para ver de quién es.',
     sueldo: 'Lo que cobra al año antes de impuestos quien se dedica solo al Parlamento, según las cantidades oficiales y su cargo.',
@@ -156,7 +156,7 @@ function cerca(e) { // en el móvil los asientos son pequeños: vale tocar al la
   let m = 16, c = null; $$('.hemi [data-id]').forEach(x => { const b = x.getBoundingClientRect(), d = Math.hypot(b.x + b.width / 2 - e.clientX, b.y + b.height / 2 - e.clientY); if (d < m) { m = d; c = x; } }); return c;
 }
 function hemiciclo() {
-  const L = [...D.filter(r => r.fin), ...(PL ? [] : K.faltan || []).map(([n, pt]) => ({ n, pt, m: {}, falta: 1 }))].sort((a, b) => ORDEN.indexOf(a.pt) - ORDEN.indexOf(b.pt)), P = escanos(L.length), med = [{ id: 'partido', t: 'Partido', i: 'part' }, ...M.filter(m => !m.solo)];
+  const L = [...D.filter(r => r.fin), ...(K.faltan || []).map(([n, pt], i) => ({ n, pt, m: {}, falta: 1, co: 'f' + i }))].sort((a, b) => ORDEN.indexOf(a.pt) - ORDEN.indexOf(b.pt)), P = escanos(L.length), med = [{ id: 'partido', t: 'Partido', i: 'part' }, ...M.filter(m => !m.solo)];
   // dentro de cada partido se ordena por la medida para que se vea el reparto
   const dib = () => {
     const m = med.find(x => x.id === hm), S = [...L], cor = m.cortes?.[K.id] || m.cortes, rad = Math.min(20, 248 / (Math.max(3, Math.round(Math.sqrt(L.length / 4.3))) - 1) * .371); if (hm !== 'partido') S.sort((a, b) => ORDEN.indexOf(a.pt) - ORDEN.indexOf(b.pt) || (m.g(b) ?? -1) - (m.g(a) ?? -1));
