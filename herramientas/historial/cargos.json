@@ -259,7 +259,10 @@
 "Mairena del Aljarafe 19,15,11"
 ],
 "congreso/elias-bendodo-benasayag": [
-"Málaga 15,11"
+"Málaga 15,11",
+"Diputación de Málaga 15,11",
+"Junta de Andalucía 19-22",
+"Parlamento de Andalucía 18-22"
 ],
 "andalucia/rafael-sanchez-rufo": [
 "Aljaraque 11"
@@ -908,5 +911,17 @@
 ],
 "canarias/luz-reveron-gonzalez": [
 "Otros cargos de su biografía"
+],
+"cataluna/salvador-illa-roca": [
+"La Roca del Vallès 95-05",
+"Ministerio de Sanidad 20-21",
+"Ayuntamiento de Barcelona 16-20",
+"Generalitat de Cataluña"
+],
+"congreso/francina-armengol-socias": [
+"Gobierno de las Illes Balears 15-23",
+"Consejo Insular de Mallorca 07-11",
+"Parlamento de las Illes Balears",
+"Inca 98-07"
 ]
 }

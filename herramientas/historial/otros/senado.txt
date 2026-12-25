@@ -683,7 +683,7 @@ P Préstamo hipotecario de Caja Granada;2005;54000;40225.12
 P Préstamo hipotecario de Unicaja;2003;89293.11;65995.26
 @cataluna/ester-capella-i-farre
 #2013-01-30|0|10_149_1108|Separada|Separación de bienes|13452.34
-R s Gerente del Institut Municipal d’Educació, Ayuntamiento de Barcelona=64663.05
+R s Gerente del Instituto Municipal de Educación, Ayuntamiento de Barcelona=64663.05
 I v;Barcelona;2002;50;compraventa;Proindiviso
 I v;Lleida:La Pobla de Segur;1994;33.33;herencia;Nuda propiedad
 C Cuentas, depósitos al 50 % y plan de pensiones=13811.71

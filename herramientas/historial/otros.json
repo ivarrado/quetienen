@@ -10647,8 +10647,8 @@
 "t": 1,
 "u": "https://ripoll.cat/wp-content/uploads/2025/06/Silvia-Orriols-Serra-BCA.pdf",
 "oi": "local",
-"o": "Ajuntament de Ripoll",
-"oc": "Aj. Ripoll",
+"o": "Ayuntamiento de Ripoll",
+"oc": "Ayto. Ripoll",
 "ren": [],
 "s": {
 "inm": [
@@ -10690,6 +10690,112 @@
 "deu": 132000.0,
 "inm": 2,
 "viv": 2,
+"veh": 0,
+"irpf": null
+}
+}
+],
+"congreso/gabriel-rufian-romero": [
+{
+"f": "2023-06-13",
+"t": 0,
+"u": "https://www.gramenet.cat/fileadmin/Files/Ajuntament/declaracions_reg/2023/erc_decl_2023/Declaracion_14_Rufian_Romero_Gabriel_Censurado.pdf",
+"oi": "local",
+"o": "Ayuntamiento de Santa Coloma de Gramenet",
+"oc": "Ayto. Santa Coloma",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Barcelona",
+"l": "Sabadell",
+"y": 2018,
+"pc": 50.0,
+"h": "compra",
+"q": "Con hipoteca"
+}
+],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [
+{
+"d": "Hipoteca de la vivienda, Caja de Ingenieros",
+"y": 2018,
+"c": 200000.0,
+"p": 172000.0
+}
+],
+"dep": {
+"d": "Cuenta en Caja de Ingenieros",
+"v": 15000.0
+},
+"irpf": null
+},
+"m": {
+"dep": 15000.0,
+"inv": null,
+"deu": 172000.0,
+"inm": 1,
+"viv": 1,
+"veh": 0,
+"irpf": null
+}
+},
+{
+"f": "2025-01-28",
+"t": 1,
+"u": "https://www.gramenet.cat/fileadmin/Files/Ajuntament/declaracions_reg/2023/erc_decl_2023/edit_gener_25_Delaracio_de_bens_final-Gabriel_Rufian_Romero.pdf",
+"oi": "local",
+"o": "Ayuntamiento de Santa Coloma de Gramenet",
+"oc": "Ayto. Santa Coloma",
+"ren": [
+{
+"k": "salario",
+"d": "Portavoz en el Congreso de los Diputados",
+"v": 98732.94
+}
+],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Barcelona",
+"l": "Sabadell",
+"y": 2018,
+"pc": 50.0,
+"h": "compra",
+"q": "Con hipoteca"
+}
+],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [
+{
+"d": "Hipoteca de la vivienda, Caja de Ingenieros",
+"y": 2018,
+"c": 200000.0,
+"p": 167000.0
+}
+],
+"dep": {
+"d": "Cuenta en Caja de Ingenieros",
+"v": 20000.0
+},
+"irpf": null
+},
+"m": {
+"dep": 20000.0,
+"inv": null,
+"deu": 167000.0,
+"inm": 1,
+"viv": 1,
 "veh": 0,
 "irpf": null
 }
@@ -18405,6 +18511,100 @@
 }
 }
 ],
+"canarias/yaiza-lopez-landi": [
+{
+"f": "2019-06-15",
+"ft": "mandato 2019-2023",
+"t": 0,
+"u": "https://www.aytolalaguna.es/ayuntamiento/corporacion-municipal-y-grupos-politicos/page/",
+"oi": "local",
+"o": "Ayuntamiento de San Cristóbal de La Laguna",
+"oc": "Ayto. La Laguna",
+"ren": [],
+"s": {
+"inm": [],
+"val": [],
+"otros": [
+{
+"d": "Seguro de vida",
+"v": 4500.0,
+"n": "seguro"
+}
+],
+"veh": [
+{
+"d": "Opel Corsa 1.2"
+}
+],
+"pre": [
+{
+"d": "Préstamo de La Caixa",
+"p": 3709.98
+}
+],
+"dep": {
+"d": "Cuenta de ahorro",
+"v": 1925.0
+},
+"irpf": null
+},
+"m": {
+"dep": 1925.0,
+"inv": null,
+"deu": 3709.98,
+"inm": 0,
+"viv": 0,
+"veh": 1,
+"irpf": null
+}
+},
+{
+"f": "2023-06-27",
+"t": 2,
+"u": "https://www.aytolalaguna.es/CDN/files/ayuntamiento/.galleries/DESCARGAS-Registro-de-Intereses/2019-2023/Partido-Socialista-Obrero-Espanol/3-27-06-2023-DECLARACION-DE-INTERESES-Y-ACTIVIDADES-YAIZA-LOPEZ-LANDI-CA.pdf",
+"oi": "local",
+"o": "Ayuntamiento de San Cristóbal de La Laguna",
+"oc": "Ayto. La Laguna",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"q": "Vivienda habitual"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Opel Corsa"
+}
+],
+"pre": [
+{
+"d": "Hipoteca",
+"p": 93365.82
+}
+],
+"dep": {
+"d": "Cuentas",
+"v": 18900.0
+},
+"irpf": null
+},
+"m": {
+"dep": 18900.0,
+"inv": null,
+"deu": 93365.82,
+"inm": 1,
+"viv": 1,
+"veh": 1,
+"irpf": null
+}
+}
+],
 "andalucia/fernando-carlos-lopez-gil": [
 {
 "f": "2019-09-12",
@@ -24872,7 +25072,7 @@
 "ren": [
 {
 "k": "salario",
-"d": "Gerente del Institut Municipal d’Educació, Ayuntamiento de Barcelona",
+"d": "Gerente del Instituto Municipal de Educación, Ayuntamiento de Barcelona",
 "v": 64663.05
 }
 ],

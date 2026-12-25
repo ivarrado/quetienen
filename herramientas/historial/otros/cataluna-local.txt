@@ -257,10 +257,21 @@ P Carga de la casa de Sitges;;;298938.37
 I v;Barcelona:Montcada i Reixac;2000;100;compra;;Con hipoteca;;90000
 I v;Barcelona:Montcada i Reixac;2011;50;compra;;Con hipoteca;;240000
 C Cuentas y depósitos=10000
-=Ajuntament de Ripoll|Aj. Ripoll|https://ripoll.cat/wp-content/uploads/
+=Ayuntamiento de Ripoll|Ayto. Ripoll|https://ripoll.cat/wp-content/uploads/
 @cataluna/silvia-orriols-serra
 #2025-06-01|1|2025/06/Silvia-Orriols-Serra-BCA.pdf
 I v;;2019;100;compra
 I v;;2007;50;compra
 C Todas las cuentas, solo su parte=5500
 P Hipotecas y préstamos;;;132000
+=Ayuntamiento de Santa Coloma de Gramenet|Ayto. Santa Coloma|https://www.gramenet.cat/fileadmin/Files/Ajuntament/declaracions_reg/2023/erc_decl_2023/
+@congreso/gabriel-rufian-romero
+#2023-06-13|0|Declaracion_14_Rufian_Romero_Gabriel_Censurado.pdf
+I v;Barcelona:Sabadell;2018;50;compra;;Con hipoteca
+C Cuenta en Caja de Ingenieros=15000
+P Hipoteca de la vivienda, Caja de Ingenieros;2018;200000;172000
+#2025-01-28|1|edit_gener_25_Delaracio_de_bens_final-Gabriel_Rufian_Romero.pdf
+R s Portavoz en el Congreso de los Diputados=98732.94
+I v;Barcelona:Sabadell;2018;50;compra;;Con hipoteca
+C Cuenta en Caja de Ingenieros=20000
+P Hipoteca de la vivienda, Caja de Ingenieros;2018;200000;167000

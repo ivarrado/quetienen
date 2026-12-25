@@ -486,3 +486,15 @@ I o;;2005;;;;No dice de qué tipo;;82468.91
 C Cuenta en ING, saldo medio de 2022=3200
 V 2006;Toyota Avensis 2.2 D
 P Préstamo de Unicaja (50 %);2008;87500;75000
+=Ayuntamiento de San Cristóbal de La Laguna|Ayto. La Laguna|https://www.aytolalaguna.es/CDN/files/ayuntamiento/.galleries/DESCARGAS-Registro-de-Intereses/|https://www.aytolalaguna.es/ayuntamiento/corporacion-municipal-y-grupos-politicos/page/
+@canarias/yaiza-lopez-landi
+#2019-06-15~mandato 2019-2023|0|-
+C Cuenta de ahorro=1925
+O ~Seguro de vida=4500
+V ;Opel Corsa 1.2
+P Préstamo de La Caixa;;;3709.98
+#2023-06-27|2|2019-2023/Partido-Socialista-Obrero-Espanol/3-27-06-2023-DECLARACION-DE-INTERESES-Y-ACTIVIDADES-YAIZA-LOPEZ-LANDI-CA.pdf
+I v;;;;;;Vivienda habitual
+C Cuentas=18900
+V ;Opel Corsa
+P Hipoteca;;;93365.82
