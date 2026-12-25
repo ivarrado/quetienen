@@ -25,6 +25,8 @@ El sueldo es un cálculo: las [cuantías oficiales de 2026](https://www.congreso
 
 `data/cataluna-15.json` sale de las declaraciones y las rentas anuales de la ficha de cada diputado en [parlament.cat](https://www.parlament.cat) (`herramientas/cataluna`).
 
+`data/escanos.json` tiene el asiento real de cada diputado, sacado del plano que publican el Parlamento de Andalucía y el Parlament de Catalunya. El Congreso no lo tiene publicado ahora.
+
 No se incluyen direcciones ni nombres de familiares.
 
 La carpeta `herramientas` guarda los programas con los que se leyeron, para repetirlo cuando se publiquen las declaraciones de la XVI Legislatura.

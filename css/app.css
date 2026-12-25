@@ -60,7 +60,7 @@ i{font-style:normal;display:inline-flex}
 section{margin-top:34px}.hd{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:12px}
 .panel{background:var(--card);border-radius:22px;padding:18px}
 /* hemiciclo */
-.hemi{width:100%;height:auto;display:block;margin-top:6px;touch-action:manipulation}.hemi circle{cursor:pointer;transition:fill .35s}.hemi circle.on{stroke:var(--ink);stroke-width:2.6}
+.hemi{width:100%;height:auto;display:block;margin-top:6px;touch-action:manipulation}.hemi [data-id]{cursor:pointer;transition:fill .35s}.hemi .on{stroke:var(--ink);stroke-width:2.6}
 .hemi text{font-family:var(--h);fill:var(--ink)}
 .legend{display:flex;flex-wrap:wrap;gap:8px 16px;font-size:13.5px;color:var(--mut);margin-top:12px}.legend span{display:flex;align-items:center;gap:6px}.legend i{width:13px;height:13px;border-radius:50%}
 .sheet{position:fixed;z-index:24;left:10px;right:10px;bottom:calc(var(--tab) + env(safe-area-inset-bottom) + 10px);max-width:460px;margin:0 auto;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:14px 16px;box-shadow:0 20px 50px -15px #1a173380;animation:up .25s cubic-bezier(.2,.8,.2,1)}
@@ -115,3 +115,5 @@ footer{margin-top:44px;color:var(--mut);font-size:14px;border-top:1px solid var(
 .solo .tabs{display:none}
 .pagos{list-style:none;margin:0;padding:4px 18px;background:var(--card);border-radius:22px}.pagos li{display:grid;grid-template-columns:1fr auto;gap:8px 14px;align-items:center;padding:13px 0}.pagos li+li{border-top:1px solid var(--line)}
 .pagos b{display:block;font-weight:600;line-height:1.25}.pagos small{color:var(--mut);font-size:13.5px}.pagos strong{font:700 19px/1.1 var(--h);white-space:nowrap}.pagos i{grid-column:1/-1;height:8px;border-radius:0 4px 4px 0;background:var(--cta)}
+.plano{max-width:520px;margin-inline:auto}.plano .vac{fill:none;stroke:var(--line);stroke-width:.09em;vector-effect:non-scaling-stroke}.plano .on{stroke-width:2.6px;vector-effect:non-scaling-stroke}
+.plano [data-id]:focus,.plano [data-id]:focus-visible{outline:none;stroke:var(--ink);stroke-width:2.6px;vector-effect:non-scaling-stroke}
