@@ -55,9 +55,12 @@ const PART = { CUP: '#c9a100', Adelante: '#0f8f7a', 'Por Andalucía': '#d6246e',
 let ORDEN = [];
 
 let D = [], porId = new Map();
+const patri = r => { const m = r.m; return (m.inm > 0 && m.cat == null) || (m.dep == null && m.inv == null && m.cat == null && m.deu == null) ? null : Math.round(((m.dep || 0) + (m.inv || 0) + (m.cat || 0) - (m.deu || 0)) * 100) / 100; };
 const TM = [
   { id: 'cuentas', t: 'Dinero en cuentas', i: 'cuenta', c: 'cta', g: r => r.m.dep, eje: 'dinero', cortes: [10e3, 30e3, 60e3, 150e3], que: 'Saldo de cuentas y depósitos según su última declaración con ese dato.' },
   { id: 'sueldo', t: 'Sueldo al año', i: 'ingreso', c: 'cta', g: r => r.su?.p ? null : r.su?.a || null, eje: 'dinero', ex: true, nada: 'No cobra', cortes: { congreso: [65e3, 90e3, 100e3, 125e3], andalucia: [57e3, 60e3, 70e3, 85e3], cataluna: [80e3, 82e3, 85e3, 100e3] }, que: () => K.sueldo },
+  { id: 'patrimonio', t: 'Patrimonio total', i: 'edif', c: 'inm', g: r => patri(r), solo_en: 'andalucia cataluna', cortes: [50e3, 150e3, 300e3, 600e3], que: 'Dinero en cuentas, inversiones y casas, menos lo que deben en préstamos. Las casas cuentan por el valor que declaran, que suele ser menor que el de mercado. No suma los vehículos.' },
+  { id: 'liquido', t: 'Dinero e inversiones', i: 'inv', c: 'cta', g: r => r.m.dep == null && r.m.inv == null ? null : (r.m.dep || 0) + (r.m.inv || 0), cortes: [20e3, 60e3, 150e3, 400e3], que: () => 'Lo que declaran en cuentas más acciones, fondos, seguros y planes de pensiones.' + (K.id === 'congreso' ? ' No es su patrimonio total: el Congreso no publica cuánto valen sus casas.' : '') },
   { id: 'inversiones', t: 'Inversiones', i: 'inversion', c: 'inv', g: r => r.m.inv, eje: 'dinero', cortes: [10e3, 40e3, 100e3, 300e3], que: 'Acciones, fondos, planes de pensiones, participaciones en empresas y otros bienes con valor. No incluye rentas ni seguros de vida.' },
   { id: 'viviendas', t: 'Viviendas', i: 'vivienda', c: 'inm', g: r => r.m.viv, u: ['vivienda', 'viviendas'], eje: 'cuenta', cortes: [0, 1, 2, 4], que: 'Casas y pisos declarados, también cuando solo tiene una parte.' },
   { id: 'inmuebles', t: 'Todos los inmuebles', i: 'otro', c: 'inm', g: r => r.m.inm, u: ['inmueble', 'inmuebles'], eje: 'cuenta', cortes: [0, 2, 4, 9], que: 'Viviendas, garajes, trasteros, locales y fincas, también cuando solo tiene una parte o son de una sociedad suya. Una herencia repartida entre hermanos puede sumar muchas fincas pequeñas.' },
@@ -175,7 +178,7 @@ let pm = 'cuentas';
 function partidos() {
   const A = D.filter(r => r.fin), med = M.filter(m => !m.solo), dib = () => { // A: solo quien tenía el escaño al acabar la legislatura (o lo tiene hoy)
     const m = medida(pm), W = 680, din = m.eje === 'dinero', X0 = 8, X1 = W - 12;
-    const conMed = ['cuentas', 'deuda', 'deudas', 'prestamos', 'catastral', 'irpf'].includes(m.id);
+    const conMed = ['patrimonio', 'liquido', 'cuentas', 'deuda', 'deudas', 'prestamos', 'catastral', 'irpf'].includes(m.id);
     const top = Math.max(...A.map(r => m.g(r) ?? 0)), f = din ? v => Math.log10(1 + Math.max(0, v) / 1000) : v => Math.sqrt(v), max = f(top), x = v => X0 + f(v) / max * (X1 - X0);
     const marcas = (din ? [0, 1e4, 1e5, 1e6] : [0, 1, 5, 10, 20, 50]).filter(v => v <= top);
     const eje = `<svg class="axis" viewBox="0 0 ${W} 20" aria-hidden="true">${marcas.map((v, i) => `<text x="${x(v)}" y="13" style="font-size:18px" text-anchor="${i ? 'middle' : 'start'}">${din ? corto(v) : v}</text>`).join('')}</svg>`;
@@ -421,9 +424,9 @@ const tarjetas = () => GR.map(([g]) => [g, INST.filter(k => k.gr === g)]).filter
   d.onclick = e => { if (e.target === d || e.target.closest('a,button')) d.close(); };
 }
 /* portada: todas las instituciones juntas */
-let T = null; const est0 = { m: 'cuentas', k: '', p: '', n: 15 };
+let T = null; const est0 = { m: 'liquido', k: '', p: '', n: 15 };
 async function indice() { // cada persona, con la forma que esperan las medidas de TM
-  T ||= (await fetch('data/indice.json' + V).then(r => { if (!r.ok) throw r.status; return r.json(); })).map(x => { const [dep, inv, deu, inm, viv, veh, a] = x.m, k = INST.find(i => i.id === x.k); return { ...x, id: x.i, kk: k, co: x.c, pt: x.t, pr: x.r, ap: x.a, m: { dep, inv, deu, inm, viv, veh }, su: { a }, busca: [...plano(`${x.n} ${x.t} ${x.r} ${k.l}`).split(/[^a-z0-9]+/), plano(k.l), plano(x.r)] }; });
+  T ||= (await fetch('data/indice.json' + V).then(r => { if (!r.ok) throw r.status; return r.json(); })).map(x => { const [dep, inv, deu, inm, viv, veh, a, cat] = x.m, k = INST.find(i => i.id === x.k); return { ...x, id: x.i, kk: k, co: x.c, pt: x.t, pr: x.r, ap: x.a, m: { dep, inv, deu, inm, viv, veh, cat }, su: { a }, busca: [...plano(`${x.n} ${x.t} ${x.r} ${k.l}`).split(/[^a-z0-9]+/), plano(k.l), plano(x.r)] }; });
 }
 const PCOL = { ...PART, 'Casa Real': '#64288c' };
 const avT = r => `<span class="av" style="background:${PCOL[r.pt]}" aria-hidden="true">${ini(r)}${r.kk.fotos ? `<img src="${r.kk.fotos}${r.co}.jpg" alt="" loading="lazy" decoding="async" onerror="this.remove()">` : ''}</span>`;
@@ -438,13 +441,13 @@ function portada() {
   buscador(T, dir, avT, subT, 'No hay ningún cargo con ese nombre, partido, provincia o institución.'); rankingT();
 }
 function rankingT() {
-  const L0 = TM.filter(m => ['cuentas', 'sueldo', 'inversiones', 'viviendas', 'inmuebles', 'deudas', 'prestamos'].includes(m.id)), m = L0.find(x => x.id === est0.m) || L0[0], caja = $('#rk');
-  const L = T.filter(r => r.f && (!est0.k || r.k === est0.k) && (!est0.p || r.pt === est0.p) && m.g(r) > 0).sort((a, b) => m.g(b) - m.g(a) || a.ap.localeCompare(b.ap, 'es')), max = m.g(L[0] || { m: {}, su: {} }) || 1;
+  const L0 = TM.filter(m => ['patrimonio', 'liquido', 'cuentas', 'sueldo', 'inversiones', 'viviendas', 'inmuebles', 'deudas'].includes(m.id)), m = L0.find(x => x.id === est0.m) || L0[0], caja = $('#rk');
+  const L = T.filter(r => r.f && (m.id !== 'patrimonio' || r.kk.catastral) && (!est0.k || r.k === est0.k) && (!est0.p || r.pt === est0.p) && m.g(r) > 0).sort((a, b) => m.g(b) - m.g(a) || a.ap.localeCompare(b.ap, 'es')), max = m.g(L[0] || { m: {}, su: {} }) || 1;
   const P = Object.keys(PART).filter(p => T.some(r => r.pt === p && (!est0.k || r.k === est0.k)));
   caja.innerHTML = selMedida(L0, m.id) + `<div class="bar2"><select id="fk" aria-label="Institución"><option value="">Todas las instituciones</option>${INST.map(k => `<option value="${k.id}" ${k.id === est0.k ? 'selected' : ''}>${k.l}</option>`).join('')}</select><select id="fp" aria-label="Partido"><option value="">Todos los partidos</option>${P.map(p => `<option ${p === est0.p ? 'selected' : ''}>${p}</option>`).join('')}</select></div>
   <ol class="rank">${L.slice(0, est0.n).map((r, i) => `<li><a href="${dir(r)}"><span class="n">${i + 1}</span>${avT(r)}<span class="who"><b>${esc(r.n)}</b><small>${subT(r)}</small></span><span class="v">${valor(m, m.g(r))}</span><span class="b" style="width:${Math.max(.8, m.g(r) / max * 100)}%"></span></a></li>`).join('') || '<li style="padding:18px">Nadie con estos filtros declara este dato.</li>'}</ol>
   ${L.length > est0.n ? `<button class="more">Ver ${Math.min(30, L.length - est0.n)} más de ${L.length}</button>` : ''}
-  <p class="note">${m.id === 'sueldo' ? 'Lo que cobran al año por su cargo, antes de impuestos. En el Congreso, Andalucía y la Casa Real es de 2026; en Cataluña, lo cobrado en 2025.' : 'Cada uno, con la última declaración que ha publicado su institución. Cada parlamento usa su propio formulario, así que las comparaciones entre instituciones son orientativas.'} Quien está en dos instituciones sale dos veces.</p>`;
+  <p class="note">${m.id === 'patrimonio' ? que(m) + ' El Congreso no sale porque no publica cuánto valen las casas de los diputados: para compararlos a todos, usa «Dinero e inversiones».' : m.id === 'sueldo' ? 'Lo que cobran al año por su cargo, antes de impuestos. En el Congreso, Andalucía y la Casa Real es de 2026; en Cataluña, lo cobrado en 2025.' : 'Cada uno, con la última declaración que ha publicado su institución. Cada parlamento usa su propio formulario, así que las comparaciones entre instituciones son orientativas.'} Quien está en dos instituciones sale dos veces.</p>`;
   escuchaMedida(caja, id => { est0.m = id; est0.n = 15; rankingT(); });
   $('#fk').onchange = e => { est0.k = e.target.value; est0.p = ''; est0.n = 15; rankingT(); }; $('#fp').onchange = e => { est0.p = e.target.value; est0.n = 15; rankingT(); };
   const b = $('.more', caja); if (b) b.onclick = () => { const y = scrollY; est0.n += 30; rankingT(); scrollTo(0, y); };
