@@ -1,4 +1,114 @@
 {
+"congreso/francina-armengol-socias": [
+{
+"f": "2019-06-20",
+"t": 0,
+"u": "https://rtcpa.parlamentib.es/declaraciones/transparencia/?lang=es",
+"oi": "local",
+"o": "Parlamento de las Illes Balears",
+"oc": "Parl. Baleares",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"otro": 1
+},
+"pc": 100.0,
+"d": "Bien urbano",
+"vc": 31230.69
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Jeep Grand Cherokee",
+"v": 25665.0
+}
+],
+"pre": [
+{
+"d": "Préstamo hipotecario",
+"p": 52650.0
+},
+{
+"d": "Préstamo hipotecario",
+"p": 59900.0
+}
+],
+"dep": {
+"d": "Cuenta en Bankia",
+"v": 51632.0
+},
+"irpf": null
+},
+"m": {
+"dep": 51632.0,
+"inv": null,
+"deu": 112550.0,
+"inm": 1,
+"viv": 0,
+"veh": 1,
+"irpf": null
+}
+},
+{
+"f": "2023-07-24",
+"t": 2,
+"u": "https://rtcpa.parlamentib.es/declaraciones/transparencia/?lang=es",
+"oi": "local",
+"o": "Parlamento de las Illes Balears",
+"oc": "Parl. Baleares",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"otro": 1
+},
+"pc": 100.0,
+"d": "Bien urbano",
+"vc": 31230.69
+}
+],
+"val": [
+{
+"d": "Plan de pensiones en CaixaBank",
+"v": 15672.0
+}
+],
+"otros": [
+{
+"d": "Seguro de ahorro en CaixaBank",
+"v": 15746.49,
+"n": "seguro"
+}
+],
+"veh": [
+{
+"d": "Jeep Grand Cherokee, de 2012 y segunda mano",
+"v": 3770.0
+}
+],
+"pre": [],
+"dep": {
+"d": "Cuenta en CaixaBank",
+"v": 65480.0
+},
+"irpf": null
+},
+"m": {
+"dep": 65480.0,
+"inv": 15672.0,
+"deu": null,
+"inm": 1,
+"viv": 0,
+"veh": 1,
+"irpf": null
+}
+}
+],
 "congreso/isabel-rodriguez-garcia": [
 {
 "f": "2021-07-12",

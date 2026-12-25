@@ -1,0 +1,15 @@
+// Registro de Transparencia y Control del Patrimonio de los Cargos Públicos (Ley 2/2024). Buscador por nombre; los PDF se generan al pulsar «Abrir», así que se enlaza el buscador. Armengol está como FRANCESCA LLUCH ARMENGOL SOCIAS.
+=Parlamento de las Illes Balears|Parl. Baleares|https://rtcpa.parlamentib.es/declaraciones/transparencia/?lang=es
+@congreso/francina-armengol-socias
+#2019-06-20|0|-
+I o;;;100;;Bien urbano;;;31230.69
+C Cuenta en Bankia=51632
+V ;Jeep Grand Cherokee;25665
+P Préstamo hipotecario;;;52650
+P Préstamo hipotecario;;;59900
+#2023-07-24|2|-
+I o;;;100;;Bien urbano;;;31230.69
+C Cuenta en CaixaBank=65480
+A Plan de pensiones en CaixaBank=15672
+O ~Seguro de ahorro en CaixaBank=15746.49
+V ;Jeep Grand Cherokee, de 2012 y segunda mano;3770
