@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Qué tienen: los bienes declarados por los diputados</title>
+<meta name="description" content="Casas, dinero en cuentas, inversiones y préstamos que declararon los 412 diputados del Congreso entre 2023 y 2026, con su evolución y el PDF oficial de cada declaración.">
+<link rel="canonical" href="https://ivarrado.me/quetienen/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ivarrado.me/quetienen/">
+<meta property="og:title" content="Qué tienen los diputados">
+<meta property="og:description" content="Casas, dinero en cuentas, inversiones y préstamos de los 412 diputados de 2023 a 2026, sacados de sus declaraciones oficiales.">
+<meta property="og:image" content="https://ivarrado.me/quetienen/img/portada.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f3f2fa" media="(prefers-color-scheme:light)">
+<meta name="theme-color" content="#14122a" media="(prefers-color-scheme:dark)">
+<link rel="icon" href="img/icono.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="img/icono-180.png">
+<link rel="preload" href="fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/onest.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="data/congreso-15.json" as="fetch" crossorigin>
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+<header class="top">
+  <a class="brand" href="#/" aria-label="Qué tienen, inicio"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 15 16 5l11 10v11a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2z" fill="var(--brand)"/><path d="M13.2 14.2a2.9 2.9 0 1 1 4.3 2.5c-1 .6-1.5 1.1-1.5 2.2" fill="none" stroke="#fff" stroke-width="2.3" stroke-linecap="round"/><circle cx="16" cy="22.8" r="1.5" fill="#fff"/></svg><span>quetienen</span></a>
+  <span class="scope">Congreso, 2023 a 2026</span>
+</header>
+<main id="main" tabindex="-1"><div class="loading" role="status">Cargando las declaraciones…</div></main>
+<nav class="tabs" aria-label="Apartados">
+  <a href="#/" data-t="inicio"><i data-i="lista"></i><span>Rankings</span></a>
+  <a href="#/hemiciclo" data-t="hemiciclo"><i data-i="hemi"></i><span>Hemiciclo</span></a>
+  <a href="#/partidos" data-t="partidos"><i data-i="part"></i><span>Partidos</span></a>
+  <a href="#/inmuebles" data-t="inmuebles"><i data-i="vivienda"></i><span>Inmuebles</span></a>
+  <a href="#/datos" data-t="datos"><i data-i="info"></i><span>Los datos</span></a>
+</nav>
+<div class="sheet" id="sheet" hidden></div>
+<noscript><p style="padding:20px">Esta web necesita JavaScript. Las declaraciones originales están en <a href="https://www.congreso.es/es/busqueda-de-diputados">congreso.es</a>.</p></noscript>
+<script src="js/app.js" type="module"></script>
+</body>
+</html>
