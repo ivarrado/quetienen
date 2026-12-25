@@ -1,0 +1,100 @@
+// Resúmenes de bienes de altos cargos del Estado que publica el BOE (Ley 3/2015 y antes Ley 5/2006). Solo dan sumas; los inmuebles, por su valor catastral.
+=Gobierno de España|Gobierno|https://www.boe.es/boe/dias/
+@congreso/isabel-rodriguez-garcia
+#2021-07-12~Al ser ministra de Política Territorial, 2021|0|https://www.boe.es/boe/dias/2022/03/30/pdfs/BOE-A-2022-5049.pdf#page=222
++ 130704.0|22606.0|98131.0
+#2023-11-21~Al pasar a ministra de Vivienda, 2023|1|https://www.boe.es/boe/dias/2024/03/30/pdfs/BOE-A-2024-6410.pdf#page=104
++ 104727.49|23241.4|65394.33
+@congreso/maria-guijarro-ceballos
+#2025-06-30~Al ser secretaria de Estado de Igualdad, 2025|0|https://www.boe.es/boe/dias/2026/03/31/pdfs/BOE-A-2026-7339.pdf#page=116
++ 235690.81|39569.8|142287.5
+@congreso/alfonso-rodriguez-gomez-de-celis
+#2018-06-30~Al ser delegado del Gobierno en Andalucía, 2018|0|https://www.boe.es/boe/dias/2018/09/29/pdfs/BOE-A-2018-13218.pdf#page=647
++ 46923.45|61593.31|39703.0
+#2019-03-31~Al dejar la Delegación del Gobierno en Andalucía, 2019|2|https://www.boe.es/boe/dias/2020/03/30/pdfs/BOE-A-2020-4191.pdf#page=40
++ 46923.45|64069.95|34364.0
+@congreso/adriana-lastra-fernandez
+#2024-06-30~Al ser delegada del Gobierno en Asturias, 2024|0|https://www.boe.es/boe/dias/2025/03/22/pdfs/BOE-A-2025-5822.pdf#page=196
++ 135103.12|87872.0|36000.0
+@congreso/milagros-tolon-jaime
+#2023-12-15~Al ser delegada del Gobierno en Castilla-La Mancha, 2023|0|https://www.boe.es/boe/dias/2024/03/30/pdfs/BOE-A-2024-6410.pdf#page=241
++ 113925.1|220393.42|0
+#2025-12-22~Al pasar a ministra de Educación, 2025|1|https://www.boe.es/boe/dias/2026/03/31/pdfs/BOE-A-2026-7339.pdf#page=75
++ 113925.1|233976.03|0
+@congreso/maria-luisa-faneca-lopez
+#2018-09-30~Al ser presidenta de SAECA, empresa pública, 2018|0|https://www.boe.es/boe/dias/2019/03/21/pdfs/BOE-A-2019-4130.pdf#page=87
++ 202263.0|24630.0|120939.0
+#2019-09-30~Al dejar la presidencia de SAECA, 2019|2|https://www.boe.es/boe/dias/2020/03/30/pdfs/BOE-A-2020-4191.pdf#page=12
++ 202263.41|24630.0|120939.0
+@congreso/rafael-simancas-simancas
+#2021-07-31~Al ser secretario de Estado de Relaciones con las Cortes, 2021|0|https://www.boe.es/boe/dias/2022/03/30/pdfs/BOE-A-2022-5049.pdf#page=235
++ 179147.67|541243.12|0
+@congreso/caridad-rives-arcayna
+#2023-09-30~Al ser delegada del Gobierno en Murcia, 2023|0|https://www.boe.es/boe/dias/2024/03/30/pdfs/BOE-A-2024-6410.pdf#page=220
++ 60024.29|185790.85|81205.83
+#2023-10-31~Al dejar la Delegación del Gobierno en Murcia, 2023|2|https://www.boe.es/boe/dias/2024/03/30/pdfs/BOE-A-2024-6410.pdf#page=101
++ 60024.29|171461.22|79915.83
+@congreso/margarita-robles-fernandez
+#2018-06-07~Al ser ministra de Defensa, 2018|0|https://www.boe.es/boe/dias/2018/09/29/pdfs/BOE-A-2018-13218.pdf#page=641
++ 267162.87|488400.0|0
+#2020-01-13~Al seguir como ministra de Defensa, 2020|1|https://www.boe.es/boe/dias/2021/03/26/pdfs/BOE-A-2021-4751.pdf#page=110
++ 267162.87|505647.0|0
+#2023-11-21~Al seguir como ministra de Defensa, 2023|1|https://www.boe.es/boe/dias/2024/03/30/pdfs/BOE-A-2024-6410.pdf#page=101
++ 267162.87|503656.0|0
+@congreso/felix-bolanos-garcia
+#2018-06-30~Al ser secretario general de la Presidencia, 2018|0|https://www.boe.es/boe/dias/2018/09/29/pdfs/BOE-A-2018-13218.pdf#page=419
++ 146802.96|253858.16|215048.55
+#2021-07-12~Al pasar a ministro de la Presidencia, 2021|1|https://www.boe.es/boe/dias/2022/03/30/pdfs/BOE-A-2022-5049.pdf#page=18
++ 192689.12|220003.01|184709.2
+#2023-11-21~Al pasar a ministro de la Presidencia y Justicia, 2023|1|https://www.boe.es/boe/dias/2024/03/30/pdfs/BOE-A-2024-6410.pdf#page=20
++ 192689.12|241268.54|119050.91
+@congreso/jose-manuel-albares-bueno
+#2018-06-30~Al ser secretario general de Asuntos Internacionales, 2018|0|https://www.boe.es/boe/dias/2018/09/29/pdfs/BOE-A-2018-13218.pdf#page=384
++ 574450.0|15240.0|1024949.0
+#2020-06-30~Al pasar a embajador en Francia, 2020|1|https://www.boe.es/boe/dias/2021/03/26/pdfs/BOE-A-2021-4751.pdf#page=6
++ 440500.0|2036.19|874608.0
+#2021-07-12~Al pasar a ministro de Asuntos Exteriores, 2021|1|https://www.boe.es/boe/dias/2022/03/30/pdfs/BOE-A-2022-5049.pdf#page=6
++ 0|109116.67|0
+#2023-11-21~Al seguir como ministro de Asuntos Exteriores, 2023|1|https://www.boe.es/boe/dias/2024/03/30/pdfs/BOE-A-2024-6410.pdf#page=2
++ 0|80573.46|0
+@congreso/veronica-martinez-barbero
+#2020-06-30~Al ser directora general de Trabajo, 2020|0|https://www.boe.es/boe/dias/2021/03/26/pdfs/BOE-A-2021-4751.pdf#page=248
++ 500000.0|830.0|0
+#2023-08-15~Al dejar la Dirección General de Trabajo, 2023|2|https://www.boe.es/boe/dias/2024/03/30/pdfs/BOE-A-2024-6410.pdf#page=73
++ 147178.0|6311.0|213481.61
+@andalucia/maria-jesus-montero-cuadrado
+#2018-06-07~Al ser ministra de Hacienda, 2018|0|https://www.boe.es/boe/dias/2018/09/29/pdfs/BOE-A-2018-13218.pdf#page=582
++ 109933.45|3847.0|122742.0
+#2020-01-13~Al seguir como ministra de Hacienda, 2020|1|https://www.boe.es/boe/dias/2021/03/26/pdfs/BOE-A-2021-4751.pdf#page=87
++ 113231.5|18624.0|112778.0
+#2021-07-12~Al pasar a ministra de Hacienda y Función Pública, 2021|1|https://www.boe.es/boe/dias/2022/03/30/pdfs/BOE-A-2022-5049.pdf#page=80
++ 113231.5|25607.08|100251.92
+#2023-11-20~Al dejar la vicepresidencia cuarta, 2023|1|https://www.boe.es/boe/dias/2024/03/30/pdfs/BOE-A-2024-6410.pdf#page=80
++ 113231.5|56803.0|84544.0
+#2023-12-29~Al ser vicepresidenta primera, 2023|1|https://www.boe.es/boe/dias/2024/03/30/pdfs/BOE-A-2024-6410.pdf#page=197
++ 113231.5|53803.0|84544.0
+@andalucia/juan-manuel-moreno-bonilla
+#2012-01-31~Al ser secretario de Estado de Servicios Sociales, 2012|0|https://www.boe.es/boe/dias/2012/09/13/pdfs/BOE-A-2012-11543.pdf#page=18
++ 80299.0|57359.0|52896.0
+#2014-03-31~Al dejar la Secretaría de Estado de Servicios Sociales, 2014|2|https://www.boe.es/boe/dias/2014/09/24/pdfs/BOE-A-2014-9682.pdf#page=15
++ 80299.0|22813.5|49611.0
+@andalucia/jose-antonio-nieto-ballesteros
+#2016-11-30~Al ser secretario de Estado de Seguridad, 2016|0|https://www.boe.es/boe/dias/2018/09/29/pdfs/BOE-A-2018-13218.pdf#page=599
++ 200166.33|95187.19|203056.57
+#2018-06-30~Al dejar la Secretaría de Estado de Seguridad, 2018|2|https://www.boe.es/boe/dias/2018/09/29/pdfs/BOE-A-2018-13218.pdf#page=278
++ 201188.89|27810.38|480433.32
+@andalucia/antonio-sanz-cabello
+#2015-06-30~Al ser delegado del Gobierno en Andalucía|0|https://www.boe.es/boe/dias/2018/09/29/pdfs/BOE-A-2018-13218.pdf#page=60
++ 71423.49|50000.0|60376.96
+#2018-06-30~Al dejar la Delegación del Gobierno en Andalucía, 2018|2|https://www.boe.es/boe/dias/2018/09/29/pdfs/BOE-A-2018-13218.pdf#page=338
++ 116450.0|79000.0|95500.0
+@cataluna/salvador-illa-roca
+#2020-01-13~Al ser ministro de Sanidad, 2020|0|https://www.boe.es/boe/dias/2021/03/26/pdfs/BOE-A-2021-4751.pdf#page=231
++ 114629.47|51997.97|18053.57
+#2021-01-26~Al dejar el Ministerio de Sanidad, 2021|2|https://www.boe.es/boe/dias/2022/03/30/pdfs/BOE-A-2022-5049.pdf#page=61
++ 114629.47|63568.14|7387.38
+@canarias/elena-manez-rodriguez
+#2018-06-30~Al ser delegada del Gobierno en Canarias, 2018|0|https://www.boe.es/boe/dias/2018/09/29/pdfs/BOE-A-2018-13218.pdf#page=555
++ 150000.0|97728.37|105000.0
+#2019-06-30~Al dejar la Delegación del Gobierno en Canarias, 2019|2|https://www.boe.es/boe/dias/2020/03/30/pdfs/BOE-A-2020-4191.pdf#page=27
++ 150000.0|87107.38|105000.0

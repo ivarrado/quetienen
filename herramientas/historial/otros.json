@@ -1,4 +1,1847 @@
 {
+"congreso/isabel-rodriguez-garcia": [
+{
+"f": "2021-07-12",
+"ft": "Al ser ministra de Política Territorial, 2021",
+"t": 0,
+"u": "https://www.boe.es/boe/dias/2022/03/30/pdfs/BOE-A-2022-5049.pdf#page=222",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+130704.0,
+22606.0,
+98131.0
+]
+},
+{
+"f": "2023-11-21",
+"ft": "Al pasar a ministra de Vivienda, 2023",
+"t": 1,
+"u": "https://www.boe.es/boe/dias/2024/03/30/pdfs/BOE-A-2024-6410.pdf#page=104",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+104727.49,
+23241.4,
+65394.33
+]
+}
+],
+"congreso/maria-guijarro-ceballos": [
+{
+"f": "2025-06-30",
+"ft": "Al ser secretaria de Estado de Igualdad, 2025",
+"t": 0,
+"u": "https://www.boe.es/boe/dias/2026/03/31/pdfs/BOE-A-2026-7339.pdf#page=116",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+235690.81,
+39569.8,
+142287.5
+]
+}
+],
+"congreso/alfonso-rodriguez-gomez-de-celis": [
+{
+"f": "2018-06-30",
+"ft": "Al ser delegado del Gobierno en Andalucía, 2018",
+"t": 0,
+"u": "https://www.boe.es/boe/dias/2018/09/29/pdfs/BOE-A-2018-13218.pdf#page=647",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+46923.45,
+61593.31,
+39703.0
+]
+},
+{
+"f": "2019-03-31",
+"ft": "Al dejar la Delegación del Gobierno en Andalucía, 2019",
+"t": 2,
+"u": "https://www.boe.es/boe/dias/2020/03/30/pdfs/BOE-A-2020-4191.pdf#page=40",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+46923.45,
+64069.95,
+34364.0
+]
+}
+],
+"congreso/adriana-lastra-fernandez": [
+{
+"f": "2024-06-30",
+"ft": "Al ser delegada del Gobierno en Asturias, 2024",
+"t": 0,
+"u": "https://www.boe.es/boe/dias/2025/03/22/pdfs/BOE-A-2025-5822.pdf#page=196",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+135103.12,
+87872.0,
+36000.0
+]
+}
+],
+"congreso/milagros-tolon-jaime": [
+{
+"f": "2023-12-15",
+"ft": "Al ser delegada del Gobierno en Castilla-La Mancha, 2023",
+"t": 0,
+"u": "https://www.boe.es/boe/dias/2024/03/30/pdfs/BOE-A-2024-6410.pdf#page=241",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+113925.1,
+220393.42,
+0.0
+]
+},
+{
+"f": "2025-12-22",
+"ft": "Al pasar a ministra de Educación, 2025",
+"t": 1,
+"u": "https://www.boe.es/boe/dias/2026/03/31/pdfs/BOE-A-2026-7339.pdf#page=75",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+113925.1,
+233976.03,
+0.0
+]
+},
+{
+"f": "2015-06-02",
+"t": 0,
+"u": "https://www.toledo.es/wp-content/uploads/declarabienes/2015-Mayo/Corporaci%C3%B3n%20entrante/Milagros%20Tol%C3%B3n%20Jaime.pdf",
+"oi": "local",
+"o": "Ayuntamiento de Toledo",
+"oc": "Ayto. Toledo",
+"ren": [],
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Toledo",
+"y": 1998,
+"pc": 100.0,
+"h": "compraventa",
+"q": "Finca urbana de 84 m²"
+},
+{
+"t": {
+"garaje": 1,
+"trastero": 1
+},
+"p": "Toledo",
+"y": 1998,
+"pc": 100.0,
+"h": "compraventa"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Toyota Corolla 1.4 VVT-i",
+"y": 2003,
+"v": 10500.0
+}
+],
+"pre": [
+{
+"d": "Préstamo hipotecario de BBVA",
+"p": 8830.66
+}
+],
+"dep": {
+"d": "Cuentas en BBVA y CCM",
+"v": 47853.31
+},
+"irpf": null
+},
+"m": {
+"dep": 47853.31,
+"inv": null,
+"deu": 8830.66,
+"inm": 3,
+"viv": 1,
+"veh": 1,
+"irpf": null
+}
+},
+{
+"f": "2019-06-10",
+"t": 2,
+"u": "https://www.toledo.es/wp-content/uploads/declarabienes/2019-Junio/Corporaci%C3%B3n%20saliente/Milagros%20Tol%C3%B3n%20Jaime.pdf",
+"oi": "local",
+"o": "Ayuntamiento de Toledo",
+"oc": "Ayto. Toledo",
+"ren": [
+{
+"k": "salario",
+"d": "Ayuntamiento de Toledo",
+"v": 57999.61
+},
+{
+"k": "otras",
+"d": "Alquiler de una vivienda",
+"v": 5486.4
+}
+],
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Toledo",
+"y": 1998,
+"pc": 100.0,
+"h": "compraventa",
+"q": "Finca urbana de 84 m²"
+},
+{
+"t": {
+"garaje": 1,
+"trastero": 1
+},
+"p": "Toledo",
+"y": 1998,
+"pc": 100.0,
+"h": "compraventa"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Toyota Corolla 1.4 VVT-i",
+"y": 2003,
+"v": 10500.0
+}
+],
+"pre": [],
+"dep": {
+"d": "Cuentas en BBVA y Liberbank",
+"v": 94283.0
+},
+"irpf": 14337.26
+},
+"m": {
+"dep": 94283.0,
+"inv": null,
+"deu": null,
+"inm": 3,
+"viv": 1,
+"veh": 1,
+"irpf": 14337.26
+}
+},
+{
+"f": "2022-12-31",
+"t": 1,
+"u": "https://www.toledo.es/wp-content/uploads/declarabienes/2023-junio/Corporaci%C3%B3n%20saliente/Milagros%20Tol%C3%B3n%20Jaime.pdf",
+"oi": "local",
+"o": "Ayuntamiento de Toledo",
+"oc": "Ayto. Toledo",
+"ren": [
+{
+"k": "salario",
+"d": "Alcaldesa de Toledo",
+"v": 65943.22
+}
+],
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Toledo",
+"y": 1998,
+"pc": 100.0,
+"h": "compraventa",
+"q": "Finca urbana de 84 m²"
+},
+{
+"t": {
+"garaje": 1,
+"trastero": 1
+},
+"p": "Toledo",
+"y": 1998,
+"pc": 100.0,
+"h": "compraventa"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Toyota Corolla 1.4 VVT-i",
+"y": 2003,
+"v": 10500.0
+}
+],
+"pre": [],
+"dep": {
+"d": "Cuentas en BBVA y Unicaja",
+"v": 147250.75
+},
+"irpf": 14337.26
+},
+"m": {
+"dep": 147250.75,
+"inv": null,
+"deu": null,
+"inm": 3,
+"viv": 1,
+"veh": 1,
+"irpf": 14337.26
+}
+},
+{
+"f": "2023-06-12",
+"t": 0,
+"u": "https://www.toledo.es/?p=37572",
+"oi": "local",
+"o": "Ayuntamiento de Toledo",
+"oc": "Ayto. Toledo",
+"ren": [
+{
+"k": "salario",
+"d": "Alcaldesa de Toledo",
+"v": 68251.15
+},
+{
+"k": "otras",
+"d": "Alquiler de una vivienda",
+"v": 7542.6
+}
+],
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Toledo",
+"y": 1998,
+"pc": 100.0,
+"h": "compraventa",
+"q": "Finca urbana de 84 m²"
+},
+{
+"t": {
+"garaje": 1,
+"trastero": 1
+},
+"p": "Toledo",
+"y": 1998,
+"pc": 100.0,
+"h": "compraventa"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Toyota Corolla 1.4 VVT-i",
+"y": 2003,
+"v": 10500.0
+}
+],
+"pre": [],
+"dep": {
+"d": "Cuentas en BBVA y Unicaja",
+"v": 150114.2
+},
+"irpf": 14337.26
+},
+"nt": "Avisa de que alquila desde 2020 un Peugeot 508 con opción a compra.",
+"m": {
+"dep": 150114.2,
+"inv": null,
+"deu": null,
+"inm": 3,
+"viv": 1,
+"veh": 1,
+"irpf": 14337.26
+}
+}
+],
+"congreso/maria-luisa-faneca-lopez": [
+{
+"f": "2018-09-30",
+"ft": "Al ser presidenta de SAECA, empresa pública, 2018",
+"t": 0,
+"u": "https://www.boe.es/boe/dias/2019/03/21/pdfs/BOE-A-2019-4130.pdf#page=87",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+202263.0,
+24630.0,
+120939.0
+]
+},
+{
+"f": "2019-09-30",
+"ft": "Al dejar la presidencia de SAECA, 2019",
+"t": 2,
+"u": "https://www.boe.es/boe/dias/2020/03/30/pdfs/BOE-A-2020-4191.pdf#page=12",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+202263.41,
+24630.0,
+120939.0
+]
+}
+],
+"congreso/rafael-simancas-simancas": [
+{
+"f": "2021-07-31",
+"ft": "Al ser secretario de Estado de Relaciones con las Cortes, 2021",
+"t": 0,
+"u": "https://www.boe.es/boe/dias/2022/03/30/pdfs/BOE-A-2022-5049.pdf#page=235",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+179147.67,
+541243.12,
+0.0
+]
+}
+],
+"congreso/caridad-rives-arcayna": [
+{
+"f": "2023-09-30",
+"ft": "Al ser delegada del Gobierno en Murcia, 2023",
+"t": 0,
+"u": "https://www.boe.es/boe/dias/2024/03/30/pdfs/BOE-A-2024-6410.pdf#page=220",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+60024.29,
+185790.85,
+81205.83
+]
+},
+{
+"f": "2023-10-31",
+"ft": "Al dejar la Delegación del Gobierno en Murcia, 2023",
+"t": 2,
+"u": "https://www.boe.es/boe/dias/2024/03/30/pdfs/BOE-A-2024-6410.pdf#page=101",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+60024.29,
+171461.22,
+79915.83
+]
+}
+],
+"congreso/margarita-robles-fernandez": [
+{
+"f": "2018-06-07",
+"ft": "Al ser ministra de Defensa, 2018",
+"t": 0,
+"u": "https://www.boe.es/boe/dias/2018/09/29/pdfs/BOE-A-2018-13218.pdf#page=641",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+267162.87,
+488400.0,
+0.0
+]
+},
+{
+"f": "2020-01-13",
+"ft": "Al seguir como ministra de Defensa, 2020",
+"t": 1,
+"u": "https://www.boe.es/boe/dias/2021/03/26/pdfs/BOE-A-2021-4751.pdf#page=110",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+267162.87,
+505647.0,
+0.0
+]
+},
+{
+"f": "2023-11-21",
+"ft": "Al seguir como ministra de Defensa, 2023",
+"t": 1,
+"u": "https://www.boe.es/boe/dias/2024/03/30/pdfs/BOE-A-2024-6410.pdf#page=101",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+267162.87,
+503656.0,
+0.0
+]
+}
+],
+"congreso/felix-bolanos-garcia": [
+{
+"f": "2018-06-30",
+"ft": "Al ser secretario general de la Presidencia, 2018",
+"t": 0,
+"u": "https://www.boe.es/boe/dias/2018/09/29/pdfs/BOE-A-2018-13218.pdf#page=419",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+146802.96,
+253858.16,
+215048.55
+]
+},
+{
+"f": "2021-07-12",
+"ft": "Al pasar a ministro de la Presidencia, 2021",
+"t": 1,
+"u": "https://www.boe.es/boe/dias/2022/03/30/pdfs/BOE-A-2022-5049.pdf#page=18",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+192689.12,
+220003.01,
+184709.2
+]
+},
+{
+"f": "2023-11-21",
+"ft": "Al pasar a ministro de la Presidencia y Justicia, 2023",
+"t": 1,
+"u": "https://www.boe.es/boe/dias/2024/03/30/pdfs/BOE-A-2024-6410.pdf#page=20",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+192689.12,
+241268.54,
+119050.91
+]
+}
+],
+"congreso/jose-manuel-albares-bueno": [
+{
+"f": "2018-06-30",
+"ft": "Al ser secretario general de Asuntos Internacionales, 2018",
+"t": 0,
+"u": "https://www.boe.es/boe/dias/2018/09/29/pdfs/BOE-A-2018-13218.pdf#page=384",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+574450.0,
+15240.0,
+1024949.0
+]
+},
+{
+"f": "2020-06-30",
+"ft": "Al pasar a embajador en Francia, 2020",
+"t": 1,
+"u": "https://www.boe.es/boe/dias/2021/03/26/pdfs/BOE-A-2021-4751.pdf#page=6",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+440500.0,
+2036.19,
+874608.0
+]
+},
+{
+"f": "2021-07-12",
+"ft": "Al pasar a ministro de Asuntos Exteriores, 2021",
+"t": 1,
+"u": "https://www.boe.es/boe/dias/2022/03/30/pdfs/BOE-A-2022-5049.pdf#page=6",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+0.0,
+109116.67,
+0.0
+]
+},
+{
+"f": "2023-11-21",
+"ft": "Al seguir como ministro de Asuntos Exteriores, 2023",
+"t": 1,
+"u": "https://www.boe.es/boe/dias/2024/03/30/pdfs/BOE-A-2024-6410.pdf#page=2",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+0.0,
+80573.46,
+0.0
+]
+}
+],
+"congreso/veronica-martinez-barbero": [
+{
+"f": "2020-06-30",
+"ft": "Al ser directora general de Trabajo, 2020",
+"t": 0,
+"u": "https://www.boe.es/boe/dias/2021/03/26/pdfs/BOE-A-2021-4751.pdf#page=248",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+500000.0,
+830.0,
+0.0
+]
+},
+{
+"f": "2023-08-15",
+"ft": "Al dejar la Dirección General de Trabajo, 2023",
+"t": 2,
+"u": "https://www.boe.es/boe/dias/2024/03/30/pdfs/BOE-A-2024-6410.pdf#page=73",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+147178.0,
+6311.0,
+213481.61
+]
+}
+],
+"andalucia/maria-jesus-montero-cuadrado": [
+{
+"f": "2018-06-07",
+"ft": "Al ser ministra de Hacienda, 2018",
+"t": 0,
+"u": "https://www.boe.es/boe/dias/2018/09/29/pdfs/BOE-A-2018-13218.pdf#page=582",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+109933.45,
+3847.0,
+122742.0
+]
+},
+{
+"f": "2020-01-13",
+"ft": "Al seguir como ministra de Hacienda, 2020",
+"t": 1,
+"u": "https://www.boe.es/boe/dias/2021/03/26/pdfs/BOE-A-2021-4751.pdf#page=87",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+113231.5,
+18624.0,
+112778.0
+]
+},
+{
+"f": "2021-07-12",
+"ft": "Al pasar a ministra de Hacienda y Función Pública, 2021",
+"t": 1,
+"u": "https://www.boe.es/boe/dias/2022/03/30/pdfs/BOE-A-2022-5049.pdf#page=80",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+113231.5,
+25607.08,
+100251.92
+]
+},
+{
+"f": "2023-11-20",
+"ft": "Al dejar la vicepresidencia cuarta, 2023",
+"t": 1,
+"u": "https://www.boe.es/boe/dias/2024/03/30/pdfs/BOE-A-2024-6410.pdf#page=80",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+113231.5,
+56803.0,
+84544.0
+]
+},
+{
+"f": "2023-12-29",
+"ft": "Al ser vicepresidenta primera, 2023",
+"t": 1,
+"u": "https://www.boe.es/boe/dias/2024/03/30/pdfs/BOE-A-2024-6410.pdf#page=197",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+113231.5,
+53803.0,
+84544.0
+]
+},
+{
+"f": "2026-07-27",
+"t": 0,
+"u": "https://www.senado.es/legis15/publicaciones/pdf/senado/bocg/BOCG_D_15_447_3755.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "salario",
+"d": "Salario bruto de un mes como portavoz socialista en el Parlamento de Andalucía",
+"v": 5070.86
+},
+{
+"k": "otras",
+"d": "Alquiler de un local, al año",
+"v": 4500.0
+}
+],
+"civ": "Casada",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Sevilla",
+"y": 2006,
+"pc": 50.0,
+"h": "compraventa",
+"d": "Pleno dominio"
+},
+{
+"t": {
+"local": 1
+},
+"p": "Sevilla",
+"y": 2004,
+"pc": 50.0,
+"h": "compraventa",
+"d": "Pleno dominio"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Sevilla",
+"y": 2004,
+"pc": 50.0,
+"h": "compraventa",
+"d": "Pleno dominio"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Sevilla",
+"y": 2004,
+"pc": 50.0,
+"h": "compraventa",
+"d": "Pleno dominio"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Sevilla",
+"y": 2006,
+"pc": 50.0,
+"h": "compraventa",
+"d": "Pleno dominio"
+}
+],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [
+{
+"d": "Hipoteca",
+"y": 2004,
+"c": 88808.0,
+"p": 31214.04
+},
+{
+"d": "Hipoteca",
+"y": 2006,
+"c": 240000.0,
+"p": 39714.48
+}
+],
+"dep": {
+"d": "Cuentas bancarias",
+"v": 93946.0
+},
+"irpf": 31134.09
+},
+"m": {
+"dep": 93946.0,
+"inv": null,
+"deu": 70928.52,
+"inm": 5,
+"viv": 3,
+"veh": 0,
+"irpf": 31134.09
+}
+}
+],
+"andalucia/juan-manuel-moreno-bonilla": [
+{
+"f": "2012-01-31",
+"ft": "Al ser secretario de Estado de Servicios Sociales, 2012",
+"t": 0,
+"u": "https://www.boe.es/boe/dias/2012/09/13/pdfs/BOE-A-2012-11543.pdf#page=18",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+80299.0,
+57359.0,
+52896.0
+]
+},
+{
+"f": "2014-03-31",
+"ft": "Al dejar la Secretaría de Estado de Servicios Sociales, 2014",
+"t": 2,
+"u": "https://www.boe.es/boe/dias/2014/09/24/pdfs/BOE-A-2014-9682.pdf#page=15",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+80299.0,
+22813.5,
+49611.0
+]
+},
+{
+"f": "2014-06-03",
+"t": 0,
+"u": "https://www.senado.es/legis10/publicaciones/pdf/senado/bocg/BOCG_D_10_361_2484.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "salario",
+"d": "Secretario de Estado de Servicios Sociales e Igualdad",
+"v": 104432.51
+},
+{
+"k": "intereses",
+"d": "Rendimientos de cuentas, depósitos y activos financieros",
+"v": -2657.44
+}
+],
+"civ": "Casado",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Málaga",
+"y": 1999,
+"h": "compraventa",
+"d": "Pleno dominio"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Málaga",
+"y": 2001,
+"h": "compraventa",
+"d": "Pleno dominio"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Madrid",
+"y": 2005,
+"pc": 50.0,
+"h": "compraventa",
+"d": "Pleno dominio"
+},
+{
+"t": {
+"terreno": 1
+},
+"p": "Málaga",
+"y": 2009,
+"h": "herencia",
+"d": "Pleno dominio",
+"q": "Finca de regadío",
+"s": "r"
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Plan de pensiones",
+"v": 9750.0
+}
+],
+"veh": [],
+"pre": [
+{
+"d": "Crédito hipotecario de Banco Santander (50 %)",
+"y": 2005,
+"c": 338000.0,
+"p": 29570.0
+},
+{
+"d": "Crédito personal de Banco Santander (50 %)",
+"y": 2012,
+"c": 49000.0,
+"p": 40082.0
+}
+],
+"dep": {
+"d": "Tres cuentas corrientes",
+"v": 13063.0
+},
+"irpf": 36127.29
+},
+"m": {
+"dep": 13063.0,
+"inv": 9750.0,
+"deu": 69652.0,
+"inm": 4,
+"viv": 2,
+"veh": 0,
+"irpf": 36127.29
+}
+},
+{
+"f": "2014-06-04",
+"t": 1,
+"u": "https://www.senado.es/legis10/publicaciones/pdf/senado/bocg/BOCG_D_10_366_2511.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "salario",
+"d": "Secretario de Estado de Servicios Sociales e Igualdad",
+"v": 104432.51
+},
+{
+"k": "intereses",
+"d": "Rendimientos de cuentas, depósitos y activos financieros",
+"v": -2657.44
+}
+],
+"civ": "Casado",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Málaga",
+"y": 1999,
+"h": "compraventa",
+"d": "Pleno dominio"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Málaga",
+"y": 2001,
+"h": "compraventa",
+"d": "Pleno dominio"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Madrid",
+"y": 2005,
+"pc": 50.0,
+"h": "compraventa",
+"d": "Pleno dominio"
+},
+{
+"t": {
+"terreno": 1
+},
+"p": "Málaga",
+"y": 2009,
+"h": "herencia",
+"d": "Pleno dominio",
+"q": "Finca de regadío",
+"s": "r"
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Plan de pensiones",
+"v": 9750.0
+}
+],
+"veh": [],
+"pre": [
+{
+"d": "Crédito hipotecario de Banco Santander (50 %)",
+"y": 2005,
+"c": 338000.0,
+"p": 29570.0
+},
+{
+"d": "Crédito personal de Banco Santander (50 %)",
+"y": 2012,
+"c": 49000.0,
+"p": 40082.0
+}
+],
+"dep": {
+"d": "Tres cuentas corrientes",
+"v": 13063.0
+},
+"irpf": 36127.29
+},
+"nt": "Es una corrección que solo repite dos inmuebles, el apartamento de Madrid y la finca rústica, para aclarar que la finca está en Cártama. El resto lo tomamos de la declaración del día anterior.",
+"m": {
+"dep": 13063.0,
+"inv": 9750.0,
+"deu": 69652.0,
+"inm": 4,
+"viv": 2,
+"veh": 0,
+"irpf": 36127.29
+}
+},
+{
+"f": "2015-07-07",
+"t": 0,
+"u": "https://www.senado.es/legis10/publicaciones/pdf/senado/bocg/BOCG_D_10_566_3837.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "salario",
+"d": "Secretario de Estado de Servicios Sociales e Igualdad y Partido Popular",
+"v": 41669.77
+},
+{
+"k": "intereses",
+"d": "Rendimientos de cuentas, depósitos y activos financieros",
+"v": 71.92
+}
+],
+"civ": "Casado",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Málaga",
+"y": 1999,
+"h": "compraventa",
+"d": "Pleno dominio"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Málaga",
+"y": 2001,
+"h": "compraventa",
+"d": "Pleno dominio"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Madrid",
+"y": 2005,
+"pc": 50.0,
+"h": "compraventa",
+"d": "Pleno dominio"
+},
+{
+"t": {
+"local": 1
+},
+"p": "Málaga",
+"y": 2014,
+"pc": 50.0,
+"h": "herencia",
+"d": "Nuda propiedad"
+},
+{
+"t": {
+"terreno": 1
+},
+"p": "Málaga",
+"l": "Cártama",
+"y": 2009,
+"h": "herencia",
+"d": "Pleno dominio",
+"q": "Finca rústica",
+"s": "r"
+},
+{
+"t": {
+"otro": 1
+},
+"p": "Málaga",
+"l": "Cártama",
+"y": 2014,
+"pc": 50.0,
+"h": "herencia",
+"d": "Nuda propiedad",
+"q": "Inmueble rústico",
+"s": "r"
+},
+{
+"t": {
+"otro": 1
+},
+"p": "Málaga",
+"l": "Cártama",
+"y": 2014,
+"pc": 50.0,
+"h": "herencia",
+"d": "Nuda propiedad",
+"q": "Industrial"
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Plan de pensiones",
+"v": 11908.0
+}
+],
+"veh": [],
+"pre": [
+{
+"d": "Crédito hipotecario de Banco Santander (50 %)",
+"y": 2005,
+"c": 338000.0,
+"p": 18360.0
+},
+{
+"d": "Crédito personal de Banco Santander (50 %)",
+"y": 2012,
+"c": 49000.0,
+"p": 32241.0
+}
+],
+"dep": {
+"d": "Tres cuentas corrientes",
+"v": 8931.0
+},
+"irpf": 22640.99
+},
+"m": {
+"dep": 8931.0,
+"inv": 11908.0,
+"deu": 50601.0,
+"inm": 7,
+"viv": 2,
+"veh": 0,
+"irpf": 22640.99
+}
+},
+{
+"f": "2016-01-12",
+"t": 0,
+"u": "https://www.senado.es/legis11/publicaciones/pdf/senado/bocg/BOCG_D_11_7_285.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "intereses",
+"d": "Rendimientos de cuentas, depósitos y activos financieros",
+"v": 71.92
+}
+],
+"civ": "Casado",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Málaga",
+"y": 1999,
+"h": "compraventa",
+"d": "Pleno dominio"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Málaga",
+"y": 2001,
+"h": "compraventa",
+"d": "Pleno dominio"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Madrid",
+"y": 2005,
+"pc": 50.0,
+"h": "compraventa",
+"d": "Pleno dominio"
+},
+{
+"t": {
+"local": 1
+},
+"p": "Málaga",
+"y": 2014,
+"pc": 50.0,
+"h": "herencia",
+"d": "Nuda propiedad"
+},
+{
+"t": {
+"terreno": 1
+},
+"p": "Málaga",
+"l": "Cártama",
+"y": 2009,
+"h": "herencia",
+"d": "Pleno dominio",
+"q": "Finca rústica",
+"s": "r"
+},
+{
+"t": {
+"otro": 1
+},
+"p": "Málaga",
+"l": "Cártama",
+"y": 2014,
+"pc": 50.0,
+"h": "herencia",
+"d": "Nuda propiedad",
+"q": "Inmueble rústico",
+"s": "r"
+},
+{
+"t": {
+"otro": 1
+},
+"p": "Málaga",
+"l": "Cártama",
+"y": 2014,
+"pc": 50.0,
+"h": "herencia",
+"d": "Nuda propiedad",
+"q": "Industrial"
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Plan de pensiones",
+"v": 12642.0
+}
+],
+"veh": [],
+"pre": [
+{
+"d": "Crédito hipotecario de Banco Santander (50 %)",
+"y": 2005,
+"c": 338000.0,
+"p": 13137.0
+},
+{
+"d": "Crédito personal de Banco Santander (50 %)",
+"y": 2012,
+"c": 49000.0,
+"p": 28788.0
+}
+],
+"dep": {
+"d": "Tres cuentas corrientes",
+"v": 12549.0
+},
+"irpf": 22640.99
+},
+"m": {
+"dep": 12549.0,
+"inv": 12642.0,
+"deu": 41925.0,
+"inm": 7,
+"viv": 2,
+"veh": 0,
+"irpf": 22640.99
+}
+},
+{
+"f": "2016-07-12",
+"t": 0,
+"u": "https://www.senado.es/legis12/publicaciones/pdf/senado/bocg/BOCG_D_12_4_264.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "intereses",
+"d": "Rendimientos de cuentas, depósitos y activos financieros",
+"v": 47.31
+}
+],
+"civ": "Casado",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Málaga",
+"y": 1999,
+"h": "compraventa",
+"d": "Pleno dominio"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Málaga",
+"y": 2001,
+"h": "compraventa",
+"d": "Pleno dominio"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Madrid",
+"y": 2005,
+"pc": 50.0,
+"h": "compraventa",
+"d": "Pleno dominio"
+},
+{
+"t": {
+"local": 1
+},
+"p": "Málaga",
+"y": 2014,
+"pc": 50.0,
+"h": "herencia",
+"d": "Nuda propiedad"
+},
+{
+"t": {
+"terreno": 1
+},
+"p": "Málaga",
+"l": "Cártama",
+"y": 2009,
+"h": "herencia",
+"d": "Pleno dominio",
+"q": "Finca rústica",
+"s": "r"
+},
+{
+"t": {
+"otro": 1
+},
+"p": "Málaga",
+"l": "Cártama",
+"y": 2014,
+"pc": 50.0,
+"h": "herencia",
+"d": "Nuda propiedad",
+"q": "Inmueble rústico",
+"s": "r"
+},
+{
+"t": {
+"otro": 1
+},
+"p": "Málaga",
+"l": "Cártama",
+"y": 2014,
+"pc": 50.0,
+"h": "herencia",
+"d": "Nuda propiedad",
+"q": "Industrial"
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Plan de pensiones",
+"v": 13520.0
+}
+],
+"veh": [],
+"pre": [
+{
+"d": "Crédito hipotecario de Banco Santander (50 %)",
+"y": 2005,
+"c": 338000.0,
+"p": 7895.0
+},
+{
+"d": "Crédito personal de Banco Santander (50 %)",
+"y": 2012,
+"c": 49000.0,
+"p": 25276.0
+}
+],
+"dep": {
+"d": "Tres cuentas corrientes en Santander e ING",
+"v": 14289.0
+},
+"irpf": 22640.99
+},
+"m": {
+"dep": 14289.0,
+"inv": 13520.0,
+"deu": 33171.0,
+"inm": 7,
+"viv": 2,
+"veh": 0,
+"irpf": 22640.99
+}
+}
+],
+"andalucia/jose-antonio-nieto-ballesteros": [
+{
+"f": "2016-11-30",
+"ft": "Al ser secretario de Estado de Seguridad, 2016",
+"t": 0,
+"u": "https://www.boe.es/boe/dias/2018/09/29/pdfs/BOE-A-2018-13218.pdf#page=599",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+200166.33,
+95187.19,
+203056.57
+]
+},
+{
+"f": "2018-06-30",
+"ft": "Al dejar la Secretaría de Estado de Seguridad, 2018",
+"t": 2,
+"u": "https://www.boe.es/boe/dias/2018/09/29/pdfs/BOE-A-2018-13218.pdf#page=278",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+201188.89,
+27810.38,
+480433.32
+]
+}
+],
+"andalucia/antonio-sanz-cabello": [
+{
+"f": "2015-06-30",
+"ft": "Al ser delegado del Gobierno en Andalucía",
+"t": 0,
+"u": "https://www.boe.es/boe/dias/2018/09/29/pdfs/BOE-A-2018-13218.pdf#page=60",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+71423.49,
+50000.0,
+60376.96
+]
+},
+{
+"f": "2018-06-30",
+"ft": "Al dejar la Delegación del Gobierno en Andalucía, 2018",
+"t": 2,
+"u": "https://www.boe.es/boe/dias/2018/09/29/pdfs/BOE-A-2018-13218.pdf#page=338",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+116450.0,
+79000.0,
+95500.0
+]
+},
+{
+"f": "2012-05-28",
+"t": 0,
+"u": "https://www.senado.es/legis10/publicaciones/pdf/senado/bocg/BOCG_D_10_61_495.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Cádiz",
+"y": 2001,
+"pc": 50.0,
+"h": "compraventa",
+"d": "Pleno dominio"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Cádiz",
+"y": 2003,
+"pc": 50.0,
+"h": "compraventa",
+"d": "Pleno dominio"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Cádiz",
+"y": 2001,
+"pc": 50.0,
+"h": "compraventa",
+"d": "Pleno dominio"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Cádiz",
+"y": 1975,
+"pc": 16.67,
+"h": "herencia",
+"d": "Nuda propiedad"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Cádiz",
+"y": 1978,
+"pc": 16.67,
+"h": "herencia",
+"d": "Nuda propiedad"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Cádiz",
+"y": 1997,
+"pc": 16.67,
+"h": "herencia",
+"d": "Nuda propiedad"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Volkswagen Sharan",
+"y": 2007
+},
+{
+"d": "Skoda Fabia",
+"y": 2010
+}
+],
+"pre": [
+{
+"d": "Préstamo hipotecario (50 %)",
+"y": 2003,
+"c": 72121.0,
+"p": 60780.78
+},
+{
+"d": "Préstamo hipotecario (50 %)",
+"y": 2001,
+"c": 60101.21,
+"p": 17150.18
+}
+],
+"dep": {
+"d": "Dos cuentas corrientes (50 %)",
+"v": 17597.06
+},
+"irpf": 14269.64
+},
+"m": {
+"dep": 17597.06,
+"inv": null,
+"deu": 77930.96,
+"inm": 6,
+"viv": 4,
+"veh": 2,
+"irpf": 14269.64
+}
+},
+{
+"f": "2018-07-05",
+"t": 0,
+"u": "https://www.senado.es/legis12/publicaciones/pdf/senado/bocg/BOCG_D_12_269_2095.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "salario",
+"d": "Delegado del Gobierno en Andalucía",
+"v": 96701.0
+}
+],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Cádiz",
+"y": 2001,
+"pc": 50.0,
+"d": "Ganancial"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Cádiz",
+"l": "El Puerto de Santa María",
+"y": 2003,
+"pc": 50.0,
+"d": "Ganancial"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Cádiz",
+"y": 2001,
+"pc": 50.0,
+"d": "Ganancial"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Cádiz",
+"l": "Jerez de la Frontera",
+"y": 1978,
+"pc": 16.67,
+"h": "herencia",
+"d": "Usufructo"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Cádiz",
+"l": "Jerez de la Frontera",
+"y": 1978,
+"pc": 16.67,
+"h": "herencia",
+"d": "Usufructo"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Cádiz",
+"y": 1972,
+"pc": 16.67,
+"h": "herencia",
+"d": "Usufructo"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Volkswagen Sharan 2.0",
+"y": 2007
+},
+{
+"d": "Skoda Fabia",
+"y": 2016
+}
+],
+"pre": [
+{
+"d": "Préstamo hipotecario de Bankinter",
+"y": 2003,
+"c": 144242.0,
+"p": 95926.0
+}
+],
+"dep": {
+"d": "Tres cuentas corrientes",
+"v": 43000.0
+},
+"irpf": 30031.0
+},
+"m": {
+"dep": 43000.0,
+"inv": null,
+"deu": 95926.0,
+"inm": 6,
+"viv": 4,
+"veh": 2,
+"irpf": 30031.0
+}
+}
+],
+"cataluna/salvador-illa-roca": [
+{
+"f": "2020-01-13",
+"ft": "Al ser ministro de Sanidad, 2020",
+"t": 0,
+"u": "https://www.boe.es/boe/dias/2021/03/26/pdfs/BOE-A-2021-4751.pdf#page=231",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+114629.47,
+51997.97,
+18053.57
+]
+},
+{
+"f": "2021-01-26",
+"ft": "Al dejar el Ministerio de Sanidad, 2021",
+"t": 2,
+"u": "https://www.boe.es/boe/dias/2022/03/30/pdfs/BOE-A-2022-5049.pdf#page=61",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+114629.47,
+63568.14,
+7387.38
+]
+}
+],
+"canarias/elena-manez-rodriguez": [
+{
+"f": "2018-06-30",
+"ft": "Al ser delegada del Gobierno en Canarias, 2018",
+"t": 0,
+"u": "https://www.boe.es/boe/dias/2018/09/29/pdfs/BOE-A-2018-13218.pdf#page=555",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+150000.0,
+97728.37,
+105000.0
+]
+},
+{
+"f": "2019-06-30",
+"ft": "Al dejar la Delegación del Gobierno en Canarias, 2019",
+"t": 2,
+"u": "https://www.boe.es/boe/dias/2020/03/30/pdfs/BOE-A-2020-4191.pdf#page=27",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+150000.0,
+87107.38,
+105000.0
+]
+}
+],
 "canarias/casimiro-curbelo-curbelo": [
 {
 "f": "2015-06-23",
@@ -15759,274 +17602,6 @@
 }
 }
 ],
-"congreso/milagros-tolon-jaime": [
-{
-"f": "2015-06-02",
-"t": 0,
-"u": "https://www.toledo.es/wp-content/uploads/declarabienes/2015-Mayo/Corporaci%C3%B3n%20entrante/Milagros%20Tol%C3%B3n%20Jaime.pdf",
-"oi": "local",
-"o": "Ayuntamiento de Toledo",
-"oc": "Ayto. Toledo",
-"ren": [],
-"reg": "Gananciales",
-"s": {
-"inm": [
-{
-"t": {
-"vivienda": 1
-},
-"p": "Toledo",
-"y": 1998,
-"pc": 100.0,
-"h": "compraventa",
-"q": "Finca urbana de 84 m²"
-},
-{
-"t": {
-"garaje": 1,
-"trastero": 1
-},
-"p": "Toledo",
-"y": 1998,
-"pc": 100.0,
-"h": "compraventa"
-}
-],
-"val": [],
-"otros": [],
-"veh": [
-{
-"d": "Toyota Corolla 1.4 VVT-i",
-"y": 2003,
-"v": 10500.0
-}
-],
-"pre": [
-{
-"d": "Préstamo hipotecario de BBVA",
-"p": 8830.66
-}
-],
-"dep": {
-"d": "Cuentas en BBVA y CCM",
-"v": 47853.31
-},
-"irpf": null
-},
-"m": {
-"dep": 47853.31,
-"inv": null,
-"deu": 8830.66,
-"inm": 3,
-"viv": 1,
-"veh": 1,
-"irpf": null
-}
-},
-{
-"f": "2019-06-10",
-"t": 2,
-"u": "https://www.toledo.es/wp-content/uploads/declarabienes/2019-Junio/Corporaci%C3%B3n%20saliente/Milagros%20Tol%C3%B3n%20Jaime.pdf",
-"oi": "local",
-"o": "Ayuntamiento de Toledo",
-"oc": "Ayto. Toledo",
-"ren": [
-{
-"k": "salario",
-"d": "Ayuntamiento de Toledo",
-"v": 57999.61
-},
-{
-"k": "otras",
-"d": "Alquiler de una vivienda",
-"v": 5486.4
-}
-],
-"reg": "Gananciales",
-"s": {
-"inm": [
-{
-"t": {
-"vivienda": 1
-},
-"p": "Toledo",
-"y": 1998,
-"pc": 100.0,
-"h": "compraventa",
-"q": "Finca urbana de 84 m²"
-},
-{
-"t": {
-"garaje": 1,
-"trastero": 1
-},
-"p": "Toledo",
-"y": 1998,
-"pc": 100.0,
-"h": "compraventa"
-}
-],
-"val": [],
-"otros": [],
-"veh": [
-{
-"d": "Toyota Corolla 1.4 VVT-i",
-"y": 2003,
-"v": 10500.0
-}
-],
-"pre": [],
-"dep": {
-"d": "Cuentas en BBVA y Liberbank",
-"v": 94283.0
-},
-"irpf": 14337.26
-},
-"m": {
-"dep": 94283.0,
-"inv": null,
-"deu": null,
-"inm": 3,
-"viv": 1,
-"veh": 1,
-"irpf": 14337.26
-}
-},
-{
-"f": "2022-12-31",
-"t": 1,
-"u": "https://www.toledo.es/wp-content/uploads/declarabienes/2023-junio/Corporaci%C3%B3n%20saliente/Milagros%20Tol%C3%B3n%20Jaime.pdf",
-"oi": "local",
-"o": "Ayuntamiento de Toledo",
-"oc": "Ayto. Toledo",
-"ren": [
-{
-"k": "salario",
-"d": "Alcaldesa de Toledo",
-"v": 65943.22
-}
-],
-"reg": "Gananciales",
-"s": {
-"inm": [
-{
-"t": {
-"vivienda": 1
-},
-"p": "Toledo",
-"y": 1998,
-"pc": 100.0,
-"h": "compraventa",
-"q": "Finca urbana de 84 m²"
-},
-{
-"t": {
-"garaje": 1,
-"trastero": 1
-},
-"p": "Toledo",
-"y": 1998,
-"pc": 100.0,
-"h": "compraventa"
-}
-],
-"val": [],
-"otros": [],
-"veh": [
-{
-"d": "Toyota Corolla 1.4 VVT-i",
-"y": 2003,
-"v": 10500.0
-}
-],
-"pre": [],
-"dep": {
-"d": "Cuentas en BBVA y Unicaja",
-"v": 147250.75
-},
-"irpf": 14337.26
-},
-"m": {
-"dep": 147250.75,
-"inv": null,
-"deu": null,
-"inm": 3,
-"viv": 1,
-"veh": 1,
-"irpf": 14337.26
-}
-},
-{
-"f": "2023-06-12",
-"t": 0,
-"u": "https://www.toledo.es/?p=37572",
-"oi": "local",
-"o": "Ayuntamiento de Toledo",
-"oc": "Ayto. Toledo",
-"ren": [
-{
-"k": "salario",
-"d": "Alcaldesa de Toledo",
-"v": 68251.15
-},
-{
-"k": "otras",
-"d": "Alquiler de una vivienda",
-"v": 7542.6
-}
-],
-"reg": "Gananciales",
-"s": {
-"inm": [
-{
-"t": {
-"vivienda": 1
-},
-"p": "Toledo",
-"y": 1998,
-"pc": 100.0,
-"h": "compraventa",
-"q": "Finca urbana de 84 m²"
-},
-{
-"t": {
-"garaje": 1,
-"trastero": 1
-},
-"p": "Toledo",
-"y": 1998,
-"pc": 100.0,
-"h": "compraventa"
-}
-],
-"val": [],
-"otros": [],
-"veh": [
-{
-"d": "Toyota Corolla 1.4 VVT-i",
-"y": 2003,
-"v": 10500.0
-}
-],
-"pre": [],
-"dep": {
-"d": "Cuentas en BBVA y Unicaja",
-"v": 150114.2
-},
-"irpf": 14337.26
-},
-"nt": "Avisa de que alquila desde 2020 un Peugeot 508 con opción a compra.",
-"m": {
-"dep": 150114.2,
-"inv": null,
-"deu": null,
-"inm": 3,
-"viv": 1,
-"veh": 1,
-"irpf": 14337.26
-}
-}
-],
 "congreso/emilio-jesus-del-valle-rodriguez": [
 {
 "f": "2023-06-17",
@@ -23645,612 +25220,6 @@
 }
 }
 ],
-"andalucia/juan-manuel-moreno-bonilla": [
-{
-"f": "2014-06-03",
-"t": 0,
-"u": "https://www.senado.es/legis10/publicaciones/pdf/senado/bocg/BOCG_D_10_361_2484.PDF",
-"oi": "local",
-"o": "Senado",
-"oc": "Senado",
-"ren": [
-{
-"k": "salario",
-"d": "Secretario de Estado de Servicios Sociales e Igualdad",
-"v": 104432.51
-},
-{
-"k": "intereses",
-"d": "Rendimientos de cuentas, depósitos y activos financieros",
-"v": -2657.44
-}
-],
-"civ": "Casado",
-"reg": "Separación de bienes",
-"s": {
-"inm": [
-{
-"t": {
-"vivienda": 1
-},
-"p": "Málaga",
-"y": 1999,
-"h": "compraventa",
-"d": "Pleno dominio"
-},
-{
-"t": {
-"garaje": 1
-},
-"p": "Málaga",
-"y": 2001,
-"h": "compraventa",
-"d": "Pleno dominio"
-},
-{
-"t": {
-"vivienda": 1
-},
-"p": "Madrid",
-"y": 2005,
-"pc": 50.0,
-"h": "compraventa",
-"d": "Pleno dominio"
-},
-{
-"t": {
-"terreno": 1
-},
-"p": "Málaga",
-"y": 2009,
-"h": "herencia",
-"d": "Pleno dominio",
-"q": "Finca de regadío",
-"s": "r"
-}
-],
-"val": [],
-"otros": [
-{
-"d": "Plan de pensiones",
-"v": 9750.0
-}
-],
-"veh": [],
-"pre": [
-{
-"d": "Crédito hipotecario de Banco Santander (50 %)",
-"y": 2005,
-"c": 338000.0,
-"p": 29570.0
-},
-{
-"d": "Crédito personal de Banco Santander (50 %)",
-"y": 2012,
-"c": 49000.0,
-"p": 40082.0
-}
-],
-"dep": {
-"d": "Tres cuentas corrientes",
-"v": 13063.0
-},
-"irpf": 36127.29
-},
-"m": {
-"dep": 13063.0,
-"inv": 9750.0,
-"deu": 69652.0,
-"inm": 4,
-"viv": 2,
-"veh": 0,
-"irpf": 36127.29
-}
-},
-{
-"f": "2014-06-04",
-"t": 1,
-"u": "https://www.senado.es/legis10/publicaciones/pdf/senado/bocg/BOCG_D_10_366_2511.PDF",
-"oi": "local",
-"o": "Senado",
-"oc": "Senado",
-"ren": [
-{
-"k": "salario",
-"d": "Secretario de Estado de Servicios Sociales e Igualdad",
-"v": 104432.51
-},
-{
-"k": "intereses",
-"d": "Rendimientos de cuentas, depósitos y activos financieros",
-"v": -2657.44
-}
-],
-"civ": "Casado",
-"reg": "Separación de bienes",
-"s": {
-"inm": [
-{
-"t": {
-"vivienda": 1
-},
-"p": "Málaga",
-"y": 1999,
-"h": "compraventa",
-"d": "Pleno dominio"
-},
-{
-"t": {
-"garaje": 1
-},
-"p": "Málaga",
-"y": 2001,
-"h": "compraventa",
-"d": "Pleno dominio"
-},
-{
-"t": {
-"vivienda": 1
-},
-"p": "Madrid",
-"y": 2005,
-"pc": 50.0,
-"h": "compraventa",
-"d": "Pleno dominio"
-},
-{
-"t": {
-"terreno": 1
-},
-"p": "Málaga",
-"y": 2009,
-"h": "herencia",
-"d": "Pleno dominio",
-"q": "Finca de regadío",
-"s": "r"
-}
-],
-"val": [],
-"otros": [
-{
-"d": "Plan de pensiones",
-"v": 9750.0
-}
-],
-"veh": [],
-"pre": [
-{
-"d": "Crédito hipotecario de Banco Santander (50 %)",
-"y": 2005,
-"c": 338000.0,
-"p": 29570.0
-},
-{
-"d": "Crédito personal de Banco Santander (50 %)",
-"y": 2012,
-"c": 49000.0,
-"p": 40082.0
-}
-],
-"dep": {
-"d": "Tres cuentas corrientes",
-"v": 13063.0
-},
-"irpf": 36127.29
-},
-"nt": "Es una corrección que solo repite dos inmuebles, el apartamento de Madrid y la finca rústica, para aclarar que la finca está en Cártama. El resto lo tomamos de la declaración del día anterior.",
-"m": {
-"dep": 13063.0,
-"inv": 9750.0,
-"deu": 69652.0,
-"inm": 4,
-"viv": 2,
-"veh": 0,
-"irpf": 36127.29
-}
-},
-{
-"f": "2015-07-07",
-"t": 0,
-"u": "https://www.senado.es/legis10/publicaciones/pdf/senado/bocg/BOCG_D_10_566_3837.PDF",
-"oi": "local",
-"o": "Senado",
-"oc": "Senado",
-"ren": [
-{
-"k": "salario",
-"d": "Secretario de Estado de Servicios Sociales e Igualdad y Partido Popular",
-"v": 41669.77
-},
-{
-"k": "intereses",
-"d": "Rendimientos de cuentas, depósitos y activos financieros",
-"v": 71.92
-}
-],
-"civ": "Casado",
-"reg": "Separación de bienes",
-"s": {
-"inm": [
-{
-"t": {
-"vivienda": 1
-},
-"p": "Málaga",
-"y": 1999,
-"h": "compraventa",
-"d": "Pleno dominio"
-},
-{
-"t": {
-"garaje": 1
-},
-"p": "Málaga",
-"y": 2001,
-"h": "compraventa",
-"d": "Pleno dominio"
-},
-{
-"t": {
-"vivienda": 1
-},
-"p": "Madrid",
-"y": 2005,
-"pc": 50.0,
-"h": "compraventa",
-"d": "Pleno dominio"
-},
-{
-"t": {
-"local": 1
-},
-"p": "Málaga",
-"y": 2014,
-"pc": 50.0,
-"h": "herencia",
-"d": "Nuda propiedad"
-},
-{
-"t": {
-"terreno": 1
-},
-"p": "Málaga",
-"l": "Cártama",
-"y": 2009,
-"h": "herencia",
-"d": "Pleno dominio",
-"q": "Finca rústica",
-"s": "r"
-},
-{
-"t": {
-"otro": 1
-},
-"p": "Málaga",
-"l": "Cártama",
-"y": 2014,
-"pc": 50.0,
-"h": "herencia",
-"d": "Nuda propiedad",
-"q": "Inmueble rústico",
-"s": "r"
-},
-{
-"t": {
-"otro": 1
-},
-"p": "Málaga",
-"l": "Cártama",
-"y": 2014,
-"pc": 50.0,
-"h": "herencia",
-"d": "Nuda propiedad",
-"q": "Industrial"
-}
-],
-"val": [],
-"otros": [
-{
-"d": "Plan de pensiones",
-"v": 11908.0
-}
-],
-"veh": [],
-"pre": [
-{
-"d": "Crédito hipotecario de Banco Santander (50 %)",
-"y": 2005,
-"c": 338000.0,
-"p": 18360.0
-},
-{
-"d": "Crédito personal de Banco Santander (50 %)",
-"y": 2012,
-"c": 49000.0,
-"p": 32241.0
-}
-],
-"dep": {
-"d": "Tres cuentas corrientes",
-"v": 8931.0
-},
-"irpf": 22640.99
-},
-"m": {
-"dep": 8931.0,
-"inv": 11908.0,
-"deu": 50601.0,
-"inm": 7,
-"viv": 2,
-"veh": 0,
-"irpf": 22640.99
-}
-},
-{
-"f": "2016-01-12",
-"t": 0,
-"u": "https://www.senado.es/legis11/publicaciones/pdf/senado/bocg/BOCG_D_11_7_285.PDF",
-"oi": "local",
-"o": "Senado",
-"oc": "Senado",
-"ren": [
-{
-"k": "intereses",
-"d": "Rendimientos de cuentas, depósitos y activos financieros",
-"v": 71.92
-}
-],
-"civ": "Casado",
-"reg": "Separación de bienes",
-"s": {
-"inm": [
-{
-"t": {
-"vivienda": 1
-},
-"p": "Málaga",
-"y": 1999,
-"h": "compraventa",
-"d": "Pleno dominio"
-},
-{
-"t": {
-"garaje": 1
-},
-"p": "Málaga",
-"y": 2001,
-"h": "compraventa",
-"d": "Pleno dominio"
-},
-{
-"t": {
-"vivienda": 1
-},
-"p": "Madrid",
-"y": 2005,
-"pc": 50.0,
-"h": "compraventa",
-"d": "Pleno dominio"
-},
-{
-"t": {
-"local": 1
-},
-"p": "Málaga",
-"y": 2014,
-"pc": 50.0,
-"h": "herencia",
-"d": "Nuda propiedad"
-},
-{
-"t": {
-"terreno": 1
-},
-"p": "Málaga",
-"l": "Cártama",
-"y": 2009,
-"h": "herencia",
-"d": "Pleno dominio",
-"q": "Finca rústica",
-"s": "r"
-},
-{
-"t": {
-"otro": 1
-},
-"p": "Málaga",
-"l": "Cártama",
-"y": 2014,
-"pc": 50.0,
-"h": "herencia",
-"d": "Nuda propiedad",
-"q": "Inmueble rústico",
-"s": "r"
-},
-{
-"t": {
-"otro": 1
-},
-"p": "Málaga",
-"l": "Cártama",
-"y": 2014,
-"pc": 50.0,
-"h": "herencia",
-"d": "Nuda propiedad",
-"q": "Industrial"
-}
-],
-"val": [],
-"otros": [
-{
-"d": "Plan de pensiones",
-"v": 12642.0
-}
-],
-"veh": [],
-"pre": [
-{
-"d": "Crédito hipotecario de Banco Santander (50 %)",
-"y": 2005,
-"c": 338000.0,
-"p": 13137.0
-},
-{
-"d": "Crédito personal de Banco Santander (50 %)",
-"y": 2012,
-"c": 49000.0,
-"p": 28788.0
-}
-],
-"dep": {
-"d": "Tres cuentas corrientes",
-"v": 12549.0
-},
-"irpf": 22640.99
-},
-"m": {
-"dep": 12549.0,
-"inv": 12642.0,
-"deu": 41925.0,
-"inm": 7,
-"viv": 2,
-"veh": 0,
-"irpf": 22640.99
-}
-},
-{
-"f": "2016-07-12",
-"t": 0,
-"u": "https://www.senado.es/legis12/publicaciones/pdf/senado/bocg/BOCG_D_12_4_264.PDF",
-"oi": "local",
-"o": "Senado",
-"oc": "Senado",
-"ren": [
-{
-"k": "intereses",
-"d": "Rendimientos de cuentas, depósitos y activos financieros",
-"v": 47.31
-}
-],
-"civ": "Casado",
-"reg": "Separación de bienes",
-"s": {
-"inm": [
-{
-"t": {
-"vivienda": 1
-},
-"p": "Málaga",
-"y": 1999,
-"h": "compraventa",
-"d": "Pleno dominio"
-},
-{
-"t": {
-"garaje": 1
-},
-"p": "Málaga",
-"y": 2001,
-"h": "compraventa",
-"d": "Pleno dominio"
-},
-{
-"t": {
-"vivienda": 1
-},
-"p": "Madrid",
-"y": 2005,
-"pc": 50.0,
-"h": "compraventa",
-"d": "Pleno dominio"
-},
-{
-"t": {
-"local": 1
-},
-"p": "Málaga",
-"y": 2014,
-"pc": 50.0,
-"h": "herencia",
-"d": "Nuda propiedad"
-},
-{
-"t": {
-"terreno": 1
-},
-"p": "Málaga",
-"l": "Cártama",
-"y": 2009,
-"h": "herencia",
-"d": "Pleno dominio",
-"q": "Finca rústica",
-"s": "r"
-},
-{
-"t": {
-"otro": 1
-},
-"p": "Málaga",
-"l": "Cártama",
-"y": 2014,
-"pc": 50.0,
-"h": "herencia",
-"d": "Nuda propiedad",
-"q": "Inmueble rústico",
-"s": "r"
-},
-{
-"t": {
-"otro": 1
-},
-"p": "Málaga",
-"l": "Cártama",
-"y": 2014,
-"pc": 50.0,
-"h": "herencia",
-"d": "Nuda propiedad",
-"q": "Industrial"
-}
-],
-"val": [],
-"otros": [
-{
-"d": "Plan de pensiones",
-"v": 13520.0
-}
-],
-"veh": [],
-"pre": [
-{
-"d": "Crédito hipotecario de Banco Santander (50 %)",
-"y": 2005,
-"c": 338000.0,
-"p": 7895.0
-},
-{
-"d": "Crédito personal de Banco Santander (50 %)",
-"y": 2012,
-"c": 49000.0,
-"p": 25276.0
-}
-],
-"dep": {
-"d": "Tres cuentas corrientes en Santander e ING",
-"v": 14289.0
-},
-"irpf": 22640.99
-},
-"m": {
-"dep": 14289.0,
-"inv": 13520.0,
-"deu": 33171.0,
-"inm": 7,
-"viv": 2,
-"veh": 0,
-"irpf": 22640.99
-}
-}
-],
 "andalucia/maria-dolores-lopez-gabarro": [
 {
 "f": "2016-01-12",
@@ -24530,238 +25499,6 @@
 "viv": 4,
 "veh": 3,
 "irpf": 415.73
-}
-}
-],
-"andalucia/antonio-sanz-cabello": [
-{
-"f": "2012-05-28",
-"t": 0,
-"u": "https://www.senado.es/legis10/publicaciones/pdf/senado/bocg/BOCG_D_10_61_495.PDF",
-"oi": "local",
-"o": "Senado",
-"oc": "Senado",
-"ren": [],
-"civ": "Casado",
-"reg": "Gananciales",
-"s": {
-"inm": [
-{
-"t": {
-"vivienda": 1
-},
-"p": "Cádiz",
-"y": 2001,
-"pc": 50.0,
-"h": "compraventa",
-"d": "Pleno dominio"
-},
-{
-"t": {
-"vivienda": 1
-},
-"p": "Cádiz",
-"y": 2003,
-"pc": 50.0,
-"h": "compraventa",
-"d": "Pleno dominio"
-},
-{
-"t": {
-"garaje": 1
-},
-"p": "Cádiz",
-"y": 2001,
-"pc": 50.0,
-"h": "compraventa",
-"d": "Pleno dominio"
-},
-{
-"t": {
-"vivienda": 1
-},
-"p": "Cádiz",
-"y": 1975,
-"pc": 16.67,
-"h": "herencia",
-"d": "Nuda propiedad"
-},
-{
-"t": {
-"vivienda": 1
-},
-"p": "Cádiz",
-"y": 1978,
-"pc": 16.67,
-"h": "herencia",
-"d": "Nuda propiedad"
-},
-{
-"t": {
-"garaje": 1
-},
-"p": "Cádiz",
-"y": 1997,
-"pc": 16.67,
-"h": "herencia",
-"d": "Nuda propiedad"
-}
-],
-"val": [],
-"otros": [],
-"veh": [
-{
-"d": "Volkswagen Sharan",
-"y": 2007
-},
-{
-"d": "Skoda Fabia",
-"y": 2010
-}
-],
-"pre": [
-{
-"d": "Préstamo hipotecario (50 %)",
-"y": 2003,
-"c": 72121.0,
-"p": 60780.78
-},
-{
-"d": "Préstamo hipotecario (50 %)",
-"y": 2001,
-"c": 60101.21,
-"p": 17150.18
-}
-],
-"dep": {
-"d": "Dos cuentas corrientes (50 %)",
-"v": 17597.06
-},
-"irpf": 14269.64
-},
-"m": {
-"dep": 17597.06,
-"inv": null,
-"deu": 77930.96,
-"inm": 6,
-"viv": 4,
-"veh": 2,
-"irpf": 14269.64
-}
-},
-{
-"f": "2018-07-05",
-"t": 0,
-"u": "https://www.senado.es/legis12/publicaciones/pdf/senado/bocg/BOCG_D_12_269_2095.PDF",
-"oi": "local",
-"o": "Senado",
-"oc": "Senado",
-"ren": [
-{
-"k": "salario",
-"d": "Delegado del Gobierno en Andalucía",
-"v": 96701.0
-}
-],
-"civ": "Casado",
-"reg": "Gananciales",
-"s": {
-"inm": [
-{
-"t": {
-"vivienda": 1
-},
-"p": "Cádiz",
-"y": 2001,
-"pc": 50.0,
-"d": "Ganancial"
-},
-{
-"t": {
-"vivienda": 1
-},
-"p": "Cádiz",
-"l": "El Puerto de Santa María",
-"y": 2003,
-"pc": 50.0,
-"d": "Ganancial"
-},
-{
-"t": {
-"garaje": 1
-},
-"p": "Cádiz",
-"y": 2001,
-"pc": 50.0,
-"d": "Ganancial"
-},
-{
-"t": {
-"garaje": 1
-},
-"p": "Cádiz",
-"l": "Jerez de la Frontera",
-"y": 1978,
-"pc": 16.67,
-"h": "herencia",
-"d": "Usufructo"
-},
-{
-"t": {
-"vivienda": 1
-},
-"p": "Cádiz",
-"l": "Jerez de la Frontera",
-"y": 1978,
-"pc": 16.67,
-"h": "herencia",
-"d": "Usufructo"
-},
-{
-"t": {
-"vivienda": 1
-},
-"p": "Cádiz",
-"y": 1972,
-"pc": 16.67,
-"h": "herencia",
-"d": "Usufructo"
-}
-],
-"val": [],
-"otros": [],
-"veh": [
-{
-"d": "Volkswagen Sharan 2.0",
-"y": 2007
-},
-{
-"d": "Skoda Fabia",
-"y": 2016
-}
-],
-"pre": [
-{
-"d": "Préstamo hipotecario de Bankinter",
-"y": 2003,
-"c": 144242.0,
-"p": 95926.0
-}
-],
-"dep": {
-"d": "Tres cuentas corrientes",
-"v": 43000.0
-},
-"irpf": 30031.0
-},
-"m": {
-"dep": 43000.0,
-"inv": null,
-"deu": 95926.0,
-"inm": 6,
-"viv": 4,
-"veh": 2,
-"irpf": 30031.0
 }
 }
 ],
@@ -25182,115 +25919,6 @@
 "viv": 0,
 "veh": 1,
 "irpf": 11089.01
-}
-}
-],
-"andalucia/maria-jesus-montero-cuadrado": [
-{
-"f": "2026-07-27",
-"t": 0,
-"u": "https://www.senado.es/legis15/publicaciones/pdf/senado/bocg/BOCG_D_15_447_3755.PDF",
-"oi": "local",
-"o": "Senado",
-"oc": "Senado",
-"ren": [
-{
-"k": "salario",
-"d": "Salario bruto de un mes como portavoz socialista en el Parlamento de Andalucía",
-"v": 5070.86
-},
-{
-"k": "otras",
-"d": "Alquiler de un local, al año",
-"v": 4500.0
-}
-],
-"civ": "Casada",
-"reg": "Gananciales",
-"s": {
-"inm": [
-{
-"t": {
-"vivienda": 1
-},
-"p": "Sevilla",
-"y": 2006,
-"pc": 50.0,
-"h": "compraventa",
-"d": "Pleno dominio"
-},
-{
-"t": {
-"local": 1
-},
-"p": "Sevilla",
-"y": 2004,
-"pc": 50.0,
-"h": "compraventa",
-"d": "Pleno dominio"
-},
-{
-"t": {
-"vivienda": 1
-},
-"p": "Sevilla",
-"y": 2004,
-"pc": 50.0,
-"h": "compraventa",
-"d": "Pleno dominio"
-},
-{
-"t": {
-"vivienda": 1
-},
-"p": "Sevilla",
-"y": 2004,
-"pc": 50.0,
-"h": "compraventa",
-"d": "Pleno dominio"
-},
-{
-"t": {
-"garaje": 1
-},
-"p": "Sevilla",
-"y": 2006,
-"pc": 50.0,
-"h": "compraventa",
-"d": "Pleno dominio"
-}
-],
-"val": [],
-"otros": [],
-"veh": [],
-"pre": [
-{
-"d": "Hipoteca",
-"y": 2004,
-"c": 88808.0,
-"p": 31214.04
-},
-{
-"d": "Hipoteca",
-"y": 2006,
-"c": 240000.0,
-"p": 39714.48
-}
-],
-"dep": {
-"d": "Cuentas bancarias",
-"v": 93946.0
-},
-"irpf": 31134.09
-},
-"m": {
-"dep": 93946.0,
-"inv": null,
-"deu": 70928.52,
-"inm": 5,
-"viv": 3,
-"veh": 0,
-"irpf": 31134.09
 }
 }
 ],
