@@ -1,0 +1,456 @@
+// Asamblea Regional de Murcia, XI legislatura. Leída a mano la declaración más reciente de cada uno (y las modificaciones). Todas van a la ficha oficial: los formularios llevan datos de familiares, matrículas o el DNI de la firma.
+=Asamblea Regional de Murcia, XI legislatura|Región de Murcia||https://www.asambleamurcia.es/diputados?leg=11
+@antonia-abenza-campuzano
+#2023-06-13|0|https://www.asambleamurcia.es/diputado/11001/antonia-abenza-campuzano|Soltera||35324.26
+I v;Murcia:Lorquí;2022;;;pleno dominio;;;77000
+I g;Murcia:Lorquí;2022;;;pleno dominio;;;5000
+C Cuenta en Banco Sabadell=27000
+V 2021;Ford Puma
+P Hipoteca de Banco Sabadell;2022;60000;47933.94
+@carlos-albaladejo-alarcon
+#2023-06-12|0|https://www.asambleamurcia.es/diputado/11002/carlos-albaladejo-alarcon|Soltero||10125
+R i Intereses=2.47
+R o Alquiler de una vivienda=6600
+I v;Murcia:San Javier;2005;;;pleno dominio;Vivienda habitual;;66062.08
+I v;Murcia:San Javier;2021;;;pleno dominio;;;51101.74
+I v;Murcia:San Javier;2019;;;nuda propiedad;;;86699.35
+I t;Murcia:San Javier;2019;;;nuda propiedad;;;65077.35
+C Cuentas en ING y Banco Sabadell=14040
+V 2015;Scooter Piaggio
+P Hipoteca de la vivienda habitual;2021;95000;85291.05
+@jose-angel-antelo-paredes
+#2023-06-13|0|https://www.asambleamurcia.es/diputado/11003/jose-angel-antelo-paredes|Casado|Gananciales|28308.89
+R s Trabajo=100773.73
+R i Capital mobiliario=227.13
+R o Alquileres, ya descontados los gastos=4246.96
+I v;Murcia:Molina de Segura;2020;;;;;;144168.97
+I v;A Coruña:Santiago de Compostela;2015;;;;;;86767.9
+I v;A Coruña:Santiago de Compostela;2008;;;;;;100975.48
+I v;A Coruña:Santiago de Compostela;2019;;;;;;104587
+I g;A Coruña:Santiago de Compostela;2011;;;;;;8785.06
+I g;A Coruña:Santiago de Compostela;2011;;;;;;8157.9
+I g;A Coruña:Santiago de Compostela;2013;;;;;;5426.59
+C Varias cuentas=30000
+A Derecho de cobro sobre un terreno urbano=650000
+A Mutualidad de Deportistas Profesionales=200000
+A Plan de pensiones=55000
+V 2009;BMW Serie 3 Coupé
+P Deutsche Bank;2008;231200;141162
+P Banco Sabadell;2020;381209.23;373282.13
+P Banco Sabadell;2021;40000;34290.23
+@ignacio-arcas-cuartero
+#2024-02-29|0|https://www.asambleamurcia.es/diputado/11004/ignacio-arcas-cuartero-0|Soltero||0
+R d Dividendos=15.04
+I v;Murcia:Puerto Lumbreras;2024;;;;;;64595.63
+C Cuentas en Banco Santander y Openbank=5000
+A Acciones de un banco=3000
+V 2022;Moto Puch Minicross
+V 2022;Barco Phantom 20 (lancha)
+V 2019;Moto Kymco XCT 300
+V 2019;Moto Kawasaki 250 KLX
+@jesus-cano-molina
+#2023-06-12|0|https://www.asambleamurcia.es/diputado/11005/jesus-cano-molina|Casado|Separación de bienes|10095.52
+I v+g;Murcia:Blanca;2003;;;pleno dominio;;;47407.99
+C Cuentas de ahorro=1304.68
+A Acciones de Banco Santander=87.94
+A Aportaciones a Cajamar=1647
+A Plan de pensiones=2178.73
+P Hipotecas y préstamos;;;135210.16
+#2024-12-13|1|https://www.asambleamurcia.es/diputado/11005/jesus-cano-molina|Casado|Separación de bienes|
+I v+g;Murcia:Blanca;2003;;;pleno dominio;;;47407.99
+I v;Murcia:Blanca;2024;;;pleno dominio;Ático;;46988.04
+C Cuentas bancarias=2611.51
+A Acciones de Banco Santander=87.94
+A Aportaciones a Cajamar=1647
+A Plan de pensiones=3569.16
+P Hipotecas y préstamos;;;132809.76
+N En la modificación de 2024 solo pone lo que cambió. Lo demás se copia de la de 2023
+@josefa-carreno-arias
+#2023-09-18|0|https://www.asambleamurcia.es/diputado/11113/josefa-carreno-arias-0|Casada|Separación de bienes|18861.29
+R o Alquileres=2464.08
+I v;Murcia:Cehegín;2014;;;;Piso;;29937.68
+I v;Murcia:Cehegín;2017;;;;Piso;;29937.68
+I v;Murcia:Cehegín;2021;50;;;Piso;;29937.68
+I v;Murcia:Cehegín;2021;50;;;Piso;;57781.85
+I g;Murcia:Cehegín;2021;50;;;;;1605.67
+I g;Murcia:Cehegín;2021;50;;;;;1739.47
+I g;Murcia:Cehegín;2016;;;;;;2522.2
+I l;Murcia:Cehegín;2012;;;;Bajo comercial;;62664.4
+I r;Murcia:Cehegín;2021;8.614;;;;r;18381.14
+C Cuentas corrientes=125906.03
+A Plan de pensiones=5720.6
+V 2015;Kia Sportage
+V 2018;Kia Sorento
+P Hipoteca de CaixaBank;2012;104490;54519.3
+P Hipoteca de CaixaBank;2017;40000;17134.37
+P Préstamo personal de CaixaBank;2012;966000;54028.77
+P Préstamo ICO con aval;2021;110000;80504.72
+N En cuatro inmuebles que tiene a medias puso solo su mitad del valor. Aquí se pone el valor entero y se cuenta la mitad
+@maria-luisa-casajus-galvache
+#2023-06-08|0|https://www.asambleamurcia.es/diputado/11007/maria-luisa-casajus-galvache|Casada|Gananciales|6026.03
+R s Sueldo=57611.8
+I v;Murcia:San Javier;2008;50;;pleno dominio;Es de dos dueños;;104435.81
+C Cuentas corrientes y planes de pensiones=5069.83
+V 2010;Peugeot 3008
+V 2016;Peugeot 2008
+P Préstamo hipotecario;2008;243000;166262.69
+@alfonso-fernando-ceron-morales
+#2023-09-17|0|https://www.asambleamurcia.es/diputado/11111/alfonso-fernando-ceron-morales-0|Casado|Gananciales|9036.63
+R s Empleado del Grupo Fuertes=45120.84
+I v;Murcia:Alhama de Murcia;2002;100;;;Piso de 90 m²;;53031.49
+I l;Murcia:Alhama de Murcia;2002;100;;;Bajo de 30 m²;;12062.31
+C Dinero en cuentas=3500
+A Plan de pensiones de CaixaBank=12630.25
+V 2007;Honda Accord
+V 2018;Nissan Qashqai
+V 2016;Moto Honda Forza
+V ;Bicicleta de carretera Giant TCR;3400
+V ;Bicicleta de montaña Berria Mako;3000
+P Hipoteca de CaixaBank;2022;88000;84467.72
+@maria-del-carmen-fernandez-sanchez
+#2023-06-10|0|https://www.asambleamurcia.es/diputado/11010/maria-del-carmen-fernandez-sanchez-0|Casada|Separación de bienes|8854.14
+R o Alquiler de una vivienda=4800
+I v;Murcia:Murcia;1995;;;pleno dominio;;;55843.13
+I g;Murcia:Murcia;1995;;;pleno dominio;;;14166.83
+I g;Murcia:Cartagena;2013;;;pleno dominio;;;9082.97
+C Cuentas en ING, Banco Sabadell y CaixaBank=44367.86
+A Plan de pensiones de CaixaBank=972.39
+A Microcrédito que hizo al PSOE=5000
+V 2022;BMW X2
+P Hipoteca de CaixaBank;2008;60000;18015.16
+P Préstamos de ING;2022;18000;16054.84
+P Préstamos de Banco Sabadell;2022;36647.24;34482.08
+@alberto-garre-lopez
+#2023-06-13|0|https://www.asambleamurcia.es/diputado/11011/alberto-garre-lopez|Casado|Gananciales|3461.5
+R s Pensión de la Seguridad Social, al mes=1550.65
+R s Complemento del Congreso, al mes=726.55
+R s Mutualidad de la Abogacía, al mes=618.59
+R i Depósito en BBVA, al mes=200
+I v;Murcia:San Javier;1985;;compra;;En Santiago de la Ribera, 74 m²;;90000
+I v;Murcia:Murcia;1998;;compra;;128 m²;;200000
+I r+v;Murcia;1985;;herencia;;Finca de 20.000 m² con una casa de 120 m²;r;150000
+C Cuenta en CaixaBank=33000
+V 2005;Audi A6
+P Préstamo de CaixaBank;1999;186253;11759
+@dolores-jara-andujar
+#2023-06-12|0|https://www.asambleamurcia.es/diputado/11013/dolores-jara-andujar|Casada|Gananciales|9093.23
+I v;Murcia:La Manga;2006;50;;gananciales;Apartamento de 60 m²
+I g*2;Murcia:La Manga;2006;50;;gananciales
+I v;Murcia:Murcia;1998;50;;gananciales;Vivienda habitual de 320 m²
+I r;Murcia:Murcia;2002;50;;gananciales;Tiene un 0,443 por ciento de una parcela. No pone el valor
+C Cuentas en Banco Sabadell y CaixaBank=12262
+A Seguro de ahorro de Banco Sabadell=11224.25
+V 2019;Toyota Auris híbrido
+V 2004;Volkswagen Touran
+P Préstamo de la vivienda, Banco Sabadell;1998;225000;24920.85
+N En el valor de los inmuebles puso la referencia catastral. Se usa el valor medio de la provincia
+@antonio-landaburu-clares
+#2023-06-12|0|https://www.asambleamurcia.es/diputado/11014/antonio-landaburu-clares|Soltero||-106.67
+C Cuenta en BBVA=298.65
+@fernando-lopez-miras
+#2023-06-12|0|https://www.asambleamurcia.es/diputado/11015/fernando-lopez-miras|Soltero||21566.02
+R s Sueldo=75670
+R d Dividendos de Bankinter=127
+I v;Murcia:Águilas;;;;nuda propiedad;;;79325.98
+I g;Murcia:Águilas;;;;nuda propiedad;;;3850.83
+C Cuenta en Bankinter=74904.08
+A 364 acciones de Bankinter=2355.81
+V 2010;SsangYong
+@santiago-arsenio-lopez-noguera
+#2023-06-07|0|https://www.asambleamurcia.es/diputado/11016/santiago-arsenio-lopez-noguera-0|Casado|Separación de bienes|6756.5
+R s Allianz Seguros=65230.6
+I g;Murcia:Cartagena;2000;50;;;Almacén y aparcamiento;;5795.06
+I g;Murcia:Cartagena;2000;50;;;Almacén y aparcamiento;;4880.04
+I g;Murcia:Cartagena;2000;50;;;Almacén y aparcamiento;;1194.86
+C Cuenta en CaixaBank=23628.96
+A Plan de pensiones de Allianz=44483.92
+V 2017;Mercedes Clase C
+@virginia-lopo-morales
+#2024-03-08|0|https://www.asambleamurcia.es/diputado/11017/virginia-lopo-morales-0|Separada|Separación de bienes|0
+I l;Murcia:Yecla;2005;;;;Despacho profesional;;53266.96
+C Cuentas en CaixaBank y Banco Sabadell=6961.36
+V 2023;Toyota C-HR
+P Préstamo hipotecario;2003;71617.34;17108.07
+@luz-marina-lorenzo-gea
+#2023-06-12|0|https://www.asambleamurcia.es/diputado/11018/luz-marina-lorenzo-gea|Casada|Gananciales|7489.36
+R s Concejala de Alcantarilla=42000
+I v;Murcia:Alcantarilla;2001;50;;pleno dominio;Piso;;86431.55
+I g;Murcia:Alcantarilla;2001;50;;pleno dominio;;;9887.02
+I t;Murcia:Alcantarilla;2001;50;;pleno dominio;;;1229.48
+I t;Murcia:Alcantarilla;2001;50;;pleno dominio;;;1229.48
+I g;Murcia:Alcantarilla;2001;50;;pleno dominio;;;8365.94
+C Cuentas en CaixaBank y Banco Santander (50 %)=3067.33
+A Fondos de Banco Santander (50 %)=72244.44
+A Seguros de ahorro (50 %)=8992.69
+V 2020;Hyundai Tucson
+@maria-marin-martinez
+#2024-01-29|0|https://www.asambleamurcia.es/diputado/11021/maria-marin-martinez|Casada||-418.85
+I v;Murcia:Cartagena;2023;;;pleno dominio;;;80718.3
+C Dinero en cuentas=10720.59
+P Préstamo de la vivienda, Caja Rural Central;2023;75000;73403.66
+@ruben-martinez-alpanez
+#2023-09-28|0|https://www.asambleamurcia.es/diputado/11022/ruben-martinez-alpanez|Casado|Gananciales|6020.61
+R i Capital mobiliario=345.16
+I r;Murcia:Murcia;2023;;;;;;81339
+I g;Murcia:Murcia;2022;;;;Es una concesión administrativa;;14464.39
+C Varias cuentas=5927.82
+A Fondo Cobas Iberia=3435.18
+A Fondo Cobas Grandes Compañías=4679.8
+A Plan de inversión de EVO=7850.06
+A Plan de pensiones de Abanca=12299.72
+A Plan de ahorro de Nationale-Nederlanden=2171.57
+A Fiare Banca Ética=3000
+A Acciones de Qorvo, Kopin y Nasdaq=841.2
+V 2015;Moto Piaggio Beverly 300
+P Préstamo de Abanca;2009;170000;112343.44
+@alfonso-martinez-banos
+#2023-12-11|0|https://www.asambleamurcia.es/diputado/11023/alfonso-martinez-banos-0|||
+I r;Murcia:Totana;;20;;;;;222
+I v;Murcia:Totana;1981;20;;;;;5370
+C Cuenta en CaixaBank=1833.1
+A Bañazsan SL=2404
+V 2022;Hyundai Kona
+@virginia-martinez-garcia
+#2023-06-06|0|https://www.asambleamurcia.es/diputado/11024/virginia-martinez-garcia|||
+I v;Murcia:San Javier;2017;50;;;;;117510
+C Cuenta en Cajamar=4011.54
+V 2021;Renault Mégane
+@visitacion-martinez-martinez
+#2023-12-12|0|https://www.asambleamurcia.es/diputado/11025/visitacion-martinez-martinez|Casada|Separación de bienes|11130.22
+R s Sueldo de 2022=52983.22
+I r;Murcia:San Pedro del Pinatar;2017;50;;;Terreno urbano;;101850
+C Tres cuentas y un depósito en Cajamar y CaixaBank, solo su parte=57867.5
+A Tres aportaciones a Cajamar=183
+P Préstamo con garantía hipotecaria;;250000;25000
+@antonio-martinez-nieto
+#2023-06-13|0|https://www.asambleamurcia.es/diputado/11026/antonio-martinez-nieto|Casado|Gananciales|18704.61
+R s Trabajo=67439.78
+R i Capital mobiliario=1709.22
+I v;Murcia:Murcia;1997;50;;pleno dominio;Vivienda habitual;;77316.56
+I v;Alicante:Orihuela;2014;50;;pleno dominio;Apartamento en Campoamor;;17977.02
+I v;Alicante:Orihuela;2018;50;;pleno dominio;Apartamento en Campoamor;;14591.2
+I r;Jaén:Santiago de la Espada;2020;6.67;;;Solar;;1574.77
+C Dinero en cuentas=35000
+A Acciones y fondos=425000
+V 2006;BMW X3
+V 2012;Ford Fusion
+@antonio-martinez-pastor
+#2023-06-09|0|https://www.asambleamurcia.es/diputado/11027/antonio-martinez-pastor|Casado|Separación de bienes|29290.77
+R s Colegio de Médicos=4754.37
+R s Universidad Católica San Antonio=1592.83
+R s Cursos y conferencias=6218
+R o Alquiler de una vivienda=6750
+I v;Murcia:Murcia;2011;;;pleno dominio;Vivienda habitual;;139885.91
+I v;Murcia:Murcia;2021;;;pleno dominio;;;83514.06
+I g;Murcia:Murcia;2021;;;pleno dominio;;;9098.86
+I v;Murcia:Murcia;2018;12.5;;nuda propiedad;;;109430.17
+I g;Murcia:Murcia;2018;12.5;;nuda propiedad;;;6998.79
+I v;Murcia:Mazarrón;2023;;;pleno dominio;;;69494.87
+C Cuentas en Bankinter y Banco Sabadell=15206
+V 2022;Volvo XC40
+P Hipoteca de Unicaja;2011;70000;27739.77
+P Préstamo del coche;2022;17000;16462.23
+P Hipoteca de Bankinter;2023;55000;54576
+@maria-dolores-martinez-pay
+#2023-09-04|0|https://www.asambleamurcia.es/diputado/11046/maria-dolores-martinez-pay|Casada|Gananciales|12836.74
+R o Alquiler de una vivienda=2330
+I v;Murcia:San Pedro del Pinatar;2009;50;;;;;49061.88
+I v;Murcia:Murcia;2010;50;;;;;45444.43
+I v;Murcia:Murcia;1992;50;;;Piso;;34476.77
+I l;Murcia:Molina de Segura;2005;50;;;;;17348.11
+I v;Murcia:Molina de Segura;2003;50;;;Piso;;48852.35
+I g;Murcia:Molina de Segura;2003;50;;;;;3976.45
+I g;Murcia:Molina de Segura;2004;50;;;;;3976.45
+C Cuentas en CaixaBank y Cajamar=102111.91
+A Plan de pensiones de CaixaBank=5385.72
+A Plan de pensiones de la Comunidad=929.19
+V 2020;Mercedes 220
+@victor-martinez-carrasco-guzman
+#2023-06-08|0|https://www.asambleamurcia.es/diputado/11028/victor-martinez-carrasco-guzman|Casado|Gananciales|
+I v;Murcia:Caravaca de la Cruz;2006;;;pleno dominio;;;96651.78
+I g;Murcia:Caravaca de la Cruz;2006;;;pleno dominio;;;9643.29
+C Cuenta en CaixaBank=1855
+V 2007;Nissan Micra
+V 2007;Renault Espace
+P Hipoteca de CaixaBank;2006;149500;73502.63
+#2023-07-05|1|https://www.asambleamurcia.es/diputado/11028/victor-martinez-carrasco-guzman|Casado|Gananciales|
+=
+V 2023;Renault Captur
+N Es una modificación para añadir un coche. Lo demás se copia de la de junio
+@miguel-angel-miralles-gonzalez-conde
+#2023-06-12|0|https://www.asambleamurcia.es/diputado/11029/miguel-angel-miralles-gonzalez-conde|Casado|Gananciales|-1464.52
+I v;Murcia:Murcia;1987;50;;pleno dominio;Vivienda habitual;;70612.68
+I g;Murcia:Murcia;1991;50;;pleno dominio;;;4632.42
+I v;Murcia:Murcia;2003;33;;nuda propiedad;Apartamento;;12798.67
+C Dos cuentas corrientes (50 %)=5856.2
+V 2021;BMW X1
+V 2022;Mercedes Clase A
+P Préstamo hipotecario;2003;165700;68327.08
+#2023-07-10|1|https://www.asambleamurcia.es/diputado/11029/miguel-angel-miralles-gonzalez-conde|Casado|Gananciales|
+R o Venta de un apartamento, su parte=12750
+I v;Murcia:Murcia;1987;50;;pleno dominio;Vivienda habitual;;70612.68
+I g;Murcia:Murcia;1991;50;;pleno dominio;;;4632.42
+C Dos cuentas corrientes (50 %)=5856.2
+V 2021;BMW X1
+V 2022;Mercedes Clase A
+P Préstamo hipotecario;2003;165700;68327.08
+N Es una modificación para avisar de que vendió el apartamento. Lo demás se copia de la de junio
+@fernando-moreno-garcia
+#2024-04-10|0|https://www.asambleamurcia.es/diputado/11030/fernando-moreno-garcia|Casado|Gananciales|
+I v;Murcia:Mula;2023;50;;;Vivienda en un terreno de regadío de 6.889 m²;r;90000
+C Cuenta en Caja Rural Central=16123
+V 2019;Lexus NX 300h
+P Hipoteca de Caja Rural;2023;119706;116438
+@maria-del-carmen-pelegrin-garcia
+#2023-09-18|0|https://www.asambleamurcia.es/diputado/11109/maria-del-carmen-pelegrin-garcia-0|Casada|Gananciales|17105.03
+I v;Murcia:Murcia;1996;;compra;;;;72000
+I v;Murcia:San Pedro del Pinatar;1986;;herencia;;;;90000
+C Cuentas en CaixaBank=50000
+A Plan de pensiones de CaixaBank=13000
+P Hipoteca de CaixaBank;1996;187000;62000
+P Préstamo de Cetelem;2022;12500;10400
+@maria-luisa-ramon-merono
+#2023-09-04|0|https://www.asambleamurcia.es/diputado/11047/maria-luisa-ramon-merono-0|Casada|Separación de bienes|10634.94
+I v;Murcia:Torre-Pacheco;2019;100;;;Vivienda unifamiliar;;129844.65
+I t;Murcia:Torre-Pacheco;2019;100;;;;;996.01
+I g;Murcia:Torre-Pacheco;2019;100;;;;;2360.05
+I r;Murcia:Torre-Pacheco;2017;100;;;Solar;;103505.68
+I l;Murcia:Torre-Pacheco;2019;50;;;Bajo comercial;;82538.75
+I t;Murcia:Torre-Pacheco;2019;50;;;;;24052.2
+C Cuenta corriente=13200
+A Seguro de vida y ahorro de Previsión Sanitaria=14939.81
+A Fondo de inversión de Previsión Sanitaria=2611.15
+A Plan de ahorro de Banco Sabadell=34172
+P Préstamo personal de Banco Sabadell;2018;60852.1;24314.49
+N Usa un Audi Q5 de alquiler (renting)
+@maria-de-los-angeles-roman-blaya
+#2023-09-18|0|https://www.asambleamurcia.es/diputado/11110/maria-de-los-angeles-roman-blaya-0|Casada|Separación de bienes|
+I v;Murcia:Mazarrón;2003;50;;;Piso;;70000
+I g;Murcia:Mazarrón;2003;50;;;;;5000
+I g;Murcia:Mazarrón;2005;50;;;;;5000
+V ;Fiat Cinquecento
+V ;Fiat Doblò
+!cuentas
+@maria-jose-ruiz-diaz
+#2023-06-13|0|https://www.asambleamurcia.es/diputado/11034/maria-jose-ruiz-diaz|Soltera||
+C Cuentas corrientes=7044.48
+@sonia-ruiz-escribano
+#2023-09-17|0|https://www.asambleamurcia.es/diputado/11112/sonia-ruiz-escribano-0|Soltera||6052
+I v;Murcia:Cartagena;2007;;;;Vivienda habitual;;37742.74
+C Dos cuentas corrientes=161
+A Fondos de inversión=39000
+A Cartera de inversión=140000
+V 2022;Mercedes Clase C
+P Préstamo personal;2016;10000;2320
+P Hipoteca de la vivienda habitual;2007;180000;102508.68
+P Préstamo personal;2023;10000;9932
+@maria-del-carmen-ruiz-jodar
+#2023-06-06|0|https://www.asambleamurcia.es/diputado/11035/maria-del-carmen-ruiz-jodar|Casada|Gananciales|15643.07
+R s Secretaria primera de la Asamblea=63473.76
+I v;Murcia:Lorca;2010;50;;;Vivienda unifamiliar en suelo rústico;r;52132.59
+C Cuenta compartida=1787.33
+@pascual-salvador-hernandez
+#2023-06-12|0|https://www.asambleamurcia.es/diputado/11036/pascual-salvador-hernandez|Casado|Gananciales|1466.88
+I v;Murcia:Murcia;2003;;;pleno dominio;Piso;;124942.31
+I g;Murcia:Murcia;2003;;;pleno dominio;;;9454.66
+I v;Murcia:Mazarrón;2013;;;pleno dominio;Piso;;52692.6
+I g;Murcia:Mazarrón;2013;;;pleno dominio;;;4310.81
+C Cuentas en Targobank y CaixaBank y un plan de pensiones=95238.63
+A Participación en Hernasal SL=
+V 2018;Moto Kymco 125 de 2006
+N Usa dos coches que son de una empresa: un Kia Sportage y un Seat Córdoba
+@maria-magdalena-sanchez-blesa
+#2024-09-06|0|https://www.asambleamurcia.es/diputado/11037/maria-magdalena-sanchez-blesa|Casada|Separación de bienes|
+R s Asamblea Regional=47514.54
+R i Intereses=0.21
+R o Edición de libros=358.23
+I v;Murcia:Alhama de Murcia;2024;;;pleno dominio;Vivienda rural en Gebas;;45000
+A Moriana Films SL, sin actividad=1000
+V ;Peugeot 5008
+P Préstamo de Cajamar;2021;87000;74025.45
+P Préstamo de un seguro de vida, Cajamar;2021;8044.65;6048.79
+P Préstamo personal de Cajamar;2020;10800;278.65
+P Póliza de Cajamar;;;6000
+P Hipoteca de Cajamar;2024;90000;89766.97
+P Préstamo para los gastos de la hipoteca, Cajamar;2024;15500;15177.08
+!cuentas
+@maria-soledad-sanchez-jodar
+#2023-06-12|0|https://www.asambleamurcia.es/diputado/11038/maria-soledad-sanchez-jodar|Casada|Gananciales|13412.15
+I v;Murcia:Lorca;2001;50;;;;;12394.8
+I v;Murcia:Lorca;2002;50
+I v;Murcia:Lorca;2005;50;;;;;17159.87
+I v;Murcia:Águilas;2019;50;;;;;33196.63
+I r;Murcia:Lorca;1989;50;herencia;;;r
+C Cuentas en CaixaBank=23711
+A La mayoría de una empresa sin actividad desde 2015=
+P Hipoteca (50 %);2001;81000;19746
+P Hipoteca (50 %);2005;113000;51734
+P Hipoteca (50 %);2019;71000;52649
+@maria-eugenia-sanchez-perez
+#2023-09-26|0|https://www.asambleamurcia.es/diputado/11040/maria-eugenia-sanchez-perez|Casada|Separación de bienes|1031
+I v+g;Murcia:Murcia;2022;;;;Es de varios dueños y no dice qué parte tiene;;663384.19
+I r;Murcia;;25;;;Solar;;4111.75
+C Cuenta corriente=60173.83
+A Acciones de Banco Santander=3.2
+P Préstamo hipotecario;2022;450000;439523.61
+N El piso es de varios dueños y no dice qué parte tiene. Se cuentan enteros el piso y su hipoteca
+@isabel-maria-sanchez-ruiz
+#2023-06-12|0|https://www.asambleamurcia.es/diputado/11041/isabel-maria-sanchez-ruiz|Soltera||
+I v;Murcia:Totana;2021;50;;;Vivienda habitual;;64501.1
+I l;Murcia:Totana;2007;50;;;Bajo comercial;;28476.26
+I r;Murcia:Totana;2001;;;;Finca de cultivo;r;5051.83
+P Préstamo;2007;100000;68245.35
+P Préstamo;2019;20000;6474.21
+N Tiene tres cuentas, pero no pone cuánto hay
+!cuentas
+@ramon-sanchez-parra-servet
+#2023-06-06|0|https://www.asambleamurcia.es/diputado/11039/ramon-sanchez-parra-servet|Casado|Separación de bienes|
+R s Sueldo=47883.32
+I v;Murcia:Murcia;1990;;compra;pleno dominio;;;68318.32
+C Cuenta corriente y depósito a plazo=103480
+V 2022;BMW X2
+P Préstamo de Banco Sabadell;2022;14000;12779.08
+@joaquin-segado-martinez
+#2023-06-12|0|https://www.asambleamurcia.es/diputado/11042/joaquin-segado-martinez-0|Casado|Gananciales|14976.02
+I v;Murcia:Cartagena;2010;;;pleno dominio;Piso;;101322
+C Cuentas, depósitos y plan de pensiones en Banco Santander=56811.07
+V 2022;Toyota Highlander
+P Hipoteca de Banco Santander;2010;180000;138000
+#2026-07-01~verano de 2026|1|https://www.asambleamurcia.es/diputado/11042/joaquin-segado-martinez-0|Casado|Gananciales|
+I v;Murcia:Cartagena;2026;;;pleno dominio;Casa;;370570.45
+C Cuentas en Cajamar y Banco Santander=36000
+V 2022;Toyota Highlander
+P Hipoteca de Cajamar;2026;245000;245000
+N Es una modificación por la compra de una casa. No dice si todavía tiene el piso y la hipoteca de 2010, y aquí no se cuentan
+@manuel-sevilla-nicolas
+#2023-06-13|0|https://www.asambleamurcia.es/diputado/11043/manuel-sevilla-nicolas|Casado|Gananciales|9506.29
+I v;Murcia:Los Alcázares;2009;100;;;;;100404
+I g;Murcia:Murcia;2009;100;;;;;7670.48
+I r;Murcia:Los Alcázares;2021;42.823;;;Parcela urbana;;739042
+C Dinero en cuentas=7000
+V 2018;Citroën Berlingo
+V 2022;Mercedes Sprinter
+P Hipoteca de la vivienda;2009;280000;110000
+P Ampliación de la hipoteca, CaixaBank;2021;50000;37000
+P Préstamo familiar;2021;85000;26500
+#2026-10-20|1|https://www.asambleamurcia.es/diputado/11043/manuel-sevilla-nicolas|Casado|Gananciales|11455.17
+I v;Murcia:Los Alcázares;2009;100;;;;;100404
+I g;Murcia:Murcia;2009;100;;;;;7670.48
+I r;Murcia:Los Alcázares;2021;42.823;;;Parcela urbana;;319276
+I v;Murcia:Murcia;2026;100;;;;;27729
+C Cuentas en CaixaBank, Caja Rural Central y Eurocaja Rural=230000
+V 2017;Moto Piaggio Liberty
+V 2018;Citroën Berlingo
+V 2022;Mercedes Sprinter
+V 2025;Tesla Model Y
+V 2026;Tesla Model 3
+V 2015;Barco Bayliner 160 Element Sport
+P Hipoteca de la vivienda;2009;280000;74000
+P Préstamo personal de CaixaBank;2025;30000;27000
+@juan-andres-torres-escarabajal
+#2023-06-13|0|https://www.asambleamurcia.es/diputado/11044/juan-andres-torres-escarabajal|Soltero||5917.49
+I v;Murcia:Águilas;2021;50;;pleno dominio;Piso, vivienda habitual;;61352.91
+C Cuenta en Ibercaja=699.19
+V 2019;Alfa Romeo Giulietta
+P Préstamo del coche, BBVA;2019;9800;4445.79
+P Hipoteca de Ibercaja;2021;75000;71396.45
