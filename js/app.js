@@ -351,7 +351,7 @@ function inmuebles() {
   const T = {}, P = {}, H = {}; let n = 0, parte = 0, conPc = 0;
   D.forEach(r => ult(r).s.inm.forEach(x => { let k = 0; for (const t in x.t) { T[t] = (T[t] || 0) + x.t[t]; k += x.t[t]; } n += k; if (x.p) P[x.p] = (P[x.p] || 0) + k; if (x.h) H[x.h] = (H[x.h] || 0) + 1; if (x.pc) { conPc++; if (x.pc < 100) parte++; } }));
   const top = Object.entries(P).filter(([p]) => p !== 'Extranjero').sort((a, b) => b[1] - a[1]), mx = top[0]?.[1], hs = Object.entries(H).sort((a, b) => b[1] - a[1]), hx = hs[0]?.[1], hay = Object.values(H).reduce((a, b) => a + b, 0) > n * .3;
-  const NH = { compra: 'Comprados', herencia: 'Heredados', 'donación': 'Donados', 'autoconstrucción': 'Construidos por ellos' };
+  const NH = { compra: 'Comprados', herencia: 'Heredados', 'donación': 'Donados', 'autoconstrucción': 'Construidos por ellos', 'compra y herencia': 'Parte comprada y parte heredada' };
   const barras = L => `<div class="bars">${L.map(([k, v, m]) => `<div><span class="k">${k}</span><span><span class="t" style="display:block;width:${v / m * 100}%"></span></span><span class="q">${nf.format(v)}</span></div>`).join('')}</div>`;
   pinta('inmuebles', 'Inmuebles', `<h1>${nf.format(n)} casas, garajes, locales y fincas</h1><p class="lead">Lo que suman los ${D.length} diputados en su última declaración. ${parte / conPc > .5 ? 'Muchos son solo una parte: en' : 'Algunos son solo una parte: en'} ${Math.round(parte / conPc * 100)} de cada 100 casos en que indican el porcentaje, no son dueños del todo.</p>
   <section><div class="types">${['vivienda', 'garaje', 'trastero', 'local', 'terreno', 'otro'].map(t => `<div>${ico(t)}<b>${nf.format(T[t] || 0)}</b><span>${TIPO[t][1]}</span></div>`).join('')}</div></section>

@@ -276,7 +276,7 @@ I v+g+t;Cuenca:Cuenca;1999;50;compra;;Piso de 136 m² con garaje y trastero
 I v+g+t;Cuenca:Cuenca;2011;50;compra;;Piso de 100 m² con garaje y trastero
 I g;Cuenca:San Lorenzo de la Parrilla;1995;100;herencia
 I r;Cuenca:San Lorenzo de la Parrilla;1995;100;herencia
-I v;Cuenca:Arcas del Villar;2022;50;autopromoción;;Chalé de 268 m²
+I v;Cuenca:Arcas del Villar;2022;50;autoconstrucción;;Chalé de 268 m²
 C Cuentas en cuatro bancos=11179.45
 A Acciones de Telefónica, Bankinter, Repsol y Santander=2722.87
 A Fondos cotizados y cartera de MyInvestor=14051.18

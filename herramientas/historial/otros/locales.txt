@@ -232,7 +232,7 @@ P Hipoteca (50 %);;;99739.08
 I v;Cádiz:Rota;2010;50;compra;;Piso de 65 m²
 I g+t;Cádiz:Rota;2011;100;compra
 I v;Cádiz:Rota;2011;50;compra;;Piso de 65 m²
-I v;Cádiz:Rota;2013;50;autopromoción;;Viviendas de una promotora suya, unos 400 m²;s
+I v;Cádiz:Rota;2013;50;autoconstrucción;;Viviendas de una promotora suya, unos 400 m²;s
 C Cuentas corrientes y plazo fijo=76395
 V 2023;Audi A1 de renting
 P Hipoteca (50 %);;;88649
