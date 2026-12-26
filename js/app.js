@@ -113,6 +113,14 @@ const INST = [
     sin: n => `${n} no salen, porque el Parlamento no dice si se dedican solo a él o no, y de eso depende lo que cobran.`,
     ns: 'Es la cantidad oficial de 2026 para ese cargo, antes de impuestos, con 14 pagas. Sale del <a href="https://parlamento-cantabria.es/informacion-general/gastos-de-los-diputados-y-grupos-parlamentarios" target="_blank" rel="noopener">portal de transparencia del Parlamento</a>.',
     notas: `<h2>Los bienes</h2><p>La ley obliga a los diputados a declarar sus bienes, pero el Parlamento de Cantabria no publica esas declaraciones. Solo publica las de actividades: qué otros trabajos y cargos tienen. Cuando las publique, se añadirán aquí.</p><h2>Los sueldos</h2><p>El Parlamento publica cuánto cobra cada cargo, pero no quién tiene dedicación absoluta, parcial o ninguna. Por eso solo se pone el sueldo de la presidenta, los portavoces y la Mesa.</p><ul><li>Dedicación absoluta: 43.369,48 € al año.</li><li>Dedicación parcial: 24.364,62 € al año.</li><li>Sin dedicación: 1.363,58 € al mes para gastos.</li></ul><h2>Qué falta</h2><p>Hay 35 escaños y en la web del Parlamento salen 34 diputados.</p>` },
+  { id: 'paisvasco', gr: 'Parlamentos autonómicos', l: 'País Vasco', n: 'Parlamento Vasco', c: 'Parlamento Vasco', an: 'desde 2024', art: 'el', archivo: 'data/paisvasco-13.json', fuente: 'https://www.legebiltzarra.eus', fotos: 'fotos/paisvasco/', cs: [83e3, 97e3, 114e3, 122e3], nada: 'Sin dato', sinBienes: 'El Parlamento Vasco no publica las declaraciones de bienes de sus parlamentarios. En su web solo están las de actividades, así que aquí solo se puede poner lo que cobran.',
+    plano: 'El Parlamento no publica ningún plano. La Mesa (arriba) es la real. El lado de cada grupo y el orden dentro de cada uno son orientativos.',
+    ficha: r => `/fichas/c_${r.co}.html`,
+    lead: n => `Quiénes son los ${n} parlamentarios vascos y cuánto cobran.`,
+    hemi: 'Los parlamentarios que tienen ahora el escaño. Toca uno para ver de quién es.',
+    sueldo: 'Lo que cobra al año antes de impuestos por su cargo, con 14 pagas. Son las cantidades de 2024, las últimas que ha publicado el Parlamento.',
+    ns: 'Es la cantidad oficial de 2024 para ese cargo, la última que ha <a href="https://www.legebiltzarra.eus/portal/es/web/eusko-legebiltzarra/transparencia/informacion-activa" target="_blank" rel="noopener">publicado el Parlamento</a>, antes de impuestos. Si es funcionario puede cobrar además la antigüedad, pero el Parlamento no dice quién.',
+    notas: `<h2>Los bienes</h2><p>El Parlamento Vasco no publica las declaraciones de bienes de sus parlamentarios. Solo publica las de actividades: qué otros trabajos y cargos tienen. Cuando las publique, se añadirán aquí.</p><h2>Los sueldos</h2><p>El Parlamento publica cuánto cobra cada cargo. La última tabla es de 2024, así que ahora cobrarán algo más. El sueldo del lehendakari es de 2026 y lo paga el Gobierno Vasco.</p><ul><li>Presidenta del Parlamento: 113.836,24 € al año.</li><li>Mesa y portavoces: 96.879,44 € al año.</li><li>Los demás: 82.306,42 € al año.</li></ul>` },
   { id: 'casareal', gr: 'Corona', l: 'Casa Real', n: 'Casa Real', c: 'Casa Real', an: '2026', fuente: 'https://www.casareal.es', fotos: 'fotos/casareal/', pagina: () => casaReal() },
 ];
 let PL = null; // plano oficial de escaños de la institución, si lo publica
@@ -151,7 +159,7 @@ const I = {
 };
 const ico = n => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${I[n] || I.otro}</svg>`;
 const TIPO = { vivienda: ['vivienda', 'viviendas'], garaje: ['garaje', 'garajes'], trastero: ['trastero', 'trasteros'], local: ['local, oficina o nave', 'locales, oficinas o naves'], terreno: ['terreno o finca', 'terrenos o fincas'], otro: ['otro inmueble', 'otros inmuebles'] };
-const PART = { PRC: '#e08a1e', 'MÉS per Mallorca': '#7fa21a', 'Més per Menorca': '#c79a00', 'Sa Unió': '#2f8fb8', Podemos: '#6b2d8f', 'No adscritos': '#7a7a86', UPL: '#8e1f62', 'Soria ¡Ya!': '#0e8f7d', 'Por Ávila': '#d08a00', 'Geroa Bai': '#c0247a', 'Contigo Navarra': '#7a3b9a', 'Más Madrid': '#00998c', CUP: '#c9a100', Adelante: '#0f8f7a', 'Por Andalucía': '#d6246e', 'Podemos-IU': '#7a3b9a', 'Unidas por Extremadura': '#7a3b9a', Sumar: '#d6246e', Comunes: '#a02c8f', 'EH Bildu': '#7a9b16', BNG: '#5f9fd4', ERC: '#c98a00', PSOE: '#d8232a', PSC: '#d8232a', PNV: '#1c7a3e', Junts: '#12918a', CCa: '#c4a000', NC: '#5f9e1c', ASG: '#e0592a', AHI: '#3f8fbf', 'Democracia Ourensana': '#e08a1e', 'No adscrita': '#7a7a86', UPN: '#2a4b9b', PP: '#1668c7', VOX: '#4a9a1f', 'Aliança': '#0f3f73' };
+const PART = { 'PSE-EE': '#d8232a', PRC: '#e08a1e', 'MÉS per Mallorca': '#7fa21a', 'Més per Menorca': '#c79a00', 'Sa Unió': '#2f8fb8', Podemos: '#6b2d8f', 'No adscritos': '#7a7a86', UPL: '#8e1f62', 'Soria ¡Ya!': '#0e8f7d', 'Por Ávila': '#d08a00', 'Geroa Bai': '#c0247a', 'Contigo Navarra': '#7a3b9a', 'Más Madrid': '#00998c', CUP: '#c9a100', Adelante: '#0f8f7a', 'Por Andalucía': '#d6246e', 'Podemos-IU': '#7a3b9a', 'Unidas por Extremadura': '#7a3b9a', Sumar: '#d6246e', Comunes: '#a02c8f', 'EH Bildu': '#7a9b16', BNG: '#5f9fd4', ERC: '#c98a00', PSOE: '#d8232a', PSC: '#d8232a', PNV: '#1c7a3e', Junts: '#12918a', CCa: '#c4a000', NC: '#5f9e1c', ASG: '#e0592a', AHI: '#3f8fbf', 'Democracia Ourensana': '#e08a1e', 'No adscrita': '#7a7a86', UPN: '#2a4b9b', PP: '#1668c7', VOX: '#4a9a1f', 'Aliança': '#0f3f73' };
 let ORDEN = [];
 
 let D = [], porId = new Map();
@@ -343,7 +351,7 @@ function fichaSin(r) { // instituciones que no publican declaraciones de bienes
   $('.back').onclick = () => prev ? history.back() : (location.hash = h()); if ($('#bio')) $('#bio').onclick = e => { $$('.bio li').forEach(x => { x.hidden = false; }); e.target.remove(); };
 }
 function ficha(id, i) {
-  const r = porId.get(id); if (!r) return noHay(); if (K.sinBienes) return fichaSin(r);
+  const r = porId.get(id); if (!r) return noHay(); if (K.sinBienes && !r.todo?.some(d => d.m)) return fichaSin(r);
   const TD = r.todo, con = TD.map((d, j) => [d, j]).filter(([d]) => d.m), j = i ?? TD.indexOf(ult(r)), d = TD[j], s = d.s, m = d.m, KD = d.oi ? INST.find(k => k.id === d.oi) || { id: 'local', catastral: 1 } : K, enl = x => x.oi ? x.u : FUENTE + x.u;
   const quieto = i != null, her = new Set(d.h || []), HN = { inm: 'inmuebles', val: 'inversiones', otros: 'otros bienes', veh: 'vehículos', pre: 'préstamos', dep: 'cuentas', irpf: 'IRPF' };
   const lista = a => a.length > 1 ? a.slice(0, -1).join(', ') + ' y ' + a.at(-1) : a[0];
