@@ -104,6 +104,15 @@ const INST = [
     sueldo: 'Lo que cobra al año antes de impuestos, según las cantidades oficiales de 2026 para quien se dedica solo a la Asamblea.',
     ns: 'Es la <a href="https://www.asambleamurcia.es/arm/regimen-incompatibilidades" target="_blank" rel="noopener">cantidad oficial de 2026</a> para quien se dedica solo a la Asamblea, antes de impuestos. La Asamblea no dice quién tiene esa dedicación: los demás cobran 151,54 € por cada sesión. Aparte da 5.927,76 € al año para un plan de previsión.',
     notas: `<h2>Las declaraciones</h2><p>La Asamblea publica el formulario de cada diputado en su ficha, casi siempre escaneado y algunas veces escrito a mano. Se ha leído la última de cada uno mirando el documento. Aun así puede quedar algún error: si algo no cuadra, vale el PDF oficial.</p><ul><li>El enlace lleva a la ficha oficial del diputado y no directamente al PDF, porque los formularios tienen datos de familiares y a veces matrículas o el DNI.</li><li>Es lo que declara cada diputado. La Asamblea no comprueba si es correcto.</li><li>El valor de los inmuebles es el catastral que pone cada uno. Si falta, se usa el valor medio de ese tipo de inmueble en la provincia, y delante pone «unos».</li><li>Si solo tiene una parte de un inmueble, solo se cuenta esa parte. Si está casado en gananciales, las cuentas, inversiones y préstamos se cuentan a la mitad, salvo que diga otra cosa.</li></ul><h2>Qué falta</h2><p>José Luis Álvarez-Castellanos y Pedro López Hernández no tienen ninguna declaración publicada. María de los Ángeles Román, Isabel María Sánchez y María Magdalena Sánchez no dicen cuánto dinero tienen en cuentas.</p><h2>Qué no se muestra</h2><p>No se muestran direcciones, matrículas, referencias catastrales ni datos de familiares.</p>` },
+  { id: 'cantabria', gr: 'Parlamentos autonómicos', l: 'Cantabria', n: 'Parlamento de Cantabria', c: 'Parlamento de Cantabria', an: 'desde 2023', art: 'el', archivo: 'data/cantabria-11.json', fuente: 'https://parlamento-cantabria.es', fotos: 'fotos/cantabria/', cs: [63e3, 66e3, 70e3, 72e3], nada: 'Sin dato', sinBienes: 'El Parlamento de Cantabria no publica las declaraciones de bienes de sus diputados. En su web solo están las de actividades, así que aquí solo se puede poner lo que cobran.',
+    plano: 'El Parlamento no publica ningún plano. La Mesa (arriba) es la real. El lado de cada grupo y el orden dentro de cada uno son orientativos.',
+    ficha: r => '/informacion-general/composicion/' + r.co,
+    lead: n => `Quiénes son los ${n} diputados del Parlamento de Cantabria y cuánto les paga.`,
+    hemi: 'Los diputados que tienen ahora el escaño. Toca uno para ver de quién es.',
+    sueldo: 'Lo que cobra al año antes de impuestos por su cargo, según las cantidades oficiales de 2026.',
+    sin: n => `${n} no salen, porque el Parlamento no dice si se dedican solo a él o no, y de eso depende lo que cobran.`,
+    ns: 'Es la cantidad oficial de 2026 para ese cargo, antes de impuestos, con 14 pagas. Sale del <a href="https://parlamento-cantabria.es/informacion-general/gastos-de-los-diputados-y-grupos-parlamentarios" target="_blank" rel="noopener">portal de transparencia del Parlamento</a>.',
+    notas: `<h2>Los bienes</h2><p>La ley obliga a los diputados a declarar sus bienes, pero el Parlamento de Cantabria no publica esas declaraciones. Solo publica las de actividades: qué otros trabajos y cargos tienen. Cuando las publique, se añadirán aquí.</p><h2>Los sueldos</h2><p>El Parlamento publica cuánto cobra cada cargo, pero no quién tiene dedicación absoluta, parcial o ninguna. Por eso solo se pone el sueldo de la presidenta, los portavoces y la Mesa.</p><ul><li>Dedicación absoluta: 43.369,48 € al año.</li><li>Dedicación parcial: 24.364,62 € al año.</li><li>Sin dedicación: 1.363,58 € al mes para gastos.</li></ul><h2>Qué falta</h2><p>Hay 35 escaños y en la web del Parlamento salen 34 diputados.</p>` },
   { id: 'casareal', gr: 'Corona', l: 'Casa Real', n: 'Casa Real', c: 'Casa Real', an: '2026', fuente: 'https://www.casareal.es', fotos: 'fotos/casareal/', pagina: () => casaReal() },
 ];
 let PL = null; // plano oficial de escaños de la institución, si lo publica
@@ -142,7 +151,7 @@ const I = {
 };
 const ico = n => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${I[n] || I.otro}</svg>`;
 const TIPO = { vivienda: ['vivienda', 'viviendas'], garaje: ['garaje', 'garajes'], trastero: ['trastero', 'trasteros'], local: ['local, oficina o nave', 'locales, oficinas o naves'], terreno: ['terreno o finca', 'terrenos o fincas'], otro: ['otro inmueble', 'otros inmuebles'] };
-const PART = { 'MÉS per Mallorca': '#7fa21a', 'Més per Menorca': '#c79a00', 'Sa Unió': '#2f8fb8', Podemos: '#6b2d8f', 'No adscritos': '#7a7a86', UPL: '#8e1f62', 'Soria ¡Ya!': '#0e8f7d', 'Por Ávila': '#d08a00', 'Geroa Bai': '#c0247a', 'Contigo Navarra': '#7a3b9a', 'Más Madrid': '#00998c', CUP: '#c9a100', Adelante: '#0f8f7a', 'Por Andalucía': '#d6246e', 'Podemos-IU': '#7a3b9a', 'Unidas por Extremadura': '#7a3b9a', Sumar: '#d6246e', Comunes: '#a02c8f', 'EH Bildu': '#7a9b16', BNG: '#5f9fd4', ERC: '#c98a00', PSOE: '#d8232a', PSC: '#d8232a', PNV: '#1c7a3e', Junts: '#12918a', CCa: '#c4a000', NC: '#5f9e1c', ASG: '#e0592a', AHI: '#3f8fbf', 'Democracia Ourensana': '#e08a1e', 'No adscrita': '#7a7a86', UPN: '#2a4b9b', PP: '#1668c7', VOX: '#4a9a1f', 'Aliança': '#0f3f73' };
+const PART = { PRC: '#e08a1e', 'MÉS per Mallorca': '#7fa21a', 'Més per Menorca': '#c79a00', 'Sa Unió': '#2f8fb8', Podemos: '#6b2d8f', 'No adscritos': '#7a7a86', UPL: '#8e1f62', 'Soria ¡Ya!': '#0e8f7d', 'Por Ávila': '#d08a00', 'Geroa Bai': '#c0247a', 'Contigo Navarra': '#7a3b9a', 'Más Madrid': '#00998c', CUP: '#c9a100', Adelante: '#0f8f7a', 'Por Andalucía': '#d6246e', 'Podemos-IU': '#7a3b9a', 'Unidas por Extremadura': '#7a3b9a', Sumar: '#d6246e', Comunes: '#a02c8f', 'EH Bildu': '#7a9b16', BNG: '#5f9fd4', ERC: '#c98a00', PSOE: '#d8232a', PSC: '#d8232a', PNV: '#1c7a3e', Junts: '#12918a', CCa: '#c4a000', NC: '#5f9e1c', ASG: '#e0592a', AHI: '#3f8fbf', 'Democracia Ourensana': '#e08a1e', 'No adscrita': '#7a7a86', UPN: '#2a4b9b', PP: '#1668c7', VOX: '#4a9a1f', 'Aliança': '#0f3f73' };
 let ORDEN = [];
 
 let D = [], porId = new Map();
@@ -186,11 +195,11 @@ const est = { m: 'patrimonio', p: '', q: '', asc: false, n: 15 };
 /* ---------- inicio: buscador y rankings ---------- */
 function inicio() {
   const viv = r => K.sinTipo ? r.m.inm : r.m.viv, casa = D.filter(r => viv(r) > 0).length, deuda = D.filter(r => r.m.deu > 0).length, dos = D.filter(r => viv(r) > 1).length;
-  pinta('inicio', 'Qué tienen los diputados', `
-  <h1>¿Qué tienen los diputados?</h1>
+  pinta('inicio', K.sinBienes ? 'Qué cobran los diputados' : 'Qué tienen los diputados', `
+  <h1>¿Qué ${K.sinBienes ? 'cobran' : 'tienen'} los diputados?</h1>
   <p class="lead">${K.lead(D.length)}</p>
   <div class="find" role="search"><i>${ico('lupa')}</i><input id="q" type="search" placeholder="Nombre, partido o provincia" aria-label="Buscar por nombre, partido o provincia" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="sug"><div class="sug" id="sug" role="listbox" hidden></div></div>
-  <div class="facts">${K.resumen ? `
+  ${K.sinBienes ? `<p class="note" style="margin:18px 0 26px">${K.sinBienes}</p>` : `<div class="facts">${K.resumen ? `
     <div class="fact"><b>${corto(mediana(D.map(patri)))}</b><span>de patrimonio, quitadas las deudas, tiene el diputado que queda justo en medio</span></div>
     <div class="fact"><b>${corto(mediana(D.map(r => r.m.cat || 0)))}</b><span>valen los inmuebles del que queda en medio</span></div>
     <div class="fact"><b>${corto(mediana(D.map(r => r.m.otr || 0)))}</b><span>suma el resto de bienes del que queda en medio</span></div>` : `
@@ -198,8 +207,8 @@ function inicio() {
     <div class="fact"><b>${Math.round(casa / D.length * 100)} %</b><span>declara al menos ${K.sinTipo ? 'un inmueble, entero' : 'una vivienda, entera'} o en parte</span></div>
     <div class="fact"><b>${Math.round(dos / D.length * 100)} %</b><span>declara dos ${K.sinTipo ? 'inmuebles' : 'viviendas'} o más</span></div>`}
     <div class="fact"><b>${Math.round(deuda / D.length * 100)} %</b><span>está pagando una hipoteca u otro préstamo</span></div>
-  </div>
-  <section style="margin-top:0"><h2>Quién tiene más y quién gana más</h2><div id="rk"></div></section>`);
+  </div>`}
+  <section style="margin-top:0"><h2>${K.sinBienes ? 'Quién gana más' : 'Quién tiene más y quién gana más'}</h2><div id="rk"></div></section>`);
   buscador(); ranking();
 }
 function ranking() {
@@ -263,7 +272,7 @@ function hemiciclo() {
     if (hm === 'partido') ley = ORDEN.map(p => [PART[p], `${p} (${L.filter(r => r.pt === p).length})`]);
     else if (m.u) { const c = cor; ley = [['var(--r0)', 'Ninguno'], ...c.slice(1).map((x, i) => { const de = c[i] + 1; return [`var(--r${i + 1})`, de === x ? `${x}` : `De ${de} a ${x}`]; }), [`var(--r${c.length})`, `${c.at(-1) + 1} o más`]]; }
     else { const c = cor; ley = [['var(--r0)', m.nada || 'No declara'], ['var(--r1)', `Menos de ${corto(c[0])}`], ...c.slice(1).map((x, i) => [`var(--r${i + 2})`, `Hasta ${corto(x)}`]), ['var(--r5)', `Más de ${corto(c.at(-1))}`]]; }
-    pinta('hemiciclo', 'Hemiciclo', `<h1>El hemiciclo, por lo que declara</h1><p class="lead">${K.hemi}</p>
+    pinta('hemiciclo', 'Hemiciclo', `<h1>El hemiciclo${K.sinBienes ? '' : ', por lo que declara'}</h1><p class="lead">${K.hemi}</p>
     <div id="hc" style="margin-top:14px">${selMedida(med, hm)}</div>
     <div class="panel">${dibujo(S, col, i => `${esc(S[i].n)}, ${esc(S[i].pt)}${hm === 'partido' ? '' : ', ' + valor(m, m.g(S[i]))}`, hm === 'partido' ? L.length : con, hm === 'partido' ? 'escaños' : m.u ? 'declaran alguno' : m.nada ? 'lo cobran' : 'lo declaran', m.t.toLowerCase(), P, rad)}
     <div class="legend">${ley.map(([c, t]) => `<span><i style="background:${c}"></i>${t}</span>`).join('')}</div></div>
@@ -323,8 +332,18 @@ const T_DOC = ['Declaración inicial', 'Cambio comunicado', 'Declaración final'
 const donut = pc => { const R = 19, c = 2 * Math.PI * R; return `<svg class="pc" viewBox="0 0 46 46" role="img" aria-label="Tiene el ${pc} %"><circle cx="23" cy="23" r="${R}" fill="none" stroke="var(--line)" stroke-width="5"/><circle cx="23" cy="23" r="${R}" fill="none" stroke="var(--inm)" stroke-width="5" stroke-dasharray="${c * pc / 100} ${c}" transform="rotate(-90 23 23)"/><text x="23" y="27" text-anchor="middle">${pc < 1 ? '<1' : Math.round(pc)}%</text></svg>`; };
 const nombreInm = t => { const p = Object.entries(t).map(([k, n]) => n > 1 ? `${n} ${TIPO[k][1]}` : TIPO[k][0]); const s = p.length > 1 ? p.slice(0, -1).join(', ') + ' y ' + p.at(-1) : p[0]; return s[0].toUpperCase() + s.slice(1); };
 function comparado(m, v) { if (v == null) return ''; const L = D.map(r => m.g(r) ?? 0), menos = L.filter(x => x < v).length / L.length; return menos >= .5 ? `Más que ${Math.round(menos * 100)} de cada 100 diputados` : `Menos que ${Math.round(L.filter(x => x > v).length / L.length * 100)} de cada 100 diputados`; }
+function fichaSin(r) { // instituciones que no publican declaraciones de bienes
+  pinta('inicio', r.n, `<button class="back">${ico('atras')}Volver</button>
+  <div class="head">${av(r)}<div><h1>${esc(r.n)}</h1><p>${esc(r.pt)}, escaño por ${esc(r.pr)}</p></div></div>
+  <div class="quien">${r.bio ? `<ul class="bio">${r.bio.map((b, n) => `<li${n > 2 ? ' hidden' : ''}>${esc(b)}</li>`).join('')}</ul>${r.bio.length > 3 ? '<button type="button" class="lnk" id="bio">Ver toda su biografía</button>' : ''}` : ''}
+    <dl><div><dt>Grupo</dt><dd>${esc(r.g)}</dd></div></dl>
+    <a class="btn sec" href="${FUENTE + K.ficha(r)}" target="_blank" rel="noopener">Ver su página y su foto</a></div>
+  ${sueldo(r)}
+  <section><div class="hd dec"><h2>Lo que declara tener</h2></div><p class="none">${K.sinBienes}</p></section>`);
+  $('.back').onclick = () => prev ? history.back() : (location.hash = h()); if ($('#bio')) $('#bio').onclick = e => { $$('.bio li').forEach(x => { x.hidden = false; }); e.target.remove(); };
+}
 function ficha(id, i) {
-  const r = porId.get(id); if (!r) return noHay();
+  const r = porId.get(id); if (!r) return noHay(); if (K.sinBienes) return fichaSin(r);
   const TD = r.todo, con = TD.map((d, j) => [d, j]).filter(([d]) => d.m), j = i ?? TD.indexOf(ult(r)), d = TD[j], s = d.s, m = d.m, KD = d.oi ? INST.find(k => k.id === d.oi) || { id: 'local', catastral: 1 } : K, enl = x => x.oi ? x.u : FUENTE + x.u;
   const quieto = i != null, her = new Set(d.h || []), HN = { inm: 'inmuebles', val: 'inversiones', otros: 'otros bienes', veh: 'vehículos', pre: 'préstamos', dep: 'cuentas', irpf: 'IRPF' };
   const lista = a => a.length > 1 ? a.slice(0, -1).join(', ') + ' y ' + a.at(-1) : a[0];
@@ -663,7 +682,7 @@ async function ruta() {
   document.body.classList.toggle('solo', k === TODO || !!k.pagina); if (k === TODO) { K = k; D = []; marca(k); $('#main').ariaBusy = 'true'; try { await indice(); if (p[0] === 'coches') AU ||= await fetch('data/coches.json' + V).then(r => r.json()); if ((decodeURIComponent(location.hash.slice(1)) || '/') !== hh) return; p[0] === 'coches' ? coches() : portada(); } catch (e) { console.error(e); $('#main').innerHTML = '<div class="loading">No se han podido cargar los datos. Comprueba la conexión y vuelve a entrar.</div>'; } finally { $('#main').ariaBusy = null; } if (pos[hh] && volviendo) scrollTo(0, pos[hh]); volviendo = false; ultimo = hh; return; }
   if (k.pagina) { K = k; FUENTE = k.fuente; D = []; marca(k); k.pagina(); ultimo = hh; return; }
   if (k !== K || !D.length) { marca(k); $('#main').ariaBusy = 'true'; try { await carga(k); } catch (e) { console.error(e); $('#main').innerHTML = '<div class="loading">No se han podido cargar los datos. Comprueba la conexión.<br><button class="btn" id="otra">Volver a intentarlo</button></div>'; $('#otra').onclick = ruta; D = []; return; } finally { $('#main').ariaBusy = null; } if ((decodeURIComponent(location.hash.slice(1)) || '/') !== hh) return; }
-  ({ hemiciclo, partidos, inmuebles: K.resumen ? inicio : inmuebles, datos }[p[0]] || (p[0] === 'd' ? () => ficha(p[1]) : inicio))();
+  ({ hemiciclo, partidos, inmuebles: K.resumen || K.sinBienes ? inicio : inmuebles, datos }[p[0]] || (p[0] === 'd' ? () => ficha(p[1]) : inicio))();
   if (pos[hh] && volviendo) scrollTo(0, pos[hh]); volviendo = false; ultimo = hh;
 }
 const cache = {}, V = new URL(import.meta.url).search; // la versión va en la dirección, para no mezclar ficheros viejos y nuevos
@@ -671,10 +690,10 @@ async function carga(k) {
   const L = cache[k.id] ||= await fetch(k.archivo + V).then(r => { if (!r.ok) throw r.status; return r.json(); });
   const his = await (cache.his ||= fetch('data/historial.json' + V).then(r => r.json()).catch(() => ({})));
   const planos = k.plano ? await (cache.planos ||= fetch('data/escanos.json' + V).then(r => r.json()).catch(() => ({}))) : {};
-  K = k; FUENTE = k.fuente; D = L.filter(r => !r.falta); if (D.length < L.length) K.faltan = L.filter(r => r.falta); PL = planos[k.id] || null; porId = new Map(); ORDEN = Object.keys(PART).filter(p => D.some(r => r.pt === p)); M = TM.filter(m => k.sinTipo && m.id === 'viviendas' ? false : k.med ? k.med.includes(m.id) : !m.solo_en || m.solo_en.split(' ').includes(k.id) || k.ex?.includes(m.id)); TM.find(m => m.id === 'sueldo').nada = k.nada || 'No cobra'; TM.find(m => m.id === 'catastral').t = k.tv ? 'Valor de inmuebles' : 'Valor catastral';
+  K = k; FUENTE = k.fuente; if (k.sinBienes) L.forEach(r => { r.m ||= {}; r.docs ||= []; }); D = k.sinBienes ? L : L.filter(r => !r.falta); if (D.length < L.length) K.faltan = L.filter(r => r.falta); PL = planos[k.id] || null; porId = new Map(); ORDEN = Object.keys(PART).filter(p => D.some(r => r.pt === p)); M = TM.filter(m => k.sinBienes ? m.id === 'sueldo' : k.sinTipo && m.id === 'viviendas' ? false : k.med ? k.med.includes(m.id) : !m.solo_en || m.solo_en.split(' ').includes(k.id) || k.ex?.includes(m.id)); TM.find(m => m.id === 'sueldo').nada = k.nada || 'No cobra'; TM.find(m => m.id === 'catastral').t = k.tv ? 'Valor de inmuebles' : 'Valor catastral';
   D.forEach(r => { porId.set(r.id, r); r.todo ||= [...(his[k.id + '/' + r.id]?.docs || []), ...r.docs].sort((a, b) => a.f < b.f ? -1 : a.f > b.f ? 1 : 0); r.busca ||= [...plano(`${r.n} ${r.pt} ${r.pr} ${r.g}`).split(/[^a-z0-9]+/), plano(r.pr)]; const e = r.docs.filter(d => d.m && !d.h?.includes('dep') && d.m.dep != null); r.dif = e.length > 1 ? e.at(-1).m.dep - e[0].m.dep : null; });
-  Object.assign(est, { p: '', q: '', n: 15 }); if (!M.includes(medida(est.m)) || !M.some(m => m.id === est.m)) est.m = 'patrimonio'; if (hm !== 'partido' && !M.some(m => m.id === hm)) hm = 'partido'; if (!M.some(m => m.id === pm)) pm = 'patrimonio';
-  $$('.tabs a').forEach(a => { a.href = h(a.dataset.t === 'inicio' ? '' : a.dataset.t); a.hidden = a.dataset.t === 'inmuebles' && !!k.resumen; }); marca(k); 
+  Object.assign(est, { p: '', q: '', n: 15 }); if (!M.includes(medida(est.m)) || !M.some(m => m.id === est.m)) est.m = k.sinBienes ? 'sueldo' : 'patrimonio'; if (hm !== 'partido' && !M.some(m => m.id === hm)) hm = 'partido'; if (!M.some(m => m.id === pm)) pm = k.sinBienes ? 'sueldo' : 'patrimonio';
+  $$('.tabs a').forEach(a => { a.href = h(a.dataset.t === 'inicio' ? '' : a.dataset.t); a.hidden = a.dataset.t === 'inmuebles' && !!(k.resumen || k.sinBienes); }); marca(k); 
 }
 let volviendo = false; addEventListener('popstate', () => volviendo = true);
 addEventListener('scroll', () => { if (ultimo) pos[ultimo] = scrollY; }, { passive: true });

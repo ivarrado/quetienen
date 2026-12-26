@@ -1,0 +1,2 @@
+// El Parlamento de Cantabria no publica las declaraciones de bienes, solo las de actividades.
+=Parlamento de Cantabria, XI legislatura|Cantabria||https://parlamento-cantabria.es
