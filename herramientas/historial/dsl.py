@@ -25,7 +25,7 @@ def lee(F,O,org=None):
                     if z=='R': d['ren']=[]
                     else: s=d['s']; k={'I':'inm','A':'val','O':'otros','V':'veh','P':'pre','C':'dep'}[z]; s[k]=None if z=='C' else []
                 continue
-            if l=='=': d['ren'],d['s']=copy.deepcopy(ant['ren']),copy.deepcopy(ant['s']); continue
+            if l=='=': d['ren'],d['s']=copy.deepcopy(ant['ren']),copy.deepcopy(ant['s']); s=d['s']; continue
             k,r=l[0],l[2:]
             if k=='!': d['nd']=len(l) if l!='!cuentas' else 3
             elif k=='*': d['no']=r; del d['s']; d['ren']=[]

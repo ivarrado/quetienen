@@ -13880,6 +13880,15 @@
 "l": "Jerez de la Frontera",
 "y": 2008,
 "pc": 50.0
+},
+{
+"t": {
+"local": 1
+},
+"p": "Cádiz",
+"l": "Jerez de la Frontera",
+"y": 2020,
+"q": "Apartamento u oficina"
 }
 ],
 "val": [],
@@ -13888,6 +13897,10 @@
 {
 "d": "Opel Astra",
 "y": 2018
+},
+{
+"d": "Moto Yamaha YS 125",
+"y": 2019
 }
 ],
 "pre": [
@@ -13900,6 +13913,16 @@
 "d": "Hipotecario de CaixaBank",
 "y": 2004,
 "p": 127919.0
+},
+{
+"d": "Hipotecario de ING",
+"y": 2020,
+"p": 66900.0
+},
+{
+"d": "Préstamo de ING",
+"y": 2020,
+"p": 24000.0
 }
 ],
 "dep": {
@@ -13912,10 +13935,10 @@
 "m": {
 "dep": 8242.12,
 "inv": null,
-"deu": 153908.0,
-"inm": 4,
+"deu": 244808.0,
+"inm": 5,
 "viv": 2,
-"veh": 1,
+"veh": 2,
 "irpf": null
 }
 },
@@ -21397,7 +21420,12 @@
 "d": "Plena propiedad"
 }
 ],
-"val": [],
+"val": [
+{
+"d": "79.754 participaciones de Soma Rehabilitación, S.L.",
+"v": 39500.0
+}
+],
 "otros": [],
 "veh": [
 {
@@ -21427,7 +21455,7 @@
 },
 "m": {
 "dep": 24500.0,
-"inv": null,
+"inv": 39500.0,
 "deu": 313212.0,
 "inm": 2,
 "viv": 2,
@@ -21472,7 +21500,12 @@
 "d": "Plena propiedad"
 }
 ],
-"val": [],
+"val": [
+{
+"d": "79.754 participaciones de Soma Rehabilitación, S.L.",
+"v": 39500.0
+}
+],
 "otros": [],
 "veh": [
 {
@@ -21502,7 +21535,7 @@
 },
 "m": {
 "dep": 24500.0,
-"inv": null,
+"inv": 39500.0,
 "deu": 308321.0,
 "inm": 2,
 "viv": 2,

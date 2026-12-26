@@ -1,0 +1,914 @@
+// Parlamento de Navarra, XI legislatura. Leídas de los PDF de cada ficha. No se enlaza el PDF porque la firma lleva el DNI: el enlace va a la ficha oficial.
+=Parlamento de Navarra, XI legislatura|Navarra||https://parlamentodenavarra.es/es/composicion-organos/parlamentarios-forales
+@mikel-zabaleta-aramendia
+#2023-06-09|0|https://parlamentodenavarra.es/es/persona/zabaleta-aramendia-mikel|||
+I v;;;50;;;Piso
+I v;;;50;;;Piso
+I o;;;25;;;Elementos comunes del edificio
+C Cuentas corrientes, solo su parte=614.5
+O Mutualidad de la Abogacía=28496.69
+O ~Seguro de vida=
+V 2009;Peugeot 308 SW;4500
+P Cuenta de crédito (50 %);;;21550
+P Crédito hipotecario (50 %);;;72800
+#2024-05-04|1|https://parlamentodenavarra.es/es/persona/zabaleta-aramendia-mikel|||
+=
+V 2023;Honda CR-V
+#2025-06-30|1|https://parlamentodenavarra.es/es/persona/zabaleta-aramendia-mikel|||
+=
+N Confirma que no ha cambiado nada desde la anterior.
+#2026-06-29|1|https://parlamentodenavarra.es/es/persona/zabaleta-aramendia-mikel|||
+=
+N Confirma que no ha cambiado nada desde la anterior.
+@ainhoa-unzu-garate
+#2023-06-12|0|https://parlamentodenavarra.es/es/persona/unzu-garate-ainhoa|||
+I v;;;100
+I v;;;50
+C Cuentas de ahorro, solo su parte=26389.92
+V ;Nissan Qashqai
+P Hipoteca de la vivienda (50 %);;;88817
+#2024-06-17|1|https://parlamentodenavarra.es/es/persona/unzu-garate-ainhoa|||
+=
+N Confirma que no ha cambiado nada desde la anterior.
+#2025-02-04|1|https://parlamentodenavarra.es/es/persona/unzu-garate-ainhoa|||
+=
+N Confirma que no ha cambiado nada desde la anterior.
+#2026-06-02|1|https://parlamentodenavarra.es/es/persona/unzu-garate-ainhoa|||
+=
+N Confirma que no ha cambiado nada desde la anterior.
+@francisco-javier-trigo-oubina
+#2023-06-14|0|https://parlamentodenavarra.es/es/persona/trigo-oubi%C3%B1a-francisco-javier|||
+I v;;;50;;;Vivienda habitual
+I v;;;50;;;Adosado de vacaciones
+C Cuenta de la nómina=350
+O Derechos de autor de un libro=
+O ~Seguro de vida=
+V 2016;Kia Sportage
+P Hipoteca de la vivienda habitual;;;58000
+N Declara también un Fiat 500 en alquiler financiero, que no cuenta como suyo.
+#2024-06-30|1|https://parlamentodenavarra.es/es/persona/trigo-oubi%C3%B1a-francisco-javier|||
+=
+C Cuentas=135350
+N Dice que ha ingresado 135.000 € en una cuenta. Se suman a los 350 € que tenía.
+#2025-06-18|1|https://parlamentodenavarra.es/es/persona/trigo-oubi%C3%B1a-francisco-javier|||
+=
+N Confirma que no ha cambiado nada desde la anterior.
+#2026-06-11|1|https://parlamentodenavarra.es/es/persona/trigo-oubi%C3%B1a-francisco-javier|||
+=
+N Confirma que no ha cambiado nada desde la anterior.
+@felix-zapatero-soria
+#2023-06-16|0|https://parlamentodenavarra.es/es/persona/zapatero-soria-f%C3%A9lix|||
+I v;;;100;;;Casa adosada
+I v;;;5.88;;;Casa de una peña, tiene 1 de 17 partes
+C Cuenta corriente=160475.66
+A Sial de Generali=1500
+A Producto de inversión de Generali=10000
+A Parte de la correduría EZA Seguros=
+O Una acción del club Cerro Fontellas=
+O ~Pólizas de vida y de accidentes=
+V 2018;Volkswagen Tiguan
+V 2017;Suzuki Grand Vitara
+V 2019;Moto BMW GS 850
+#2024-01-06|1|https://parlamentodenavarra.es/es/persona/zapatero-soria-f%C3%A9lix|||
+=
+C Cuentas=196814
+#2025-06-30|1|https://parlamentodenavarra.es/es/persona/zapatero-soria-f%C3%A9lix|||
+=
+-AV
+C Cuentas=232509.55
+A Sial de Generali=1618.21
+A Producto de inversión de Generali=10431.04
+A Parte de la correduría EZA Seguros=
+V 2018;Volkswagen Tiguan
+V 2020;Peugeot Rifter
+V 2019;Moto BMW GS 850
+#2026-06-16|1|https://parlamentodenavarra.es/es/persona/zapatero-soria-f%C3%A9lix|||
+=
+-AV
+C Cuentas=238895.65
+A Sial de Generali=1696.25
+A Producto de inversión de Generali=10431.04
+A Parte de la correduría EZA Seguros=
+V ;Mercedes V 220 d
+V 2019;Moto BMW GS 850
+V 2026;Bicicleta eléctrica Specialized Turbo Levo R
+@miren-itxaso-soto-diaz-de-cerio
+#2023-10-03|0|https://parlamentodenavarra.es/es/persona/soto-d%C3%ADaz-de-cerio-miren-itxaso|||
+I v;;;100;;;Piso
+C Cuenta corriente=4000
+O ~Seguro de vida=
+V ;Mercedes Vaneo
+#2024-06-18|1|https://parlamentodenavarra.es/es/persona/soto-d%C3%ADaz-de-cerio-miren-itxaso|||
+=
+N Confirma que no ha cambiado nada desde la anterior.
+#2025-06-30|1|https://parlamentodenavarra.es/es/persona/soto-d%C3%ADaz-de-cerio-miren-itxaso|||
+=
+N Confirma que no ha cambiado nada desde la anterior.
+#2026-06-08|1|https://parlamentodenavarra.es/es/persona/soto-d%C3%ADaz-de-cerio-miren-itxaso|||
+=
+V ;Toyota Yaris Cross
+@irene-royo-ortin
+#2023-06-09|0|https://parlamentodenavarra.es/es/persona/royo-ort%C3%ADn-irene|||
+I v+t;;;33.3;;;Piso con trastero
+I v;;;100;;;Estudio
+I v+g+t;;;100;;;Piso con garaje y trastero
+I r*9;;2001;100;;;Fincas rústicas
+C Cuentas, solo su parte=24742.98
+A Fondos de inversión, solo su parte=25755.81
+A Renta variable, solo su parte=329.45
+O Plan de pensiones=17163
+O Seguro de ahorro=4634.29
+V ;Seat León
+#2024-06-30|1|https://parlamentodenavarra.es/es/persona/royo-ort%C3%ADn-irene|||
+=
+N Confirma que no ha cambiado nada desde la anterior.
+#2025-07-01|1|https://parlamentodenavarra.es/es/persona/royo-ort%C3%ADn-irene|||
+=
+N Confirma que no ha cambiado nada desde la anterior.
+#2026-06-17|1|https://parlamentodenavarra.es/es/persona/royo-ort%C3%ADn-irene|||
+=
+-I
+I v+t;;;33.3;;;Piso con trastero
+I v;;;100;;;Estudio
+I v+g+t;;2026;100;compra;;Piso con garaje y trastero
+I r*9;;2001;100;;;Fincas rústicas
+P Hipoteca;;;170000
+N Ha vendido un piso con garaje y trastero y ha comprado otro. Por eso la hipoteca pasa de 130.000 a 170.000 €.
+@blanca-isabel-regulez-alvarez
+#2023-06-08|0|https://parlamentodenavarra.es/es/persona/reg%C3%BAlez-%C3%A1lvarez-blanca-isabel|||
+I v;;;50;;;Dúplex
+I g*2;;;50
+I v;;;50;;;Apartamento
+I v;;;25;;;Casa
+I t*2;;;50
+C Libretas de ahorro, solo su parte=15151.73
+A Participación en Caja Rural de Navarra=60.11
+O ~Seguros de vida=
+V 2008;BMW
+V 2011;Mini Cooper S
+V 2017;Autocaravana Bürstner (50 %)
+P Hipoteca con dos titulares (50 %);;;97203.43
+P Hipoteca con tres titulares (33,33 %);;;22005.59
+#2024-06-24|1|https://parlamentodenavarra.es/es/persona/reg%C3%BAlez-%C3%A1lvarez-blanca-isabel|||
+=
+N Confirma que no ha cambiado nada desde la anterior.
+#2025-04-14|1|https://parlamentodenavarra.es/es/persona/reg%C3%BAlez-%C3%A1lvarez-blanca-isabel|||
+=
+N Confirma que no ha cambiado nada desde la anterior.
+#2026-06-23|1|https://parlamentodenavarra.es/es/persona/reg%C3%BAlez-%C3%A1lvarez-blanca-isabel|||
+=
+-P
+I v;;;50;compra;;Casa para rehabilitar
+I r;;;16.67;compra;;Finca, tiene 1 de 6 partes
+I r;;;33.33;donación;;Finca, tiene 1 de 3 partes
+P Hipoteca con dos titulares (50 %);;;97203.43
+N Ha cancelado la hipoteca que tenía con otras dos personas. No publica el nuevo saldo de las cuentas, así que sale el de 2023.
+@juan-luis-sanchez-de-muniain-lacasia
+#2023-06-13|0|https://parlamentodenavarra.es/es/persona/s%C3%A1nchez-de-muni%C3%A1in-lacasia-juan-luis|||
+I v;;;50;;;Vivienda en régimen de conquistas, el equivalente navarro a los gananciales
+I v;;;33.33
+I v;;;33.33
+C Cuentas corrientes, solo su parte=26116
+A Acciones=7466
+O ~Seguro de vida=
+V ;Volkswagen Touareg
+V ;Citroën C3
+P Hipoteca, en régimen de conquistas (50 %);;;73000
+#2024-06-27|1|https://parlamentodenavarra.es/es/persona/s%C3%A1nchez-de-muni%C3%A1in-lacasia-juan-luis|||
+=
+-IP
+I v;;;50;;;Vivienda en régimen de conquistas, el equivalente navarro a los gananciales
+I v+r;;;33.33;;;Vivienda y parcela de recreo
+P Hipoteca, en régimen de conquistas (50 %);;;20000
+#2025-06-18|1|https://parlamentodenavarra.es/es/persona/s%C3%A1nchez-de-muni%C3%A1in-lacasia-juan-luis|||
+=
+N Confirma que no ha cambiado nada desde la anterior.
+#2026-06-11|1|https://parlamentodenavarra.es/es/persona/s%C3%A1nchez-de-muni%C3%A1in-lacasia-juan-luis|||
+=
+N Confirma que no ha cambiado nada desde la anterior.
+@javier-ollo-martinez
+#2024-11-11|0|https://parlamentodenavarra.es/es/persona/ollo-mart%C3%ADnez-javier|||
+C Cuentas corrientes=89294.29
+A Letras del Tesoro=60000
+#2025-07-12|1|https://parlamentodenavarra.es/es/persona/ollo-mart%C3%ADnez-javier|||
+=
+-A
+C Cuentas corrientes=157184.26
+#2026-06-30|1|https://parlamentodenavarra.es/es/persona/ollo-mart%C3%ADnez-javier|||
+=
+I v+g+t;;2026;100;compra;;Piso con garaje y trastero
+C Cuentas corrientes=62637.38
+V 2026;Kia Niro
+@isabel-olave-ballarena
+#2024-08-26|0|https://parlamentodenavarra.es/es/persona/olave-ballarena-isabel|||
+I v;;;100
+I v;;;100
+I v;;;100
+I l;;;50
+I l;;;50
+C Cuentas y depósitos=75200
+V ;Chevrolet Captiva
+V ;Ciclomotor
+#2025-06-20|1|https://parlamentodenavarra.es/es/persona/olave-ballarena-isabel|||
+=
+N Confirma que no ha cambiado nada desde la anterior.
+#2026-06-03|1|https://parlamentodenavarra.es/es/persona/olave-ballarena-isabel|||
+=
+N Confirma que no ha cambiado nada desde la anterior.
+@ursula-pardo-garcia
+#2025-04-25|0|https://parlamentodenavarra.es/es/persona/pardo-garc%C3%ADa-%C3%BArsula|||
+I v;;;50;;;Piso
+C Cuentas, solo su parte=19570
+V ;Kia Carens
+P Hipoteca;;;27589.5
+#2026-06-08|1|https://parlamentodenavarra.es/es/persona/pardo-garc%C3%ADa-%C3%BArsula|||
+=
+C Cuentas, solo su parte=15300
+V ;BMW 318d Touring (50 %)
+@maria-teresa-nosti-izquierdo
+#2023-06-08|0|https://parlamentodenavarra.es/es/persona/nosti-izquierdo-mar%C3%ADa-teresa|||
+I v;;;50;;;Casa unifamiliar
+I v;;;50;;;Casa
+I v;;;25;;;Piso
+O ~Seguro de vida=
+V 2012;Hyundai Veloster
+!cuentas
+#2024-02-07|1|https://parlamentodenavarra.es/es/persona/nosti-izquierdo-mar%C3%ADa-teresa|||
+=
+N Confirma que no ha cambiado nada desde la anterior.
+#2025-07-02|1|https://parlamentodenavarra.es/es/persona/nosti-izquierdo-mar%C3%ADa-teresa|||
+=
+-I
+I v;;;50;;;Casa unifamiliar
+I r;;;50;;;Solar urbano de una casa derribada
+I v;;;25;;;Piso
+#2026-06-04|1|https://parlamentodenavarra.es/es/persona/nosti-izquierdo-mar%C3%ADa-teresa|||
+=
+-I
+I v;;;50;;;Casa unifamiliar
+I r;;;50;;;Solar urbano de una casa derribada
+@carlos-mena-blasco
+#2023-09-05|0|https://parlamentodenavarra.es/es/persona/mena-blasco-carlos|||
+I v;;;100;;;Vivienda de precio tasado
+C Cuentas=5550
+O ~Seguro de la hipoteca=
+V 2016;Kia Carens
+V 1989;Caravana Hergo Impala
+#2024-06-18|1|https://parlamentodenavarra.es/es/persona/mena-blasco-carlos|||
+=
+N Confirma que no ha cambiado nada desde la anterior.
+#2025-01-30|1|https://parlamentodenavarra.es/es/persona/mena-blasco-carlos|||
+=
+N Confirma que no ha cambiado nada desde la anterior.
+#2026-06-11|1|https://parlamentodenavarra.es/es/persona/mena-blasco-carlos|||
+=
+N Confirma que no ha cambiado nada desde la anterior.
+@oihan-mendo-goni
+#2024-08-06|0|https://parlamentodenavarra.es/es/persona/mendo-go%C3%B1i-oihan|||
+R o Alquiler de un piso y un garaje, 650 € al mes=7800
+I v+l;;;100;;;Piso y bajera
+I v+t+g;;;100;;;Piso con trastero y garaje
+C Cuentas=20334.15
+A Acciones de Sabadell, Ferrovial, Grifols, Indra y otras=13451.13
+V 2008;Seat Ibiza
+P Hipoteca de la vivienda, no dice cuánto debe;;;
+#2025-06-30|1|https://parlamentodenavarra.es/es/persona/mendo-go%C3%B1i-oihan|||
+=
+-AV
+C Cuentas=16750.91
+A Acciones=21271.36
+V ;Tesla Model 3 Long Range
+P Préstamo sin intereses;;25000;25000
+#2026-06-02|1|https://parlamentodenavarra.es/es/persona/mendo-go%C3%B1i-oihan|||
+=
+N Confirma que no ha cambiado nada desde la anterior.
+@kevin-lucero-domingues
+#2023-05-31|0|https://parlamentodenavarra.es/es/persona/lucero-domingues-kevin|||
+C Cuentas corrientes=3000
+N Pone un saldo medio de 40.000 € en cada una de sus dos cuentas, pero 3.000 € entre las dos el día antes de declarar.
+#2024-07-01|1|https://parlamentodenavarra.es/es/persona/lucero-domingues-kevin|||
+=
+N Confirma que no ha cambiado nada desde la anterior.
+#2025-06-30|1|https://parlamentodenavarra.es/es/persona/lucero-domingues-kevin|||
+=
+N Confirma que no ha cambiado nada desde la anterior.
+#2026-06-30|1|https://parlamentodenavarra.es/es/persona/lucero-domingues-kevin|||
+=
+N Confirma que no ha cambiado nada desde la anterior.
+@daniel-lopez-cordoba
+#2023-06-08|0|https://parlamentodenavarra.es/es/persona/l%C3%B3pez-c%C3%B3rdoba-daniel|||
+I v;;;100;;;Piso
+I t;;;100
+C Cuenta y depósito=2045.22
+O ~Seguro de vida=
+V 2008;Hyundai Accent
+N Pone también una cuenta de ahorro infantil, que aquí no se suma.
+#2024-03-11|1|https://parlamentodenavarra.es/es/persona/l%C3%B3pez-c%C3%B3rdoba-daniel|||
+=
+N Confirma que no ha cambiado nada desde la anterior.
+#2025-05-22|1|https://parlamentodenavarra.es/es/persona/l%C3%B3pez-c%C3%B3rdoba-daniel|||
+=
+-I
+I v;;2025;100;compra;;Piso
+I t;;;100
+P Préstamo del piso;;;107762
+#2026-01-09|1|https://parlamentodenavarra.es/es/persona/l%C3%B3pez-c%C3%B3rdoba-daniel|||
+=
+N Confirma que no ha cambiado nada desde la anterior.
+@cristina-lopez-manero
+#2023-06-13|0|https://parlamentodenavarra.es/es/persona/l%C3%B3pez-ma%C3%B1ero-cristina|||
+I v;;;100;;;Piso
+C Cuenta corriente=7637.64
+A Seguro de ahorro e inversión=3608.26
+P Hipoteca de CaixaBank;;;49000
+#2024-06-17|1|https://parlamentodenavarra.es/es/persona/l%C3%B3pez-ma%C3%B1ero-cristina|||
+=
+N Confirma que no ha cambiado nada desde la anterior.
+#2025-06-27|1|https://parlamentodenavarra.es/es/persona/l%C3%B3pez-ma%C3%B1ero-cristina|||
+=
+N Confirma que no ha cambiado nada desde la anterior.
+#2026-06-04|1|https://parlamentodenavarra.es/es/persona/l%C3%B3pez-ma%C3%B1ero-cristina|||
+=
+N Confirma que no ha cambiado nada desde la anterior.
+@antonio-javier-lecumberri-urabayen
+#2023-06-12|0|https://parlamentodenavarra.es/es/persona/lecumberri-urabayen-antonio-javier|||
+I v;;;100
+C Cuentas=57546
+V ;Peugeot 5008;12000
+V ;Moto KTM 1190 Adventure;17000
+#2024-02-08|1|https://parlamentodenavarra.es/es/persona/lecumberri-urabayen-antonio-javier|||
+=
+N Confirma que no ha cambiado nada desde la anterior.
+#2025-06-27|1|https://parlamentodenavarra.es/es/persona/lecumberri-urabayen-antonio-javier|||
+=
+N Confirma que no ha cambiado nada desde la anterior.
+#2026-06-22|1|https://parlamentodenavarra.es/es/persona/lecumberri-urabayen-antonio-javier|||
+=
+N Confirma que no ha cambiado nada desde la anterior.
+@emilio-jimenez-roman
+#2023-06-04|0|https://parlamentodenavarra.es/es/persona/jim%C3%A9nez-rom%C3%A1n-emilio|||
+I v;;;100;;;Adosado
+I v;;;100;;;Apartamento
+I g;;;100
+C Cuenta corriente=4223.3
+V ;Renault Kadjar
+V ;Moto BMW 1200 GT
+P Hipoteca de la vivienda habitual, no dice cuánto debe;;;
+#2024-02-12|1|https://parlamentodenavarra.es/es/persona/jim%C3%A9nez-rom%C3%A1n-emilio|||
+=
+N Confirma que no ha cambiado nada desde la anterior.
+#2025-04-15|1|https://parlamentodenavarra.es/es/persona/jim%C3%A9nez-rom%C3%A1n-emilio|||
+=
+-P
+P Hipoteca de la vivienda habitual;;;45628.1
+#2026-06-24|1|https://parlamentodenavarra.es/es/persona/jim%C3%A9nez-rom%C3%A1n-emilio|||
+=
+-V
+C Cuenta corriente=26000
+V 2025;Volkswagen Taigo;24000
+P Préstamo del coche, no dice cuánto debe;2025;;
+N La moto quedó en siniestro total, así que ya no cuenta.
+@irati-jimenez-aragon
+#2023-06-09|0|https://parlamentodenavarra.es/es/persona/jim%C3%A9nez-arag%C3%B3n-irati|||
+C Cuentas=17345.22
+V ;Peugeot Partner Tepee
+#2024-07-01|1|https://parlamentodenavarra.es/es/persona/jim%C3%A9nez-arag%C3%B3n-irati|||
+=
+N Confirma que no ha cambiado nada desde la anterior.
+#2025-06-30|1|https://parlamentodenavarra.es/es/persona/jim%C3%A9nez-arag%C3%B3n-irati|||
+=
+N Confirma que no ha cambiado nada desde la anterior.
+#2026-06-02|1|https://parlamentodenavarra.es/es/persona/jim%C3%A9nez-arag%C3%B3n-irati|||
+=
+N Confirma que no ha cambiado nada desde la anterior.
+@yolanda-ibanez-perez
+#2023-06-16|0|https://parlamentodenavarra.es/es/persona/ib%C3%A1%C3%B1ez-p%C3%A9rez-yolanda|||
+I v;;;50;;;Casa
+C Libretas de ahorro y a plazo=142011.08
+O Plan de pensiones=8473
+V ;Land Rover Discovery
+V ;Dacia Duster
+#2024-06-27|1|https://parlamentodenavarra.es/es/persona/ib%C3%A1%C3%B1ez-p%C3%A9rez-yolanda|||
+=
+N Confirma que no ha cambiado nada desde la anterior.
+#2025-06-30|1|https://parlamentodenavarra.es/es/persona/ib%C3%A1%C3%B1ez-p%C3%A9rez-yolanda|||
+=
+N Confirma que no ha cambiado nada desde la anterior.
+#2026-06-16|1|https://parlamentodenavarra.es/es/persona/ib%C3%A1%C3%B1ez-p%C3%A9rez-yolanda|||
+=
+-V
+V ;Dacia Duster
+V ;Skoda Karoq
+@unai-hualde-iglesias
+#2023-06-08|0|https://parlamentodenavarra.es/es/persona/hualde-iglesias-unai|||
+R o Alquiler de una vivienda, 500 € al mes=6000
+I v+t+g;;;100;;;Vivienda con trastero y garaje
+I v+t;;;50;;;Vivienda con trastero
+I g;;;100
+I r;;;100;;;Prado
+C Cuentas corrientes=37599
+O ~Seguro de vida de la hipoteca=
+V ;Volkswagen Polo
+V ;Moto Kymco Grand Dink 125
+P Hipoteca de una vivienda;;;100011.12
+P Hipoteca de la otra vivienda;;;63737.12
+#2024-06-30|1|https://parlamentodenavarra.es/es/persona/hualde-iglesias-unai|||
+=
+O ~Seguro de vida para la jubilación=
+#2025-06-27|1|https://parlamentodenavarra.es/es/persona/hualde-iglesias-unai|||
+=
+-P
+C Cuentas corrientes=54564.1
+P Hipoteca de una vivienda;;;93779.45
+P Hipoteca de la otra vivienda;;;57105.32
+#2026-06-03|1|https://parlamentodenavarra.es/es/persona/hualde-iglesias-unai|||
+=
+-P
+C Cuentas corrientes=57220
+P Hipoteca de una vivienda;;;90001.19
+P Hipoteca de la otra vivienda;;;48020.36
+@carlos-guzman-perez
+#2023-06-08|0|https://parlamentodenavarra.es/es/persona/guzm%C3%A1n-p%C3%A9rez-carlos|||
+I v;;;100;;;Piso, su vivienda habitual
+C Cuentas=2418.18
+O ~Seguro de vida de la hipoteca=
+V 2006;Opel Astra
+P Hipoteca de Banco Sabadell;;;90247.48
+#2024-06-18|1|https://parlamentodenavarra.es/es/persona/guzm%C3%A1n-p%C3%A9rez-carlos|||
+=
+-V
+#2025-06-30|1|https://parlamentodenavarra.es/es/persona/guzm%C3%A1n-p%C3%A9rez-carlos|||
+=
+V 2008;Dacia Logan
+#2026-05-27|1|https://parlamentodenavarra.es/es/persona/guzm%C3%A1n-p%C3%A9rez-carlos|||
+=
+-P
+C Cuentas, solo su parte=17183.23
+P Hipoteca de Banco Sabadell;;;82455.01
+#2026-10-01|1|https://parlamentodenavarra.es/es/persona/guzm%C3%A1n-p%C3%A9rez-carlos|||
+=
+-P
+I v;;2026;100;;;Vivienda rural
+C Cuentas, solo su parte=3524.16
+P Hipoteca de Banco Sabadell;;;81317.76
+P Hipoteca de la vivienda rural;;;63980
+@domingo-gonzalez-martinez
+#2023-06-09|0|https://parlamentodenavarra.es/es/persona/gonz%C3%A1lez-mart%C3%ADnez-domingo|||
+I v;;;50;;;Piso con anejo
+I g;;;100
+I v+g*2+t;;;25;;;Piso con dos plazas de garaje y trastero
+I r;;;50;;;Parcela
+C Cuentas, solo su parte=128567.5
+A Aportaciones a Caja Rural=9090
+O ~Seguro de vida=
+V ;Audi A4
+#2024-02-14|1|https://parlamentodenavarra.es/es/persona/gonz%C3%A1lez-mart%C3%ADnez-domingo|||
+=
+N Confirma que no ha cambiado nada desde la anterior.
+#2025-06-30|1|https://parlamentodenavarra.es/es/persona/gonz%C3%A1lez-mart%C3%ADnez-domingo|||
+=
+N Confirma que no ha cambiado nada desde la anterior.
+#2026-01-15|1|https://parlamentodenavarra.es/es/persona/gonz%C3%A1lez-mart%C3%ADnez-domingo|||
+=
+I v;;;50;;;Casa unifamiliar
+@pedro-jose-gonzalez-felipe
+#2023-06-13|0|https://parlamentodenavarra.es/es/persona/gonz%C3%A1lez-felipe-pedro-jos%C3%A9|||
+I v;;;50;;;Piso
+I v;;;50;;;Piso
+I r;;;100;;;Finca rústica
+C Cuentas corrientes, solo su parte=34331
+A 1.236 acciones de Telefónica=
+A Fondos MBK, 6.560,5 participaciones=
+V 2018;Seat Ateca
+#2024-06-18|1|https://parlamentodenavarra.es/es/persona/gonz%C3%A1lez-felipe-pedro-jos%C3%A9|||
+=
+N Confirma que no ha cambiado nada desde la anterior.
+#2025-02-06|1|https://parlamentodenavarra.es/es/persona/gonz%C3%A1lez-felipe-pedro-jos%C3%A9|||
+=
+I g;;2025;100
+#2026-06-11|1|https://parlamentodenavarra.es/es/persona/gonz%C3%A1lez-felipe-pedro-jos%C3%A9|||
+=
+N Confirma que no ha cambiado nada desde la anterior.
+@javier-garcia-jimenez
+#2023-06-07|0|https://parlamentodenavarra.es/es/persona/garc%C3%ADa-jim%C3%A9nez-javier|||
+I v;;;50;;;Casa unifamiliar de 134 m²
+C Cuentas, solo su parte=11849
+V ;BMW X3;20000
+V ;BMW Serie 2 Gran Tourer;21000
+#2024-06-19|1|https://parlamentodenavarra.es/es/persona/garc%C3%ADa-jim%C3%A9nez-javier|||
+=
+N Confirma que no ha cambiado nada desde la anterior.
+#2025-01-28|1|https://parlamentodenavarra.es/es/persona/garc%C3%ADa-jim%C3%A9nez-javier|||
+=
+N Confirma que no ha cambiado nada desde la anterior.
+#2026-06-23|1|https://parlamentodenavarra.es/es/persona/garc%C3%ADa-jim%C3%A9nez-javier|||
+=
+N Confirma que no ha cambiado nada desde la anterior.
+@miguel-garrido-sola
+#2023-09-05|0|https://parlamentodenavarra.es/es/persona/garrido-sola-miguel|||
+C Cuenta corriente=6029.58
+A Fondos de inversión=14269.53
+V ;Volkswagen Golf
+#2024-06-18|1|https://parlamentodenavarra.es/es/persona/garrido-sola-miguel|||
+=
+-A
+I v;;2024;50;compra;;Vivienda habitual
+C Cuenta corriente=2000
+A Fondos de inversión=237.88
+P Hipoteca de la vivienda;2024;;82568.72
+#2025-06-30|1|https://parlamentodenavarra.es/es/persona/garrido-sola-miguel|||
+=
+-AP
+C Cuenta corriente=16000
+A Fondos de inversión=245.65
+P Hipoteca de la vivienda;2024;;80239.54
+#2026-06-08|1|https://parlamentodenavarra.es/es/persona/garrido-sola-miguel|||
+=
+-AP
+C Cuenta corriente=2100
+A Inversiones=21638.47
+P Hipoteca de la vivienda;2024;;78431.62
+@raquel-garbayo-berdonces
+#2023-06-13|0|https://parlamentodenavarra.es/es/persona/garbayo-berdonces-raquel|||
+I v;;;50;;;Casa unifamiliar
+C Cuentas corrientes=18500
+O Plan de pensiones=3500
+O ~Seguro de vida=
+V 2010;Volkswagen Passat
+V ;Citroën C4 Aircross
+P Hipoteca;;;24236.11
+#2024-06-30|1|https://parlamentodenavarra.es/es/persona/garbayo-berdonces-raquel|||
+=
+-V
+V ;Citroën C4 Aircross
+#2025-06-18|1|https://parlamentodenavarra.es/es/persona/garbayo-berdonces-raquel|||
+=
+N Confirma que no ha cambiado nada desde la anterior.
+#2026-06-23|1|https://parlamentodenavarra.es/es/persona/garbayo-berdonces-raquel|||
+=
+I v;;;33.33;;;Vivienda, tiene 1 de 3 partes
+I r;;;100;;;Parcela rústica
+C Cuentas=19500
+A Fondo de inversión de La Caixa=76000
+A Fondo de inversión de Ibercaja=20000
+@oihana-gallo-san-roman
+#2025-03-31|0|https://parlamentodenavarra.es/es/persona/gallo-san-rom%C3%A1n-oihana|||
+I v;;;100
+C Cuentas, solo su parte=6806.29
+A Seguro de ahorro PIAS=10570.94
+V 2020;Opel Crossland
+P Préstamo personal para la vivienda;;;127000
+#2026-06-24|1|https://parlamentodenavarra.es/es/persona/gallo-san-rom%C3%A1n-oihana|||
+=
+N Confirma que no ha cambiado nada desde la anterior.
+@maria-teresa-esporrin-las-heras
+#2023-06-12|0|https://parlamentodenavarra.es/es/persona/esporr%C3%ADn-las-heras-mar%C3%AD-teresa|||
+I v;;;50;compra
+I v;;;50;herencia
+I r*2;;;50;;;Fincas rústicas
+C Cuentas de ahorro=43789
+A Acciones de Banco Santander=1355
+A Fondos de Banco Santander=7187
+#2024-02-07|1|https://parlamentodenavarra.es/es/persona/esporr%C3%ADn-las-heras-mar%C3%AD-teresa|||
+=
+N Confirma que no ha cambiado nada desde la anterior.
+#2025-01-08|1|https://parlamentodenavarra.es/es/persona/esporr%C3%ADn-las-heras-mar%C3%AD-teresa|||
+=
+I v;;2025;100;compra
+#2026-01-27|1|https://parlamentodenavarra.es/es/persona/esporr%C3%ADn-las-heras-mar%C3%AD-teresa|||
+=
+-A
+C Cuentas de ahorro=18872.5
+A Acciones de Banco Santander=2314
+A Fondos de Banco Santander=8701
+P Hipoteca;;;51746.5
+@mario-fabo-calero
+#2024-07-04|0|https://parlamentodenavarra.es/es/persona/fabo-calero-mario|||
+I v;;;50;;;Casa unifamiliar
+C Cuentas corrientes, solo su parte=17000
+O Planes de pensiones=38321.26
+V ;Audi A6
+V ;Mitsubishi Outlander
+P Hipoteca;;;5473.15
+P Préstamo personal;;;11903.34
+#2025-03-03|1|https://parlamentodenavarra.es/es/persona/fabo-calero-mario|||
+=
+-V
+V ;Audi A6
+V ;Volvo XC40
+#2026-06-02|1|https://parlamentodenavarra.es/es/persona/fabo-calero-mario|||
+=
+-P
+P Préstamo personal;;;11903.34
+N Ha terminado de pagar la hipoteca. Del préstamo personal no dice nada, así que sale lo que debía en 2024.
+@ana-maria-elizalde-urmeneta
+#2023-06-13|0|https://parlamentodenavarra.es/es/persona/elizalde-urmeneta-ana-mar%C3%ADa|||
+I v;;;50
+I g;;;100;;concesión administrativa
+C Cuentas corrientes, solo su parte=34879.66
+A Acciones de Telefónica, son 105 y tiene el 25 %=
+O Mutualidad de la Abogacía=60335.08
+O ~Seguro de vida=
+V 2011;Nissan Juke
+V 2008;Moto Piaggio 125 (50 %)
+P Crédito hipotecario de Ibercaja;;;135107.41
+#2024-06-26|1|https://parlamentodenavarra.es/es/persona/elizalde-urmeneta-ana-mar%C3%ADa|||
+=
+C Cuentas corrientes, solo su parte=35185.49
+A Fondos de inversión=3320.51
+#2025-01-28|1|https://parlamentodenavarra.es/es/persona/elizalde-urmeneta-ana-mar%C3%ADa|||
+=
+N Confirma que no ha cambiado nada desde la anterior.
+#2026-01-14|1|https://parlamentodenavarra.es/es/persona/elizalde-urmeneta-ana-mar%C3%ADa|||
+=
+N Confirma que no ha cambiado nada desde la anterior.
+@ibai-crespo-luna
+#2023-09-05|0|https://parlamentodenavarra.es/es/persona/crespo-luna-ibai|||
+I v;;;50
+C Cuentas de ahorro=2669.99
+P Préstamo de Caja Laboral;2018;;1323.91
+#2024-06-18|1|https://parlamentodenavarra.es/es/persona/crespo-luna-ibai|||
+=
+N Confirma que no ha cambiado nada desde la anterior.
+#2025-01-28|1|https://parlamentodenavarra.es/es/persona/crespo-luna-ibai|||
+=
+N Confirma que no ha cambiado nada desde la anterior.
+#2026-06-23|1|https://parlamentodenavarra.es/es/persona/crespo-luna-ibai|||
+=
+N Confirma que no ha cambiado nada desde la anterior.
+@maria-victoria-chivite-navascues
+#2023-06-12|0|https://parlamentodenavarra.es/es/persona/chivite-navascu%C3%A9s-mar%C3%ADa-victoria|||
+I v;;;50
+C Cuentas corrientes, solo su parte=21619.3
+A Seguro de ahorro e inversión de CaixaBank=970
+V ;Opel Astra
+V ;Citroën Grand Picasso
+#2024-06-17|1|https://parlamentodenavarra.es/es/persona/chivite-navascu%C3%A9s-mar%C3%ADa-victoria|||
+=
+N Confirma que no ha cambiado nada desde la anterior.
+#2025-06-27|1|https://parlamentodenavarra.es/es/persona/chivite-navascu%C3%A9s-mar%C3%ADa-victoria|||
+=
+N Confirma que no ha cambiado nada desde la anterior.
+#2026-06-22|1|https://parlamentodenavarra.es/es/persona/chivite-navascu%C3%A9s-mar%C3%ADa-victoria|||
+=
+N Confirma que no ha cambiado nada desde la anterior.
+@maria-olga-chueca-chueca
+#2023-06-12|0|https://parlamentodenavarra.es/es/persona/chueca-chueca-mar%C3%ADa-olga|||
+I v;;;100
+I l;;;100
+I v;;;50
+I v;;;100
+I r;;;100;;;Finca rústica
+C Cuentas corrientes=4505.41
+V ;BMW
+#2024-02-08|1|https://parlamentodenavarra.es/es/persona/chueca-chueca-mar%C3%ADa-olga|||
+=
+N Confirma que no ha cambiado nada desde la anterior.
+#2025-06-30|1|https://parlamentodenavarra.es/es/persona/chueca-chueca-mar%C3%ADa-olga|||
+=
+N Confirma que no ha cambiado nada desde la anterior.
+#2026-06-09|1|https://parlamentodenavarra.es/es/persona/chueca-chueca-mar%C3%ADa-olga|||
+=
+N Confirma que no ha cambiado nada desde la anterior.
+@miguel-bujanda-cirauqui
+#2023-06-13|0|https://parlamentodenavarra.es/es/persona/bujanda-cirauqui-miguel|||
+I v;;;50;;;Casa
+I r;;;100;;;80 hectáreas de cultivo
+I r;;;100;;;1,5 hectáreas de cultivo
+I o;;;100;;;Varios almacenes agrícolas
+C Cuentas, solo su parte=20000
+O Plan de pensiones (50 %)=18000
+O 150 derechos de ayudas de la PAC=
+O ~Seguros de vida=
+V ;Infiniti Q30
+V ;Renault Kangoo 4x4
+V ;Renault Kangoo 4x4
+V ;Tractor Case Puma 200
+V ;Tractor Case CX 110
+P Préstamo para la explotación agrícola;;;47056.63
+N Declara también tierras en alquiler y un coche de renting, que no cuentan como suyos, y varias máquinas agrícolas sin detallar.
+#2024-06-18|1|https://parlamentodenavarra.es/es/persona/bujanda-cirauqui-miguel|||
+=
+N Confirma que no ha cambiado nada desde la anterior.
+#2025-06-27|1|https://parlamentodenavarra.es/es/persona/bujanda-cirauqui-miguel|||
+=
+N Confirma que no ha cambiado nada desde la anterior.
+#2026-06-11|1|https://parlamentodenavarra.es/es/persona/bujanda-cirauqui-miguel|||
+=
+N Confirma que no ha cambiado nada desde la anterior.
+@maria-aranzazu-biurrun-urpegui
+#2023-06-12|0|https://parlamentodenavarra.es/es/persona/biurrun-urpegui-mar%C3%ADa-aranzazu|||
+I v;;;100;;;Vivienda habitual
+I v;;;50;;;Segunda residencia
+I g;;;100
+I t;;;100
+C Cuenta corriente (50 %)=75000
+V 2009;Audi Q5
+#2024-06-18|1|https://parlamentodenavarra.es/es/persona/biurrun-urpegui-mar%C3%ADa-aranzazu|||
+=
+N Confirma que no ha cambiado nada desde la anterior.
+#2025-06-24|1|https://parlamentodenavarra.es/es/persona/biurrun-urpegui-mar%C3%ADa-aranzazu|||
+=
+I v;;2025;50;compra;;Segunda residencia
+P Préstamo de la segunda residencia;2025;170000;170000
+#2026-06-15|1|https://parlamentodenavarra.es/es/persona/biurrun-urpegui-mar%C3%ADa-aranzazu|||
+=
+-I
+I v;;;100;;;Vivienda habitual
+I g;;;100
+I t;;;100
+I v;;2025;50;compra;;Segunda residencia
+P Préstamo entre particulares;;60000;60000
+N Ha vendido por 62.500 € su mitad de la segunda residencia que tenía. Declara también una herencia de 61.250 €, que no se suma porque no dice en qué bienes está.
+@laura-aznal-sagasti
+#2023-06-09|0|https://parlamentodenavarra.es/es/persona/aznal-sagasti-laura|||
+I v;;;50;;;Vivienda habitual
+I v;;;100;;;Segunda vivienda
+I l;;;50
+I r;;;100;;;Terreno urbano
+I r;;;18.75;;;Terreno urbano
+I g;;;50
+C Cuentas, solo su parte=14293.57
+O ~Plan de Lagun Aro=
+#2024-06-26|1|https://parlamentodenavarra.es/es/persona/aznal-sagasti-laura|||
+=
+-I
+I v;;;50;;;Vivienda habitual
+I l;;;50
+I r;;;100;;;Terreno urbano
+I r;;;18.75;;;Terreno urbano
+I g;;;50
+C Cuentas y depósito a plazo, solo su parte=44668.57
+#2025-06-27|1|https://parlamentodenavarra.es/es/persona/aznal-sagasti-laura|||
+=
+C Cuentas y depósito a plazo, solo su parte=129707.77
+N Declara una cuenta nueva en Caja Rural con 85.039,20 €. No dice que sea a medias, así que se suma entera.
+#2026-07-15|1|https://parlamentodenavarra.es/es/persona/aznal-sagasti-laura|||
+=
+C Cuentas y depósito a plazo, solo su parte=115080.6
+N Pone al día las cuentas de Laboral Kutxa. La de Caja Rural no la menciona, así que sale lo que tenía en 2025.
+@mikel-asiain-torres
+#2023-06-07|0|https://parlamentodenavarra.es/es/persona/asiain-torres-mikel|||
+I v+g+t;;;50;;;Vivienda con garaje y trastero
+C Cuentas corrientes (50 %)=124000
+A Fondos de inversión (50 %)=20000
+O Plan de pensiones=98000
+O ~Seguro de vida=
+V ;Honda Accord;4500
+P Préstamo personal para la vivienda (50 %);;;6500
+#2024-06-25|1|https://parlamentodenavarra.es/es/persona/asiain-torres-mikel|||
+=
+I v;;;20
+C Cuentas corrientes, solo su parte=92000
+N Dice que tiene 30.000 € más en la cuenta. Se suman a los 62.000 € que le correspondían en 2023.
+#2025-06-27|1|https://parlamentodenavarra.es/es/persona/asiain-torres-mikel|||
+=
+-IOP
+I v+g+t;;;50;;;Vivienda con garaje y trastero
+C Cuentas corrientes, solo su parte=102000
+O Plan de pensiones=108000
+O ~Seguro de vida=
+N Dice que tiene 10.000 € más en la cuenta y otros 10.000 € más en el plan de pensiones. Se suman a lo que ya tenía.
+#2026-06-11|1|https://parlamentodenavarra.es/es/persona/asiain-torres-mikel|||
+=
+N Confirma que no ha cambiado nada desde la anterior.
+@pablo-azcona-molinet
+#2023-06-08|0|https://parlamentodenavarra.es/es/persona/azcona-molinet-pablo|||
+I v+g+t;;;100;;;Vivienda con garaje y trastero
+I v;;;100
+I l;;;100;;;Local en un bajo
+C Cuentas corrientes=15949
+O ~Seguro de vida y de accidentes=
+V 2002;Ford Mondeo;1500
+P Hipoteca de una vivienda;;;29127
+P Hipoteca de la otra vivienda;;;63388
+#2024-06-30|1|https://parlamentodenavarra.es/es/persona/azcona-molinet-pablo|||
+=
+V 2024;Skoda Enyaq
+#2025-02-07|1|https://parlamentodenavarra.es/es/persona/azcona-molinet-pablo|||
+=
+-V
+V 2024;Skoda Enyaq
+#2026-06-30|1|https://parlamentodenavarra.es/es/persona/azcona-molinet-pablo|||
+=
+R o Alquiler de una vivienda, 500 € al mes=6000
+I v+l;;2026;100;compra;;Vivienda con local, comprada por 120.000 €
+P Hipoteca de la vivienda nueva;2026;96000;96000
+@javier-arza-porras
+#2023-06-08|0|https://parlamentodenavarra.es/es/persona/arza-porras-javier|||
+C Cuentas corrientes=11861.44
+O Plan de pensiones=7314
+#2024-07-02|1|https://parlamentodenavarra.es/es/persona/arza-porras-javier|||
+=
+N Confirma que no ha cambiado nada desde la anterior.
+#2025-06-30~2025|1|https://parlamentodenavarra.es/es/persona/arza-porras-javier|||
+=
+N Confirma que no ha cambiado nada desde la anterior.
+#2026-06-17|1|https://parlamentodenavarra.es/es/persona/arza-porras-javier|||
+=
+N Confirma que no ha cambiado nada desde la anterior.
+@isabel-aramburu-bergua
+#2023-09-05|0|https://parlamentodenavarra.es/es/persona/aramburu-bergua-isabel|||
+I v;;;100;;;Piso
+I l;;;50
+I v;;;25;;;Piso
+C Cuenta corriente=35000
+A Fondos de inversión=9260
+A Valores=8155
+O ~Seguro de la hipoteca=
+#2024-06-18|1|https://parlamentodenavarra.es/es/persona/aramburu-bergua-isabel|||
+=
+N Confirma que no ha cambiado nada desde la anterior.
+#2025-06-27|1|https://parlamentodenavarra.es/es/persona/aramburu-bergua-isabel|||
+=
+-IA
+I v;;;100;;;Piso
+I l;;;100
+I v;;;25;;;Piso
+A Valores=8155
+P Hipoteca del local;;;12376
+#2026-06-08|1|https://parlamentodenavarra.es/es/persona/aramburu-bergua-isabel|||
+=
+N Confirma que no ha cambiado nada desde la anterior.
+@adolfo-araiz-flamarique
+#2023-06-10|0|https://parlamentodenavarra.es/es/persona/araiz-flamarique-adolfo|||
+I v;;;25;;;Casa unifamiliar protegida
+I r;;;25;;;Huerta
+C Cuentas corrientes=96604.84
+O Plan de la Mutualidad de la Abogacía=123350.55
+O ~Seguro de vida=
+V ;Citroën C4 Picasso
+#2024-07-01|1|https://parlamentodenavarra.es/es/persona/araiz-flamarique-adolfo|||
+=
+-O
+I v;;2024;50;compra
+I g;;2024;50;compra
+C Cuentas corrientes=30387.19
+O Plan de la Mutualidad de la Abogacía=135238.23
+P Hipoteca de la vivienda y el garaje;2024;90000;90000
+#2025-06-27|1|https://parlamentodenavarra.es/es/persona/araiz-flamarique-adolfo|||
+=
+-IO
+I r;;;25;;;Huerta
+I v;;2024;50;compra
+I g;;2024;50;compra
+C Cuentas=20581.1
+O Plan de la Mutualidad de la Abogacía=143561.18
+#2026-06-19|1|https://parlamentodenavarra.es/es/persona/araiz-flamarique-adolfo|||
+=
+-O
+C Cuentas=35000
+O Plan de la Mutualidad de la Abogacía=152322.4
+@angel-ansa-echegaray
+#2023-06-13|0|https://parlamentodenavarra.es/es/persona/ansa-echegaray-%C3%A1ngel|||
+I v+g+t;;;100;;;Piso de 74 m² con garaje y trastero
+C Cuentas corrientes=4822.12
+A Fondos de ahorro e inversión=25781.07
+O Planes de pensiones=15938.59
+O ~Seguro de vida=
+V 2017;Hyundai i30
+P Hipoteca;;92000;56486.93
+#2024-06-13|1|https://parlamentodenavarra.es/es/persona/ansa-echegaray-%C3%A1ngel|||
+=
+-V
+V 2024;Hyundai Tucson
+#2025-06-16|1|https://parlamentodenavarra.es/es/persona/ansa-echegaray-%C3%A1ngel|||
+=
+N Confirma que no ha cambiado nada desde la anterior.
+#2026-06-02|1|https://parlamentodenavarra.es/es/persona/ansa-echegaray-%C3%A1ngel|||
+=
+N Confirma que no ha cambiado nada desde la anterior.
+@ramon-alzorriz-goni
+#2023-06-12|0|https://parlamentodenavarra.es/es/persona/alz%C3%B3rriz-go%C3%B1i-ram%C3%B3n|||
+I v;;;100;;;Piso
+C Cuentas corrientes=20734
+A Acciones de Yingli Solar=28.1
+V 2009;Moto BMW Adventure 1200
+#2024-06-17|1|https://parlamentodenavarra.es/es/persona/alz%C3%B3rriz-go%C3%B1i-ram%C3%B3n|||
+=
+N Confirma que no ha cambiado nada desde la anterior.
+#2025-07-01|1|https://parlamentodenavarra.es/es/persona/alz%C3%B3rriz-go%C3%B1i-ram%C3%B3n|||
+=
+-IA
+I v+g*2;;2025;50;compra;;Vivienda con dos plazas de garaje
+C Cuentas corrientes, solo su parte=13227.26
+P Hipoteca (50 %);2025;;150000
+P Obras de la vivienda por pagar (50 %);2025;;24522.21
+#2026-06-02|1|https://parlamentodenavarra.es/es/persona/alz%C3%B3rriz-go%C3%B1i-ram%C3%B3n|||
+=
+N Confirma que no ha cambiado nada desde la anterior.
+@marta-alvarez-alonso
+#2023-06-07|0|https://parlamentodenavarra.es/es/persona/%C3%A1lvarez-alonso-marta|||
+I v;;;50;;;Piso, su vivienda habitual
+I g;;;50
+I v;;;50;;;Piso
+I v;;;50;;;Piso
+C Cuentas corrientes=5003.96
+O ~Seguro de vida de la hipoteca=
+V ;Citroën C3
+#2024-06-18|1|https://parlamentodenavarra.es/es/persona/%C3%A1lvarez-alonso-marta|||
+=
+A Acción de una cooperativa para construir una vivienda (50 %)=10
+#2026-06-11|1|https://parlamentodenavarra.es/es/persona/%C3%A1lvarez-alonso-marta|||
+=
+N Confirma que no ha cambiado nada desde la anterior.

@@ -26,6 +26,7 @@ T={
  'galicia':(222,226,'#00699e','#7fd0f7','#00699e',W,'linear-gradient(174deg,#ffffff 0 34%,#0099cc 35% 65%,#ffffff 66%)',26),
  'extremadura':(140,146,'#0b6b3c','#6fd69b','#14241b',W,franja(('#00a651',1),(W,1),('#000000',1)),21),
  'madrid':(24,24,'#b3131f','#ff9f9a','#b80f1f',W,'url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 40 24%27%3E%3Cpath fill=%27%23d5142a%27 d=%27M0 0h40v24H0z%27/%3E%3Cpolygon fill=%27%23fff%27 points=%2720.0,5.0 21.7,10.3 27.2,10.3 22.8,13.5 24.5,18.7 20.0,15.5 15.5,18.7 17.2,13.5 12.8,10.3 18.3,10.3%27/%3E%3C/svg%3E")',24),
+ 'navarra':(16,20,'#a5101f','#ffa39c','#7d0d18',W,franja(('#c8102e',5),('#f1c40f',1),('#c8102e',5)),18),
  'larioja':(18,18,'#a3122b','#ff9aa8','#8e1026',W,franja(('#d4121c',1),(W,1),('#1f8a3b',1),('#ffc400',1)),20),
 }
 o=[]
