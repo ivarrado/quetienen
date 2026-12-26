@@ -32,8 +32,8 @@ def lee(F,O,org=None):
             elif k=='+': a,b,c=r.split('|'); d['sum']=[n(a),n(b),n(c)]; del d['s']
             elif k=='R': c,x=r.split(' ',1); e,v=x.rsplit('=',1); d['ren'].append({'k':{'s':'salario','d':'dividendos','i':'intereses','o':'otras'}[c],'d':e,'v':float(v)})
             elif k=='I':
-                ty,lu,y,pc,h,de,no,so,vc=(r.split(';')+['']*9)[:9]; m=re.fullmatch(r'([a-z+]+)(?:\*(\d+))?',ty); p,_,loc=lu.partition(':')
-                s['inm'].append({'t':{TI[z]:int(m[2] or 1) for z in m[1].split('+')},**({'p':p} if p else {}),**({'l':loc} if loc else {}),**({'y':int(y)} if y else {}),**({'pc':float(pc)} if pc else {}),**({'h':h} if h else {}),**({'d':de} if de else {}),**({'q':no} if no else {}),**({'s':so} if so else {}),**({'vc':float(vc)} if vc else {})})
+                ty,lu,y,pc,h,de,no,so,vc=(r.split(';')+['']*9)[:9]; ty=[z.split('*') for z in ty.split('+')]; p,_,loc=lu.partition(':')
+                s['inm'].append({'t':{TI[z[0]]:int(z[1]) if z[1:] else 1 for z in ty},**({'p':p} if p else {}),**({'l':loc} if loc else {}),**({'y':int(y)} if y else {}),**({'pc':float(pc)} if pc else {}),**({'h':h} if h else {}),**({'d':de} if de else {}),**({'q':no} if no else {}),**({'s':so} if so else {}),**({'vc':float(vc)} if vc else {})})
             elif k=='C': e,v=r.rsplit('=',1); s['dep']={'d':e,'v':float(v)}
             elif k in'AO': e,v=r.rsplit('=',1); s['val' if k=='A' else 'otros'].append({'d':e.lstrip('~'),**({'v':float(v)} if v.strip() else {}),**({'n':'seguro'} if e[0]=='~' else {})})
             elif k=='V': y,e,v=(r.split(';')+[''])[:3]; s['veh'].append({'d':e,**({'y':int(y)} if y else {}),**({'v':float(v)} if v else {})})

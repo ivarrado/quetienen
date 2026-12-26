@@ -1,0 +1,1410 @@
+// Asamblea de Madrid, XIII legislatura. Leídas a mano una a una de los PDF de cada ficha.
+// Ningún formulario pregunta cuánto valen los inmuebles.
+=Asamblea de Madrid, XIII legislatura|Madrid|https://www.asambleamadrid.es/static/docs/registro-ep/|https://www.asambleamadrid.es/composicion/diputados
+@agustin-vinagre-alcazar
+#2023-06-22|0|RGEP5041-23.pdf|Soltero||12746.14
+R s Rendimientos del trabajo=51541.03
+C Cuenta de ahorro=23310.2
+V 2022;Peugeot 3008 Hybrid (50 %);17000
+@ainhoa-garcia-jabonero
+#2023-10-04|0|RGEP10698-23.pdf|Casada|Separación de bienes|15155.72
+R s Nómina del Ayuntamiento de Torrejón de Ardoz=3097
+I v;Madrid:Torrejón de Ardoz;2020;100;compra;;;;
+I g;Madrid:Torrejón de Ardoz;2010;100;compra;;;;
+C Cuenta de ahorro=14746
+V 2023;Vehículo sin detallar
+P Hipoteca de la vivienda;2020;156000;142556
+P Préstamo para el vehículo;2023;25400;23000
+@aitana-garrido-ali
+#2026-02-09|0|RGEP4029-26.pdf|Casada|Gananciales|3174.66
+R s Salario=35376.15
+R i Cuenta de ahorro y fondo de pensiones=9.45
+I v;Madrid:;2023;50;compra;;Pareada;;
+C Cuentas corrientes y de ahorro=12400.8
+V 2020;Dacia Sandero Stepway
+P Hipoteca de CaixaBank (50 %);2023;150000;142741.79
+P Préstamo de CaixaBank para el vehículo de su cónyuge (50 %);2025;25000;22061.06
+@alejandro-sanchez-perez
+#2023-06-13|0|RGEP4737-23.pdf|Casado|Gananciales|10625.74
+R s Asamblea de Madrid=49462.88
+R i Intereses de cuentas=6.28
+I v+g;Madrid:;2004;;compra;gananciales;Vivienda habitual;;
+C Cuentas, depósitos y fondos de inversión=82802.11
+A 100 participaciones de Mercantil Riet Vell, S.A.=10000
+A Participación en la cooperativa Ecooo=200
+V 2015;Toyota Prius
+P Hipoteca de ING Direct;2004;84000;5308.51
+@alfonso-carlos-serrano-sanchez-capuchino
+#2023-06-13|0|RGEP4741-23.pdf|Casado||28940.86
+R s Asamblea de Madrid=55761.54
+R o Grupo Popular de la Asamblea, asignación por funciones=41032.43
+I v;Madrid:;2013;50;compra;;;;
+I v;Madrid:;2011;33;herencia;;Piso;;
+C Dos cuentas=27364.31
+V 2021;Peugeot 5008, de segunda mano
+P Hipoteca de Caja Rural de Castilla-La Mancha;2013;250000;197965.02
+#2023-07-25|1|RGEP6183-23.pdf|Casado||28940.86
+=
+@alicia-torija-lopez
+#2023-06-13|0|RGEP4744-23.pdf|Soltera||6488.61
+R s Diputada=38514.64
+I v;Madrid:;2011;16.66;herencia;nuda propiedad;Piso;;
+I v;Toledo:;2011;16.67;herencia;nuda propiedad;;;
+I r;Toledo:;2011;16.67;herencia;nuda propiedad;Solar;;
+C Cuentas=20163.16
+@alvaro-ballarin-valcarcel
+#2023-06-13|0|RGEP4688-23.pdf|Soltero||12500
+R s Sueldo=51952
+I v;Madrid:;2021;;compra;nuda propiedad;;;
+O Plan de pensiones de CaixaBank=6321.01
+O Plan de pensiones de BBVA=7016.66
+P Hipoteca;2020;170000;139000
+P Préstamo personal de BBVA;2020;40000;32000
+#2025-06-19|1|RGEP13605-25.pdf|||
+=
+I v;Madrid:;2025;;compra;;Piso;;
+N En esta solo declara un piso que ha comprado. Lo demás es lo que declaró en 2023.
+@alvaro-moraga-valiente
+#2023-07-13|0|RGEP5848-23.pdf|Casado|Gananciales|15877.76
+R s Asamblea de Madrid=62944.16
+R o Partido Popular, gastos de representación=10800
+I v+g+t;Huesca:;1996;50;;;;;
+I v+g*2;Madrid:;2002;50;;;Con dos plazas de garaje;;
+I v+g;Valencia:;2006;50;;;;;
+C Cuentas corrientes=23514.23
+A Fondos de inversión=164700.55
+A Acciones=11969.69
+O Plan de pensiones=183500
+V 2007;Volkswagen Touareg
+V 2012;Audi A1
+@ana-davila-ponce-de-leon-municio
+#2023-06-16|0|RGEP4859-23.pdf|Casada|Gananciales|9434.59
+R s Retribuciones=44161.1
+I v;Madrid:;2019;50;;gananciales;;;
+C Cuenta corriente=46745.96
+P Préstamo;2019;560000;218621.56
+@ana-maria-cuartero-lorenzo
+#2023-06-19|0|RGEP4906-23.pdf|Casada|Gananciales|14654.24
+R s Salario=74836.04
+C Depósito en CaixaBank=40000
+V 2021;Kia Stonic
+@ana-maria-gomez-rodriguez
+#2023-07-20|0|RGEP6136-23.pdf|Casada|Gananciales|17602
+R s Concejala del Ayuntamiento de Alcorcón=66836
+R o Alquiler de un piso en Madrid=6500
+R o Alquiler de un piso=3600
+I v;Madrid:;2018;50;compra;;;;
+I v+g;Madrid:;2002;50;compra;;Piso;;
+I v+g;Ciudad Real:;2003;100;compra;;Piso;;
+I v+g;Cádiz:;2004;50;compra;;Piso;;
+I v+g;Ciudad Real:;2020;50;herencia;;Piso;;
+C ING y Kutxabank=15000
+O Plan de pensiones de Kutxabank=23156
+O Plan de la Mutualidad de la Abogacía=11134
+V 2008;Nissan Qashqai
+P Préstamo de CaixaBank;2004;150000;24000
+P Préstamo de Kutxabank;2018;470000;383300
+#2023-09-05|1|RGEP7197-23.pdf|Casada|Gananciales|17602
+=
+@ana-maria-prados-vega
+#2025-06-10|0|RGEP13185-25.pdf|Casada|Gananciales|7578.7
+R s Ayuntamiento de Madrid=19913.95
+R s PSOE=7430.11
+I v;Madrid:;;;compra;gananciales;;;
+C Dos cuentas en BBVA, una de ellas a medias con otra persona=29830.81
+V 2012;Toyota Auris
+P Hipoteca de la vivienda habitual, de BBVA;2001;75000;31051.35
+@ana-maria-romero-urbanos
+#2026-04-14|0|RGEP9011-26.pdf|Casada|Separación de bienes|2293.92
+R s Salario de RRG=22255
+R s Otras rentas=206.31
+R d Beneficios de acciones=55.63
+I v;Madrid:;2019;50;;;;;
+C Cuenta corriente=16000
+A Acciones de RRG=1115.28
+P Hipoteca de Eurocaja Rural;2019;272300;60247
+@ana-maria-velasco-vidal-abarca
+#2023-06-13|0|RGEP4746-23.pdf|Casada|Gananciales|2425
+R s Retribuciones=49156
+R d Dividendos de acciones cotizadas=722.01
+R o Otras rentas=3075
+I v;Madrid:;1982;100;donación;;Piso;;
+I v;Madrid:;1993;12.5;compra;;Piso;;
+I v;Madrid:;1998;25;compra;;Piso;;
+I v;Madrid:Chinchón;2015;100;herencia;;;;
+I v;Almería:;1997;50;compra;;;;
+I g;Madrid:;2010;25;compra;;;;
+I r;Madrid:Chinchón;2015;100;herencia;;Terreno;;
+I v;Madrid:;1999;50;;;Piso, a través de una sociedad;s;
+I v;Almería:;2005;50;;;Piso, a través de una sociedad;s;
+C Cuentas=385000
+A Acciones=17627
+O ~Seguros=
+V 2015;Mini, a nombre de una sociedad
+@ana-millan-arroyo
+#2023-09-11|0|RGEP7749-23.pdf|Soltera||14234.37
+R s Alcaldesa de Arroyomolinos=56493.32
+R i Cuenta de ahorro=0.42
+R o Alquiler de un piso y una plaza de garaje=8580
+I v;Madrid:;2008;100;compra;;;;
+I v+g;Madrid:;2005;100;compra;;Piso;;
+I v;Madrid:;2006;100;compra;;Piso, a través de una sociedad;s;
+C Cuentas corrientes y de ahorro=6226.96
+A Participación en ASIN 98, S.L.U.=
+O Plan de pensiones de ING=449.51
+V 2022;Turismo sin detallar
+P Hipoteca de Bankinter;2008;295977.63;198235.51
+P Hipoteca de Ibercaja;2005;212892.3;143261.3
+P Hipoteca de Ibercaja;2005;13157.35;5915.68
+P Préstamo personal de Ibercaja;2015;7450;3730.34
+@andres-navarro-morales
+#2023-07-14|0|RGEP5942-23.pdf|Soltero||10108.45
+R s Concejal del Ayuntamiento de Arroyomolinos=50792
+R s Emugesa=600
+C Cuenta en BBVA=7708
+V 2020;Volkswagen T-Roc
+V 2021;Mercedes Clase B
+V 2022;Piaggio Xevo
+P Préstamo para el vehículo;2020;31000;17000
+N Dice que está tramitando la herencia del 16,6 % de un inmueble. Aquí no cuenta porque todavía no es suyo.
+@angel-francisco-alonso-bernal
+#2023-08-18|0|RGEP6588-23.pdf|Casado|Separación de bienes|15279.47
+R s Ayuntamiento de Majadahonda=71728
+I v;Madrid:;2007;100;compra;;Piso;;
+I v;Alicante:;2016;100;compra;;Piso;;
+C Cuentas=112046.6
+V 2017;Mitsubishi ASX
+P Hipoteca de la vivienda habitual;2007;240000;156210
+@antonio-coello-gomez-rey
+#2025-11-13|0|RGEP25309-25.pdf|Casado|Gananciales|7259.98
+R s Ayuntamiento de Los Molinos=30128.06
+I v+g;Madrid:Los Molinos;2006;50;compra;;Piso de 90 m²;;
+C Cuenta corriente=35905.68
+O Plan de pensiones=15945.51
+V 2009;Vehículo sin detallar
+V 2023;Vehículo sin detallar
+P Hipoteca;2006;228500;4409.29
+P Préstamo para el vehículo;2023;20000;11168.84
+@antonio-sanchez-dominguez
+#2023-06-16|0|RGEP4872-23.pdf|Soltero||12948.04
+R s Diputado=52462.88
+R s Profesor asociado de la Universidad Complutense=8227
+I v;Madrid:;2021;100;compra;;Piso;;
+C Cuenta corriente=6100
+A Acciones e inversiones=21300
+P Hipoteca;2021;260000;267000
+N Pone que le quedan por pagar 267.000 € de una hipoteca de 260.000 €. Se copia tal cual.
+@beatriz-borras-vergel
+#2023-08-28|0|RGEP6735-23.pdf|Soltera||11398.33
+R s Responsable de asuntos públicos en Danone=45419.6
+C Cuenta corriente=5836.36
+@beatriz-tejero-oller
+#2026-02-13|0|RGEP4763-26.pdf|Casada|Gananciales|
+R s Concejala del Ayuntamiento de Leganés=3000
+I r;Madrid:;2019;;compra;;Parcela urbana;;
+I v;Madrid:;2005;12.5;herencia;;De una sociedad familiar;s;
+I v+g;Málaga:;2005;12.5;herencia;;De una sociedad familiar;s;
+I l;Madrid:;2005;12.5;herencia;;De una sociedad familiar;s;
+I g*3;Madrid:;2005;12.5;herencia;;De una sociedad familiar;s;
+C Cuenta corriente=2000
+V 2023;Jeep Renegade
+P Préstamo personal del Banco Santander;2018;11500;1222
+P Préstamo personal del Banco Santander;2020;15000;4441
+@carla-delgado-gomez
+#2023-06-13|0|RGEP4699-23.pdf|Soltera||4402.86
+R s Actividad como autónoma=14704.73
+R s Rendimientos del trabajo=2465.54
+R d Dos acciones de la Comunidad de Aguas La Paloma=908.54
+R i Banco Santander=7.44
+R o Diez acciones de la Comunidad de Aguas El Valle=171.21
+R o Derechos de artistas intérpretes, de AISGE=26.94
+I v;Madrid:;1980;100;compra;;;;
+C Cuentas=20200
+@carlos-diaz-pache-gosende
+#2023-06-15|0|RGEP4826-23.pdf|Casado|Gananciales|29053.32
+R s Viceconsejero de Transportes e Infraestructuras=97277.16
+R i Intereses=0.63
+I v;Madrid:;2012;50;compra;derecho de superficie;;;
+I v;Madrid:;2020;50;compra;;;;
+C Cuentas=12138
+A Dinero prestado a un familiar=40000
+V 2017;Toyota Auris
+P Hipoteca de ING, con dos titulares;2020;105000;93350.23
+P Préstamo personal de ING;2019;40000;23946.18
+@carlos-gonzalez-maestre
+#2023-06-22|0|RGEP5033-23.pdf|Soltero||6198.95
+R s Diputado de la Asamblea de Madrid=48407.84
+C Cuentas corrientes o de ahorro=137000
+V 2007;Jaguar X-Type
+#2023-11-08|1|RGEP14569-23.pdf|||
+=
+I v;Madrid:;2023;100;compra;;Piso;;
+P Hipoteca de CaixaBank;2023;300000;298628
+N En esta solo declara el piso que ha comprado y su hipoteca. Lo demás es lo que declaró en junio de 2023.
+#2026-03-04|1|RGEP6319-26.pdf|||
+=
+-R
+R o Alquiler=13200
+N En esta solo declara lo que cobra por un alquiler. Lo demás es lo que declaró en 2023.
+@carlos-moreno-vinues
+#2023-06-15|0|RGEP4839-23.pdf|Soltero||30451.85
+R s Cardiólogo en el Hospital Universitario de Getafe=61422.61
+R s Actos médicos en dos clínicas privadas=31692.23
+I v;Madrid:;2018;100;compra;;Piso;;
+C Cuenta de ahorro=37329
+A Acciones de CaixaBank=36100
+A Acciones de International Airlines Group=18185
+@cristina-gonzalez-alvarez
+#2023-06-15|0|RGEP4829-23.pdf|Divorciada||8123.13
+R s Retribuciones=3529
+C Cuenta corriente y plan de pensiones=19220.22
+N Declara también un Seat Arona de renting, que es un coche alquilado y no cuenta como suyo.
+@daniel-portero-de-la-torre
+#2023-06-26|0|-|Casado|Separación de bienes|11317.28
+R s Rendimientos de 2021=46287.98
+R s Rendimientos de 2022=49043.96
+I g;Granada:;2000;12.5;herencia;nuda propiedad;;;
+I v;Madrid:;2020;50;;nuda propiedad;Con hipoteca;;
+I v;Málaga:Benalmádena;2003;20;;;Apartamento, a través de una sociedad;s;
+I l;Málaga:Benalmádena;2007;20;;;A través de una sociedad;s;
+I o;Granada:;2000;20;herencia;;A través de una sociedad;s;
+A 20 % de una sociedad limitada=
+V 2019;SsangYong Rexton
+V 2005;SsangYong Rexton
+P Dos préstamos de La Caixa de la misma hipoteca;2003;144466;35615
+P Préstamo de Unicaja;2020;325000;293648
+!cuentas
+@daniel-rubio-caballero
+#2023-06-16|0|RGEP4870-23.pdf|Casado|Separación de bienes|17613.28
+R s Primer teniente de alcalde de Alcorcón=68926.51
+I g;Madrid:;2006;100;compra;nuda propiedad;;;
+C Cuentas=4228.72
+O Plan de pensiones=3777.67
+V 2019;Renault Kadjar
+P Préstamo de consumo;2023;4600;4426.69
+@david-jonathan-parry-lafont
+#2023-06-13|0|RGEP4724-23.pdf|Casado|Gananciales|9374.57
+R s Asesor en el Congreso de los Diputados=42298.16
+I v;Barcelona:;2006;50;;;Piso;;
+C Cuentas=2538.12
+V 2020;BMW X2
+P Hipoteca de La Caixa;2006;128500;93243.23
+P Préstamo del coche, de la financiera de BMW;2020;18429.22;14317.5
+@diana-carol-paredes-choquehuanca
+#2023-06-22|0|RGEP5050-23.pdf|Soltera||4514.07
+R s Salario=28744.07
+C Cuenta corriente=5788.19
+V 2022;Toyota Corolla
+P Préstamo personal;2020;15000;7903
+P Préstamo del coche;2022;16604.41;14690.75
+@diego-cruz-torrijos
+#2023-06-13|0|RGEP4697-23.pdf|Casado|Separación de bienes|14013.92
+R s Asamblea de Madrid=60181.8
+C Cuenta corriente=3809
+P Préstamo personal de BBVA;2018;30000;12528.72
+@elisa-adela-vigil-gonzalez
+#2023-06-13|0|RGEP4747-23.pdf|Soltera||3026.31
+R s Asamblea de Madrid=51462.88
+R s Unicorn Content=3500
+I v;Asturias:;2021;100;compra;;Piso;;
+C Cuentas=6400
+P Hipoteca del Santander;2021;39600;35736.35
+P Préstamo del Santander;2021;31776;25662.38
+@emilia-sanchez-prieto
+#2023-06-13|0|RGEP4738-23.pdf|Divorciada||11477.89
+R s Jefa de contratación del INAEM=45214.56
+R o Alquiler de una vivienda=9712
+I v;Madrid:;1995;50;compra;;La mitad de un piso;;
+I v;Madrid:;2005;50;compra;;La otra mitad del mismo piso;;
+I v;Madrid:;2017;100;herencia;;Piso, por herencia y compra;;
+I v;Valencia:;2022;100;compra;;Piso;;
+I g;Madrid:;2017;;;;Concesión administrativa;;
+C Cuentas corrientes=5543.72
+A EstateGuru, préstamos inmobiliarios=107.14
+A CMC Markets=0
+O Plan de pensiones de CaixaBank=12140.13
+O Plan de pensiones de BBVA=151.13
+V 2015;Moto sin detallar
+V 2015;Coche sin detallar
+P Hipoteca de BBVA;1995;29990.5;2003.83
+P Hipoteca de BBVA;2012;142000;98509.4
+P Hipoteca de CaixaBank;2017;72000;56475.05
+P Hipoteca de Eurocaja Rural;2022;68593.44;66053.44
+P Préstamo personal de CaixaBank;2017;25000;7072.96
+P Préstamo personal de BBVA, con otro titular;2022;5780.49;2649.44
+@emilia-sanchez-pantoja-belenguer
+#2023-11-28|0|RGEP15960-23.pdf|Casada|Separación de bienes|12899.31
+R s Rendimientos del trabajo=54396
+R s Publicación de artículos=1140
+R s Aportaciones de la empresa a su plan de pensiones=2206
+R i Intereses=8.65
+R o Rendimiento de inmuebles=5103
+I v;Castellón:;2018;100;compra;;Estudio de 25 m²;;
+I v;Castellón:;2020;100;compra;;Estudio de 25 m²;;
+C Cuentas corriente y de ahorro=45000
+O Planes de pensiones=14910
+@enrique-matias-ossorio-crespo
+#2023-06-15|0|RGEP4789-23.pdf|Casado|Gananciales|43007.56
+R s Vicepresidente y consejero de Educación y Universidades=106223.82
+R i Intereses y rendimientos=-1433.37
+R o Ganancias patrimoniales=38937.8
+I v+g+t;Madrid:;1999;75;;;;;
+I v+g;Madrid:;2023;50;;;;;
+I v;Madrid:;2023;50;;;Apartamento;;
+C Cuentas corrientes=53819.74
+A Fondo Innova Equilibrado=1000514.79
+A Fondo T. Rowe Price US Smaller=90449.11
+A Fondo Global Brands=28492.99
+A Fondo First Eagle Amundi=66465.75
+A Fondo Robeco BP US Premium=85716.31
+A Residencias Estudiantes=105248.83
+O Plan de pensiones CABK Crecimiento=4597.11
+O Plan de pensiones Future Wealth=5588.61
+V 2001;Toyota Previa (50 %)
+V 2016;Toyota Yaris, de segunda mano
+@enrique-ruiz-escudero
+#2023-06-13|0|RGEP4734-23.pdf|Casado|Gananciales|29584.99
+R s Consejero de Sanidad=100556.52
+R o Ingresos por alquiler=3068.5
+I v;Madrid:;2005;50;compra;;;;
+I v;Sevilla:;2009;50;compra;;Piso;;
+C Cuenta corriente=3851
+V 2020;Mini Cooper
+P Hipoteca;2015;630000;305178
+P Hipoteca;2009;148000;87344.03
+P Préstamo de financiación;2020;30164.84;19507
+@enrique-serrano-sanchez-tembleque
+#2023-07-13|0|RGEP5849-23.pdf|Separado||28534.98
+R s Ayuntamiento de Villanueva de la Cañada=58372.3
+R s Asamblea de Madrid=20986.42
+I v;Madrid:;2013;100;;;;;
+I v;Madrid:;1993;50;;;;;
+I v;Madrid:;1993;25;;;;;
+I v*2;Madrid:;1998;50;;;;;
+I r;Madrid:;2005;8.3;;;Solar;;
+I l;Madrid:;1999;25;;;;;
+I v;Madrid:;2005;8.3;;;;;
+I l;Madrid:;2005;25;;;;;
+I v+g;Madrid:;2005;8.3;;;;;
+I v;Toledo:;2005;8.3;;;;;
+I r;Madrid:;2005;19.2;;;;r;
+I r*2;Madrid:;2005;8.3;;;;r;
+I r*2;Madrid:;2005;25;;;;r;
+I r;Toledo:;1990;25;;;;r;
+I r;Toledo:;2005;8.3;;;;r;
+I r;Toledo:;2017;25;;;;r;
+I r;Toledo:;2019;25;;;;r;
+I l*2;Madrid:;2007;25;;;A través de una sociedad;s;
+C Cuentas corrientes=20300
+A 25 % de Inverserrano 99, S.L.=
+A 25 % de PrimoSerrano, C.B.=
+A 25 % de Serrano Sánchez-Tembleque, C.B.=
+A Una cuarta parte de 31 acciones de Deutsche Telekom=
+A Una cuarta parte de 223 acciones de BBVA=
+A Una cuarta parte de 200 acciones de Movistar=
+A Una cuarta parte de 799 acciones de Repsol=
+O 8,3 % de otros derechos de una herencia=
+O 20 % de derechos urbanísticos en Villanueva de la Cañada=
+O Derecho del club de golf La Dehesa=
+O 10 caballos y yeguas=
+V 2017;Mercedes ML 280 CDI
+V 2015;Land Rover
+V 2020;Moto Kymco Super Dink 125
+@esteban-alvarez-leon
+#2023-06-16|0|RGEP4863-23.pdf|Divorciado||13301.08
+R s Director de instituto=58973.43
+I v;Madrid:;2021;50;compra;;;;
+C Cuenta corriente=10000
+V 2015;Vehículo sin detallar
+V 2020;Autocaravana
+P Hipoteca;2021;216000;205853
+@esther-platero-san-roman
+#2023-06-13|0|RGEP4728-23.pdf|Casada|Gananciales|11481.28
+R s Asamblea de Madrid=51462.88
+I v;Madrid:Navalcarnero;2017;50;;;Unifamiliar;;
+I r;Valladolid:Íscar;2014;14.29;herencia;;Parcela urbana;;
+I r;Zamora:Cobreros;2016;100;donación;;;r;
+C Cuentas corrientes=56300
+V 2010;Volkswagen Passat
+P Hipoteca;2017;140000;114975.02
+#2024-05-20|1|RGEP13833-24.pdf|Casada|Gananciales|11481.28
+R s Asamblea de Madrid=51462.88
+R i Fondo de inversión, 5,55 % heredado=3000
+I v;Madrid:Navalcarnero;2017;50;;;Unifamiliar;;
+I r;Valladolid:Íscar;2014;14.29;herencia;;Parcela urbana;;
+I v;Valladolid:Íscar;2024;5.55;herencia;;;;
+I r;Zamora:Cobreros;2016;100;donación;;;r;
+C Cuentas corrientes=62300
+V 2010;Volkswagen Passat
+V 2024;Moto Aprilia
+P Hipoteca;2017;140000;112408
+@esther-rodriguez-moreno
+#2023-06-13|0|RGEP4733-23.pdf|Casada|Gananciales|16957
+R s Diputada y vicepresidenta tercera de la Asamblea=64251.86
+I v;Madrid:;1996;;;gananciales;Vivienda habitual;;
+I v;Ávila:;2020;25;herencia;;Casa;;
+I r;Ávila:;2020;25;herencia;;Finca;r;
+C Cuentas y depósitos=86194.86
+V 2016;Volkswagen Multivan
+@fernando-fernandez-lara
+#2023-06-13|0|RGEP4704-23.pdf|Divorciado||12948.04
+R s Asamblea de Madrid=51462.88
+R o Indemnización de CaixaBank=46394.8
+I v;Madrid:;1997;100;autoconstrucción;;Unifamiliar;;
+C Cuentas corrientes, seguros de ahorro e inversión=534000
+A Acciones de CaixaBank=9375.17
+O Plan de empleo de CaixaBank=247603.08
+V 2021;Lexus NX 300
+P Préstamo de Toyota;2021;14700;9300
+@francisco-galeote-perea
+#2023-06-22|0|RGEP5032-23.pdf|Casado|Gananciales|14365.65
+R s Asamblea de Madrid=60181.8
+I v;Madrid:;2007;;compra;;;;
+C Cuentas corrientes y planes de pensiones=25600
+V 2012;BMW 320d
+P Hipoteca;2007;292000;178294.86
+P Préstamo personal;2023;12000;11795.91
+@gema-covadonga-fernandez-revuelta
+#2023-11-13|0|RGEP14760-23.pdf|Casada|Gananciales|7390.1
+R s Comunidad de Madrid=38722.76
+R s Ayuntamiento de Madrid=6341.17
+I v;Madrid:;2002;75;compra;derecho de superficie;;;
+I v;Madrid:;2021;16.66;herencia;;;;
+I v;Madrid:;2021;16.66;herencia;nuda propiedad;Otra parte de la misma vivienda;;
+C Cuenta corriente (50 %)=30000
+V 2021;Toyota Aygo
+P Hipoteca de CaixaBank, con dos titulares;2010;196000;111222.59
+@gumersindo-ruiz-rosales
+#2026-02-09|0|-|Casado|Gananciales|1898.87
+R s Concejal del Ayuntamiento de Villaviciosa de Odón, a tiempo parcial=15983.68
+R o Derecho de crédito=3000
+R o Alquiler de un piso en Villaviciosa de Odón=6059.61
+R o Alquiler de un piso en Ciudad Real=4166.53
+I v;Madrid:Villaviciosa de Odón;1993;50;compra;;Unifamiliar;;
+I v;Madrid:Villaviciosa de Odón;2004;50;compra;;Piso;;
+I v;Ciudad Real:;2022;100;donación;;Piso;;
+I v;Madrid:;2007;16.08;herencia;nuda propiedad;Piso;;
+I v;Ciudad Real:Calzada de Calatrava;2007;16.08;herencia;nuda propiedad;;;
+C Cuentas corrientes, fondo de inversión y plan de pensiones=143094.51
+V 2008;Toyota Auris
+V 2020;Dacia Duster
+@gustavo-alain-eustache-soteldo
+#2023-06-13|0|RGEP4702-23.pdf|Casado|Separación de bienes|
+V 2022;Moto Kymco Grand Dink
+V 2016;Kia Carnival
+!!
+@horacio-diez-contreras
+#2023-12-19|0|RGEP17112-23.pdf|Soltero||10403.1
+R s Rendimiento neto=43360.88
+R d Dividendo de su sociedad=18100
+R i Intereses de cuentas=0.45
+C Saldos a final de 2022=12386.65
+A Diezdediez Formación y Comunicación, S.L.=11471.89
+A Aportación a una cooperativa=1200
+O Aportación a un microcrédito de la campaña electoral de 2023=1000
+V 2006;Moto Honda CB500
+V 2014;Mercedes C 270 CDI
+@hugo-martinez-abarca
+#2023-06-13|0|RGEP4714-23.pdf|Soltero||12585.11
+R s Asamblea de Madrid=46475.98
+R i Intereses=0.91
+R o Alquileres=16230
+I v;Madrid:;2017;100;donación;;Piso;;
+I v;Madrid:;2022;50;herencia;;Piso, con el usufructo de la otra mitad;;
+I v;Madrid:;2022;50;herencia;nuda propiedad;Piso;;
+I v;Madrid:El Escorial;2022;50;herencia;nuda propiedad;Piso;;
+I l*2+g;Madrid:;2022;50;herencia;nuda propiedad;Dos locales y una plaza de garaje;;
+I g;Madrid:;2010;100;compra;;;;
+C Cuenta corriente=5300
+A 20 % de una asesoría familiar=600
+V 2017;Nissan
+@ignacio-catala-martinez
+#2023-06-13|0|RGEP4691-23.pdf|Soltero||55106.05
+R s Asamblea de Madrid=47906
+R s Preparador de oposiciones=7200
+I v;Madrid:;2021;56;;;Piso;;
+C Cuenta de ahorro=1000
+P Hipoteca de Kutxabank;2021;269092;235458
+@inigo-henriquez-de-luna-losada
+#2023-06-19|0|RGEP4904-23.pdf|Casado|Gananciales|14077.6
+R s Asamblea de Madrid=60181.8
+I v;Madrid:;2002;;compra;gananciales;;;
+I g*2;Madrid:;2002;;compra;gananciales;;;
+I r;Ciudad Real:;1987;;donación;;Finca de regadío, en condominio. No dice qué parte es suya;r;
+I o;Ciudad Real:;2000;;;;Nave industrial, a través de una sociedad agraria;s;
+C Cuenta corriente=15401.58
+A Sociedad agraria SAT 9763 Agrícola Mecánica=97075.21
+A Sociedad agraria SAT 9861 Agropecuaria El Rosario=36763.78
+A Asesoramientos y Servicios Agronómicos, S.C.=41658.76
+A Más del 5 % de Agrícola Frumancha, S.L.U.=
+V 2013;Moto Yamaha
+P Hipoteca de la vivienda;2002;276465;51914.6
+@irene-zamora-sanchez
+#2026-03-19|0|RGEP7450-26.pdf|Casada|Gananciales|22310.25
+R s Consejería de Sanidad de la Comunidad de Madrid=74448.43
+I v;Madrid:;2025;;compra;gananciales;Pareada;;
+I r;Ávila:;2002;20;compra;;Finca;r;
+C Cuentas corrientes=2178
+V 2017;Seat Ateca
+V 2015;Volkswagen Polo
+P Hipoteca de CaixaBank;2025;189000;185378.84
+P Préstamo personal de CaixaBank;2023;11000;3969.58
+P Préstamo personal del Santander;2025;23000;21332.77
+@isabel-diaz-ayuso
+#2023-06-13|0|RGEP4700-23.pdf|||31223.42
+R s Comunidad de Madrid=66037.56
+R i Intereses=0.01
+I v;Madrid:;2011;100;donación;nuda propiedad;;;
+C Cuentas corrientes=74582.02
+A 50 % de Sismédica, S.L.=1502.53
+O Plan de pensiones=5557.03
+V 2012;Volkswagen Golf GTI
+@isabel-perez-monino-aranda
+#2023-06-13|0|RGEP4726-23.pdf|Casada|Gananciales|14536.25
+R s Ayuntamiento de Fuenlabrada=66135
+I v;Madrid:;2020;;compra;gananciales;;;
+C Depósito=5964
+V 2019;Ford C-Max
+P Hipoteca;2021;210000;197528
+@isabel-sofia-cadorniga-varela
+#2023-06-13|0|-|Casada|Separación de bienes|14250.6
+R s Federación Española de Municipios y Provincias=52404.16
+I v;Madrid:;2007;100;;;;;
+I v;Pontevedra:;2006;100;;;;;
+C Cuentas en CaixaBank y Sabadell=232288
+A Participación en Pandrea 2004, S.L.=3010
+O Plan de pensiones de la Mutualidad de la Abogacía=81000
+O Participación en el Real Club Náutico de Sanxenxo=3000
+O Microcrédito al PSOE=3000
+V 2019;Audi A1
+P Préstamo de la vivienda de Madrid;2007;348512.53;85013.81
+@isabel-vega-de-la-vara
+#2023-06-13|0|RGEP4745-23.pdf|Soltera||15507.08
+R s Comunidad de Madrid=61182.94
+R s Ayuntamiento de Loeches=1930
+R s Next Education=520
+R s Tragsatec=112.49
+C Cuenta corriente y hucha digital=2383.46
+V 2021;Audi A3 Sportback
+P Préstamo del vehículo, de CaixaBank;2021;12000;7919.15
+P Préstamo personal de Carrefour;2020;7630;5352.62
+P Préstamo de CaixaBank para el dentista;2022;4870.5;3517
+@ismael-sirio-lopez-martin
+#2023-10-02|0|RGEP10403-23.pdf|Casado|Gananciales|14313.49
+R s Asesor en la Consejería de Presidencia=62134.62
+I l;Jaén:Quesada;2012;50;;;;;
+I v;Jaén:Quesada;2000;50;;;;;
+C Cuenta en La Caixa=26613.1
+P Hipoteca;2012;120000;67118
+@javier-guardiola-arevalo
+#2023-06-13|0|RGEP4708-23.pdf|Soltero||1934.26
+R s Asamblea de Madrid=51462.88
+C Cuenta en el Banco Santander=14462
+O Microcrédito al PSOE de Madrid=10000
+V 2021;Toyota C-HR
+@javier-perez-gallardo
+#2024-02-12|0|RGEP4642-24.pdf|Soltero||12336.76
+R s Diputado de la Asamblea hasta junio de 2023=21075.48
+R s Director de la oficina interparlamentaria de VOX desde julio de 2023=17302.44
+C Cuentas corriente y de ahorro=9298
+V 2024;Mercedes-Benz A 250 e
+P Préstamo del vehículo;2024;34080;26270
+@jesus-moreno-garcia
+#2023-06-15|0|-|Casado|Separación de bienes|875.42
+R s Rendimiento del trabajo=54604.94
+R d Dividendos y fondos=133.35
+R i Capital mobiliario=102.85
+R o Otras rentas=18940.33
+R o Renta de inmuebles=980
+I v;Madrid:Tres Cantos;2001;100;;;Vivienda habitual;;
+I v;Valencia:Oliva;2007;50;;;Segunda vivienda;;
+I g;Madrid:Tres Cantos;2001;100;;;;;
+I r*4;Guadalajara:El Casar;2018;100;compra;;Parcelas;r;
+I r*10;Guadalajara:El Casar;2018;100;herencia;;Parcelas;r;
+I r*9;Guadalajara:El Casar;2018;100;donación;;Parcelas;r;
+C Cuenta corriente=71399.85
+A 158 acciones de Enagás=2911.15
+A 826 acciones de MediaForEurope=367.57
+V 2004;Toyota Corolla Verso
+V 2000;Seat Ibiza
+P Préstamo;2007;130000;66833.02
+P Préstamo;2019;20000;12987.42
+#2023-09-11|1|-|Casado|Separación de bienes|875.42
+=
+R s Rendimiento neto anual del trabajo desde agosto de 2023=69757.69
+@jimena-gonzalez-gomez
+#2023-07-12|0|RGEP5697-23.pdf|Soltera||971.78
+R s Salario=13249.48
+R o Premios en metálico=570
+C Cuenta corriente a final de 2022=2919.87
+P Préstamo de Sabadell Consumer;2023;5818.4;4121.39
+@jonatan-alberto-arroyo-perea
+#2023-07-10|0|RGEP5611-23.pdf|Casado|Gananciales|11597.45
+R s Técnico de apoyo en la Dirección General de Medios de Comunicación=51437.8
+C Cuentas=5679
+V 2019;BMW Serie 3
+V 2013;BMW Serie 3
+P Préstamo personal;2019;23000;10266.19
+@jorge-arturo-cutillas-cordon
+#2023-06-13|0|RGEP4698-23.pdf|Viudo||12948.04
+R s Retribuciones=51462.88
+R s Dietas=12948.04
+I v+g*2;Madrid:;;14.264;;nuda propiedad;Con dos plazas de garaje;;
+I v+g*2;Madrid:;;14.264;;nuda propiedad;Con dos plazas de garaje;;
+I v+g*2;Málaga:;;14.264;;nuda propiedad;Con dos plazas de garaje;;
+!!
+@jorge-moruno-danzi
+#2023-06-20|0|RGEP4910-23.pdf|Soltero||11.43
+R s Salario=48.61
+C Cuenta corriente=100.63
+N Pone 48,61 € de salario y 11,43 € de IRPF, así que parece que escribió las cifras en miles de euros. Aquí se copian tal cual.
+@jorge-rodrigo-dominguez
+#2023-06-13|0|RGEP4732-23.pdf|Soltero||18341.47
+R s Asamblea de Madrid=64209.2
+R o Alquiler de un apartamento=9000
+I v;Madrid:;2004;100;;;Piso;;
+I g;Madrid:;2004;100;;;;;
+I v;Madrid:;2010;25;;nuda propiedad;Piso;;
+I v;Guadalajara:Sigüenza;2010;25;;nuda propiedad;Piso;;
+C Tres cuentas corrientes, una de ellas a medias con otra persona=243289.27
+A Fondo de inversión=11955.87
+O Planes de pensiones=27547.51
+V 2014;Volkswagen Tiguan
+@jose-antonio-fuster-lamelas
+#2023-06-13|0|RGEP4705-23.pdf|Casado|Gananciales|8164.8
+R s Fundación Disenso=46416.44
+R s ISSEP=600
+I v;Madrid:;2003;;compra;gananciales;;;
+I g;Madrid:;2003;;compra;gananciales;;;
+C Cuenta corriente=3678.45
+A Más del 5 % de Veracruz Comunicación, S.L.=
+A Más del 5 % de Demanda Media, S.L.=
+V 2021;Toyota RAV4
+V 2020;Moto Honda PCX 125
+V 2005;Moto X8
+P Hipoteca de Kutxabank;2003;201000;99834.79
+@jose-antonio-sanchez-rodriguez
+#2023-07-24|0|-|Casado|Gananciales|13381.17
+R s Sueldo=42775.58
+R i Intereses=30.46
+R o Otras rentas=14230.59
+I v;Madrid:;2010;100;herencia;;;;
+I v*2;Madrid:;2010;100;herencia;;Pisos;;
+I g*2;Madrid:;2010;100;herencia;;;;
+I o;Madrid:;2017;50;herencia;;Nave industrial;;
+I v;Madrid:;1995;;compra;gananciales;Piso;;
+I l;Madrid:;1985;50;;;;;
+I v;Madrid:;2014;100;herencia;;Piso;;
+I r*5;Madrid:;2010;50;herencia;;Parcelas;r;
+C Cuentas, plan de pensiones, fondos de inversión, seguros de vida y participaciones=200550.05
+V ;BMW X4
+V ;Ford Fiesta 1.1
+@jose-antonio-sanchez-serrano
+#2023-06-13|0|RGEP4739-23.pdf|Casado|Separación de bienes|495.04
+R s Comunidad de Madrid=97277.4
+R s Ministerio de Defensa=5346.68
+R s Centro de Educación Superior Next=630
+R s Next Education=100
+R i Cuentas=4.55
+I v;Madrid:;2000;50;;;;;
+I v;A Coruña:;2006;50;;;;;
+A Acciones del Banco Santander=3416.39
+A Acciones de IAG=2883.75
+A Acciones de Telefónica=1628.53
+A Acciones de Adolfo Domínguez=302.4
+A Acciones de Repsol=1472.58
+!cuentas
+#2024-12-12|1|RGEP28869-24.pdf|Casado|Separación de bienes|193.5
+R s Comunidad de Madrid=97277.28
+R s Ministerio de Defensa=5508.64
+R s Centro de Educación Superior Next=70
+R i Cuentas=103.89
+I v;Madrid:;2000;50;;;;;
+I r;Madrid:;2024;100;;;Solar;;
+C Cuentas en ING, Santander y La Caixa=110172.11
+A Acciones del Banco Santander=4942.91
+A Acciones de IAG=5523.36
+A Acciones de Telefónica=1786.53
+A Acciones de Adolfo Domínguez=279.72
+A Acciones de Repsol=1236.6
+V 2024;Seat Ibiza
+P Préstamo de ING;2024;150000;145320.27
+@jose-ignacio-arias-moreno
+#2023-06-13|0|RGEP4687-23.pdf|Casado|Gananciales|16170.96
+R s Rendimiento del trabajo=63020.83
+C Cuentas=143400
+V 2008;Peugeot 207
+V 2022;Jeep Compass
+@jose-javier-lopez-gonzalez
+#2025-07-22|0|RGEP16559-25.pdf|Casado|Gananciales|7795.87
+R s Ayuntamiento de Valdilecha=40091.23
+R o Alquiler de un inmueble, cada mes=700
+I v;Madrid:;2011;50;autoconstrucción;;Unifamiliar;;
+I v;Madrid:;2024;100;donación;;Unifamiliar;;
+I r;Madrid:;2024;50;compra;;Solar;;
+I v;Madrid:;2006;16.67;herencia;nuda propiedad;Unifamiliar;;
+I r;Madrid:;2018;;compra;;Olivar;r;
+I r;Madrid:;2023;;compra;;Olivar;r;
+C Cuentas=2958.28
+V 2007;Citroën C4
+V 2019;Nissan Pathfinder
+V 1996;Moto Vespino Velofax
+P Hipoteca de CaixaBank;2010;170000;90210.7
+P Hipoteca de CaixaBank;2016;55000;29387.79
+P Préstamo para comprar una finca urbana;2025;45000;44253.9
+@jose-luis-garcia-sanchez
+#2023-06-15|0|RGEP4828-23.pdf|Casado|Gananciales|13830.57
+R s Asamblea de Madrid=49176.12
+I v;Madrid:;1994;50;compra;;;;
+C Depósitos y fondo de inversión (50 %)=92626.48
+O Plan de pensiones=49135.29
+V 2018;Lexus
+V 2002;Ford Fiesta
+@jose-maria-arribas-del-barrio
+#2023-06-13|0|RGEP4686-23.pdf|Casado|Separación de bienes|910.87
+R s Asamblea de Madrid=62124.16
+R o Partido Popular=10800
+R o Alquiler=4143.75
+I v;Madrid:;2010;50;compra;;;;
+I g*2;Madrid:;2014;50;compra;;;;
+I v;Málaga:;2018;50;compra;;;;
+I g;Málaga:;2018;50;compra;;;;
+C Cuentas y plan de pensiones=55646
+V 2021;Seat 600
+P Hipoteca;2010;200000;125650
+P Préstamo personal;2010;44300;24297
+P Hipoteca;2018;56975;7277
+@jose-virgilio-menendez-medrano
+#2023-07-04|0|RGEP5432-23.pdf|Divorciado||20662.84
+R s Retribuciones=72337.09
+I v;Madrid:Las Rozas;2017;45.3;;;Vivienda habitual;;
+I v;Madrid:Las Rozas;2001;33.33;;;;;
+C Cuentas corrientes=1100
+V 2018;Audi A5
+P Hipoteca;2021;160000;148500
+P Préstamo personal;2023;14000;13300
+@juan-carlos-carretero-carretero
+#2023-07-13|0|RGEP5856-23.pdf|Soltero||1110.95
+R s Rendimiento del trabajo=21384.13
+R o Actividad agrícola y ganadera=-10048.56
+I v;Madrid:Garganta de los Montes;2022;100;herencia;;;;
+I o;Madrid:Garganta de los Montes;2022;100;herencia;;Almacén;;
+I v;Madrid:Garganta de los Montes;2021;100;compra;;;;
+I v*2;Madrid:;2021;33;;nuda propiedad;Pisos;;
+I r*20;Madrid:Garganta de los Montes;2023;100;herencia;;Parcelas, por herencia y compra;r;
+C Cuentas corrientes=8900
+A Sociedad Cooperativa de Ganaderos de Madrid=1000
+A Participación en Peña Hontanar, S.L.=3000
+O Ganado vacuno=28000
+V 2021;Ford Mustang Mach-E
+P Préstamo ICO para autónomos;2020;30000;14789.46
+P Préstamo personal;2021;26900;13957
+P Préstamo de Ford Credit;2021;48000;23751
+@juan-ignacio-varela-portas-orduna
+#2023-12-07|0|RGEP16747-23.pdf|Casado|Separación de bienes|14000
+R s Profesor titular de universidad=36862
+R s Dietas del Consejo Social de la Universidad Autónoma=1820
+R s Derechos de autor=1300
+R d Dividendos=38160
+I v;Madrid:;2000;50;compra;;Piso;;
+I g;Madrid:;2000;100;compra;;;;
+I v;Madrid:;2023;50;compra;;Piso;;
+I v*2;Lugo:;;;herencia;;De una sociedad. No dice qué parte es suya;s;
+I o;Lugo:;;;herencia;;Naves agrícolas y oficinas de una sociedad. No dice qué parte es suya;s;
+C Cuenta=12000
+A Acciones de Pazo de Vilane, S.L.=970404
+A Acciones de Aguibert, S.L.=303802
+A Participaciones de Ediciones de La Discreta, S.L.=827.68
+V 2023;Toyota Corolla híbrido
+V 2016;Toyota Yaris
+P Hipoteca del Banco Santander;2023;70000;70000
+@juan-jose-marcano-dasilva
+#2024-09-24|0|RGEP23215-24.pdf|Divorciado||12159.63
+R i Producto de ahorro de BBVA=12.39
+I v;Madrid:;2019;100;compra;;Piso;;
+C Cuentas y producto de ahorro=1502.9
+V 2016;Renault Kadjar
+P Hipoteca del Banco Santander;2019;129600;113138.95
+P Préstamo personal de BBVA;2019;60000;24252.57
+P Préstamo personal de ING;2023;15000;12874.32
+P Tarjetas de crédito de ING y BBVA;;;4460.96
+@juan-lobato-gandarias
+#2023-06-13|0|RGEP4713-23.pdf|Casado|Gananciales|6926.45
+R s Sueldo de diputado, cada mes=4246.43
+R i Intereses=10
+R o Cursos y conferencias=260
+I v;Madrid:;;;compra;gananciales;;;
+C Cuentas=1120
+O Microcrédito al PSOE=1000
+O Fondo de pensiones de ING=3548
+V ;Toyota RAV4
+V ;Toyota Corolla
+P Hipoteca de ING;;163000;115000
+@juana-beatriz-perez-abraham
+#2023-06-13|0|RGEP4725-23.pdf|Casada|Gananciales|9860.14
+R s Asamblea de Madrid=49042
+I v+g;Madrid:;1991;50;compra;;Piso;;
+I v+g;Almería:;2002;50;compra;;Piso;;
+I v;Asturias:;1997;100;donación;;;;
+C Cuenta corriente, una cuenta joven y plan de pensiones=72485.89
+V 2018;Volkswagen Golf
+V 2016;Volkswagen Passat
+@lorenzo-perez-rojo
+#2023-09-13|0|RGEP8312-23.pdf|Soltero||14016.18
+R s Comunidad de Madrid=61182.94
+R o Intereses de demora pagados por Hacienda=111.76
+C Cuentas=6714.09
+P Préstamo personal de BBVA;2019;12000;3744.58
+@lourdes-de-villota-chocano
+#2023-08-22|0|RGEP6623-23.pdf|Divorciada||
+R s Salario=19000
+I v;Madrid:;2018;100;compra;;Piso;;
+I v;Madrid:;2020;17;herencia;nuda propiedad;Piso;;
+I v;Castellón:;2020;33;herencia;nuda propiedad;Piso;;
+I v;Cantabria:Santander;2020;20;herencia;nuda propiedad;Piso;;
+I g;Madrid:;2018;100;compra;;;;
+I g;Madrid:;2020;33;herencia;nuda propiedad;;;
+C Plan de pensiones=2000
+V 2020;BMW X1
+@luis-del-olmo-florez
+#2023-07-14|0|RGEP5943-23.pdf|Soltero||136.19
+R s Rendimiento del trabajo=58675.96
+R i La Caixa e ING=39.7
+R o Alquiler de una vivienda=13891
+I v;Madrid:;1997;100;;;Piso;;
+I v;Madrid:;2006;100;;;Apartamento;;
+C Fondo de inversión y cuentas en CaixaBank e ING=196263.09
+V 1997;Moto clásica KZ-400
+V 2004;Toyota 4Runner
+V 2021;Turismo Suzuki
+P Hipoteca;2006;192000;2885.95
+P Tarjeta Visa;;;1004.91
+@luis-maria-pelegrina-lopez
+#2023-07-18|0|RGEP6071-23.pdf|Divorciado||
+R s Salario=55986.64
+I v;Madrid:;2022;50;compra;;Piso;;
+C Cuentas corrientes=9412
+V 2017;Renault Mégane
+P Hipoteca de Kutxabank;2022;69000;41000
+@manuela-maria-bergerot-uncal
+#2023-06-15|0|RGEP4821-23.pdf|Soltera||14523
+R s Asamblea de Madrid=44239
+C Cuentas corrientes y de ahorro=17176
+@marcos-crespo-hualda
+#2023-07-17|0|RGEP6064-23.pdf|Divorciado||7719.56
+R s Pensión de jubilación=40089.54
+R i Rendimiento de cuentas=6.26
+R o Vocal vecino en el Ayuntamiento de Madrid=5464.53
+I v;Madrid:;1987;100;compra;;Piso;;
+C Planes de pensiones=15109.63
+A Acciones de Deoleo=15648
+V 2000;Seat León
+V 2021;Mitsubishi L200
+V 2023;Mercedes-Benz B200
+@marcos-herrero-verdugo
+#2024-02-22|0|RGEP6126-24.pdf|Casado|Gananciales|30135.53
+R s Sueldo del año anterior, antes de impuestos=99240.4
+I v;Madrid:;2001;;compra;;;;
+I g;Madrid:;2001;;compra;;;;
+C Cuentas=11244.39
+O Plan de empleo del Ayuntamiento de Alcobendas=23791.33
+V 2022;Kia Sportage PHEV
+P Hipoteca de BBVA;2001;168283.39;18584.91
+P Préstamo personal de BBVA;2022;30000;24157.62
+@maria-acin-carrera
+#2023-06-15|0|RGEP4820-23.pdf|Soltera||14070.51
+R s Asamblea de Madrid=55298.06
+R i Cuenta de ahorro, desde que la abrió en 2017=288.33
+I v;Madrid:;2023;50;compra;;;;
+I r;Zaragoza:;2022;25;herencia;;Fincas de la comunidad de bienes Rústicas Acín Calvo;s;
+C Cuentas corriente y de ahorro=34807.64
+A 8,33 % de Hermanos Acín Valenzuela, S.C., y un cuarto de otro tercio=9960
+P Hipoteca de Caja Rural de Aragón;2023;152000;
+N No dice cuánto le queda por pagar de la hipoteca, así que no se resta.
+#2024-09-09|1|RGEP21653-24.pdf|Soltera||13649.61
+R s Asamblea de Madrid=45897.05
+R i Cuenta de ahorro, desde que la abrió=373.96
+I r;Zaragoza:;2022;25;herencia;;Fincas de la comunidad de bienes Rústicas Acín Calvo;s;
+C Cuentas corriente y de ahorro=39129.85
+A 8,33 % de Hermanos Acín Valenzuela, S.C.=5000
+A Otro 5,5 % de Hermanos Acín Valenzuela, S.C.=3333.33
+A 25 % de Agrícolas Acín Calvo, S.L.=1000
+P Hipoteca de Caja Rural de Aragón;2023;152000;
+N No dice cuánto le queda por pagar de la hipoteca, así que no se resta.
+#2024-10-02|1|RGEP23776-24.pdf|Soltera||13649.61
+R s Asamblea de Madrid=45897.05
+R i Cuenta de ahorro, desde que la abrió=373.96
+I v;Madrid:;2023;50;compra;;;;
+I r;Zaragoza:;2022;25;herencia;;Fincas de la comunidad de bienes Rústicas Acín Calvo;s;
+C Cuentas corriente y de ahorro=35423.67
+A 8,33 % de Hermanos Acín Valenzuela, S.C.=5000
+A Otro 5,5 % de Hermanos Acín Valenzuela, S.C.=3333.33
+A Otro 8,33 % de Hermanos Acín Valenzuela, S.C.=5000
+A 25 % de Agrícolas Acín Calvo, S.L.=1000
+V 2024;Hyundai Tucson
+P Hipoteca de Caja Rural de Aragón;2023;152000;
+N No dice cuánto le queda por pagar de la hipoteca, así que no se resta.
+@maria-belen-gonzalez-moreno
+#2023-06-22|0|RGEP5046-23.pdf|Casada|Separación de bienes|11896.25
+R s Rendimientos del trabajo=51184.9
+R d Dividendos=314.7
+R o Alquiler de una casa en Alicante=5032.22
+I v;Madrid:;2018;100;compra;;Piso;;
+I g*2;Madrid:;2018;100;compra;;;;
+I t*2;Madrid:;2018;100;compra;;;;
+I v;Alicante:Santa Pola;2008;100;compra;;Casa;;
+C Cuentas corrientes=5553.86
+A 929 acciones del Banco Santander=1244.86
+A 975 acciones de BBVA=2578.88
+A 218 acciones de Iberdrola=1129.24
+A 1.234 acciones de Telefónica=2128.65
+O Seguro de ahorro=1499.02
+V 2012;Citroën C4 Grand Picasso
+P Hipoteca de la vivienda habitual;2018;215000;140722.3
+P Hipoteca;2008;167832.6;56076.93
+@maria-del-carmen-mena-romero
+#2023-06-15|0|RGEP4836-23.pdf|||12716.48
+R s Asamblea de Madrid=51462.88
+I v;Madrid:;;50;compra;;Piso;;
+C Cuenta corriente=2400
+V ;Toyota Yaris
+@maria-del-mar-espinar-mesa-moles
+#2023-06-13|0|RGEP4701-23.pdf|Casada|Separación de bienes|
+C Cuenta de ahorro=8386
+V 2019;Volvo XC40
+@maria-inmaculada-perez-bordeje
+#2023-10-02|0|RGEP10405-23.pdf|Casada|Separación de bienes|
+R s Base imponible general=56652
+I v;Madrid:;2001;100;;;;;
+I g;Soria:;;;herencia;;En comunidad de bienes. No dice qué parte es suya;;
+P Hipoteca;2008;249500;127511.29
+!cuentas
+@maria-isabel-andaluz-andaluz
+#2025-03-10|0|RGEP6354-25.pdf|Viuda||8850.84
+R s Pensión de jubilación, cada mes=2449.94
+R s Pensión de viudedad, cada mes=38.05
+I v;Madrid:;1995;;herencia;usufructo;Por compra y herencia;;
+I v;Ávila:;1980;;herencia;usufructo;Por compra y herencia;;
+I r*3;Ávila:;2006;50;herencia;;Huertas, prados y otros terrenos;r;
+C Cuenta corriente=2527.7
+O Plan de pensiones=11758.98
+P Préstamo de CaixaBank para placas solares;2022;7421;2932.28
+@maria-josefa-martinez-de-la-fuente
+#2023-09-01|0|RGEP7055-23.pdf|Divorciada||13293.68
+R s Rendimientos del trabajo=50362.18
+I v;Madrid:;2007;50;compra;;;;
+I v;Madrid:;2001;50;compra;;Piso;;
+I v;Cuenca:;1978;100;herencia;;;;
+C Cuentas y fondos de inversión, una de las cuentas a medias con otra persona=180203.76
+P Hipoteca, al principio del Banco Galicia;2007;225000;124318
+@maria-luisa-escalante-miragaya
+#2024-02-01|0|RGEP3711-24.pdf|Divorciada||20469
+R s Coordinadora política de la Federación de Municipios de Madrid=72178
+I v;Madrid:;2006;50;compra;gananciales;;;
+C Tres cuentas=20000
+V 2023;Moto Suzuki Burgman
+P Hipoteca de CaixaBank;2006;216500;187348
+@maria-del-mar-blanco-garrido
+#2023-06-29|0|RGEP5231-23.pdf|Casada|Gananciales|12459.16
+R s Sueldo=51462.88
+I v;Madrid:;2005;;compra;gananciales;Piso;;
+I g*2;Madrid:;2005;;compra;gananciales;;;
+I v;Madrid:;2022;33.33;herencia;;Piso;;
+I v;Álava:;2022;33.33;herencia;;Casa;;
+I v;Alicante:;2022;33.33;herencia;;Casa;;
+I g;Alicante:;2022;33.33;herencia;;;;
+I v;Ourense:;2022;33.33;herencia;;Casa;;
+I r;Ourense:;2022;33.33;herencia;;Finca;r;
+C Cuentas=20000
+A Fondo de inversión de BBVA=65000
+O Plan de pensiones=3108
+V 2011;Kia Sorento
+V 2021;Mini Cooper
+P Hipoteca de una vivienda;2003;75800;30864
+P Hipoteca de una vivienda;2005;190000;86693
+@maria-mercedes-lopez-moreno
+#2024-03-07|0|RGEP7643-24.pdf|Casada|Gananciales|2871.02
+R s Pensión, suspendida desde febrero de 2024, cada mes=1487.99
+C Cuentas corrientes=51133.77
+@maria-pastor-valdes
+#2023-06-16|0|RGEP4861-23.pdf|Soltera||15260.8
+R s Asamblea de Madrid, antes de impuestos=58181.8
+C Dos cuentas corrientes=41460
+@maria-tatiana-jimenez-liebana
+#2023-06-15|0|RGEP4831-23.pdf|Soltera||12168.31
+R s Concejala de San Sebastián de los Reyes=54964.2
+R o Alquiler de una vivienda=8400
+I v;Madrid:;2004;100;compra;;;;
+I t;Madrid:;2004;100;compra;;;;
+I v;Madrid:;2022;25;herencia;nuda propiedad;;;
+I v;Guadalajara:;2022;25;herencia;nuda propiedad;;;
+I g;Madrid:;2022;25;herencia;derecho de uso;;;
+C Cuentas corrientes=5676.15
+A Obligaciones del Estado, en nuda propiedad (25 %)=12500
+A Fondo de inversión=3889.91
+A Fondo de inversión=2763.22
+V 2010;Toyota Auris
+P Hipoteca de BBVA;2004;240000;57268.01
+@maria-yolanda-ibarrola-de-la-fuente
+#2023-07-05|0|RGEP5513-23.pdf|Casada|Separación de bienes|30243
+R s Nómina=97277
+I v;Madrid:;1994;50;compra;;;;
+I g;Madrid:;1994;50;compra;;;;
+I g;Madrid:;2008;50;compra;;;;
+I t;Madrid:;2001;50;compra;;;;
+I v;Baleares:;2001;17;compra;;;;
+I l;Madrid:;;50;;;A través de una sociedad;s;
+A 1.503 participaciones de Lactato, S.L.=74210
+A 910 acciones de Centro Muladhara, S.A.=116023
+V 2004;Embarcación sin detallar
+V 2019;Vehículo sin detallar
+!cuentas
+@mariana-paula-arce-garcia
+#2024-10-03|0|RGEP23981-24.pdf|Divorciada||-465.01
+C Cuenta corriente=290000
+V 2017;Turismo sin detallar
+#2024-10-22|1|RGEP25927-24.pdf|Divorciada||-467
+R s Salario=25059
+R s Dietas de una vocalía vecinal=3500
+R o Donación=325000
+C Cuenta corriente=295000
+V 2017;Hyundai i20
+@marta-bernardo-llorente
+#2023-06-22|0|RGEP5037-23.pdf|||12.95
+R s Asamblea de Madrid=51.46
+I v;Madrid:;1996;100;;;Piso;;
+C Cuentas en BBVA y Kutxabank=58.8
+O Microcréditos al PSOE=2000
+V 2011;BMW
+N Pone 51,46 € de nómina y 12,95 € de IRPF, así que parece que escribió las cifras en miles de euros. Aquí se copian tal cual.
+@marta-carmona-osorio
+#2023-07-04|0|RGEP5438-23.pdf|Casada|Gananciales|3419.61
+R s Servicio Madrileño de Salud=25790.95
+R s Ponencia en un simposio=255
+R s Clase en la Fundación Buen Samaritano=127.5
+C Cuentas=123469
+@marta-lozano-sabroso
+#2023-06-15|0|RGEP4833-23.pdf|Soltera||9091.96
+R s Directora de la Coordinadora Estatal de Comercio Justo=34453.68
+R s Vocal vecina en la Junta de Moncloa-Aravaca=6341.17
+R i Cuentas=118.92
+R o Alquileres=13300
+I v;Madrid:;2002;100;compra;;Piso;;
+I v;Madrid:;2018;100;compra;;Piso;;
+I v;Madrid:;;12.5;;nuda propiedad;Piso;;
+I g;Madrid:;;12.5;;nuda propiedad;;;
+I v;Zaragoza:Ateca;;12.5;;nuda propiedad;Casa;;
+I r;Zaragoza:Ateca;;12.5;;nuda propiedad;Finca;r;
+C Cuentas corrientes y de ahorro=51895
+O Plan de pensiones=19578
+P Hipoteca de Kutxabank;2018;90000;77871.76
+@marta-marban-de-frutos
+#2023-06-13|0|RGEP4715-23.pdf|Casada||11564.56
+R s Asamblea de Madrid=49043.96
+I v;Madrid:Villanueva del Pardillo;2008;50;compra;;;;
+I v;Madrid:Villanueva del Pardillo;2023;50;compra;;;;
+C Cuenta en CaixaBank (50 %)=28701.3
+V 2011;Lancia Delta
+V 2011;Audi A4 Avant 2.0
+@miguel-angel-garcia-martin
+#2023-06-13|0|RGEP4707-23.pdf|Casado|Gananciales|28722.04
+R s Retribuciones=63770.4
+R i Intereses=0.35
+R o Alquileres, solo su parte=1050
+I v+g;Madrid:;2010;50;compra;gananciales;;;
+I v+g;Madrid:;2012;50;compra;gananciales;;;
+I v+g;Madrid:;2019;50;compra;gananciales;;;
+I v+g;Madrid:;1994;25;;;;;
+I v;Segovia:El Espinar;1994;25;;;Unifamiliar;;
+I r;Madrid:Puentes Viejas;2021;50;compra;gananciales;Parcela urbana;;
+C Cuentas corrientes, solo su parte=69975
+A Fondo de inversión=14042
+O Plan de pensiones=23879
+V 2016;Toyota Verso
+P Hipoteca de BBVA;2010;170000;40400
+P Hipoteca de BBVA;2019;203000;160400
+@miguel-angel-rumayor-fernandez
+#2023-06-13|0|RGEP4735-23.pdf|Soltero||22555.78
+R s Grados y Posgrados Villanueva, S.A.=39458.79
+R s Centros Culturales de México=34965.78
+R s Ediciones Universidad de Navarra=76.04
+R o Alquiler de una vivienda en Madrid=5609.65
+R o Alquiler de otra vivienda en Madrid=4951.34
+I v;Madrid:;2015;100;compra;;Vivienda habitual;;
+I v;Madrid:;2018;100;compra;;;;
+I v;Madrid:;2020;100;compra;;;;
+I g;Madrid:;2015;100;compra;;;;
+I v;Extranjero:México;2006;100;compra;;;;
+C Cuentas=261003
+V 2018;Hyundai Elantra
+#2025-11-18|1|RGEP25587-25.pdf|Soltero||
+=
+I v;Madrid:;2023;100;compra;;;;
+N En esta solo declara una vivienda más. Lo demás es lo que declaró en 2023.
+@miguel-lopez-valverde-argueso
+#2023-06-13|0|RGEP4712-23.pdf|Casado|Gananciales|34908
+R s Director general en la sanidad madrileña=104537
+I v;Madrid:;2017;;compra;gananciales;;;
+I v;Cantabria:;1993;100;compra;;;;
+I g;Cantabria:;1993;100;compra;;;;
+I t;Cantabria:;1993;100;compra;;;;
+C Cuenta corriente=18868
+V 2016;Vehículo sin detallar
+V 2021;Vehículo sin detallar
+P Préstamo de ING Direct;2022;21000;16140
+P Préstamo de Kutxabank;2022;50000;47632
+P Hipoteca de Ibercaja;2017;246000;207840
+@miriam-bravo-sanchez
+#2023-06-15|0|RGEP4822-23.pdf|Casada|Gananciales|11481.28
+R s Salario=47190.59
+I v;Madrid:Fuenlabrada;1997;;;gananciales;;;
+I r;Ciudad Real:Los Cortijos;2019;;;gananciales;Parcela;r;
+C Dos cuentas en gananciales y otra a medias con un familiar=51300
+O Un plan de ahorro=
+O Un plan de pensiones=
+V 2014;Kia Sportage
+V 2023;Mercedes A 200 d
+@monica-garcia-molina
+#2023-07-17|0|RGEP6027-23.pdf|Soltera||20887
+R s Nómina=79133.74
+I v;Madrid:;2001;100;;;;;
+I v;Valencia:;2019;100;herencia;;Apartamento;;
+C Cuentas=295000
+@nora-san-martin-fabro
+#2025-10-27|0|-|Divorciada||0
+R s Rendimientos=8480.05
+I v;Madrid:;2000;;compra;gananciales;;;
+I l;Madrid:;2008;;compra;gananciales;;;
+C Cuenta nómina y plan de ahorro=3554.58
+P Préstamo personal de ING;2025;5000;3978.71
+@oscar-alegre-martin
+#2023-11-06|0|RGEP14339-23.pdf|Casado|Separación de bienes|13431.68
+R s Rendimientos del trabajo=46693.73
+R o Alquiler de un inmueble=9336
+I v;Madrid:;2001;100;compra;;Piso;;
+C Cuentas=49525.2
+O Planes de pensiones=77136.28
+V 2020;Citroën Berlingo
+P Hipoteca de CaixaBank;2011;133792.12;96961.32
+P Préstamo personal de CaixaBank;2018;41734.48;21653.35
+P Préstamo del vehículo, de CaixaBank;2020;20000;13565.82
+P Tarjeta de Bankinter;;4000;2000
+@pablo-jose-padilla-estrada
+#2023-06-22|0|RGEP5052-23.pdf|Soltero||2891.66
+R s Sueldo=36002.52
+C Cuenta corriente y cuenta de ahorro=92586.94
+O Derecho de crédito=30000
+@paul-rubio-falvey
+#2026-04-23|0|RGEP9835-26.pdf|Casado|Gananciales|1714.37
+R s Ayuntamiento de Móstoles=53000
+C Plan de pensiones del Congreso=675
+A Acciones del Santander (50 %)=122.95
+P Préstamo de consumo del Santander;2022;63000;43902
+P Préstamo de BBVA;2018;16399;10167
+@paula-raquel-de-las-heras-tundidor
+#2023-06-13|0|RGEP4710-23.pdf|Soltera||1197.67
+C Cuenta corriente=3373.69
+V 2023;MG EHS híbrido enchufable
+P Préstamo del coche;2023;24586.66;23497.8
+P Préstamo familiar;2021;30000;22000
+@paz-serra-portilla
+#2024-10-23|0|RGEP26015-24.pdf|Casada|Separación de bienes|4945.01
+R s Retribuciones=31564.12
+C Cuentas corrientes=3228.95
+A Participación en la cooperativa Som Energia=100
+A Participación en la cooperativa Som Connexió=100
+A Participación en la cooperativa Caja de Ingenieros=100
+A Participación en la cooperativa Mercado Social de Madrid=10
+O Plan de ahorro=1200.51
+@pedro-maria-corral-corral
+#2023-06-13|0|RGEP4695-23.pdf|Casado|Gananciales|13767.3
+R s Asamblea de Madrid=63117.16
+R s Derechos de autor=3000
+R s Colaboraciones=2300
+I v;Madrid:;1998;100;herencia;;;;
+I v;Ávila:La Adrada;2005;;compra;;;;
+C Cuentas corrientes y de ahorro=17899.29
+O ~Seguro de vida=120202
+O Plan de pensiones de ABC=74231.41
+O Plan de pensiones de las Cortes Generales=313.66
+O Plan de pensiones del Banco Sabadell=2113.21
+V 2016;Toyota Land Cruiser
+P Hipoteca del Banco Sabadell;2005;122000;15399.17
+P Hipoteca del Banco Sabadell;1998;120202.42;6330.79
+P Crédito de ING;2020;20000;8612.09
+@rafael-martinez-perez
+#2023-06-15|0|RGEP4834-23.pdf|Soltero||7475.67
+R s Alcalde de San Martín de la Vega=45571.54
+R o Alquiler de su segunda vivienda=6000
+I v;Madrid:;2009;100;compra;;Piso;;
+I v;Madrid:;2018;100;compra;;Unifamiliar;;
+C Cuentas corrientes=45530.75
+O Planes de pensiones=6941.79
+V 2014;Kia Ceed
+V 2019;Moto Vespa
+P Hipoteca de Ibercaja;2018;174000;152123.62
+P Hipoteca de CaixaBank;2009;145000;78012.64
+#2024-06-17|1|RGEP15978-24.pdf|Soltero||7475.67
+R s Asamblea de Madrid, cada mes=3294
+R s Dietas del Ayuntamiento de San Martín de la Vega=1000
+I v;Madrid:;2009;100;compra;;Unifamiliar;;
+C Cuentas corrientes=69168
+O Plan de pensiones=9711.67
+V 2014;Kia Ceed
+V 2019;Moto Vespa
+P Hipoteca de CaixaBank;2024;88000;88000
+@rafael-nunez-huesca
+#2023-07-13|0|RGEP5867-23.pdf|Casado|Gananciales|18561
+R s Rendimiento neto previo=73297.9
+P Préstamo de La Caixa;2023;15600;15480
+!cuentas
+@raquel-barahona-noriega
+#2024-02-06|0|RGEP4171-24.pdf|Casada|Gananciales|5160
+R s Congreso de los Diputados=28000
+C Cuentas=5000
+V 2020;Citroën C4E
+P Préstamo;2020;30000;20400
+@raquel-barrero-alba
+#2024-11-04|0|RGEP26960-24.pdf|Viuda||38725.31
+R s Salario=57432.48
+R s Pensión=18813.34
+R s Honorarios=5967.5
+R s Actividad profesional=255
+R i Rendimientos dinerarios=43.43
+R o Alquiler de un inmueble=614.92
+I v;Madrid:;2009;33.33;;;Con el usufructo del resto;;
+I v;Madrid:;2018;25;;;;;
+C Cuentas en BBVA, La Caixa y Bankinter=64476.82
+V 2022;Mercedes Clase A
+#2025-10-15|1|RGEP22464-25.pdf|Viuda||
+=
+O Pólizas de la aseguradora PSN=41132.22
+N En esta solo declara unas pólizas. Lo demás es lo que declaró en 2024.
+@raquel-huerta-bravo
+#2025-05-29|0|RGEP12503-25.pdf|Soltera||0
+R i Cuenta de ahorro=677.49
+I v;Madrid:;2024;54.17;compra;;;;
+I v;Madrid:;2024;12.5;herencia;nuda propiedad;;;
+I l;Madrid:;2024;12.5;herencia;nuda propiedad;;;
+C Cuentas corrientes y de ahorro, una de ellas a medias con otra persona=46704.99
+P Hipoteca de ING (50 %);2025;65000;63354.57
+@raul-martin-galan
+#2023-06-13|0|RGEP4716-23.pdf|Soltero||12448.12
+R s Alcalde de Villaviciosa de Odón=47963.5
+R i Depósito de pensiones=5
+I v;Madrid:;2000;100;compra;;Piso;;
+I v;Huelva:;2021;100;compra;;;;
+C Cuentas corrientes y de ahorro=15534
+A 100 % de Cevimaga, S.L.=
+V 2023;Volkswagen Tiguan
+V 2003;Skoda Fabia
+P Hipoteca;2020;208723.54;187259.2
+P Préstamo personal;2023;25000;24323.19
+@rocio-albert-lopez
+#2023-06-13|0|RGEP4685-23.pdf|Casada|Gananciales|38779.71
+R s Retribuciones=121172
+I v;Madrid:;2005;;;;Vivienda habitual;;
+C Cuentas en ING y Bankinter=42551
+V 2016;Lexus 450h
+V 2008;Mini Clubman
+V 2020;Smart
+V 2016;Moto Triumph
+P Hipoteca, que sustituye a otra de 2007;2014;181295.03;77013
+@rut-alcocer-diez
+#2024-07-23|0|RGEP18554-24.pdf|Casada|Gananciales|3201.5
+R s Servicio Público de Empleo Estatal=10119.2
+R s Ayuntamiento de Pozuelo del Rey=7461.5
+R s Telespazio Ibérica=5354.86
+R s Mutua Intercomarcal=3334.95
+R i Cuenta en ING=1.19
+R o Alquiler=2037.5
+I v;Madrid:;2007;;compra;gananciales;Vivienda habitual;;
+I l;Madrid:;2005;;compra;gananciales;;;
+C Cuenta corriente y cuenta de ahorro=1592.64
+O Plan de pensiones=15957.97
+V 2019;Jeep Cherokee
+V 2018;Fiat 500L
+P Hipoteca de CaixaBank;2007;211250;104901.43
+P Préstamo personal de BBVA;2019;50000;20817.35
+@samuel-escudero-leon
+#2024-04-19|0|RGEP11729-24.pdf|Soltero||0
+R s Ayuntamiento de Madrid=4531.25
+R s Jalisco Food=1455.17
+R s Comunidades de propietarios=2804.37
+C Cuenta en BBVA=353
+@sandra-samboal-ugena
+#2023-06-13|0|RGEP4740-23.pdf|Soltera||1401.49
+R s Salario en una empresa privada=19763.05
+C Cuenta corriente=2931.1
+V 2021;Mercedes-Benz Clase A
+P Préstamo personal de La Caixa;2021;9000;7311.34
+@santiago-jose-rivero-cruz
+#2023-06-22|0|RGEP5039-23.pdf|Soltero||10608.41
+R s Asamblea de Madrid=49170
+C Cuenta corriente en CaixaBank=2213.64
+@sara-bonmati-garcia
+#2023-07-20|0|RGEP6143-23.pdf|Soltera||4009.43
+R s Nómina=23901.73
+R s Vocal vecina en la Junta de Ciudad Lineal=7607.71
+R o Actividad profesional por cuenta propia=1500
+I v;Madrid:;2020;33.33;herencia;;Piso;;
+I v;Madrid:;2020;16.66;herencia;nuda propiedad;Piso;;
+C Cuentas corrientes=36801.14
+P Deuda hipotecaria heredada;2020;;60303
+@sergio-brabezo-carballo
+#2023-07-13|0|RGEP5847-23.pdf|Soltero||14479.17
+R s Asamblea de Madrid=49
+R s UNIR=3400
+R s Universidad Carlos III=5800
+I v;Madrid:;2019;100;compra;;Piso;;
+C Cuenta corriente=20000
+A Más del 5 % de Lib Marketing and Communication, S.L.=
+O Fondo de pensiones=28000
+V 2009;Moto de 125 cc
+P Hipoteca;2019;195000;185000
+N Pone 49 € de sueldo de la Asamblea. Seguramente quería poner 49.000 €, pero se copia tal cual.
+@silvia-monterrubio-hernando
+#2023-06-15|0|RGEP4838-23.pdf|Soltera||15747
+R s Rendimientos del trabajo=58732
+I v;Toledo:;2010;100;compra;;;;
+C Cuenta corriente y seguro de ahorro=130014
+O Plan de pensiones=6425
+V 2013;Renault Captur
+P Hipoteca del Banco Santander;2010;130000;44481
+@susana-perez-quislant
+#2023-06-13|0|RGEP4727-23.pdf|Casada|Separación de bienes|-1447.36
+R s Ayuntamiento de Pozuelo de Alarcón=84786
+R o La mitad del alquiler de un piso=6600
+I v;Madrid:;2003;50;compra;;;;
+I g;Madrid:;2003;50;compra;;;;
+C Cuentas corrientes=13000
+O Plan de pensiones=2844.57
+P Hipoteca de CaixaBank;2003;272000;104324
+N Declara también un Audi 3 Sport de renting, que es un coche alquilado y no cuenta como suyo.
+@tomas-pedro-burgos-beteta
+#2023-06-13|0|RGEP4690-23.pdf|Casado|Separación de bienes|13635.69
+R s Asamblea de Madrid=49043.96
+R d Intereses y rendimientos=7009
+I v;Madrid:;1992;100;compra;;Piso;;
+I g*2+t;Madrid:;1992;100;compra;;Dos plazas de garaje y un trastero;;
+I v;Palencia:;2008;25;;;;;
+C Cuentas=132766.14
+A Acciones de IAG=1139.81
+A Fondos de inversión de BBVA=9006.42
+O Plan de pensiones=131336.91
+V 2017;Mercedes GLA
+#2024-11-07|1|RGEP27185-24.pdf|Casado|Separación de bienes|
+=
+-V
+V 2024;Ford Kuga híbrido
+N En esta solo declara que ha cambiado de coche. Lo demás es lo que declaró en 2023.
+@alicia-sanchez-camacho-perez
+#2023-07-07|0|RGEP5560-23.pdf|Divorciada||10130
+R s Senadora, cada mes=3888.72
+R s Asamblea de Madrid, cada mes=1690
+I v;Madrid:Las Rozas;2015;100;;;Unifamiliar;;
+C Depósito=1031
+O Plan de pensiones de La Caixa=6000
+V 2017;Peugeot 207, de segunda mano
+P Hipoteca de la vivienda;2015;510000;486000
+P Préstamos personales;2015;150000;9000
