@@ -1,0 +1,542 @@
+// Asamblea de Extremadura, XII legislatura. Leídas a mano una a una: bienes (perfildip/bienesxiilegis) y, de la declaración financiera y patrimonial de 2025, el valor catastral de cada inmueble.
+// Ese segundo formulario pide poner solo la parte propia del valor, pero muchos ponen el valor entero: se ha decidido caso por caso según los metros. Cuando es solo su parte, aquí va dividido por el porcentaje.
+=Asamblea de Extremadura, XII legislatura|Extremadura|https://www.asambleaex.es/descargas/perfildip/bienesxiilegis/|https://www.asambleaex.es/transparencia/?p=8631
+@maria-piedad-alvarez-cortes
+#2026-01-13|0|351.pdf|Casado|Gananciales|
+I v;Badajoz:;1996;50;compra;;140 m²;;
+I t;Badajoz:;1996;50;compra;;2 m²;;
+I g;Badajoz:;1996;50;compra;;12 m²;;
+I v;Badajoz:;2011;20;herencia;;90 m²;;
+I t;Badajoz:;2011;20;herencia;;3 m²;;
+I v;Badajoz:;2011;20;herencia;;Casa de 200 m²;;
+I v;Cádiz:;2016;50;compra;;70 m²;;
+C Cuenta corriente=93408
+O ~Seguro de vida de Allianz=40000
+A 8 participaciones de Allianz=
+V ;Volvo XC60 D4
+@david-araujo-gomez
+#2026-01-14|0|449.pdf|||
+I v;Cáceres:Bohonal de Ibor;2014;100;donación;nuda propiedad;Vivienda unifamiliar de 137 m²;;31897.04
+C Saldo medio en cuentas=11000
+A Letras del Tesoro=15000
+A Participaciones en un fondo de inversión (50 %)=20916.06
+@maria-isabel-babiano-serrano
+#2026-01-10|0|391.pdf|Casado|Gananciales|
+I v;Badajoz:;2008;50;compra;;110 m²;;46652.03
+I g;Badajoz:;2008;50;compra;;18 m². No pone el valor aparte del de la vivienda;;
+I v;Córdoba:;2021;100;donación;;120 m²;;64654.15
+C Cuentas en Openbank y BBVA=66000
+O ~Mutualidad de la Abogacía=122000
+V 2018;BMW Serie 1
+@abel-bautista-moran
+#2026-01-12|0|407.pdf|Casado|Separación de bienes|
+I v;Badajoz:;2020;50;autoconstrucción;;305 m², obra nueva;;157114
+C Cuenta corriente=48000
+O ~Seguro de la hipoteca=60000
+P Hipoteca de la vivienda habitual (50 %);;;75190
+P Préstamo personal familiar;;;43000
+@maria-victoria-bazaga-gazapo
+#2026-01-12|0|434.pdf|Casado|Separación de bienes|
+I v;Cáceres:;2005;100;compra;;133 m²;;58581.67
+I v*2;Cáceres:;2012;20;herencia;;72 m² cada uno;;57162.29
+I v;Cáceres:Trujillo;2012;20;herencia;;80 m²;;25273.87
+I g+t;Cáceres:;2005;100;compra;;21 m²;;15000
+I r*6;Cáceres:;2012;20;herencia;;Seis solares de entre 150 y 300 m²;;97597.19
+I l;Cáceres:;2012;20;herencia;;189 m²;;98000
+I l*2;Cáceres:;2023;100;compra;;;;
+I r;Cáceres:;2004;100;compra;;Olivar de 2,94 hectáreas;r;8000
+I r;Cáceres:Casar de Cáceres;2001;50;compra;;Finca con hotel, 3.000 m²;r;425000
+I r;Cáceres:Casar de Cáceres;2001;50;compra;;Finca de 3.000 m²;r;
+C Saldo medio en cuentas=5747.56
+O ~Seguro de vida en Bankinter=30050.61
+A Plan de pensiones de renta variable de Bankinter=73815
+A Plan de pensiones de Caja Rural=23994.3
+@eduardo-bejar-martin
+#2026-01-12|0|314.pdf|Casado|Separación de bienes|
+I v;Cáceres:;2005;50;compra;;242 m²;;82416.0
+I r;Cáceres:;2008;13.43;compra;;Parcela urbana de 1.568 m²;;41727.14
+I r;Cáceres:;2008;100;compra;;Parcela rústica de 840 m²;r;6911.34
+C Cuenta en Unicaja=49016.43
+V ;Citroën C5 Aircross
+V ;Toyota 4Runner, histórico
+@alfonso-beltran-munoz
+#2026-01-12|0|409.pdf|Casado|Gananciales|
+I v;Cáceres:;2006;50;compra;;120 m²;;12234.0
+I v;Cáceres:;2022;25;compra;;110 m²;;45004.0
+C Saldo medio en cuentas=4000
+V ;Citroën C4
+P Hipoteca de Unicaja;;;6520
+P Hipoteca de Caja Almendralejo;;;116404
+@isabel-maria-blanco-gonzalez
+#2026-01-14|0|450.pdf|Casado|Gananciales|
+I v;Cáceres:Plasencia;2020;50;;;Piso de 90 m²;;50553.95
+V ;Mini Countryman
+@javier-bravo-arrobas
+#2026-01-08|0|410.pdf|Casado|Separación de bienes|
+I v;Badajoz:;2001;100;compra;;100 m²;;
+I v;Badajoz:;1991;25;herencia;;160 m²;;
+I l;Badajoz:;1991;25;herencia;;120 m²;;
+I l;Badajoz:;2002;25;compra;;40 m²;;
+I v;Badajoz:;1991;3.12;herencia;;800 m²;;
+I r;Badajoz:;1991;25;herencia;;;r;
+I r;Badajoz:;2023;11.71;herencia;;;r;
+I r;Badajoz:Talavera la Real;1991;3.12;herencia;;;r;
+C Dos cuentas corrientes=8000
+A Participación del 25 % en Bravo Arrobas, C.B.=
+P Hipoteca de la vivienda, Abanca;;;
+@ines-checa-mallebrera
+#2026-01-12|0|441.pdf|||
+I v;Albacete:;2007;16.67;;nuda propiedad;200 m²;;110122
+I v;Albacete:;2007;16.67;;nuda propiedad;90 m²;;30676
+I v;Alicante:Santa Pola;2007;16.67;;nuda propiedad;90 m²;;43301
+I v;Cuenca:Gabaldón;2007;11.11;;nuda propiedad;300 m²;;
+I r;Cuenca:Gabaldón;2007;11.11;;nuda propiedad;Suelo de 278 m²;;2129
+I r;Cuenca:Gabaldón;2007;11.11;;nuda propiedad;Suelo de 1.180 m²;;4531
+I v;Cáceres:;2024;50;;;140 m²;;40603
+I r*56;Cuenca:Gabaldón;2007;16.66;;;56 parcelas;r;
+I r*12;Cuenca:Gabaldón;2007;11.11;;;12 parcelas, y además un 5,55 % en nuda propiedad;r;
+I r*10;Cuenca:Gabaldón;2007;2.78;;;10 parcelas, y además un 1,39 % en nuda propiedad;r;
+I r*3;Cuenca:Gabaldón;2007;12.5;;;3 parcelas;r;
+I r;Cuenca:Gabaldón;2007;11.11;;nuda propiedad;;r;
+C Dos cuentas en CaixaBank=7100
+V ;Mercedes-Benz A 250 e
+P Hipoteca de la vivienda habitual, CaixaBank;;;134700
+@isabel-cortes-gervilla
+#2026-01-13|0|448.pdf|Casado|Gananciales|
+I v;Badajoz:;2006;50;compra;;Piso de 100 m²;;100000
+C Cuenta corriente=10000
+O ~Seguro de vida de Mapfre=70000
+P Hipoteca de la vivienda;;;91500
+@maria-curiel-munoz
+#2026-01-12|0|437.pdf|||
+I v;Cáceres:;;100;;;200 m²;;
+C Saldo medio en cuentas=35000
+V ;Audi A4
+V ;Skoda Fabia
+P Hipoteca de Unicaja;;;100000
+P Hipoteca de Unicaja;;;26000
+@agustin-delgado-donoso
+#2026-01-13|0|447.pdf|Casado|Gananciales|
+I v;Badajoz:Mérida;2020;50;compra;;93 m²;;142380.38
+I g;Badajoz:Mérida;2020;50;compra;;13 m². No pone el valor aparte del de la vivienda;;
+I t;Badajoz:Mérida;2020;50;compra;;5 m². No pone el valor aparte del de la vivienda;;
+C Cuenta en Unicaja (50 %)=1507.94
+O ~Seguro de vida de la hipoteca=104000
+V 2018;Hyundai i30 (50 %)
+V 2024;Hyundai Tucson (50 %)
+P Hipoteca de la vivienda (50 %);;;88943.40
+P Préstamo del coche (50 %);;;22751.99
+@luisa-maria-duran-pagador
+#2026-05-06|0|423.pdf|||
+I v;Badajoz:;2022;100;herencia;;191 m²;;
+I r;Badajoz:;1997;100;donación;;13.415 m²;r;
+I r;Badajoz:;1997;100;donación;;11.270 m²;r;
+C Cuenta corriente=19000
+V 2010;Alfa Romeo Giulietta
+@domingo-jesus-exposito-rubio
+#2026-01-09|0|453.pdf|Casado|Separación de bienes|
+I t*2;Cáceres:;1993;50;compra;;6 m² cada uno;;4381.46
+I v;Cáceres:;2016;25;herencia;;140 m²;;55636.61
+I l;Cáceres:;2018;100;compra;;60 m²;;8736.29
+C Cuentas en BBVA y Banco Sabadell=8398.5
+A Mutualidad de la Abogacía=175000
+V ;Tesla Model Y
+@oscar-arturo-fernandez-calle
+#2026-01-13|0|411.pdf|Casado|Gananciales|
+I v;Cáceres:;2008;50;;;Vivienda unifamiliar;;300000
+I v;Cáceres:Casas del Castañar;2012;100;;;Casa;;220000
+C Saldo medio en cuentas=23900
+V 1972;Seat 600
+V 1976;Mercedes 450 SEL
+V 1975;Rolls-Royce Silver Shadow
+V ;Volkswagen Passat
+@nerea-fernandez-cordero
+#2026-01-14|0|392.pdf|||
+C Saldo medio en cuentas=4121.5
+@juan-ramon-ferreira-alonso
+#2026-01-12|0|355.pdf|Casado|Separación de bienes|
+I r*2;Cáceres:;2022;100;herencia;;0,7 hectáreas cada una;r;423.93
+I r;Cáceres:;2020;50;herencia;;1,2 hectáreas;r;913.46
+C Saldo medio en cuentas=10000
+V ;Peugeot 5008
+V ;Suzuki SX4 S-Cross
+@alfredo-angel-galavis-melara
+#2026-01-09|0|454.pdf|Casado|Separación de bienes|
+I v;Cáceres:;2022;33.33;;nuda propiedad;370 m²;;52643.67
+I g;Cáceres:;2022;33.33;;nuda propiedad;76 m²;;6087.01
+I l;Cáceres:;2022;33.33;;nuda propiedad;104 m²;;24234
+I v;Cáceres:;2022;33.33;;nuda propiedad;Vivienda en una finca, 400 m²;;48329.53
+I r;Cáceres:;2018;100;donación;;3 hectáreas;r;773.59
+I r;Cáceres:;2022;33.33;;nuda propiedad;7,5 hectáreas;r;11133.5
+C Saldo medio en cuentas=3857.22
+@eva-maria-garcia-alegre
+#2026-01-13|0|440.pdf|||
+I v;Badajoz:;2019;100;compra;;89 m²;;123000
+I v;Badajoz:;2022;12.5;herencia;;91 m²;;140000
+I t;Badajoz:;2022;12.5;herencia;;13 m²;;5000
+I g;Badajoz:;2022;12.5;herencia;;5 m²;;3200
+C Saldo medio en cuentas=102866.99
+P Hipoteca de la vivienda habitual, Bankinter;;88000;69886.51
+@javier-garcia-argueta
+#2026-01-12|0|433.pdf|Casado|Gananciales|
+I r;Badajoz:;;50;compra;;4,2 hectáreas;r;
+I r;Badajoz:;;50;compra;;3,15 hectáreas;r;
+C Saldo medio en cuentas=30000
+V 2018;Volkswagen Tiguan
+V 2000;Jeep Cherokee
+@jose-manuel-garcia-ballestero
+#2026-05-05|0|393.pdf|Casado|Separación de bienes|
+I v;:;2002;100;compra;;Casa de 180 m²;;
+I r;:;2024;25;herencia;;Solar de 1.000 m²;;
+I l;:;2024;50;herencia;;90 m²;;
+I r*19;:;2024;25;herencia;;19 parcelas rústicas;r;
+C Cuentas en CaixaBank y Banco Santander=346000
+A Plan de pensiones=77699.3
+A Participación del 25 % en La Brezosa, C.B.=
+V ;BMW X6
+V ;Mini Countryman
+P Hipoteca de BBVA;;;5078.31
+@juan-jose-garcia-garcia
+#2026-01-12|0|389.pdf|Casado|Gananciales|
+I v;Badajoz:;2007;50;compra;;90 m²;;57144.13
+C Saldo medio en cuentas (50 %)=61011.87
+A Plan de ahorro (50 %)=18224.69
+O ~Seguro de vida de la hipoteca=90000
+V 2022;Mercedes-Benz GLB (50 %)
+P Hipoteca de la vivienda habitual (50 %);;;128395.21
+@isabel-maria-garcia-lopez
+#2026-05-27|0|413.pdf|Casado|Gananciales|
+C Saldo medio en cuentas=18000
+V ;Audi Q3 Advanced TDI S tronic
+@lara-garlito-batalla
+#2026-01-12|0|320.pdf|||
+C Cuentas en Unicaja y Abanca=3500
+O ~Seguro de vida de Abanca=42000
+O ~Seguro de vida de Unicaja=35000
+V ;Volvo XC40;13377
+P Préstamo personal de Abanca;;;39664
+P Préstamo personal de Unicaja;;;13067
+P Línea de crédito de Cetelem;;;1309
+@marta-gervasia-garrido-moreno
+#2026-01-14|0|455.pdf|||
+I v;Badajoz:Mérida;2004;100;compra;;150 m²;;78555
+I g;Badajoz:Mérida;2004;100;compra;;12 m²;;5221.03
+C Cuentas en Caja Almendralejo y CaixaBank=30860.75
+A Una herencia sin repartir (25 %)=1057793.27
+P Hipoteca de Bankinter;;;93090
+N De la herencia pone «25 % caudal hereditario: 1.057.793,27 €». Se entiende que esa cifra es la herencia entera, así que aquí cuenta la cuarta parte.
+@maria-isabel-gil-rosina
+#2026-01-09|0|251.pdf|Casado|Separación de bienes|
+I v;Badajoz:;2019;100;compra;;Vivienda unifamiliar de 400 m²;;146587.02
+C Tres cuentas en BBVA=44150
+O ~Seguro de vida de BBVA=150000
+V ;BMW Serie 1;4000
+P Hipoteca de BBVA;;;201415.35
+@silvia-gonzalez-chaves
+#2026-01-12|0|456.pdf|Casado|Gananciales|
+I v;Badajoz:;;50;compra;;Casa de 110 m²;;85095.19
+I v;Huelva:Islantilla;2020;50;compra;;Casa de 70 m²;;58728.52
+I g;Huelva:Islantilla;2020;50;compra;;12 m²;;5751.22
+I r;Badajoz:;2005;0.645;compra;;Terreno;;58511.34
+C Saldo medio en cuentas=4000
+V ;Mini Cooper S
+P Hipoteca de Banco Santander (50 %);;;25381
+P Hipoteca de Banco Santander (50 %);;;210033
+@jose-antonio-gonzalez-frutos
+#2026-01-12|0|228.pdf|Casado|Gananciales|
+I v;Cáceres:;1995;50;compra;;86 m²;;44150.12
+I v;Cáceres:Malpartida de Cáceres;2003;50;compra;;182 m²;;73137.14
+I g;Cáceres:;2005;50;compra;;;;3953.52
+I t;Cáceres:;1995;50;compra;;;;2128.76
+C Cuenta corriente (50 %)=118782.13
+V 2025;Toyota Corolla Touring Sports
+P Hipoteca (50 %);;;29273
+@pedro-pablo-gonzalez-merino
+#2026-01-12|0|395.pdf|Casado|Gananciales|
+I v;Badajoz:;2003;50;;;200 m²;;70000
+I v;Huelva:;2021;50;;;120 m²;;85000
+C Cuentas corriente y de ahorro=17911.7
+V ;Volkswagen Arteon
+V ;Opel Vectra
+P Hipoteca de la vivienda habitual;;;11543.96
+P Hipoteca de la segunda vivienda;;;85139.30
+@angel-pelayo-gordillo-moreno
+#2026-01-13|0|414.pdf|||
+I v*2;Badajoz:;1995;100;donación;;Pisos de 90 m²;;49232
+I v;Badajoz:;1991;100;donación;;Piso de 135 m²;;44268
+I v;Badajoz:;2015;100;donación;;Piso de 137 m²;;64863
+I l*2;Badajoz:;2015;100;donación;;Locales de 135 y 180 m²;;88613
+I l;Badajoz:;2015;100;donación;;50 m²;;
+I l*4;Badajoz:;1971;25;herencia;;Un local de 150 m², dos oficinas de 90 y 35 m² y un almacén de 150 m²;;
+I v;Badajoz:;1971;25;herencia;;Chalet de 250 m²;;
+I r*2;Badajoz:;1971;25;herencia;;Terrenos de 2.000 y 3.800 m²;;
+C Dos cuentas en BBVA=161300.32
+O ~Seguro de accidentes del Senado=350000
+N Declara además dos cuentas conjuntas, con 109.568,61 € y 10.214,93 €, pero avisa de que ese dinero no es suyo. No se cuentan.
+@maria-guardiola-martin
+#2026-01-13|0|396.pdf|Casado|Gananciales|
+I v;Cáceres:;2022;50;compra;;Piso de 138 m², obra nueva;;92722.61
+I t;Cáceres:;2022;50;compra;;10 m²;;3042.72
+I g*2;Cáceres:;2022;50;compra;;14 y 13 m²;;15213.84
+C Cuenta a la vista=53850
+V ;Volvo XC40;11764
+P Hipoteca de BBVA;;;239281.07
+@olivia-labrador-recio
+#2026-05-06|0|428.pdf|Casado|Gananciales|
+C Saldo medio en una cuenta compartida (50 %)=50000
+@jose-francisco-llera-caceres
+#2026-01-08|0|457.pdf|||
+I g;Badajoz:;1996;100;compra;;15 m²;;6893.46
+I t;Badajoz:;1996;100;compra;;8 m²;;3990.86
+I v;Badajoz:;2022;33.33;herencia;nuda propiedad;82 m²;;105000
+C Cuentas corrientes=15000
+@manuel-lozano-martinez
+#2026-06-08|0|397.pdf|Casado|Gananciales|
+I v;:;1982;50;compra;;Piso de 90 m²;;
+I g;:;1982;50;compra;;25 m²;;
+C Depósito a plazo fijo=40000
+V ;Mercedes C 220
+V ;Renault Captur
+V ;Barco Gobbi 315 SC
+V ;Moto Harley-Davidson Heritage
+@manuel-martin-castizo
+#2026-05-06|0|466.pdf|Casado|Gananciales|
+I o;:;2009;4.76;herencia;;Finca urbana;;
+I r;:;2001;50;compra;;;r;
+C Saldo medio en cuentas=40000
+V ;Mercedes-Benz GLA 200 CDI
+P Hipoteca de Banco Santander;;;5485.42
+@blanca-martin-delgado
+#2026-01-09|0|57.pdf|||
+C Cuentas en Banco Santander y plazo fijo en Cajamar=120952.44
+A Plan de pensiones de Banco Santander=12964.09
+A Seguro de ahorro SIALP=40797.41
+V ;Mercedes GLA 200 CDI;6638
+@nelida-martin-hernandez
+#2026-01-13|0|458.pdf|||
+I v;Cáceres:Serrejón;2019;50;compra;;Vivienda unifamiliar de 360 m²;;58010.9
+C Cuentas en Unicaja y Banco Santander=1825.16
+V 2015;Volkswagen Golf 1.6 TDI
+P Hipoteca de la vivienda habitual, Unicaja;2022;;124314.52
+@raquel-medina-nuevo
+#2026-01-12|0|438.pdf|||
+I v;Cáceres:;1989;50;herencia;;Piso de 130 m²;;64227
+I v;Cáceres:;2003;50;compra;;Piso de 90 m²;;52990
+C Saldo medio en cuentas=12000
+V ;Seat León Xcellence
+P Hipoteca de un piso, Ibercaja;;;3000
+@manuel-mejias-tapia
+#2026-01-12|0|463.pdf|Casado|Gananciales|
+R o Alquiler de las fincas rústicas=9600
+I v;Badajoz:;2000;100;autoconstrucción;;119 m²;;54523.06
+I r;Badajoz:;1999;100;compra;;4,64 hectáreas;r;
+I r;Badajoz:;2007;50;compra;;1,11 hectáreas;r;
+I r;Badajoz:;2010;50;compra;;1,43 hectáreas;r;
+I r;Badajoz:;2020;50;compra;;2,35 hectáreas;r;
+C Cuentas en CaixaBank y Banco Santander=49300
+A Renta fija en CaixaBank y Banco Santander=235000
+A Notas estructuradas de CaixaBank=100000
+A Carteras de CaixaBank=112000
+A Fondos de inversión de CaixaBank=131372
+A Planes de pensiones=17682
+A Seguros de ahorro=10400
+V ;Volkswagen Golf
+V ;Toyota Yaris
+P Préstamos personales;;;69387.62
+@irene-de-miguel-perez
+#2026-01-14|0|318.pdf|||
+I v;Badajoz:;2021;100;compra;;240 m²;;94599
+C Saldo medio en cuentas=30000
+A Participación del 0,68 % en la cooperativa En Verde=
+N Declara también un depósito a plazo fijo de 15.550 €, sin decir si está dentro de esos 30.000 €. No se suma.
+@beatriz-munoz-rodriguez
+#2026-01-08|0|442.pdf|Casado|Gananciales|
+I v;Cáceres:;2002;11.11;herencia;;Casa de 192 m²;;27260.24
+I l;Cáceres:;2002;11.11;herencia;;Nave de 170 m²;;30000
+I v;Cáceres:;2015;50;compra;;Casa de 90 m²;;
+C Saldo medio en cuentas=4000
+V ;Volkswagen Polo (50 %)
+V ;Volkswagen Caravelle (50 %)
+V ;Mercedes CLA (50 %)
+@manuel-naharro-gata
+#2026-01-13|0|400.pdf|||
+I v;Badajoz:;2010;100;;;90 m²;;40000
+I r;Badajoz:;2024;50;;;2.500 m²;r;107000
+C Cuentas en BBVA y Caja Almendralejo=44000
+O ~Seguro de vida de Zurich=60000
+O ~Seguro de vida de Mapfre=150000
+O ~Otro seguro de vida de Zurich=40000
+V ;Skoda Octavia;4000
+P Hipoteca de Banca Pueyo;;;20000
+P Hipoteca de Caja Almendralejo (50 %);;;105000
+@miguel-angel-nieto-duran
+#2026-05-06~mayo de 2026|0|465.pdf|Casado|Gananciales|
+I v;Badajoz:;2012;50;compra;;;;
+I r;Badajoz:;2018;50;donación;;;r;
+C Saldo medio en cuentas=6000
+V ;Peugeot 5008
+P Hipoteca de BBVA;;;113000
+@justa-nunez-chaparro
+#2026-03-13|0|464.pdf|Casado|Gananciales|
+I v;Badajoz:;1997;100;compra;;80 m²;;
+I v;Badajoz:;1989;100;herencia;;80 m²;;
+I r;Badajoz:;1989;33;herencia;;Solar de 213 m²;;
+C Cuentas corrientes=1286
+V ;SsangYong Tivoli (50 %)
+@margarita-nunez-sanchez
+#2026-01-13|0|444.pdf|Casado|Gananciales|
+C Saldo medio en cuentas=5000
+O ~Seguro de vida de Generali=60000
+V ;Toyota Land Cruiser
+V ;Volvo XC60
+@judit-olivares-munoz
+#2026-01-10|0|459.pdf|Casado|Gananciales|
+I v;Badajoz:;2011;50;autoconstrucción;;275 m²;;33980.0
+I v;Badajoz:;2024;25;herencia;nuda propiedad;253 m²;;35224.0
+I v;Badajoz:;2024;3.12;herencia;nuda propiedad;109 m²;;8910.26
+I o;Badajoz:;2024;3.12;herencia;nuda propiedad;Edificio de 1.074 m²;;11955.13
+I r;Badajoz:;2019;1.27;compra;;39.825 m²;r;4173.23
+C Tres cuentas corrientes=30418
+V ;Seat Exeo (50 %)
+V ;Audi A5 (50 %)
+@hipolito-pacheco-delgado
+#2026-01-14|0|291.pdf|Casado|Gananciales|
+I v;Badajoz:;2018;50;autoconstrucción;;300 m²;;125970.36
+C Saldo medio en cuentas=4239.28
+O ~Seguro de vida de Zurich=120000
+V 2014;Toyota Auris
+P Hipoteca de Banca Pueyo;;;110255.91
+@maria-mercedes-pozo-beltran
+#2026-11-30|0|424.pdf|||
+I v;Badajoz:;2022;50;compra;;80 m²;;
+I v*2;Badajoz:;2024;50;compra;;100 m² cada uno;;
+I v;Badajoz:;2024;50;compra;;340 m²;;
+C Saldo medio en cuentas=6000
+V 2017;BMW Serie 1
+V 2020;Mercedes GLE
+P Hipoteca;;;42000
+P Préstamo al consumo;;;24500
+@juan-luis-rodriguez-campos
+#2026-05-12|0|367.pdf|||
+I v;Cáceres:;2009;50;compra;;424 m²;;262988.12
+I v;Cáceres:;1995;50;herencia;;140 m²;;81029.58
+I v;Cáceres:;1995;50;herencia;;145 m²;;81029.58
+I r;Cáceres:;1992;50;herencia;;6,5 hectáreas;r;20519.38
+I r;Orense:;2004;50;herencia;;4.445 m²;r;20254.0
+I r;Orense:;2004;50;herencia;;2.770 m²;r;5636.0
+C Cuentas corrientes=39761.32
+A Fondo en Unicaja=7219.05
+O ~Seguro de vida de Unicaja=61700
+V 2011;Volkswagen Golf 1.6
+P Hipoteca de Unicaja (50 %);;;33479.45
+@julio-cesar-rodriguez-gonzalez
+#2026-05-06|0|417.pdf|Casado|Gananciales|
+C Saldo medio en cuentas=3200
+O ~Seguro de vida de Santalucía=50000
+V ;Mercedes GLA 200 d;34000
+P Préstamo del coche, Caja Rural de Extremadura;;34000;30655.83
+@susana-rodriguez-sanchez
+#2026-05-06|0|403.pdf|||
+I v;Cáceres:;2007;100;compra;;;;
+C Cuentas en Unicaja y Banco Santander=95000
+V ;BMW X3
+V ;Volkswagen Golf
+P Hipoteca;;;75000
+@gonzalo-romero-barba
+#2026-01-09|0|460.pdf|||
+I v;Badajoz:;2014;100;autoconstrucción;;Vivienda habitual de 176 m²;;39525.87
+I v;Badajoz:;2024;100;compra;;239 m²;;25757.79
+C Cuentas en BBVA y Caja Almendralejo=30535.23
+O ~Seguro de vida de Generali=30000
+A Una participación en Caja Almendralejo=
+V 2008;Audi A3
+V 2018;Mercedes-Benz GLA 220 d
+P Hipoteca de Caja Almendralejo;;;39365.15
+@maria-jesus-salvatierra-gordillo
+#2026-01-09|0|439.pdf|Casado|Gananciales|
+I v;Badajoz:;1997;50;compra;;Vivienda unifamiliar de 375 m², en subasta judicial;;192302.04
+I v;Badajoz:;1991;50;;;Piso de 160 m²;;86904.98
+I l;Badajoz:;1992;50;;;100 m²;;54049.88
+I v;Huelva:;2003;50;;;Apartamento de 90 m²;;49422.68
+I v;Sevilla:;2005;50;;;Piso de 78 m²;;49146.72
+I l;Guadalajara:;2003;50;;;68 m²;;10814.78
+I l;Badajoz:;2016;50;;;100 m²;;54049.88
+I v;Madrid:;2021;50;;;Piso de 102 m²;;
+I r;Badajoz:;2024;50;;;7,5 hectáreas;r;
+C Saldo medio en cuentas=140000
+A Fondos de inversión=300000
+A Deuda corporativa=
+A Participación del 50 % en Vitalpharm Los Manantiales, S.L., una parafarmacia=
+V ;Mini Cooper Countryman
+P Hipoteca de un local;;;62433.37
+P Préstamo de la vivienda;;;252536.65
+@alvaro-sanchez-cotrina
+#2026-01-12|0|421.pdf|||
+I v;Cáceres:;2022;100;compra;;200 m²;;
+C Saldo medio en cuentas=15000
+O ~Seguro de vida de BBVA=129420
+V ;BMW Serie 1
+P Hipoteca;;;116794.35
+@jose-angel-sanchez-julia
+#2026-01-12|0|306.pdf|Casado|Separación de bienes|
+I v;Cáceres:;2020;50;compra;;;;104344.2
+C Cuentas, solo su parte=58762.17
+O ~Seguro de vida de Rural Vida=75000
+A Plan de previsión asegurado de Santalucía=4369.33
+A Plan de pensiones de Caja Rural de Extremadura=3886.96
+V ;BMW Serie 1
+P Hipoteca de la vivienda habitual;;;144514
+@isabel-sanchez-torremocha
+#2026-05-06|0|404.pdf|Casado|Gananciales|
+I v;Cáceres:;2008;50;compra;;75 m²;;
+I v;Sevilla:;2024;50;compra;;66 m²;;
+I v;Cáceres:;2020;50;autoconstrucción;;263 m²;;
+I r;Cáceres:;2008;100;herencia;;Olivar de 13.221 m²;r;
+I r;Cáceres:;2008;100;herencia;;Olivar de 7.287 m²;r;
+C Saldo medio en cuentas=65000
+V ;BMW X1
+P Hipoteca de la vivienda;;;140000
+@alvaro-luis-sanchez-ocana-vara
+#2026-01-09|0|419.pdf|||
+I v;Badajoz:;2024;100;compra;;130 m²;;50387.73
+C Saldo medio en cuentas=4000
+V 2017;Nissan X-Trail
+P Hipoteca de Caja Rural;;;111000
+@juan-alessandro-schirinzi-parees
+#2026-01-14|0|461.pdf|||
+C Cuenta corriente=600
+@bibiano-serrano-calurano
+#2026-05-06|0|369.pdf|Casado|Separación de bienes|
+I v;Badajoz:;1982;50;autoconstrucción;;226 m²;;
+I v;Badajoz:;1982;100;autoconstrucción;;167 m²;;
+I r*5;Badajoz:;2025;33.33;herencia;;Cinco fincas que suman 5,3 hectáreas;r;
+I r*3;Badajoz:;2002;33.33;compra;;Tres fincas que suman 9,1 hectáreas;r;
+I r;Badajoz:;2019;33.33;compra;;7,8 hectáreas;r;
+I r;Badajoz:;2002;16.66;compra;;0,7 hectáreas;r;
+C Saldo medio en cuentas=12375.76
+A Una dieciseisava parte de la cooperativa Río Retín=
+A Plan de pensiones de Banco Santander=19720
+V ;Peugeot 508
+V ;BMW Serie 2
+@alba-soto-hortet
+#2026-01-14|0|462.pdf|||
+C Saldo medio en cuentas=2050
+@maria-mercedes-vaquera-mosquero
+#2026-01-14|0|446.pdf|Casado|Separación de bienes|
+I v;Badajoz:;2001;75;autoconstrucción;;Vivienda habitual de 300 m²;;141176.65
+I v;Badajoz:Valencia de las Torres;2000;25;herencia;;250 m²;;60383.08
+I v;Badajoz:;2017;100;compra;;110 m²;;54352.66
+C Cuentas corrientes=26845.88
+A Participación en Caja Rural de Extremadura=60.11
+V ;Volvo S60
+P Hipoteca;;;2381.75
+P Hipoteca;;;5123.5
+P Hipoteca;;;68079.25
+@aitor-vaquerizo-morales
+#2026-01-12|0|436.pdf|||
+C Saldo medio en cuentas=4560
+V ;Toyota C-HR
+@soraya-vega-prieto
+#2026-01-12|0|362.pdf|||
+C Cuenta corriente=2000
+V ;Volkswagen T-Roc

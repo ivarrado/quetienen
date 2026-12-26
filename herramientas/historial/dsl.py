@@ -5,7 +5,7 @@
 import re,copy,urllib.parse
 TI={'v':'vivienda','g':'garaje','t':'trastero','l':'local','r':'terreno','o':'otro'}; n=lambda s:float(s) if s.strip() else None
 def med(s):
-    q=lambda t=None:sum(v for x in s['inm'] for a,v in x['t'].items() if t in(None,a)); inv=[x['v'] for x in s['val']]+[x['v'] for x in s['otros'] if not x.get('n')]
+    q=lambda t=None:sum(v for x in s['inm'] for a,v in x['t'].items() if t in(None,a)); inv=[x['v'] for x in s['val'] if x.get('v') is not None]+[x['v'] for x in s['otros'] if not x.get('n') and x.get('v') is not None]
     return {'dep':s['dep'] and s['dep']['v'],'inv':round(sum(inv),2) if inv else None,'deu':round(sum(x['p'] or 0 for x in s['pre']),2) or None,'inm':q(),'viv':q('vivienda'),'veh':len(s['veh']),'irpf':s['irpf']}
 def doc(l,org):
     c=(l.split('|')+['']*6)[:6]; f,t,u,civ,reg,irpf=c
@@ -35,7 +35,7 @@ def lee(F,O,org=None):
                 ty,lu,y,pc,h,de,no,so,vc=(r.split(';')+['']*9)[:9]; m=re.fullmatch(r'([a-z+]+)(?:\*(\d+))?',ty); p,_,loc=lu.partition(':')
                 s['inm'].append({'t':{TI[z]:int(m[2] or 1) for z in m[1].split('+')},**({'p':p} if p else {}),**({'l':loc} if loc else {}),**({'y':int(y)} if y else {}),**({'pc':float(pc)} if pc else {}),**({'h':h} if h else {}),**({'d':de} if de else {}),**({'q':no} if no else {}),**({'s':so} if so else {}),**({'vc':float(vc)} if vc else {})})
             elif k=='C': e,v=r.rsplit('=',1); s['dep']={'d':e,'v':float(v)}
-            elif k in'AO': e,v=r.rsplit('=',1); s['val' if k=='A' else 'otros'].append({'d':e.lstrip('~'),'v':float(v),**({'n':'seguro'} if e[0]=='~' else {})})
+            elif k in'AO': e,v=r.rsplit('=',1); s['val' if k=='A' else 'otros'].append({'d':e.lstrip('~'),**({'v':float(v)} if v.strip() else {}),**({'n':'seguro'} if e[0]=='~' else {})})
             elif k=='V': y,e,v=(r.split(';')+[''])[:3]; s['veh'].append({'d':e,**({'y':int(y)} if y else {}),**({'v':float(v)} if v else {})})
             elif k=='P': e,y,c,p=r.split(';'); s['pre'].append({'d':e,**({'y':int(y)} if y else {}),**({'c':float(c)} if c else {}),'p':n(p)})
             elif k=='N': d['nt']=r
