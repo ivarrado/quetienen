@@ -1,0 +1,1454 @@
+[
+{
+"id": "pedro-manuel-alvarez-gelabert",
+"co": "564",
+"n": "Pedro Manuel Álvarez Gelabert",
+"ap": "Álvarez Gelabert",
+"pt": "PP",
+"g": "Popular",
+"pr": "Mallorca",
+"bio": [
+"Concejal de Sineu.",
+"Fue técnico en la Fundación Universidad-Empresa de las Islas Baleares."
+],
+"su": {
+"l": [
+[
+"Sueldo de diputado con cargo en una comisión",
+5006.93,
+"cta",
+"En la nómina de septiembre de 2026"
+]
+],
+"t": 5006.93,
+"a": 70097.02,
+"np": 14
+}
+},
+{
+"id": "lluis-enric-apesteguia-ripoll",
+"co": "520",
+"n": "Lluís Enric Apesteguia Ripoll",
+"ap": "Apesteguia Ripoll",
+"pt": "MÉS per Mallorca",
+"g": "MÉS per Mallorca",
+"pr": "Mallorca",
+"bio": [
+"Portavoz del grupo MÉS per Mallorca.",
+"Alcalde de Deià cuando llegó al escaño."
+],
+"su": {
+"l": [
+[
+"Sueldo de portavoz de grupo",
+5394.87,
+"cta",
+"En la nómina de septiembre de 2026"
+]
+],
+"t": 5394.87,
+"a": 75528.18,
+"np": 14
+}
+},
+{
+"id": "carles-bona-casas",
+"co": "509",
+"n": "Carles Bona Casas",
+"ap": "Bona Casas",
+"pt": "PSOE",
+"g": "Socialista",
+"pr": "Mallorca",
+"bio": [
+"Profesor de la Universidad de las Islas Baleares.",
+"Diputado también en la legislatura X."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Dedicación parcial como portavoz en una comisión",
+32317.37,
+"cta",
+"Lo que le pagó el Parlamento de octubre de 2025 a septiembre de 2026"
+]
+],
+"a": 32317.37
+}
+},
+{
+"id": "isabel-maria-borras-rossello",
+"co": "513",
+"n": "Isabel María Borrás Rosselló",
+"ap": "Borrás Rosselló",
+"pt": "PP",
+"g": "Popular",
+"pr": "Mallorca",
+"bio": [
+"Médica, jefa de sección en la Consejería de Salud. También tiene consulta privada.",
+"Diputada también en la legislatura X."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Dedicación parcial como portavoz en una comisión",
+32317.37,
+"cta",
+"Lo que le pagó el Parlamento de octubre de 2025 a septiembre de 2026"
+]
+],
+"a": 32317.37
+}
+},
+{
+"id": "agustin-nicolas-buades-rullan",
+"co": "522",
+"n": "Agustín Nicolás Buades Rul·lán",
+"ap": "Buades Rul·lán",
+"pt": "No adscritos",
+"g": "No adscritos",
+"pr": "Mallorca",
+"bio": [
+"Diputado no adscrito desde septiembre de 2024. Llegó con Vox.",
+"Funcionario del Gobierno balear."
+],
+"su": {
+"l": [
+[
+"Sueldo de diputado",
+4635.02,
+"cta",
+"En la nómina de septiembre de 2026"
+]
+],
+"t": 4635.02,
+"a": 64890.28,
+"np": 14
+}
+},
+{
+"id": "maria-salome-cabrera-rosello",
+"co": "475",
+"n": "María Salomé Cabrera Roselló",
+"ap": "Cabrera Roselló",
+"pt": "PP",
+"g": "Popular",
+"pr": "Menorca",
+"bio": [
+"Concejala de Es Castell.",
+"Inspectora de turismo del Consejo Insular de Menorca, en excedencia.",
+"Diputada también en la legislatura X."
+],
+"su": {
+"l": [
+[
+"Sueldo de diputada con cargo en una comisión",
+5006.93,
+"cta",
+"En la nómina de septiembre de 2026"
+],
+[
+"Antigüedad",
+348.32,
+"cta",
+"Es funcionaria y le cuentan los años trabajados"
+]
+],
+"t": 5355.25,
+"a": 74973.5,
+"np": 14
+}
+},
+{
+"id": "manuela-canadas-pinilla",
+"co": "554",
+"n": "Manuela Cañadas Pinilla",
+"ap": "Cañadas Pinilla",
+"pt": "VOX",
+"g": "Vox",
+"pr": "Mallorca",
+"bio": [
+"Portavoz del grupo Vox."
+],
+"su": {
+"l": [
+[
+"Sueldo de portavoz de grupo",
+5394.87,
+"cta",
+"En la nómina de septiembre de 2026"
+]
+],
+"t": 5394.87,
+"a": 75528.18,
+"np": 14
+}
+},
+{
+"id": "carmen-canellas-martin",
+"co": "562",
+"n": "Carmen Cañellas Martín",
+"ap": "Cañellas Martín",
+"pt": "PP",
+"g": "Popular",
+"pr": "Mallorca",
+"bio": [
+"Concejala de Marratxí."
+],
+"su": {
+"l": [
+[
+"Sueldo de diputada",
+4635.02,
+"cta",
+"En la nómina de septiembre de 2026"
+]
+],
+"t": 4635.02,
+"a": 64890.28,
+"np": 14
+}
+},
+{
+"id": "maria-pilar-carbonero-sanchez",
+"co": "469",
+"n": "Maria Pilar Carbonero Sánchez",
+"ap": "Carbonero Sánchez",
+"pt": "PSOE",
+"g": "Socialista",
+"pr": "Menorca",
+"bio": [
+"Diputada también en la legislatura X."
+],
+"su": {
+"l": [
+[
+"Sueldo de diputada con cargo en una comisión",
+5006.93,
+"cta",
+"En la nómina de septiembre de 2026"
+],
+[
+"Antigüedad",
+304.78,
+"cta",
+"Es funcionaria y le cuentan los años trabajados"
+]
+],
+"t": 5311.71,
+"a": 74363.94,
+"np": 14
+}
+},
+{
+"id": "lourdes-cardona-ribas",
+"co": "555",
+"n": "Lourdes Cardona Ribas",
+"ap": "Cardona Ribas",
+"pt": "PP",
+"g": "Popular",
+"pr": "Ibiza",
+"su": {
+"l": [
+[
+"Sueldo de diputada con cargo en una comisión",
+5006.93,
+"cta",
+"En la nómina de septiembre de 2026"
+]
+],
+"t": 5006.93,
+"a": 70097.02,
+"np": 14
+}
+},
+{
+"id": "francisco-jose-cardona-vidal",
+"co": "523",
+"n": "Francisco José Cardona Vidal",
+"ap": "Cardona Vidal",
+"pt": "No adscritos",
+"g": "No adscritos",
+"pr": "Menorca",
+"bio": [
+"Diputado no adscrito desde octubre de 2023. Llegó con Vox.",
+"Concejal de Mahón cuando llegó al escaño.",
+"Tuvo despacho propio como abogado."
+],
+"su": {
+"l": [
+[
+"Sueldo de diputado",
+4635.02,
+"cta",
+"En la nómina de septiembre de 2026"
+]
+],
+"t": 4635.02,
+"a": 64890.28,
+"np": 14
+}
+},
+{
+"id": "marta-carrio-palou",
+"co": "524",
+"n": "Marta Carrió Palou",
+"ap": "Carrió Palou",
+"pt": "MÉS per Mallorca",
+"g": "MÉS per Mallorca",
+"pr": "Mallorca",
+"su": {
+"l": [
+[
+"Sueldo de diputada con cargo en una comisión",
+5006.93,
+"cta",
+"En la nómina de septiembre de 2026"
+]
+],
+"t": 5006.93,
+"a": 70097.02,
+"np": 14
+}
+},
+{
+"id": "josep-castells-baro",
+"co": "418",
+"n": "Josep Castells Baró",
+"ap": "Castells Baró",
+"pt": "Més per Menorca",
+"g": "Mixto",
+"pr": "Menorca",
+"bio": [
+"Portavoz del grupo Mixto, por turnos.",
+"Diputado también en las legislaturas IX y X."
+],
+"su": {
+"l": [
+[
+"Sueldo de portavoz de grupo",
+5394.87,
+"cta",
+"En la nómina de septiembre de 2026"
+]
+],
+"t": 5394.87,
+"a": 75528.18,
+"np": 14
+}
+},
+{
+"id": "llorenc-cordoba-mari",
+"co": "525",
+"n": "Llorenç Córdoba Marí",
+"ap": "Córdoba Marí",
+"pt": "Sa Unió",
+"g": "Mixto",
+"pr": "Formentera",
+"bio": [
+"Elegido por la coalición Sa Unió de Formentera.",
+"Presidente del Consejo Insular de Formentera cuando llegó al escaño."
+],
+"su": {
+"l": [
+[
+"Sueldo de diputado con cargo en una comisión",
+5006.93,
+"cta",
+"En la nómina de septiembre de 2026"
+]
+],
+"t": 5006.93,
+"a": 70097.02,
+"np": 14
+}
+},
+{
+"id": "antonio-costa-costa",
+"co": "477",
+"n": "Antonio Costa Costa",
+"ap": "Costa Costa",
+"pt": "PP",
+"g": "Popular",
+"pr": "Ibiza",
+"bio": [
+"Vicepresidente del Gobierno balear y consejero de Economía, Hacienda e Innovación desde julio de 2023.",
+"Profesor de la Universidad de las Islas Baleares, en excedencia.",
+"Diputado también en la legislatura X."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Sueldo de consejero de Economía",
+72694.58,
+"cta",
+"Lo paga el Gobierno balear"
+],
+[
+"Dedicación parcial como diputado",
+26816.05,
+"cta",
+"Lo que le pagó el Parlamento de octubre de 2025 a septiembre de 2026"
+]
+],
+"a": 99510.63
+}
+},
+{
+"id": "pilar-costa-serra",
+"co": "74",
+"n": "Pilar Costa Serra",
+"ap": "Costa Serra",
+"pt": "PSOE",
+"g": "Socialista",
+"pr": "Ibiza",
+"bio": [
+"Secretaria segunda del Parlamento.",
+"Fue presidenta del Consejo Insular de Ibiza y Formentera, consejera de Presidencia y portavoz del Gobierno balear.",
+"Diputada también en las legislaturas V, VI, VII, VIII, IX y X."
+],
+"su": {
+"l": [
+[
+"Sueldo como miembro de la Mesa",
+5394.87,
+"cta",
+"En la nómina de septiembre de 2026"
+]
+],
+"t": 5394.87,
+"a": 75528.18,
+"np": 14
+}
+},
+{
+"id": "ana-isabel-curto-alemany",
+"co": "526",
+"n": "Ana Isabel Curto Alemany",
+"ap": "Curto Alemany",
+"pt": "PP",
+"g": "Popular",
+"pr": "Mallorca",
+"su": {
+"l": [
+[
+"Sueldo de diputada con cargo en una comisión",
+5006.93,
+"cta",
+"En la nómina de septiembre de 2026"
+]
+],
+"t": 5006.93,
+"a": 70097.02,
+"np": 14
+}
+},
+{
+"id": "patricia-de-las-heras-fernandez",
+"co": "532",
+"n": "Patricia de las Heras Fernández",
+"ap": "de las Heras Fernández",
+"pt": "VOX",
+"g": "Vox",
+"pr": "Ibiza",
+"su": {
+"l": [
+[
+"Sueldo de diputada con cargo en una comisión",
+5006.93,
+"cta",
+"En la nómina de septiembre de 2026"
+]
+],
+"t": 5006.93,
+"a": 70097.02,
+"np": 14
+}
+},
+{
+"id": "margalida-duran-cladera",
+"co": "342",
+"n": "Margalida Durán Cladera",
+"ap": "Durán Cladera",
+"pt": "PP",
+"g": "Popular",
+"pr": "Mallorca",
+"bio": [
+"Portavoz del grupo Popular desde diciembre de 2026.",
+"Presidenta del Parlamento entre 2011 y 2015.",
+"Diputada también en las legislaturas VIII y X."
+],
+"su": {
+"l": [
+[
+"Sueldo de portavoz suplente de grupo",
+5111.56,
+"cta",
+"En la nómina de septiembre de 2026"
+]
+],
+"t": 5111.56,
+"a": 71561.84,
+"np": 14
+}
+},
+{
+"id": "ares-fernandez-lombardo",
+"co": "503",
+"n": "Ares Fernández Lombardo",
+"ap": "Fernández Lombardo",
+"pt": "PSOE",
+"g": "Socialista",
+"pr": "Mallorca",
+"bio": [
+"Diputado también en la legislatura X."
+],
+"su": {
+"l": [
+[
+"Sueldo de diputado con cargo en una comisión",
+5006.93,
+"cta",
+"En la nómina de septiembre de 2026"
+],
+[
+"Antigüedad",
+53,
+"cta",
+"Es funcionario y le cuentan los años trabajados"
+]
+],
+"t": 5059.93,
+"a": 70839.02,
+"np": 14
+}
+},
+{
+"id": "irantzu-fernandez-prieto",
+"co": "472",
+"n": "Irantzu Fernández Prieto",
+"ap": "Fernández Prieto",
+"pt": "PSOE",
+"g": "Socialista",
+"pr": "Ibiza",
+"bio": [
+"Diputada también en la legislatura X."
+],
+"su": {
+"l": [
+[
+"Sueldo de diputada con cargo en una comisión",
+5006.93,
+"cta",
+"En la nómina de septiembre de 2026"
+]
+],
+"t": 5006.93,
+"a": 70097.02,
+"np": 14
+}
+},
+{
+"id": "amanda-fernandez-rubi",
+"co": "527",
+"n": "Amanda Fernández Rubí",
+"ap": "Fernández Rubí",
+"pt": "PSOE",
+"g": "Socialista",
+"pr": "Mallorca",
+"bio": [
+"Directora general de Primera Infancia, Innovación y Comunidad Educativa hasta 2023.",
+"Maestra."
+],
+"su": {
+"l": [
+[
+"Sueldo de diputada con cargo en una comisión",
+5006.93,
+"cta",
+"En la nómina de septiembre de 2026"
+]
+],
+"t": 5006.93,
+"a": 70097.02,
+"np": 14
+}
+},
+{
+"id": "maria-de-lluc-fornas-munar",
+"co": "601",
+"n": "Maria de Lluc Fornas Munar",
+"ap": "Fornas Munar",
+"pt": "PP",
+"g": "Popular",
+"pr": "Mallorca",
+"su": {
+"l": [
+[
+"Sueldo de diputada",
+4635.02,
+"cta",
+"En la nómina de septiembre de 2026"
+]
+],
+"t": 4635.02,
+"a": 64890.28,
+"np": 14
+}
+},
+{
+"id": "jose-maria-garcia-garcia",
+"co": "605",
+"n": "José María García García",
+"ap": "García García",
+"pt": "Podemos",
+"g": "Mixto",
+"pr": "Menorca",
+"bio": [
+"Portavoz del grupo Mixto, por turnos."
+],
+"su": {
+"l": [
+[
+"Sueldo de portavoz suplente de grupo",
+5111.56,
+"cta",
+"En la nómina de septiembre de 2026"
+]
+],
+"t": 5111.56,
+"a": 71561.84,
+"np": 14
+}
+},
+{
+"id": "mercedes-garrido-rodriguez",
+"co": "407",
+"n": "Mercedes Garrido Rodríguez",
+"ap": "Garrido Rodríguez",
+"pt": "PSOE",
+"g": "Socialista",
+"pr": "Mallorca",
+"bio": [
+"Vicepresidenta segunda del Parlamento.",
+"Consejera de Presidencia, Función Pública e Igualdad en la legislatura anterior.",
+"Diputada también en las legislaturas IX y X."
+],
+"su": {
+"l": [
+[
+"Sueldo como miembro de la Mesa",
+5394.87,
+"cta",
+"En la nómina de septiembre de 2026"
+]
+],
+"t": 5394.87,
+"a": 75528.18,
+"np": 14
+}
+},
+{
+"id": "cristina-gil-membrado",
+"co": "528",
+"n": "Cristina Gil Membrado",
+"ap": "Gil Membrado",
+"pt": "PP",
+"g": "Popular",
+"pr": "Mallorca",
+"bio": [
+"Catedrática de Derecho Civil en la Universidad de las Islas Baleares."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Dedicación parcial como portavoz en una comisión",
+32372.22,
+"cta",
+"Lo que le pagó el Parlamento de octubre de 2025 a septiembre de 2026"
+]
+],
+"a": 32372.22
+}
+},
+{
+"id": "patricia-gomez-picard",
+"co": "433",
+"n": "Patricia Gómez Picard",
+"ap": "Gómez Picard",
+"pt": "PSOE",
+"g": "Socialista",
+"pr": "Mallorca",
+"bio": [
+"Consejera de Salud y Consumo hasta 2023.",
+"Enfermera.",
+"Diputada también en las legislaturas IX y X."
+],
+"su": {
+"l": [
+[
+"Sueldo de diputada con cargo en una comisión",
+5006.93,
+"cta",
+"En la nómina de septiembre de 2026"
+],
+[
+"Antigüedad",
+566,
+"cta",
+"Es funcionaria y le cuentan los años trabajados"
+]
+],
+"t": 5572.93,
+"a": 78021.02,
+"np": 14
+}
+},
+{
+"id": "joana-gomila-lluch",
+"co": "530",
+"n": "Joana Gomila Lluch",
+"ap": "Gomila Lluch",
+"pt": "Més per Menorca",
+"g": "Mixto",
+"pr": "Menorca",
+"su": {
+"l": [
+[
+"Sueldo de diputada con cargo en una comisión",
+5006.93,
+"cta",
+"En la nómina de septiembre de 2026"
+],
+[
+"Antigüedad",
+587,
+"cta",
+"Es funcionaria y le cuentan los años trabajados"
+]
+],
+"t": 5593.93,
+"a": 78315.02,
+"np": 14
+}
+},
+{
+"id": "marco-antonio-guerrero-moreno",
+"co": "531",
+"n": "Marco Antonio Guerrero Moreno",
+"ap": "Guerrero Moreno",
+"pt": "PSOE",
+"g": "Socialista",
+"pr": "Ibiza",
+"su": {
+"l": [
+[
+"Sueldo de diputado con cargo en una comisión",
+5006.93,
+"cta",
+"En la nómina de septiembre de 2026"
+]
+],
+"t": 5006.93,
+"a": 70097.02,
+"np": 14
+}
+},
+{
+"id": "omar-lamin-abeidi",
+"co": "533",
+"n": "Omar Lamin Abeidi",
+"ap": "Lamin Abeidi",
+"pt": "PSOE",
+"g": "Socialista",
+"pr": "Mallorca",
+"bio": [
+"Fue director insular en el Consejo de Mallorca."
+],
+"su": {
+"l": [
+[
+"Sueldo de diputado con cargo en una comisión",
+5006.93,
+"cta",
+"En la nómina de septiembre de 2026"
+]
+],
+"t": 5006.93,
+"a": 70097.02,
+"np": 14
+}
+},
+{
+"id": "gabriel-le-senne-presedo",
+"co": "534",
+"n": "Gabriel Le Senne Presedo",
+"ap": "Le Senne Presedo",
+"pt": "VOX",
+"g": "Vox",
+"pr": "Mallorca",
+"bio": [
+"Presidente del Parlamento de las Islas Baleares desde junio de 2023.",
+"Abogado."
+],
+"su": {
+"l": [
+[
+"Sueldo como presidente del Parlamento",
+5767.32,
+"cta",
+"En la nómina de septiembre de 2026"
+]
+],
+"t": 5767.32,
+"a": 80742.48,
+"np": 14
+}
+},
+{
+"id": "veronica-llufriu-vidal",
+"co": "604",
+"n": "Verónica Llufriu Vidal",
+"ap": "Llufriu Vidal",
+"pt": "PSOE",
+"g": "Socialista",
+"pr": "Menorca",
+"bio": [
+"Arquitecta técnica del Ayuntamiento de Ferreries."
+],
+"su": {
+"l": [
+[
+"Sueldo de diputada con cargo en una comisión",
+5006.93,
+"cta",
+"En la nómina de septiembre de 2026"
+]
+],
+"t": 5006.93,
+"a": 70097.02,
+"np": 14
+}
+},
+{
+"id": "jordi-lopez-ravanals",
+"co": "535",
+"n": "Jordi López Ravanals",
+"ap": "López Ravanals",
+"pt": "PP",
+"g": "Popular",
+"pr": "Menorca",
+"bio": [
+"Empresario de hostelería."
+],
+"su": {
+"l": [
+[
+"Sueldo de diputado con cargo en una comisión",
+5006.93,
+"cta",
+"En la nómina de septiembre de 2026"
+]
+],
+"t": 5006.93,
+"a": 70097.02,
+"np": 14
+}
+},
+{
+"id": "antonio-mari-mari",
+"co": "536",
+"n": "Antonio Marí Marí",
+"ap": "Marí Marí",
+"pt": "PP",
+"g": "Popular",
+"pr": "Ibiza",
+"bio": [
+"Funcionario del Ayuntamiento de Sant Joan de Labritja."
+],
+"su": {
+"l": [
+[
+"Sueldo de diputado",
+4635.02,
+"cta",
+"En la nómina de septiembre de 2026"
+]
+],
+"t": 4635.02,
+"a": 64890.28,
+"np": 14
+}
+},
+{
+"id": "vicente-mari-torres",
+"co": "480",
+"n": "Vicente Marí Torres",
+"ap": "Marí Torres",
+"pt": "PP",
+"g": "Popular",
+"pr": "Ibiza",
+"bio": [
+"Presidente del Consejo Insular de Ibiza desde 2019.",
+"Diputado también en la legislatura X."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Dedicación parcial como diputado",
+26816.05,
+"cta",
+"Lo que le pagó el Parlamento de octubre de 2025 a septiembre de 2026. Aparte cobra del Consejo Insular de Ibiza, que no está sumado"
+]
+],
+"a": 26816.05
+}
+},
+{
+"id": "carol-marques-portella",
+"co": "537",
+"n": "Carol Marquès Portella",
+"ap": "Marquès Portella",
+"pt": "PSOE",
+"g": "Socialista",
+"pr": "Menorca",
+"su": {
+"l": [
+[
+"Sueldo de diputada con cargo en una comisión",
+5006.93,
+"cta",
+"En la nómina de septiembre de 2026"
+]
+],
+"t": 5006.93,
+"a": 70097.02,
+"np": 14
+}
+},
+{
+"id": "sebastia-mesquida-pallicer",
+"co": "538",
+"n": "Sebastià Mesquida Pallicer",
+"ap": "Mesquida Pallicer",
+"pt": "PP",
+"g": "Popular",
+"pr": "Menorca",
+"bio": [
+"Asesor energético autónomo."
+],
+"su": {
+"l": [
+[
+"Sueldo de diputado con cargo en una comisión",
+5006.93,
+"cta",
+"En la nómina de septiembre de 2026"
+]
+],
+"t": 5006.93,
+"a": 70097.02,
+"np": 14
+}
+},
+{
+"id": "rafael-nadal-barcelo",
+"co": "559",
+"n": "Rafael Nadal Barceló",
+"ap": "Nadal Barceló",
+"pt": "PP",
+"g": "Popular",
+"pr": "Mallorca",
+"bio": [
+"Fue consultor en Auren."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Dedicación parcial como portavoz en una comisión",
+33004.04,
+"cta",
+"Lo que le pagó el Parlamento de octubre de 2025 a septiembre de 2026"
+]
+],
+"a": 33004.04
+}
+},
+{
+"id": "iago-negueruela-vazquez",
+"co": "434",
+"n": "Iago Negueruela Vázquez",
+"ap": "Negueruela Vázquez",
+"pt": "PSOE",
+"g": "Socialista",
+"pr": "Mallorca",
+"bio": [
+"Portavoz del grupo Socialista.",
+"Consejero de Trabajo, Turismo y Modelo Económico hasta 2023.",
+"Inspector de Trabajo.",
+"Diputado también en las legislaturas IX y X."
+],
+"su": {
+"l": [
+[
+"Sueldo de portavoz de grupo",
+5394.87,
+"cta",
+"En la nómina de septiembre de 2026"
+],
+[
+"Antigüedad",
+267,
+"cta",
+"Es funcionario y le cuentan los años trabajados"
+]
+],
+"t": 5661.87,
+"a": 79266.18,
+"np": 14
+}
+},
+{
+"id": "sandra-palau-boned",
+"co": "539",
+"n": "Sandra Palau Boned",
+"ap": "Palau Boned",
+"pt": "PP",
+"g": "Popular",
+"pr": "Ibiza",
+"su": {
+"l": [
+[
+"Sueldo de diputada con cargo en una comisión",
+5006.93,
+"cta",
+"En la nómina de septiembre de 2026"
+]
+],
+"t": 5006.93,
+"a": 70097.02,
+"np": 14
+}
+},
+{
+"id": "marta-pereira-santin",
+"co": "540",
+"n": "Marta Pereira Santín",
+"ap": "Pereira Santín",
+"pt": "PP",
+"g": "Popular",
+"pr": "Ibiza",
+"su": {
+"l": [
+[
+"Sueldo de diputada con cargo en una comisión",
+5006.93,
+"cta",
+"En la nómina de septiembre de 2026"
+]
+],
+"t": 5006.93,
+"a": 70097.02,
+"np": 14
+}
+},
+{
+"id": "alex-pitaluga-ivorra",
+"co": "541",
+"n": "Àlex Pitaluga Ivorra",
+"ap": "Pitaluga Ivorra",
+"pt": "PSOE",
+"g": "Socialista",
+"pr": "Ibiza",
+"bio": [
+"Fue profesor asociado de la Universidad de las Islas Baleares."
+],
+"su": {
+"l": [
+[
+"Sueldo de diputado con cargo en una comisión",
+5006.93,
+"cta",
+"En la nómina de septiembre de 2026"
+],
+[
+"Antigüedad",
+534,
+"cta",
+"Es funcionario y le cuentan los años trabajados"
+]
+],
+"t": 5540.93,
+"a": 77573.02,
+"np": 14
+}
+},
+{
+"id": "margalida-pocovi-sampol",
+"co": "542",
+"n": "Margalida Pocoví Sampol",
+"ap": "Pocoví Sampol",
+"pt": "PP",
+"g": "Popular",
+"pr": "Mallorca",
+"su": {
+"l": [
+[
+"Sueldo de diputada con cargo en una comisión",
+5006.93,
+"cta",
+"En la nómina de septiembre de 2026"
+]
+],
+"t": 5006.93,
+"a": 70097.02,
+"np": 14
+}
+},
+{
+"id": "llorenc-pou-garcias",
+"co": "543",
+"n": "Llorenç Pou Garcias",
+"ap": "Pou Garcias",
+"pt": "PSOE",
+"g": "Socialista",
+"pr": "Mallorca",
+"su": {
+"an": 1,
+"l": [
+[
+"Dedicación parcial como portavoz en una comisión",
+32317.37,
+"cta",
+"Lo que le pagó el Parlamento de octubre de 2025 a septiembre de 2026"
+]
+],
+"a": 32317.37
+}
+},
+{
+"id": "margalida-prohens-rigo",
+"co": "338",
+"n": "Margalida Prohens Rigo",
+"ap": "Prohens Rigo",
+"pt": "PP",
+"g": "Popular",
+"pr": "Mallorca",
+"bio": [
+"Presidenta del Gobierno de las Islas Baleares desde julio de 2023.",
+"Antes fue portavoz del grupo Popular en el Parlamento.",
+"Diputada también en las legislaturas VIII y IX."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Sueldo de presidenta del Gobierno balear",
+82367.88,
+"cta",
+"Lo paga el Gobierno balear"
+],
+[
+"Dedicación parcial como diputada",
+26816.05,
+"cta",
+"Lo que le pagó el Parlamento de octubre de 2025 a septiembre de 2026"
+]
+],
+"a": 109183.93
+}
+},
+{
+"id": "maria-ramon-salas",
+"co": "544",
+"n": "Maria Ramon Salas",
+"ap": "Ramon Salas",
+"pt": "MÉS per Mallorca",
+"g": "MÉS per Mallorca",
+"pr": "Mallorca",
+"su": {
+"l": [
+[
+"Sueldo de portavoz suplente de grupo",
+5111.56,
+"cta",
+"En la nómina de septiembre de 2026"
+]
+],
+"t": 5111.56,
+"a": 71561.84,
+"np": 14
+}
+},
+{
+"id": "idoia-ribas-marino",
+"co": "494",
+"n": "Idoia Ribas Marino",
+"ap": "Ribas Marino",
+"pt": "No adscritos",
+"g": "No adscritos",
+"pr": "Mallorca",
+"bio": [
+"Diputada no adscrita desde julio de 2025. Antes fue portavoz de Vox.",
+"Profesora de Administración de Empresas.",
+"Diputada también en la legislatura X."
+],
+"su": {
+"l": [
+[
+"Sueldo de diputada",
+4635.02,
+"cta",
+"En la nómina de septiembre de 2026"
+],
+[
+"Antigüedad",
+160,
+"cta",
+"Es funcionaria y le cuentan los años trabajados"
+]
+],
+"t": 4795.02,
+"a": 67130.28,
+"np": 14
+}
+},
+{
+"id": "javier-ripoll-jimenez",
+"co": "606",
+"n": "Javier Ripoll Jiménez",
+"ap": "Ripoll Jiménez",
+"pt": "VOX",
+"g": "Vox",
+"pr": "Mallorca",
+"bio": [
+"Llegó al escaño en noviembre de 2026."
+],
+"su": {
+"q": "Llegó en noviembre de 2026 y el Parlamento solo ha publicado las nóminas hasta septiembre."
+}
+},
+{
+"id": "malena-riudavets-suarez",
+"co": "545",
+"n": "Malena Riudavets Suárez",
+"ap": "Riudavets Suárez",
+"pt": "PSOE",
+"g": "Socialista",
+"pr": "Mallorca",
+"su": {
+"l": [
+[
+"Sueldo de diputada con cargo en una comisión",
+5006.93,
+"cta",
+"En la nómina de septiembre de 2026"
+]
+],
+"t": 5006.93,
+"a": 70097.02,
+"np": 14
+}
+},
+{
+"id": "sergio-rodriguez-farre",
+"co": "495",
+"n": "Sergio Rodríguez Farré",
+"ap": "Rodríguez Farré",
+"pt": "VOX",
+"g": "Vox",
+"pr": "Mallorca",
+"bio": [
+"Diputado también en la legislatura X."
+],
+"su": {
+"l": [
+[
+"Sueldo de portavoz suplente de grupo",
+5111.56,
+"cta",
+"En la nómina de septiembre de 2026"
+]
+],
+"t": 5111.56,
+"a": 71561.84,
+"np": 14
+}
+},
+{
+"id": "ferran-rosa-gaspar",
+"co": "546",
+"n": "Ferran Rosa Gaspar",
+"ap": "Rosa Gaspar",
+"pt": "MÉS per Mallorca",
+"g": "MÉS per Mallorca",
+"pr": "Mallorca",
+"su": {
+"l": [
+[
+"Sueldo de diputado con cargo en una comisión",
+5006.93,
+"cta",
+"En la nómina de septiembre de 2026"
+]
+],
+"t": 5006.93,
+"a": 70097.02,
+"np": 14
+}
+},
+{
+"id": "mauricio-rovira-de-alos",
+"co": "192",
+"n": "Mauricio Rovira de Alós",
+"ap": "Rovira de Alós",
+"pt": "PP",
+"g": "Popular",
+"pr": "Mallorca",
+"bio": [
+"Vicepresidente primero del Parlamento.",
+"Abogado, no ejerce.",
+"Diputado también en la legislatura IV."
+],
+"su": {
+"l": [
+[
+"Sueldo como miembro de la Mesa",
+5394.87,
+"cta",
+"En la nómina de septiembre de 2026"
+]
+],
+"t": 5394.87,
+"a": 75528.18,
+"np": 14
+}
+},
+{
+"id": "alejandro-saenz-de-san-pedro-garcia",
+"co": "547",
+"n": "Alejandro Sáenz de San Pedro García",
+"ap": "Sáenz de San Pedro García",
+"pt": "PP",
+"g": "Popular",
+"pr": "Mallorca",
+"bio": [
+"Consejero de Empresa, Autónomos y Energía del Gobierno balear."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Sueldo de consejero de Empresa",
+72694.58,
+"cta",
+"Lo paga el Gobierno balear"
+],
+[
+"Dedicación parcial como diputado",
+26816.05,
+"cta",
+"Lo que le pagó el Parlamento de octubre de 2025 a septiembre de 2026"
+]
+],
+"a": 99510.63
+}
+},
+{
+"id": "teresa-suarez-genovard",
+"co": "600",
+"n": "Teresa Suárez Genovard",
+"ap": "Suárez Genovard",
+"pt": "PSOE",
+"g": "Socialista",
+"pr": "Mallorca",
+"su": {
+"l": [
+[
+"Sueldo de diputada con cargo en una comisión",
+5006.93,
+"cta",
+"En la nómina de septiembre de 2026"
+]
+],
+"t": 5006.93,
+"a": 70097.02,
+"np": 14
+}
+},
+{
+"id": "misericordia-sugranes-barenys",
+"co": "55",
+"n": "Misericordia Sugrañes Barenys",
+"ap": "Sugrañes Barenys",
+"pt": "PP",
+"g": "Popular",
+"pr": "Menorca",
+"bio": [
+"Secretaria primera del Parlamento.",
+"Diputada también en las legislaturas V, VI, VII, VIII y IX."
+],
+"su": {
+"l": [
+[
+"Sueldo como miembro de la Mesa",
+5394.87,
+"cta",
+"En la nómina de septiembre de 2026"
+]
+],
+"t": 5394.87,
+"a": 75528.18,
+"np": 14
+}
+},
+{
+"id": "maite-torrent-pallicer",
+"co": "548",
+"n": "Maite Torrent Pallicer",
+"ap": "Torrent Pallicer",
+"pt": "PP",
+"g": "Popular",
+"pr": "Menorca",
+"su": {
+"l": [
+[
+"Sueldo de diputada con cargo en una comisión",
+5006.93,
+"cta",
+"En la nómina de septiembre de 2026"
+]
+],
+"t": 5006.93,
+"a": 70097.02,
+"np": 14
+}
+},
+{
+"id": "jacobo-maria-varela-de-limia-chorda",
+"co": "551",
+"n": "Jacobo María Varela de Limia Chordá",
+"ap": "Varela de Limia Chordá",
+"pt": "PP",
+"g": "Popular",
+"pr": "Ibiza",
+"su": {
+"l": [
+[
+"Sueldo de diputado con cargo en una comisión",
+5006.93,
+"cta",
+"En la nómina de septiembre de 2026"
+]
+],
+"t": 5006.93,
+"a": 70097.02,
+"np": 14
+}
+}
+]

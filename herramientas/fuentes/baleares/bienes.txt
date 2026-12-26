@@ -1,0 +1,675 @@
+// Parlamento de las Islas Baleares, XI legislatura. Del extracto oficial en PDF de cada diputado, pasado con un programa y repasado a mano (par/bal). Faltan las escaneadas de las legislaturas VIII y IX.
+=Parlamento de las Islas Baleares|Islas Baleares|https://web.parlamentib.es/recursosweb/docs/diputats/public/|https://www.parlamentib.es/Representants/Diputats.aspx?criteria=0
+@pedro-manuel-alvarez-gelabert
+#2023-09-12|0|DBA-564-11.PDF|||
+I o;;;50;;;Inmueble urbano. No pone el valor;;
+C Cuentas en CaixaBank y Banco Sabadell, solo su parte=25477.77
+O ~Seguro de invalidez y vida de BanSabadell Vida=75000
+O ~Seguro de invalidez y vida de BanSabadell Vida=60000
+O ~Seguro de invalidez y vida de BanSabadell Vida=30000
+P Hipoteca de una vivienda, Banco Sabadell (50 %);;;147029.97
+P Hipoteca de una vivienda, Banco Sabadell (50 %);;;29542.6
+@lluis-enric-apesteguia-ripoll
+#2023-06-19|0|DBA-520-11.PDF|||
+C Cuenta en CaixaBank=925.33
+V ;Opel Corsa;12500
+@carles-bona-casas
+#2021-03-10|0|DBA-509-10.PDF|||
+I o;;;50;;;Inmueble urbano;;192099
+C Cuentas en CaixaBank y Banco Santander, solo su parte=70671.52
+A Cecabank, 1.242 títulos (33 %)=19002
+A Banco Santander, 8 títulos=23
+#2023-06-27|0|DBA-509-11.PDF|||
+I o;;;50;;;Inmueble urbano;;96049.5
+I o;;;100;;;Inmueble urbano;;87237.19
+I r;;;100;;;Finca rústica;r;4.18
+I r;;;100;;;Finca rústica;r;155.53
+I r;;;100;;;Finca rústica;r;207.95
+C Cuentas en Banco Santander y CaixaBank, solo su parte=12790.87
+O ~Seguro de vida de un préstamo de CaixaBank=259200
+P Hipoteca de CaixaBank;;;255872.99
+@isabel-maria-borras-rossello
+#2021-10-11|0|DBA-513-10.PDF|||
+I o;;;90;;;Inmueble urbano;;86986.17
+I o;;;100;;;Inmueble urbano;;146161.08
+I o;;;50;;;Inmueble urbano;;73693.44
+I o;;;50;;;Inmueble urbano;;10103.59
+I o;;;90;;;Inmueble urbano;;4295.23
+C Cuentas en CaixaBank y Banco Santander y dinero en efectivo, solo su parte=28655.99
+A Acciones de Banco Santander, Cellnex, Ebro, BBVA, Naturgy, Alba, Ferrovial, Mapfre, Ence, Endesa, Siemens, ACS, Grifols, IAG, Telefónica y ArcelorMittal (50 %)=41840.81
+O ~Seguro de vida de Mutual Médica=3005.06
+A Póliza de jubilación de Mutual Médica=14866.33
+O ~Seguro de fallecimiento de la Mutualidad Atilano Cerezo=4214
+V ;Jeep Renegade;15000
+V ;Toyota Aygo;2000
+P Préstamo hipotecario (50 %);;;116849.3
+#2023-05-05|2|DBA-513-10-FINAL.PDF|||
+I o;;;90;;;Inmueble urbano;;86986.17
+I o;;;100;;;Inmueble urbano;;146161.08
+I o;;;50;;;Inmueble urbano;;73693.44
+I o;;;50;;;Inmueble urbano;;10103.59
+I o;;;90;;;Inmueble urbano;;4295.23
+C Cuentas en CaixaBank y Banco Santander y dinero en efectivo, solo su parte=29000
+A Acciones de Banco Santander, Cellnex, Ebro, BBVA, Naturgy, Alba, Ferrovial, Mapfre, Ence, Endesa, Siemens, ACS, Grifols, IAG, Telefónica y ArcelorMittal (50 %)=42640.81
+O ~Seguro de vida de Mutual Médica=3005.06
+A Póliza de jubilación de Mutual Médica=
+O ~Seguro de fallecimiento de la Mutualidad Atilano Cerezo=
+V ;Jeep Renegade;13000
+V ;Toyota Aygo;500
+P Préstamo hipotecario (50 %);;;63789.78
+@agustin-nicolas-buades-rullan
+#2023-06-29|0|DBA-522-11.PDF|||
+I o;;;50;;;Inmueble urbano;;40816.1
+I o;;;25;;;Inmueble urbano. Lo alquila;;151019.86
+C Cuentas en CaixaBank y BBVA, solo su parte=3897.85
+O ~Seguro de vida Banca March=50000
+V ;Renault Clio
+V ;Renault Scenic
+P Crédito hipotecario (50 %);;;72000
+P Préstamo personal BBVA;;;8511
+P Préstamo personal Cofidis;;;17180
+R o Comunidad de bienes familiar=600
+@maria-salome-cabrera-rosello
+#2019-07-25|0|DBA-475-10.PDF|||
+I o;;;100;;;Inmueble urbano;;64517.62
+C Cuentas en Banco Sabadell, CaixaBank y Bankia, solo su parte=12626
+A Banco Sabadell, 933 títulos=848.1
+V ;Citroën C3;5216
+P Préstamo garantia hipotecària immobiliària amb ING Direct;;;45219.44
+#2023-08-01|2|DBA-475-10-FINAL.PDF|||
+I o;;;100;;;Inmueble urbano;;64517.62
+C Cuentas en Banco Sabadell y CaixaBank, solo su parte=51547.5
+A Banco Sabadell, 947 títulos=1082.33
+V ;Citroën C3;4107
+#2023-08-02~1 de agosto de 2023|0|DBA-475-11.PDF|||
+I o;;;;;;Inmueble urbano;;64517.62
+C Cuentas en Banco Sabadell y CaixaBank, solo su parte=51547.5
+A Banco Sabadell, 947 títulos=1082.33
+V ;Citroën C3;4107
+@manuela-canadas-pinilla
+#2023-06-27|0|DBA-554-11.PDF|||
+I o;;;50;;;Inmueble urbano. No pone el valor;;
+C Cuentas en Banco Santander y CaixaBank=17830
+V ;Toyota RAV 4
+P Préstamo hipotecario (50 %);;;60289.57
+@carmen-canellas-martin
+#2023-07-27|0|DBA-562-11.PDF|||
+C Cuentas en Banco Sabadell, solo su parte=65160.06
+V ;Volkswagen Golf;5000
+@maria-pilar-carbonero-sanchez
+#2019-07-24|0|DBA-469-10.PDF|||
+I o;;;50;;;Inmueble urbano;;186652.95
+I o;;;50;;;Inmueble urbano;;6829.03
+C Cuentas en Mediolanum, solo su parte=2144.83
+A Seguro de ahorro de Mediolanum=10792.7
+V ;Volkswagen;3000
+#2023-06-27|0|DBA-469-11.PDF|||
+I o;;;50;;;Inmueble urbano;;186652.95
+I o;;;50;;;Inmueble urbano;;6829.03
+C Cuentas en Mediolanum, solo su parte=5895.84
+A PIAS de Mediolanum=7915.65
+A Premium Plan de Mediolanum=17783.5
+V ;Renault Twingo;20000
+V ;Yamaha SR400;3500
+P Crédito personal;;;15701.25
+@lourdes-cardona-ribas
+#2023-06-21|0|DBA-555-11.PDF|||
+I o;;;50;;;Inmueble urbano;;143670
+I o;;;100;;;Inmueble urbano;;12870
+I r;;;100;;;Finca rústica;r;63000
+C Cuentas en Colonya y Cajamar, solo su parte=11237.82
+A Cajamar, 10 títulos=610
+A Plan de pensiones de Cajamar=16426
+V ;Mercedes Clase A;10000
+P Préstamo hipotecario (33 %);;;521274
+P Préstamo personal;;;5533
+@francisco-jose-cardona-vidal
+#2023-06-19|0|DBA-523-11.PDF|||
+C Cuenta en Banco Santander=1000
+A Plan de pensiones de CaixaBank=23000
+V ;Volkswagen Polo;5000
+@marta-carrio-palou
+#2023-06-19|0|DBA-524-11.PDF|||
+I o;;;50;;;Inmueble urbano;;122850
+I o;;;50;;;Inmueble urbano;;56600
+C Cuentas en Banca March, solo su parte=5091.36
+A Plan de pensiones de Generali=2309.57
+A SIALP de Generali=4292.19
+V ;Renault Laguna;2000
+P Hipoteca (50 %);;;226850.14
+P Hipoteca (50 %);;;43000
+@josep-castells-baro
+#2020-09-16|0|DBA-418-10.PDF|||
+I o;;;75;;;Inmueble urbano;;121155.61
+I o;;;75;;;Inmueble urbano;;12425.63
+I o;;;75;;;Inmueble urbano;;4258.8
+C Cuentas en CaixaBank, Colonya y Bankia, solo su parte=653.05
+A Link, gestión del conocimiento SL, 8 participaciones=800
+A Plan de pensiones de CaixaBank=17029.39
+O ~Seguro de vida de Liberty Seguros, SA=150000
+V ;Daewoo Lanos;500
+P Préstamo hipotecario (75 %);;;113506.1
+#2023-07-28|0|DBA-418-11.PDF|||
+I o;;;75;;;Inmueble urbano;;90866.71
+I o;;;75;;;Inmueble urbano;;12425.63
+I o;;;75;;;Inmueble urbano;;4258.8
+C Cuentas en Colonya y CaixaBank, solo su parte=900.28
+A Link, gestión del conocimiento SL, 8 participaciones=800
+A Plan de pensiones de CaixaBank=16406.78
+O ~Seguro de vida de Liberty Seguros S.A.=75000
+V ;Daewoo Lanos;500
+P Préstamo hipotecario (75 %);;;82940.24
+N En dos de los inmuebles no puso qué parte tiene. Se usa el 75 % que puso en 2019
+@llorenc-cordoba-mari
+#2023-07-12|0|DBA-525-11.PDF|||
+C Cuentas en CaixaBank y Banco Sabadell, solo su parte=874.59
+A Plan de pensiones Cabx Destino 2040 de CaixaBank=25740
+V 2000;Mitsubishi Montero;5000
+V ;Barco Rio 600 Cabin Fish;20000
+P Cuenta de crédito;;;30000
+@antonio-costa-costa
+#2019-07-25|0|DBA-477-10.PDF|||
+I o;;;50;;;Inmueble urbano;;52528.54
+C Cuentas en CaixaBank, solo su parte=4535
+A Ibimasoo SL, tiene una cuarta parte=750
+V ;Peugeot Rifter;18000
+P Hipoteca de la vivienda habitual (50 %);;;65695
+P Préstamo adquisició vehicle;;;5500
+#2023-07-18|0|DBA-477-11.PDF|||
+I o;;;50;;;Inmueble urbano;;52528.54
+C Cuentas en CaixaBank, solo su parte=7142.51
+A Ibimasco SL, sin actividad, tiene una cuarta parte=750
+V ;Peugeot Rifter;10000
+P Préstamo hipotecario (50 %);;;95452.36
+P Préstamo hipotecario (50 %);;;69701.29
+@pilar-costa-serra
+#2019-07-29|0|DBA-74-10.PDF|||
+I o;;;100;;;Inmueble urbano;;8861.93
+I o;;;100;;;Inmueble urbano;;11278.39
+I o;;;100;;;Inmueble urbano;;12869.74
+I o;;;100;;;Inmueble urbano. Lo alquila;;37119.53
+I o;;;100;;;Inmueble urbano;;30449.16
+I o;;;50;;;Inmueble urbano;;99000
+I o;;;25;;;Inmueble urbano;;73755.03
+C Cuentas en Bankia, CaixaBank y Banca March, solo su parte=68969
+A Es Pratet Gestión Aparcamientos SL, 124 participaciones=3742
+V ;Fiat 500L;10000
+V ;Moto 125 cc;2500
+P Préstamo hipotecario de Bankia (50 %);;;118273.62
+P Préstamo hipotecario de Banca March (33.3 %);;;184833.66
+O Plaza de aparcamiento en concesión=7607.34
+#2023-07-03|0|DBA-74-11.PDF|||
+I o;;;100;;;Inmueble urbano;;8900
+I o;;;100;;;Inmueble urbano;;11500
+I o;;;100;;;Inmueble urbano;;13000
+I o;;;100;;;Inmueble urbano. Lo alquila;;38500
+I o;;;100;;;Inmueble urbano;;31000
+I o;;;50;;;Inmueble urbano;;110000
+I o;;;25;;;Inmueble urbano. Lo alquila;;75000
+C Cuentas en CaixaBank, solo su parte=75762.51
+A Es Pratet Gestión Aparcamientos SL, 124 participaciones=3742
+V ;Fiat 500L;12000
+V ;Moto SYM 125cc;1000
+P Préstamo hipotecario de CaixaBank de 2004 (50 %);;;89539.25
+P Préstamo hipotecario de Banca March de 2007 (33.3 %);;;149870.32
+O Plaza de aparcamiento en concesión, la alquila=7700
+@ana-isabel-curto-alemany
+#2023-07-13|0|DBA-526-11.PDF|||
+C Cuentas en CaixaBank, solo su parte=40179.22
+A Tierras de s'Arracó SL, 32.700 participaciones=61992
+V ;Nissan Qashqai;13650
+N También pone dos inmuebles que son de esa sociedad, con un valor catastral de 56.531,56 € y 122.754,02 €. No se le suman
+@patricia-de-las-heras-fernandez
+#2023-07-20|0|DBA-532-11.PDF|||
+I o;;;50;;;Inmueble urbano. No pone el valor
+I o*2;;;100;;;Inmueble urbano. No pone el valor
+C Cuentas en CaixaBank y Banco Santander, solo su parte=148190.58
+V ;Audi Q5;12000
+V ;Land Rover Range Rover Evoque;19000
+P Préstamo hipotecario (50 %);;;279973
+@margalida-duran-cladera
+#2019-07-25|0|DBA-342-10.PDF|||
+I r;;;50;;;Finca rústica. No pone el valor. La alquila;r
+C Cuentas en Banco Santander, EVO y Axa, solo su parte=39854.5
+A Botpal SA, tiene la mitad=
+A Procabar SL, tiene la mitad=
+A Torre de Cala Pi SL, tiene la mitad=
+A Plan de pensiones Europopular=10461
+A PIAS de Liberty=6062
+A PPA de Liberty=27257
+A Cuenta de ahorro de Liberty=14074
+A Plan de jubilación de AXA=26516
+R o Alquiler de una vivienda=16800
+#2023-06-19|0|DBA-342-11.PDF|||
+I o;;;50;;;Inmueble urbano;;53837.16
+I o;;;;;;Inmueble urbano. Tiene el 16,66 en propiedad y el resto en nuda propiedad. No pone el valor
+C Cuentas en Banco Santander y EVO, solo su parte=6204.41
+A Torre de Cala Pi SL, solo su parte=1503
+A Botpal SA (50 %)=299250
+A Procabar SL (50 %)=3005.06
+A Póliza de ahorro de AXA=10140
+A PIAS de Liberty=13443
+A Plan de jubilación de AXA=38704
+A PPA de Liberty=34616
+A Plan de pensiones de Banco Santander=12187
+V ;Ford Kuga;3000
+P Crédito personal Banco Santander;;;28671.85
+@ares-fernandez-lombardo
+#2019-07-24|0|DBA-503-10.PDF|||
+C Cuentas en Bankia, solo su parte=3350.09
+V ;Toyota Corolla;20000
+P Préstamo compra vehicle;;;23000
+#2023-09-11|0|DBA-503-11.PDF|||
+C Cuentas en CaixaBank=7050
+A PIAS de AXA=1064.52
+V ;Toyota Corolla;20000
+P Préstamo personal;;;7000
+@irantzu-fernandez-prieto
+#2019-07-24|0|DBA-472-10.PDF|||
+I o;;;100;;;Inmueble urbano;;57632.8
+I o;;;100;;;Inmueble urbano;;15989.5
+C Cuentas en Bankia y ING=12496.51
+A Plan de pensiones de Bankia=3987.84
+O ~Seguro de vida de Zurich Vida=90936.66
+V ;Nissan Micra;2000
+P Crédito hipotecario;;;90936.66
+#2023-06-27|0|DBA-472-11.PDF|||
+I o;;;100;;;Inmueble urbano;;57632.8
+I o;;;100;;;Inmueble urbano;;5989.5
+C Cuentas en CaixaBank y ING=40853.57
+A Plan de pensiones de Sa Nostra Compañía de Seguros=13260.86
+O ~Seguro de vida de Zurich Seguros=110000
+P Hipoteca;;;19614.33
+@amanda-fernandez-rubi
+#2023-06-27|0|DBA-527-11.PDF|||
+I o;;;50;;;Inmueble urbano;;77967.48
+C Cuentas en BBVA, solo su parte=20335.26
+O ~Seguro de vida de Mapfre=90000
+A Plan de pensiones de BBVA=7691.07
+V 2011;Ford C Max;5500
+P Hipoteca de una vivienda (50 %);;;31614.96
+@maria-de-lluc-fornas-munar
+#2024-09-19|0|DBA-601-11.PDF|||
+I o;;;50;;;Inmueble urbano;;126875.91
+V ;Mitsubishi ASX;17995
+P Préstamo personal;;;3547.07
+P Préstamo personal;;;10035.19
+@mercedes-garrido-rodriguez
+#2019-07-24|0|DBA-407-10.PDF|||
+I o*3;;;50;;;Inmueble urbano. No pone el valor
+C Cuentas en Banco Santander, ING y AXA, solo su parte=8141.28
+P Hipoteca (50 %);;;70272.49
+P Hipoteca (50 %);;;78857.46
+#2023-06-20|0|DBA-407-11.PDF|||
+I o;;;50;;;Inmueble urbano;;33642.45
+I o;;;50;;;Inmueble urbano;;36718.28
+I o;;;50;;;Inmueble urbano;;15811.73
+P Hipoteca (50 %);;;46772.73
+P Hipoteca de la segunda vivienda (50 %);;;66932.94
+A Seguros de ahorro de AXA, solo su parte=8721.88
+R o Alquiler, su mitad=2966.52
+#2023-06-21~junio de 2023, corregida|1|DBA-407-11-2.PDF|||
+I o;;;50;;;Inmueble urbano;;73437
+I o;;;50;;;Inmueble urbano;;77285
+I o;;;50;;;Inmueble urbano;;14327
+I o;;;50;;;Inmueble urbano;;24088.8
+P Crédito hipotecario (50 %);;;65847.64
+P Crédito hipotecario (50 %);;;89680
+P Crédito hipotecario (50 %);;;44555.77
+N Cobra la mitad del alquiler de dos viviendas: 500 € y 700 €. No pone cuánto tiene en el banco
+!cuentas
+@cristina-gil-membrado
+#2023-06-15|0|DBA-528-11.PDF|||
+I o;;;50;;;Inmueble urbano;;134373.14
+I o;;;50;;;Inmueble urbano;;54931.53
+I o;;;50;;;Inmueble urbano;;18616.04
+C Cuentas en Banco Sabadell, CaixaBank y Banco Santander, solo su parte=67019.1
+V ;BMW 218A Gran Tourer;18000
+V ;Barco Majoni 42 (50 %);30000
+@patricia-gomez-picard
+#2023-06-27|0|DBA-433-11.PDF|||
+I o;;;100;;;Inmueble urbano;;112268
+I o;;;100;;;Inmueble urbano;;9268.82
+I o;;;100;;;Inmueble urbano;;4634.38
+V ;Toyota Yaris Cross;24000
+P Préstamo hipotecario;;;128467.04
+P Préstamo;;;19000
+N Cobra un alquiler de 1.300 €, no dice cada cuánto
+@joana-gomila-lluch
+#2023-07-03|0|DBA-530-11.PDF|||
+I o;;;50;;;Inmueble urbano;;236132.58
+C Cuentas en BBVA y Colonya, solo su parte=12420.35
+O ~Seguro de vida de BBVA=70000
+V ;Daewoo Kalos;2000
+P Préstamo hipotecario (50 %);;;33439.97
+@marco-antonio-guerrero-moreno
+#2023-06-28|0|DBA-531-11.PDF|||
+I o;;;100;;;Inmueble urbano;;70000
+C Cuentas en ING, Banca March y CaixaBank y dinero en efectivo=12156.78
+O ~March Vida Préstamo hipotecario de Banca March=194713.79
+V ;Land Rover Defender;10000
+V ;Moto Honda SH125;200
+P Crédito hipotecario;;;187934.29
+P Crédito personal;;;10409.71
+N No pone cuánto tiene en ING
+@omar-lamin-abeidi
+#2023-06-20|0|DBA-533-11.PDF|||
+I o;;;100;;;Inmueble urbano;;100000
+V ;Nissan Qashqai;11000
+V ;Renault Arkana;27000
+P Hipoteca de una vivienda;;;94449.09
+P Préstamo personal (50 %);;;22100.61
+@gabriel-le-senne-presedo
+#2023-07-11|0|DBA-534-11.PDF|||
+I o;;;100;;;Inmueble urbano;;217063.55
+I o;;;100;;;Inmueble urbano;;136777.71
+I o;;;100;;;Inmueble urbano;;3609.11
+C Cuentas en ING y Banca March=62398.41
+A PharmaMar, 166 títulos=10353.42
+A Banco Santander, 4 títulos=10.72
+A Mutualidad de la Abogacía, en vez de la cuota de autónomos=
+V ;BMW Serie 1;17500
+O Cuadros=8000
+O Reloj=15000
+O Obras de arte=12000
+P Préstamo;;;200000
+P Préstamo;;;787271.48
+A Préstamo que hizo a Circe=5000
+N Alquila un inmueble en Madrid, que en 2022 le dejó 11.772,67 €, y otro en Palma con dos garajes y un trastero por 3.000 € al mes
+@veronica-llufriu-vidal
+#2025-09-09|0|DBA-604-11.PDF|||
+I o;;;50;;;Inmueble urbano;;63943.29
+I o;;;100;;;Inmueble urbano;;35081.71
+I o;;;50;;;Inmueble urbano;;131116.65
+I o;;;100;;;Inmueble urbano;;5700.73
+I o;;;100;;;Inmueble urbano;;1425.12
+I o;;;50;;;Inmueble urbano;;34324.25
+I o;;;25;;;Inmueble urbano;;10263.38
+I o;;;25;;;Inmueble urbano;;7171.41
+I r;;;8.5;;;Finca rústica;r;93.92
+C Cuentas en ING, Banco Sabadell, Abanca y Bankinter, solo su parte=20879.75
+A Veritec Projectes SL, sin actividad desde 2025, 270 participaciones=27000
+O ~Seguro de vida de Bankinter Seguros=70000
+V ;Audi Q2 1.0 TFSI;8502
+P Hipoteca de una vivienda (50 %);;;119694.63
+P Hipoteca de vivienda, garaje y trastero (50 %);;;278956.74
+P Hipoteca de una vivienda;;;43059.81
+P Hipoteca de un garaje;;;2776.11
+N Cobra 900 € de alquiler de una vivienda
+@jordi-lopez-ravanals
+#2023-07-11|0|DBA-535-11.PDF|||
+I o;;;33;;;Inmueble urbano. No pone el valor
+I o;;;100;;;Inmueble urbano;;120287.19
+I o;;;100;;;Inmueble urbano;;72927.13
+I o;;;50;;;Inmueble urbano;;98000
+I o;;;33;;;Inmueble urbano;;17826
+I o;;;100;;;Inmueble urbano;;17934.14
+I o;;;100;;;Inmueble urbano;;36322
+I o;;;100;;;Inmueble urbano;;10760.1
+I o;;;100;;;Inmueble urbano. No pone el valor
+C Cuentas en Mediolanum, Bankinter y Banco Sabadell, solo su parte=151542.83
+A Miranda 1869 SL, hostelería (70 %)=3000000
+A Desayuno incluido SL, hostelería (50 %)=300000
+A Ravanals de Ramon SL, consultoría y patrimonio=2250000
+O ~Seguro de vida de Calife Insurance Experts=150000
+V ;Volkswagen Golf;16000
+V ;Citroën Mehari;14000
+V ;Honda SH 125;1000
+V ;Honda SHI 300;2800
+V ;Honda SHI 300;2800
+V ;Barco Sessa Key Largo;40000
+V ;Nissan Juke;10000
+P Hipoteca;;;173670
+P Hipoteca;;;142403
+P Hipoteca;;;37318.98
+P Hipoteca (33 %);;;66612.71
+N También pone un inmueble que es de una de sus empresas, con un valor catastral de 348.136,39 €. No se le suma
+@antonio-mari-mari
+#2023-07-19|0|DBA-536-11.PDF|||
+I o;;;100;;;Inmueble urbano;;59818.01
+I o;;;100;;;Inmueble urbano;;64882.09
+I o;;;100;;;Inmueble urbano;;69379.04
+I r;;;100;;;Finca rústica;r;724.65
+I r;;;100;;;Finca rústica;r;237.85
+I r;;;100;;;Finca rústica;r;156.78
+C Cuentas en CaixaBank, Cajamar y Banco Santander, solo su parte=10590.19
+A CaixaBank, 650 títulos=2481.7
+A Restauración Pitiusa SL, 60 participaciones=120672.4
+A Cajamar, 5 títulos=3000
+A Banco Santander, 10 acciones=866.98
+A Fondos de Banco Santander=49329.95
+A Plan o seguro de Banco Santander=12369.21
+A Plan o seguro de Cajamar=15953.98
+V ;BMW X3;12000
+V ;Tractor agrícola Massey Ferguson 374F;10000
+N Cobra alquileres de inmuebles, pero no pone cuánto
+@vicente-mari-torres
+#2019-07-25|0|DBA-480-10.PDF|||
+I o;;;50;;;Inmueble urbano;;131554.18
+I o;;;50;;;Inmueble urbano;;118688.95
+I o;;;100;;;Inmueble urbano;;3476.03
+I r;;;100;;;Finca rústica;r;95705.67
+C Cuentas en Bankia, CaixaBank y Banco Sabadell y dinero en efectivo, solo su parte=11189.15
+A Plan de pensiones de Zurich=60000
+V ;Nissan Qashqai;20000
+P Hipoteca de una vivienda en Ibiza, Banco Sabadell (50 %);;;49509.58
+P Hipoteca de una vivienda en Santa Eulària, CaixaBank (50 %);;;99013.65
+O Amarre en el puerto deportivo de Santa Eulària=30000
+N También pone tres inmuebles que son de una sociedad en la que participa, con un valor catastral de 100.000 €, 50.000 € y 75.000 €. No se le suman
+#2023-05-03|2|DBA-480-10-FINAL.PDF|||
+I o;;;50;;;Inmueble urbano;;138115.04
+I o;;;50;;;Inmueble urbano;;135979.21
+I o;;;100;;;Inmueble urbano;;3476.03
+I o;;;100;;;Inmueble urbano;;85349.14
+I r;;;100;;;Finca rústica;r;95705.67
+I r;;;100;;;Finca rústica;r;461.69
+C Cuentas en CaixaBank, Banco Sabadell y BBVA y dinero en efectivo, solo su parte=170984.77
+A Plan de pensiones de Zurich=60000
+V ;Nissan Ariya;61300
+P Hipoteca de una vivienda en Ibiza, Banco Sabadell (50 %);;;108513.13
+P Hipoteca de una vivienda en Santa Eulària, CaixaBank (50 %);;;60914.93
+P Otra deuda;;;250000
+P Préstamo del coche;;;38009.65
+O Amarre en el puerto deportivo de Santa Eulària=30000
+N También pone tres inmuebles que son de una sociedad en la que participa, con un valor catastral de 100.000 €, 50.000 € y 75.000 €. No se le suman
+#2023-09-19|0|DBA-480-11.PDF|||
+I o;;;100;;;Inmueble urbano;;3476.03
+I o;;;100;;;Inmueble urbano;;85349.14
+I o;;;50;;;Inmueble urbano;;17290.26
+I o;;;50;;;Inmueble urbano;;118688.95
+I o;;;50;;;Inmueble urbano;;131554.18
+I o;;;50;;;Inmueble urbano;;6560.86
+I r;;;100;;;Finca rústica;r;95705.67
+I r;;;100;;;Finca rústica;r;461.69
+C Cuentas en CaixaBank, Banco Sabadell y BBVA y dinero en efectivo, solo su parte=166175.34
+A Plan de pensiones de Zurich=64000
+A Plan de previsión asegurado de Zurich=61261.55
+V ;Nissan Ariya;61300
+P Hipoteca (50 %);;;107311.68
+P Hipoteca (50 %);;;60152.64
+P Préstamo del coche;;;38000
+P Otra deuda;;;250000
+O Amarre=30000
+N También pone dos inmuebles que son de una sociedad de la que tiene un 7 por ciento, con un valor catastral de 92.502,61 € y 230.462,54 €. No se le suman
+@carol-marques-portella
+#2023-06-27|0|DBA-537-11.PDF|||
+I o;;;50;;;Inmueble urbano;;66817.24
+C Cuenta en CaixaBank=37293.96
+V ;Fiat Panda
+V ;Moto Symphony SR 125
+@sebastia-mesquida-pallicer
+#2023-07-03|0|DBA-538-11.PDF|||
+I o;;;50;;;Inmueble urbano;;76300
+C Cuentas en BBVA y Mediolanum=8060
+A Plan de pensiones de Mediolanum=3800
+A Plan de pensiones de BBVA=2500
+V ;Honda Jazz;3800
+P Préstamo personal;;;4900
+@rafael-nadal-barcelo
+#2023-07-27|0|DBA-559-11.PDF|||
+N Tiene una cuenta en Banco Sabadell, pero no pone cuánto hay
+!cuentas
+@iago-negueruela-vazquez
+#2023-07-03|0|DBA-434-11.PDF|||
+C Cuentas en CaixaBank=50000
+V ;Hyundai;3000
+@sandra-palau-boned
+#2023-06-20|0|DBA-539-11.PDF|||
+I o;;;100;;;Inmueble urbano. No pone el valor. Lo alquila
+I o;;;100;;;Inmueble urbano;;83752.6
+I o;;;100;;;Inmueble urbano. No pone el valor. Lo alquila
+I r;;;100;;;Finca rústica. No pone el valor. La alquila;r
+C Cuentas en Colonya=1628.01
+A Fondo de inversión Gescooperativo=648.51
+A Fondo de inversión Gescooperativo=290.39
+A Fondo de inversión Gescooperativo=794.43
+O ~Seguro de vida de Caser=100000
+O ~Seguro de vida de Mapfre=250000
+A Plan de pensiones de Caser=5000
+P Préstamo hipotecario;;;432136.61
+P Préstamo hipotecario (50 %);;;51102.12
+P Préstamo hipotecario;;;132569.05
+A Ulpo SA, empresa familiar de apartamentos turísticos, tiene una cuarta parte=
+N Tiene una licencia turística para alquilar una vivienda
+@marta-pereira-santin
+#2023-06-20|0|DBA-540-11.PDF|||
+I o;;;33;herencia;;Inmueble urbano, herencia sin repartir;;85669.87
+I o;;;33;herencia;;Inmueble urbano, herencia sin repartir;;24908.74
+I r*5;;;33;herencia;;Fincas rústicas, herencia sin repartir;r;43.3
+I o;;;16.67;;;Inmueble urbano;;28127.85
+I r;;;16.67;;;Finca rústica;r;5723.66
+C Cuentas en Banco Santander y BBVA, solo su parte=42000
+A Cas Angel SA, 755 acciones=81142.17
+V ;Toyota RAV4 (50 %)
+V ;Audi Q7 (50 %)
+N También pone cuatro inmuebles que son de esa sociedad, con un valor catastral de 1.197.087,04 €. No se le suman
+@alex-pitaluga-ivorra
+#2023-06-27|0|DBA-541-11.PDF|||
+I o;;;50;;;Inmueble urbano;;377110.2
+I o;;;33.3;;;Inmueble urbano;;142474.3
+C Cuentas en CaixaBank y Banco Sabadell, solo su parte=1960.54
+O ~Seguro de vida de la hipoteca de Axa Aurora=100000
+V ;Peugeot 207;4950
+P Hipoteca de la vivienda habitual (50 %);;;340926.73
+P Préstamo personal;;;1961.67
+N Puso los dos inmuebles en la casilla de los que son de una sociedad, pero no declara ninguna sociedad. Se le cuenta su parte
+@margalida-pocovi-sampol
+#2023-06-19|0|DBA-542-11.PDF|||
+I o;;;100;;;Inmueble urbano;;84142
+I o;;;100;;;Inmueble urbano;;156175
+I o;;;25;;;Inmueble urbano;;72662
+I r;;;100;;;Finca rústica;r;15000
+I r;;;100;;;Finca rústica;r;45000
+I r;;;100;;;Finca rústica;r;15000
+C Cuentas en CaixaBank, solo su parte=28205
+V ;Audi Q3
+@llorenc-pou-garcias
+#2023-06-27|0|DBA-543-11.PDF|||
+C Cuentas en CaixaBank y Axa=226035.14
+V ;Audi A3
+V ;Suzuki Burgman 200
+@margalida-prohens-rigo
+#2023-07-19|0|DBA-338-11.PDF|||
+I r;;;100;;;Finca rústica;r;47077.54
+C Cuentas en BBVA, Banco Santander y CaixaBank, solo su parte=231253.38
+A Banco Santander=3279.06
+A Banco Santander=20.68
+A Nationale Nederlanden=21756.22
+A Optiplan de Nationale Nederlanden=6823.69
+V ;Audi Q5
+@maria-ramon-salas
+#2023-06-19|0|DBA-544-11.PDF|||
+C Cuentas en Banca March y CaixaBank, solo su parte=36344.03
+A Fondo de inversión de CaixaBank (50 %)=25421.95
+A PIAS de AXA=1900
+A PIAS para la jubilación de FWU=1900
+@idoia-ribas-marino
+#2019-07-05|0|DBA-494-10.PDF|||
+I o;;;100;;;Inmueble urbano;;31955.88
+C Cuenta en Banco Santander=40000
+V ;BMW 320;20000
+V ;Mercedes C320;15000
+P Préstamo hipotecario;;;89641.46
+P Préstamo hipotecario;;;64729.88
+#2023-07-20|0|DBA-494-11.PDF|||
+I o;;;50;;;Inmueble urbano;;330881.36
+C Cuentas en Banco Santander, solo su parte=22250
+V ;BMW 320;15000
+V ;Mercedes C;10000
+P Préstamo hipotecario (50 %);;;400000
+@malena-riudavets-suarez
+#2023-06-27|0|DBA-545-11.PDF|||
+I o;;;100;;;Inmueble urbano;;35155.1
+C Dinero en efectivo=2299.48
+A Centro Internacional de Educación, cooperativa, 1 título=27116.25
+A Cajamar, 1 título=1037
+A Plan de previsión de Cajamar=3939.07
+V ;Mini Countryman;20000
+V ;Volkswagen;1000
+P Hipoteca;;;88109
+P Préstamo del coche;;;10296
+N También pone un inmueble que es de la cooperativa, con un valor catastral de 9.020.039,11 €. No se le suma
+@sergio-rodriguez-farre
+#2019-07-19|0|DBA-495-10.PDF|||
+I o;;;50;;;Inmueble urbano. No pone el valor
+I o*2;;;100;;;Inmueble urbano. No pone el valor
+C Cuentas en Bankia=2678.57
+V ;Volkswagen Golf de segunda mano
+P Préstamo hipotecario (50 %);;;303900
+P Préstamo hipotecario;;;130200
+P Préstamo hipotecario (16.6 %);;;161000
+P Préstamo (50 %);;;180000
+@ferran-rosa-gaspar
+#2023-06-19|0|DBA-546-11.PDF|||
+I o;;;100;;;Inmueble urbano;;39076.19
+C Cuentas en ING=9636.72
+A Ecotxe Cooperativa, 1 título=100
+A Som Energia SCCL, 1 título=100
+O ~Seguro de vida de la hipoteca=147310.38
+V ;Bicicleta Fabricbike Urban;350
+P Hipoteca;;;146242.44
+@mauricio-rovira-de-alos
+#2023-07-10|0|DBA-192-11.PDF|||
+C Cuentas en CaixaBank=35306.11
+A Tres fondos de inversión de CaixaBank=98200.92
+A AMJ Asesoría Jurídico-Económica SL, sin actividad=3000
+A Ahorro para la jubilación en la Mutualidad de la Abogacía=49988.57
+V 2005;Audi A3;1000
+N También pone un inmueble que es de su sociedad, con un valor catastral de 60.000 €. No se le suma
+@alejandro-saenz-de-san-pedro-garcia
+#2023-06-19|0|DBA-547-11.PDF|||
+I o;;;50;;;Inmueble urbano;;140224
+I o;;;50;;;Inmueble urbano;;3905
+C Cuenta en Bankinter, solo su parte=177.5
+A Plan de pensiones de Bankinter=47746
+P Crédito hipotecario de Bankinter (50 %);;;281328
+@teresa-suarez-genovard
+#2024-09-10|0|DBA-600-11.PDF|||
+I o;;;50;;;Inmueble urbano;;454094.71
+I o;;;25;;;Inmueble urbano;;76674.26
+C Cuenta en CaixaBank, solo su parte=16125.5
+P Préstamo hipotecario (50 %);;;
+@misericordia-sugranes-barenys
+#2023-06-20|0|DBA-55-11.PDF|||
+I o;;;50;;;Inmueble urbano. Lo alquila;;105187
+I o;;;50;;;Inmueble urbano. Lo alquila;;77679.6
+I o;;;50;;;Inmueble urbano. Lo alquila;;68839.99
+I r;;;5.46;;;Finca rústica. No pone el valor;r;
+C Cuentas en CaixaBank, solo su parte=389268.46
+A Plan de la Mutualidad de la Abogacía=
+A Plan de pensiones de VidaCaixa=
+V 2009;Mercedes SLK200
+P Hipoteca (50 %);;;55300.54
+@maite-torrent-pallicer
+#2023-07-03|0|DBA-548-11.PDF|||
+N No declara ningún bien ni ninguna deuda
+@jacobo-maria-varela-de-limia-chorda
+#2023-06-21|0|DBA-551-11.PDF|||
+I o;;;100;;;Inmueble urbano;;36991.08
+I o;;;100;;;Inmueble urbano;;8235.28
+I o;;;100;;;Inmueble urbano;;66435.17
+C Cuentas en CaixaBank, solo su parte=65395.19
+A Plan de pensiones de CaixaBank=56694.5
+P Préstamo personal;;;15592.07
+P Préstamo personal;;;28651.85
+N Tiene otra cuenta en Colonya, pero no pone cuánto hay
