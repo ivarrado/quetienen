@@ -28,6 +28,7 @@ T={
  'madrid':(24,24,'#b3131f','#ff9f9a','#b80f1f',W,'url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 40 24%27%3E%3Cpath fill=%27%23d5142a%27 d=%27M0 0h40v24H0z%27/%3E%3Cpolygon fill=%27%23fff%27 points=%2720.0,5.0 21.7,10.3 27.2,10.3 22.8,13.5 24.5,18.7 20.0,15.5 15.5,18.7 17.2,13.5 12.8,10.3 18.3,10.3%27/%3E%3C/svg%3E")',24),
  'navarra':(16,20,'#a5101f','#ffa39c','#7d0d18',W,franja(('#c8102e',5),('#f1c40f',1),('#c8102e',5)),18),
  'cyl':(352,352,'#a01450','#ff9dbd','#86103f',W,'url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 56 24%27%3E%3Cpath fill=%27%23b0122e%27 d=%27M0 0h28v24H0z%27/%3E%3Cpath fill=%27%23fff%27 d=%27M28 0h28v24H28z%27/%3E%3Cpath fill=%27%23f2c230%27 d=%27M7 19V8h2v2h2V6h2v2h2V6h2v4h2V8h2v11h-5v-4h-4v4z%27/%3E%3Cpath fill=%27%236d2077%27 d=%27M35 18V8l4 4 3-6 3 6 4-4v10z%27/%3E%3C/svg%3E")',24),
+ 'clm':(20,20,'#8f1232','#ff9aa8','#7a0f2b',W,'url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 56 24%27%3E%3Cpath fill=%27%23a3123a%27 d=%27M0 0h28v24H0z%27/%3E%3Cpath fill=%27%23fff%27 d=%27M28 0h28v24H28z%27/%3E%3Cpath fill=%27%23f2c230%27 d=%27M7 19V8h2v2h2V6h2v2h2V6h2v4h2V8h2v11h-5v-4h-4v4z%27/%3E%3C/svg%3E")',24),
  'larioja':(18,18,'#a3122b','#ff9aa8','#8e1026',W,franja(('#d4121c',1),(W,1),('#1f8a3b',1),('#ffc400',1)),20),
 }
 o=[]

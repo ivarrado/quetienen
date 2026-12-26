@@ -1,0 +1,429 @@
+// Cortes de Castilla-La Mancha, XI legislatura. Declaraciones anuales de 2026, leídas a mano una a una. Todas enlazan a la ficha oficial porque el PDF lleva el nombre del cónyuge.
+=Cortes de Castilla-La Mancha, XI legislatura|Castilla-La Mancha||https://www.cortesclm.es/web2/paginas/resul_diputados.php?legislatura=11
+@ana-isabel-abengozar-castillo
+#2026-07-21|0|https://www.cortesclm.es/web2/paginas/detalle_diputado.php?id=578&legislatura=11|||13373.66
+R s Cortes de Castilla-La Mancha=62211.24
+R s Indemnización de diputada=18757
+I l;Ciudad Real:Alcázar de San Juan;2007;50;compra;;Local industrial de 52 m²
+C Dinero en cuentas=45000
+O ~Seguro de vida=50000
+V 2017;Mercedes GLA
+P Préstamo de BBVA;;;37236.77
+@tania-maria-andicoberry-esparcia
+#2026-07-15|0|https://www.cortesclm.es/web2/paginas/detalle_diputado.php?id=587&legislatura=11|Casada|Separación de bienes|15448.16
+R s Cortes de Castilla-La Mancha=62211.24
+R s Indemnización de diputada=18757
+R i Intereses=312.43
+I v;Albacete:Almansa;2009;50;;;Piso
+I g;Albacete:Almansa;2011;50;compra
+I v;Alicante:Santa Pola;2016;50;compra;;Apartamento
+I v;Albacete:Albacete;;12.5;herencia;;Piso, la herencia aún no está repartida
+C Saldo bancario=43310.75
+O ~Seguro de la Mutualidad de la Abogacía=150000
+V 2005;Peugeot 407;1300
+V 2016;Peugeot 208;3000
+V 2019;Moto BMW
+V 2024;Audi Q3;40000
+@francisco-jose-barato-perona
+#2026-07-22|0|https://www.cortesclm.es/web2/paginas/detalle_diputado.php?id=607&legislatura=11|Casado|Gananciales|7514.22
+R s Cortes de Castilla-La Mancha=45621.66
+R s Indemnización de diputado=18757
+I v;Ciudad Real:Tomelloso;2022;50;compra;;Casa
+I g;Ciudad Real:Tomelloso;2022;50;compra
+C Cuentas en Unicaja y Globalcaja (50 %)=84000
+V 2019;Dacia Duster
+V 2026;Ebro s700
+P Hipoteca de Unicaja (50 %);;;60657.72
+P Préstamo familiar para reformar la vivienda;;;7500
+@pablo-bellido-acevedo
+#2026-07-10|0|https://www.cortesclm.es/web2/paginas/detalle_diputado.php?id=608&legislatura=11|||23155.92
+R s Cortes de Castilla-La Mancha=82948.32
+R s Indemnización de diputado=18757
+R i Intereses=6.05
+I v;Guadalajara:Azuqueca de Henares;2026;100;compra;;Vivienda de 90 m²
+C Cuentas en Banco Santander=69674
+O ~Seguro de vida=60000
+V 2018;Peugeot 208
+P Hipoteca de Banco Santander;;;59388.39
+N En marzo de 2026 vendió la mitad que tenía de otra vivienda y compró esta.
+@luis-juan-blazquez-garcia-valenzuela
+#2026-07-14|0|https://www.cortesclm.es/web2/paginas/detalle_diputado.php?id=597&legislatura=11|Casado|Separación de bienes|3181.02
+R s Cortes de Castilla-La Mancha=37326.66
+R s Indemnización de diputado=18757
+R i Intereses=371.93
+R o Alquiler de una vivienda=6710.55
+I v;Ciudad Real:Ciudad Real;2018;50;compra;;Inmueble urbano de 440 m²
+I v;Ciudad Real:Ciudad Real;;33.33;compra;;Inmueble urbano de 193 m²
+I g;Ciudad Real:Ciudad Real;2002;100;compra;;Inmueble urbano de 28 m²
+I r;Granada:Baza;1997;6.66;herencia;;Terreno urbano de 8.535 m²
+I v;Granada:Ogíjares;2007;98;compra;;Vivienda de 92 m²
+I r*2;Granada:Baza;1998;6.66;herencia
+I r*4;Granada:Cúllar;1998;6.66;herencia
+I r;Granada:Pulianas;1998;6.66;herencia;;Terreno urbano de 12.019 m²
+I r;Ciudad Real:Poblete;2024;25;herencia
+I r;Ciudad Real:Los Pozuelos de Calatrava;2024;25;herencia
+C Dinero en cuentas=150000
+A Fondos o seguros de ahorro=175000
+O Mutualidad de la Abogacía=25301.91
+V ;Suzuki Vitara de más de 30 años
+V ;Rover 114 GTI de más de 28 años
+V 2020;Moto Rieju Tango
+V 2025;Moto VMoto CUx
+P Hipoteca de Unicaja;;;212592.41
+P Hipoteca de CaixaBank;;;42117.53
+@jose-manuel-caballero-serrano
+#2026-07-19|0|https://www.cortesclm.es/web2/paginas/detalle_diputado.php?id=577&legislatura=11|||30287.36
+R s Junta de Comunidades de Castilla-La Mancha=87556.7
+R s Indemnización de diputado=18757
+R i Intereses=1773.1
+R o Alquileres=45070.7
+I r;Ciudad Real:Ciudad Real;1994;100;compra;;Parcela urbana de 1.001 m²
+I v+g+t;Toledo:Toledo;2009;100;compra;;Apartamento de 67 m² con garaje y trastero
+I v;Madrid:Madrid;2011;100;compra;;Estudio de 34 m²
+I v;Madrid:Madrid;2013;100;compra;;Apartamento de 50 m²
+I v;Madrid:Madrid;2015;100;compra;;Inmueble de 103 m²
+I v;Ciudad Real:Ciudad Real;2017;100;compra;;Piso de 114 m²
+I v+g+t;Ciudad Real:Ciudad Real;2023;100;compra;;Apartamento de 61 m² con garaje y trastero
+C Cuentas en tres bancos=113000
+@pablo-camacho-fernandez-medina
+#2026-07-23|0|https://www.cortesclm.es/web2/paginas/detalle_diputado.php?id=612&legislatura=11|||8283.56
+R s Cortes de Castilla-La Mancha=45621.66
+R s Indemnización de diputado=18757
+I v;Ciudad Real:Manzanares;2016;100;compra;;Vivienda de 109 m²
+I g;Ciudad Real:Manzanares;2025;100;compra
+C Cuenta en CaixaBank=53700
+A Fondos de renta fija de CaixaBank=15000
+A Depósito a plazo fijo de CaixaBank=120000
+V 2024;Ford Kuga
+P Préstamo para la vivienda, de CaixaBank;;;43620.5
+@ana-maria-cantarero-fresneda
+#2026-02-02|0|https://www.cortesclm.es/web2/paginas/detalle_diputado.php?id=618&legislatura=11|||6879.74
+R s Alcaldesa de El Pedernoso=39000
+R o Dietas de otras entidades públicas=2220
+I v;Cuenca:Cuenca;2012;100;compra;;Vivienda de 107 m²
+I v;Cuenca:El Pedernoso;2022;16.66;herencia;;Vivienda de 158 m²
+I l;Cuenca:El Pedernoso;2022;16.66;herencia;;Nave industrial
+I r;Cuenca:El Pedernoso;2022;33.33;herencia;;Solar urbano
+I r;Cuenca:El Pedernoso;2022;16.66;herencia;;Solar urbano
+I g;Cuenca:El Pedernoso;2022;16.66;herencia
+C Cuentas en Globalcaja y Unicaja=15000
+O ~Seguro de vida=75000
+V 2020;Peugeot 3008
+V ;Seat 600
+P Préstamo hipotecario;;;55986
+@francisco-jose-cobo-navarro
+#2026-07-27|0|https://www.cortesclm.es/web2/paginas/detalle_diputado.php?id=596&legislatura=11|Casado|Separación de bienes|6669.7
+R s Cortes de Castilla-La Mancha=37326.66
+R s Indemnización de diputado=18757
+C Dinero en cuentas=64479.7
+A Toda la empresa Cobo Estudio Ingarq=206876.62
+O Plan de pensiones=4702
+O Acción de un club social=10000
+V 2006;Moto Harley-Davidson
+V 2006;Mercedes C 220
+P Préstamo hipotecario (50 %);;;38290.61
+@jose-antonio-contreras-nieves
+#2026-07-21|0|https://www.cortesclm.es/web2/paginas/detalle_diputado.php?id=579&legislatura=11|Casado|Separación de bienes|8456.6
+R s Cortes de Castilla-La Mancha=45621.66
+R s Indemnización de diputado=18757
+R d Banco Santander y CaixaBank=381.76
+R i Intereses de Unicaja=440
+R o Alquiler de un inmueble=6600
+I v;Toledo:Madridejos;2009;50;compra;;Vivienda habitual de 160 m²
+I o;Toledo:Madridejos;2010;50;compra;;Inmueble accesorio de 152 m²
+I v;Toledo:Toledo;2004;100;compra;;Inmueble de 73 m²
+C Cuentas corrientes=75461.67
+A Acciones=4116.7
+A Fondo de inversión=27092.37
+A Fondo de inversión, posterior=7718.05
+O Plan de pensiones=6061.98
+V 2006;Audi A4
+@silvia-fernandez-garcia
+#2026-07-28|0|https://www.cortesclm.es/web2/paginas/detalle_diputado.php?id=616&legislatura=11|Casada|Gananciales|10457.62
+R s Cortes de Castilla-La Mancha=36613.31
+R s Indemnización de diputada=15211.4
+R s Delegada provincial de Hacienda=13053.28
+R s Concejala de Seseña=2400
+I v;Toledo:Seseña;2004;50;compra;;Chalé de 280 m²
+I v;Segovia:Donhierro;2021;50;compra;;Vivienda unifamiliar
+I v;Segovia:Donhierro;2022;50;compra;;Vivienda unifamiliar
+C Dinero en cuentas=8763
+V 2006;Citroën C4 Grand Picasso
+P Hipoteca (50 %);;;37161.23
+@maria-del-rosario-garcia-saco
+#2026-07-22|0|https://www.cortesclm.es/web2/paginas/detalle_diputado.php?id=580&legislatura=11|Casada|Gananciales|12523.54
+I v;Toledo:Camarena;2011;100;compra;;Piso de 72 m²
+I r;Toledo:Camarena;2020;50;compra;;Suelo urbano, edificado para uso deportivo
+C Cuenta en La Caixa=53817.22
+O Plan de pensiones=31.6
+O ~Seguro de vida de la hipoteca=
+V 2010;Caravana Knaus
+P Hipoteca de La Caixa;2011;;15643.76
+N Al documento de 2026 le falta la primera página. Los inmuebles y la hipoteca son los que declaró en 2025.
+@emiliano-garcia-page-sanchez
+#2026-07-24|0|https://www.cortesclm.es/web2/paginas/detalle_diputado.php?id=600&legislatura=11|Casado|Gananciales|28349.96
+R s Junta de Comunidades de Castilla-La Mancha=92165.22
+R s Indemnización de diputado=18757
+R i Intereses de ING, Globalcaja y Deutsche Bank=1541.35
+I v+g;Toledo:Toledo;1997;50;compra;;Piso de 90 m² con garaje
+I t;Toledo:Toledo;1997;50;compra
+I t;Toledo:Toledo;2002;50;compra
+I v+g;Toledo:Toledo;2017;50;compra;;Piso de 90 m² con garaje
+C Cuentas en ING, Deutsche Bank y Globalcaja=73023.05
+A Cuenta Naranja de ING=279361.06
+O Plan de pensiones ligado al S&P 500=323426.3
+V 2002;Volkswagen Polo;400
+V 2020;Mercedes C 220;40000
+P Hipoteca de Globalcaja;;;58020.92
+@maria-jose-gil-martinez
+#2026-07-13|0|https://www.cortesclm.es/web2/paginas/detalle_diputado.php?id=589&legislatura=11|Casada|Gananciales|9082.94
+R s Cortes de Castilla-La Mancha=45185.14
+R s Indemnización de diputada=18757
+R i Intereses=117.28
+I v;Albacete:Albacete;2003;50;compra
+I g;Albacete:Albacete;2003;50;compra
+I t;Albacete:Albacete;2003;50;compra
+I v;Alicante:Alicante;2018;50;compra
+I g;Alicante:Alicante;2018;50;compra
+I t;Albacete:Albacete;2026;50;compra
+C Cuentas bancarias=52477.64
+O Plan de pensiones=4500
+V 2011;Mercedes GLK (50 %)
+@angel-tomas-godoy-martinez
+#2026-07-23|0|https://www.cortesclm.es/web2/paginas/detalle_diputado.php?id=605&legislatura=11|Casado|Separación de bienes|17610.36
+R s Cortes de Castilla-La Mancha=68181.94
+R s Indemnización de diputado=18757
+R s Consejo Social de la Universidad=407.94
+R o Actividades agrícolas=5048.6
+R o Ayudas de la PAC=30482.67
+R o Producción de energía=2721.27
+R i Intereses=14.91
+R o Alquileres=4500
+I v+g+t;Cuenca:Cuenca;2006;50;compra;;Vivienda con garaje y trastero
+I v+g+t;Cuenca:Cuenca;1997;100;compra;;Vivienda con garaje y trastero
+I v;Cuenca:Casas de Fernando Alonso;2023;12;herencia
+I r;Cuenca:Casas de Fernando Alonso;1997;50;compra
+I r*4;Cuenca:Casas de Haro;1997;50;compra
+I r*6;Cuenca:Casas de Fernando Alonso;2023;100;herencia
+I r*2;Cuenca:San Clemente;2023;100;herencia
+I r*2;Cuenca:Casas de los Pinos;2023;100;herencia
+I r*2;Cuenca:Casas de Haro;2023;100;herencia
+C Cuenta corriente=18000
+A Participación en Edelweis=18000
+A Fondos de inversión=16577
+O Plan de pensiones=33000
+V 2021;Mercedes C 200
+V 2025;Mercedes A 200
+@paloma-jimenez-gomez
+#2026-07-29|0|https://www.cortesclm.es/web2/paginas/detalle_diputado.php?id=606&legislatura=11|||7143.06
+R s Cortes de Castilla-La Mancha=45621.66
+R s Indemnización de diputada=18757
+I v;Cuenca:Saelices;2024;100;compra;;Vivienda de 160 m²
+C Cuenta corriente=8647.46
+O Plan de ahorro=1244.52
+O Mutualidad de la Abogacía=5243.82
+V 2024;Volvo XC40
+P Préstamo hipotecario de Globalcaja;;;72653.9
+P Préstamo personal de BBVA;;;9485.52
+@santiago-lucas-torres-lopez-casero
+#2026-07-01|0|https://www.cortesclm.es/web2/paginas/detalle_diputado.php?id=590&legislatura=11|Casado|Gananciales|20518.28
+R s Cortes de Castilla-La Mancha=60737.21
+R s Indemnización de diputado=18757
+R o Alquileres de dos pisos y un local=4050
+I v;Ciudad Real:Campo de Criptana;1989;50;compra;;Casa de 66 m²
+I v;Ciudad Real:Campo de Criptana;2006;50;compra;;Casa de 154 m²
+I g;Ciudad Real:Campo de Criptana;2006;50;compra
+I v*3;Toledo:Miguel Esteban;1998;50;compra;;Tres casas
+I v;Ciudad Real:Arenales de San Gregorio;2010;50;compra;;Casa de 624 m²
+I g;Ciudad Real:Campo de Criptana;2017;100;compra
+I v;Ciudad Real:Campo de Criptana;2021;33;compra;;Casa de 178 m²
+C Cuenta en CaixaBank=45008
+A Agromajanar Consulting, S.L.=101500
+A Agroencina, S.L.=60101.2
+A Hermanos de la Guía Leal, S.L.=219400
+A Reinavisión, S.L.=95000
+O Fondo de pensiones=11256.93
+O Seguros de VidaCaixa=18415.23
+V 1992;Moto Vespa Iris 200
+V 1972;Citroën Dyane 6
+V 2008;Moto Derbi Senda
+V 2000;Semirremolque
+V 1981;Tractor David Brown
+N Declara también un piso y un garaje en Campo de Criptana que ya ha vendido. Aquí no cuentan.
+@jose-antonio-martin-buro-manas
+#2026-07-02|0|https://www.cortesclm.es/web2/paginas/detalle_diputado.php?id=591&legislatura=11|Casado|Gananciales|5692.5
+R s Cortes de Castilla-La Mancha=45006.36
+R s Indemnización de diputado=18757
+R d Acciones=200.13
+R i Fondos=98.71
+I v;Cuenca:Cuenca;2007;50;;;Vivienda de 108 m²
+I g*2;Cuenca:Cuenca;2007;50
+I t;Cuenca:Cuenca;2007;50
+I v;Cuenca:;2024;50;;;Vivienda de 230 m²
+C Cuentas bancarias=17000
+A Acciones de Banco Santander=2930
+A Fondos de inversión de Unicaja=46979.6
+O Plan de pensiones=11161.04
+V 2010;Peugeot 308
+P Hipoteca de la vivienda familiar;;;118343
+@jose-luis-martinez-guijarro
+#2026-07-08|0|https://www.cortesclm.es/web2/paginas/detalle_diputado.php?id=576&legislatura=11|Casado|Gananciales|18824.51
+R s Junta de Comunidades de Castilla-La Mancha=87556.7
+R s Indemnización de diputado=18757
+R d Acciones=817.6
+R i Bankinter y MyInvestor=518.01
+I v+g+t;Cuenca:Cuenca;1999;50;compra;;Piso de 136 m² con garaje y trastero
+I v+g+t;Cuenca:Cuenca;2011;50;compra;;Piso de 100 m² con garaje y trastero
+I g;Cuenca:San Lorenzo de la Parrilla;1995;100;herencia
+I r;Cuenca:San Lorenzo de la Parrilla;1995;100;herencia
+I v;Cuenca:Arcas del Villar;2022;50;autopromoción;;Chalé de 268 m²
+C Cuentas en cuatro bancos=11179.45
+A Acciones de Telefónica, Bankinter, Repsol y Santander=2722.87
+A Fondos cotizados y cartera de MyInvestor=14051.18
+A Fondos de Bankinter=29735.11
+A Depósito en MyInvestor=5000
+O Seguros de Bankinter=3563.63
+O Planes de pensiones de Bankinter y Santander=287317.87
+V 2020;Range Rover Sport;12886
+V 2023;Seat Arona;8930
+V 2026;Moto Bultaco Lobito;900
+P Préstamo hipotecario de Bankinter;;;114668.62
+@maria-dolores-merino-chacon
+#2026-07-07|0|https://www.cortesclm.es/web2/paginas/detalle_diputado.php?id=592&legislatura=11|Casada|Gananciales|8426.04
+R s Cortes de Castilla-La Mancha=12877.44
+R s Indemnización de diputada=18757
+R o Prestaciones de la Seguridad Social y de una mutua=27947.77
+R i Intereses=971.91
+I v;Madrid:;1994;100;compra;;Vivienda de 24 m²
+I v;Ciudad Real:Ciudad Real;2003;50;compra
+I g;Ciudad Real:Ciudad Real;2003;50;compra
+I t;Ciudad Real:Ciudad Real;2003;50;compra
+I v;Ciudad Real:Pozuelo de Calatrava;2016;7.15;herencia
+I l;Ciudad Real:Pozuelo de Calatrava;2016;7.15;herencia;;Almacén
+I v;Ciudad Real:Pozuelo de Calatrava;2023;14.28;herencia
+I t;Ciudad Real:Pozuelo de Calatrava;2023;14.28;herencia
+I l;Ciudad Real:Pozuelo de Calatrava;2023;14.28;herencia;;Nave industrial
+I r;Ciudad Real:Pozuelo de Calatrava;2023;14.28;herencia
+I l;Ciudad Real:Pozuelo de Calatrava;2023;14.28;herencia;;Almacén
+C Cuentas en varios bancos=315874.36
+A Bonos de Unicaja=7001
+A Sociedad agraria Los Pocillos=500
+O Plan de pensiones de Unicaja=43.23
+V 2008;Mercedes C 200 CDI
+@juan-antonio-moreno-moya
+#2026-07-02|0|https://www.cortesclm.es/web2/paginas/detalle_diputado.php?id=593&legislatura=11|Casado|Gananciales|13764.26
+R s Cortes de Castilla-La Mancha=52678.66
+R s Indemnización de diputado=18757
+R o Alquiler=675
+I v;Albacete:Hellín;2013;50;compra;;Vivienda de 149 m²
+I g;Albacete:Hellín;2013;50;compra
+C Saldo en cuenta=58075
+@david-moreno-ramos
+#2026-07-30|0|https://www.cortesclm.es/web2/paginas/detalle_diputado.php?id=598&legislatura=11|Casado|Separación de bienes|16041.52
+R s Cortes de Castilla-La Mancha=62211.24
+R s Indemnización de diputado=18757
+I v;;1995;16.66;donación;;Casa de 180 m²
+I v;;1995;16.66;donación;;Casa de 120 m²
+I l;;1995;16.66;donación;;Nave de 76 m²
+I l;;1995;16.66;donación;;Nave de 480 m²
+I l;;1995;16.66;donación;;Local de 125 m²
+I r*2;;1995;16.66;donación;;Dos solares urbanos
+C Dinero en cuentas=3760
+A Sobresuelo, S.L.=1000
+A Mittos Contract, S.L.=5869.48
+V 1979;Citroën 2 CV;5000
+V 1999;BMW Z3;13000
+@josefa-navarrete-perez
+#2026-07-14|0|https://www.cortesclm.es/web2/paginas/detalle_diputado.php?id=603&legislatura=11|||11807.24
+R s Cortes de Castilla-La Mancha=62211.24
+R s Indemnización de diputada=18757
+I v;Albacete:Barrax;2010;100;compra;;Vivienda de 149 m², ampliada en 2021
+C Cuentas en Unicaja, Caja Rural y Santander=43100
+O Plan de pensiones de Unicaja=6526.01
+V 2014;Toyota Auris
+P Hipoteca de Unicaja;;;80512.79
+@francisco-javier-nunez-nunez
+#2026-07-14|0|https://www.cortesclm.es/web2/paginas/detalle_diputado.php?id=585&legislatura=11|||15029.74
+R s Cortes de Castilla-La Mancha=62211.24
+R s Indemnización de diputado=18757
+I v;Guadalajara:Guadalajara;2025;100;compra;;Vivienda de 110 m²
+C Cuentas en Globalcaja y Eurocaja Rural=20900
+A Alvarado, S.L.=5000
+O La mitad de varios cuadros=8000
+O Plan de ahorro de AXA=701.19
+P Préstamo hipotecario;;;158532
+@ignacio-manuel-redondo-alba
+#2026-07-10|0|https://www.cortesclm.es/web2/paginas/detalle_diputado.php?id=594&legislatura=11|Casado|Gananciales|7436.3
+R s Cortes de Castilla-La Mancha=41474.16
+R s Indemnización de diputado=18757
+I v;Guadalajara:Cabanillas del Campo;2006;50;;;Vivienda de 265 m²
+C Cuenta a la vista=9946.53
+O Plan de pensiones=65194.75
+V 2008;Moto BMW R 1200 RT
+V 2023;Skoda Octavia
+V 2022;Mitsubishi Montero
+V 2019;Mini
+P Préstamo hipotecario;;;145316.45
+P Otro préstamo;;;7143.75
+@maria-isabel-sanchez-cerro
+#2026-07-29|0|https://www.cortesclm.es/web2/paginas/detalle_diputado.php?id=583&legislatura=11|Casada|Gananciales|8400.92
+R s Cortes de Castilla-La Mancha=45621.66
+R s Indemnización de diputada=18757
+R d Acciones=191.99
+I v;Albacete:Albacete;2003;50;compra;;Vivienda de 96 m²
+I v;Albacete:Pozohondo;2005;50;compra;;Vivienda de 125 m²
+I g;Albacete:Albacete;2021;50;compra
+I t;Albacete:Albacete;2003;50;compra
+I g;Albacete:Albacete;2003;50;compra
+C Cuentas en BBVA y Globalcaja=22000
+A Acciones de BBVA=1375
+O Plan de Nationale-Nederlanden=7100
+V ;Citroën C5;32000
+@antonio-sanchez-requena
+#2026-07-28|0|https://www.cortesclm.es/web2/paginas/detalle_diputado.php?id=614&legislatura=11|Casado|Gananciales|5620.7
+R s Cortes de Castilla-La Mancha=45621.66
+R s Indemnización de diputado=18757
+R i Intereses de ING=476.74
+I v;Albacete:Caudete;2022;50;compra;;Vivienda de 229 m²
+C Cuenta en ING=44276.56
+A Fondo de ING=8350.79
+V 2017;Seat León
+V 2023;Citroën C5 Aircross
+@ivan-sanchez-serrano
+#2026-07-10|0|https://www.cortesclm.es/web2/paginas/detalle_diputado.php?id=599&legislatura=11|Casado|Gananciales|15615.09
+R s Cortes de Castilla-La Mancha=62211.24
+R s Indemnización de diputado=18757
+I v;Guadalajara:Alovera;2006;50;compra;;Vivienda unifamiliar de 280 m²
+I v;Madrid:Torres de la Alameda;2025;33.33;herencia;;Vivienda unifamiliar de 450 m²
+C Dinero en cuentas=35000
+A Chicho Lorenzo School, S.L.=12089
+O ~Seguro de vida=350000
+V 2014;Moto Suzuki GSX-R 600
+V 2025;Volkswagen Polo
+P Préstamo hipotecario;;;85000
+@santiago-serrano-godoy
+#2026-07-27|0|https://www.cortesclm.es/web2/paginas/detalle_diputado.php?id=595&legislatura=11|||
+R s Cortes de Castilla-La Mancha=42698.34
+R s Indemnización de diputado=18757
+R i Intereses de ING y BiG=1451.79
+I v;Toledo:Talavera de la Reina;2024;25;herencia;;Finca urbana de 131 m²
+I v;Toledo:Talavera de la Reina;2024;33.34;herencia;;Finca urbana de 101 m²
+I r;Toledo:Talavera de la Reina;2025;100;compra;;Finca urbana de 1.001 m²
+I r;Toledo:Talavera de la Reina;2024;16.66;herencia;;Finca rústica
+C Cuentas en ING, Sabadell y BiG=9957.03
+A Depósito en BiG=50000
+A Fondos cotizados=8160.62
+O Guitarra Paul Reed Smith=6098.8
+V 2013;Volkswagen Golf
+@alvaro-toconar-calleja
+#2026-07-28|0|https://www.cortesclm.es/web2/paginas/detalle_diputado.php?id=617&legislatura=11|||10506.86
+R s Junta de Comunidades de Castilla-La Mancha=17980.72
+R s Cortes de Castilla-La Mancha=32718.59
+R s Indemnización de diputado=13604.8
+R d Eurocaja Rural=4.36
+R i Letras del Tesoro=32.69
+I v;Toledo:Bargas;2025;100;compra;;Piso de 52 m²
+I g;Toledo:Bargas;2025;100;compra
+C Cuatro cuentas bancarias=12300
+A Fondos de inversión=11048.27
+P Hipoteca de Eurocaja Rural;;;75545.4
