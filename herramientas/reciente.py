@@ -15,6 +15,9 @@ for i,a,_,_,_ in INST:
         soc=[x for x in I if x.get('s')=='s' and m['inv']]; pro=[x for x in I if x not in soc]; val=[x['va'] for x in pro if x.get('va') is not None]
         if m['irpf'] is None: m['irpf']=r['m'].get('irpf') # si el otro formulario no lo pregunta, vale el último conocido
         if I: m[k]=round(sum(val),2) if val or k=='cae' else None
+        if d.get('sum'):
+            # Las declaraciones resumidas publican importes sin detallar cada inmueble.
+            m['cat'],m['otr'],m['deu']=d['sum']
         if soc: m['cas']=round(sum(x.get('va') or 0 for x in soc)); m['can']=cu(soc)
         sv=cu([x for x in I if x.get('va') is None])
         if sv: m['caf']=sv

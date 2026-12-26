@@ -17,6 +17,7 @@ ESP=franja(('#c60b1e',1),('#ffc400',2),('#c60b1e',1)); W='#ffffff'
 # id: tono de los fondos, tono de la escala, marca clara, marca oscura, cabecera, texto de cabecera, franja, alto
 T={
  'todo':(285,258,'#4b34d8','#a99bff','#2c1d96',W,'linear-gradient(90deg,#c60b1e 0 16.6%,#ffc400 16.6% 33.3%,#00723b 33.3% 50%,#ffffff 50% 66.6%,#64288c 66.6% 83.3%,#12336b 83.3%)',10),
+ 'senado':(353,353,'#94213d','#ff9eb4','#74182e',W,ESP,12),
  'congreso':(262,258,'#123e8c','#8fb4ff','#12336b',W,ESP,12),
  'senado':(12,12,'#8c1d33','#f8a0b0','#6f1428',W,ESP,12),
  'casareal':(308,308,'#64288c','#d5abf5','#4b1d6d',W,franja(('#e0b43c',1),('#a87a12',1)),8),
