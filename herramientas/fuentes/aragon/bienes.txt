@@ -1,0 +1,742 @@
+// Cortes de Aragón, XII legislatura. Leída a mano la declaración de cada uno (2026). Todas van a la página oficial del registro, y no al PDF: la firma digital lleva el DNI y algún formulario trae matrículas o parcelas.
+=Cortes de Aragón, XII legislatura|Cortes de Aragón||https://www.cortesaragon.es/Registro-de-intereses.2552.0.html
+@maria-navarro-viscasillas
+#2026-04-01|0|-|||-1083.49
+I v;Zaragoza:Zaragoza;2012;50;compra;pleno dominio
+I g;Zaragoza:Zaragoza;2012;50;compra;pleno dominio
+I v;Zaragoza:Zaragoza;2019;50;compra;pleno dominio
+I r;Navarra:Pamplona;2026;12.5;herencia;;Terreno
+C Dinero en cuentas=20939.06
+A Dinero de una herencia que aún no ha cobrado=50750.86
+A Una octava parte de Concentrados Vitamínicos SL, por herencia=25000
+V 2018;Volkswagen Polo
+P Hipoteca de la vivienda habitual;2018;;120955.55
+@marta-abengochea-aurensanz
+#2026-02-26|0|-|||7001
+R s Ayuntamiento de Zaragoza, administrativa=35144.48
+I v;Zaragoza:Zaragoza;2021;40
+I g;Zaragoza:Zaragoza;2021;50
+C Dinero en cuentas=35028.5
+V 2015;Opel Corsa
+P Hipoteca de la vivienda;2021;;99488.6
+@maria-carmen-rouco-laliena
+#2026-06-11|0|-|||
+I v+g+t;Zaragoza:Zaragoza;2017;100;compra
+C Dinero en cuentas=7870.97
+A Planes de pensiones=49594.93
+A Fondos de inversión=91053.62
+@gerardo-olivan-bellosta
+#2026-03-04|0|-|||21334.3
+R s Diputado y secretario primero de las Cortes=97555.08
+I v;Huesca:Huesca;2005;50;compra;pleno dominio;Piso
+I g;Huesca:Huesca;2005;50;compra;pleno dominio
+I t;Huesca:Huesca;2005;50;compra;pleno dominio
+I v;Huesca:Huesca;2020;50;compra;pleno dominio
+I g;Huesca:Huesca;2025;50;compra;pleno dominio
+C Dinero en cuentas=50836.46
+A Planes de pensiones=13468
+A Fondos de inversión=30956.22
+V 2013;Peugeot 308 SW
+P Préstamos hipotecarios;2020;;75555.3
+@fernando-sabes-turmo
+#2026-02-25|0|-|||
+I v;Tarragona;2006;50;compra
+I g;Huesca;2004;25;herencia;;Almacén
+I r;Huesca;2004;50;herencia;;Terreno
+I v;Huesca;2020;50;compra
+I r;Huesca;2004;50;herencia;;Fincas de 9,39 hectáreas;r
+I r;Huesca;2004;25;herencia;;Fincas de 21,21 hectáreas;r
+C Dinero en cuentas=148000
+A Planes de pensiones=550
+A Fondos de inversión=7625
+#2026-07-29|1|-|||
+I v;Tarragona;2006;50;compra
+I o;Huesca;2004;25;herencia;;Almacén
+I r;Huesca;2004;50;herencia
+I v;Huesca;2020;50;compra
+I r;Huesca;2004;50;herencia;;Fincas, 9,39 hectáreas en total;r
+I r;Huesca;2004;25;herencia;;Fincas, 21,21 hectáreas en total;r
+C Dinero en cuentas=148600
+A Planes de pensiones=550
+A Fondos de inversión=7625
+N También declara los derechos de autor de sus libros, por los que ahora no cobra
+@beatriz-sanchez-garces
+#2026-03-26|0|-|||
+I r;Zaragoza:Tobed;2014;100;compra;pleno dominio;Viña;r
+I r;Zaragoza:Tobed;2020;31.23;compra;;Eras
+I v;Zaragoza:Tobed;2023;100;compra;pleno dominio
+I o;Zaragoza:Tobed;2020;31.23;compra;;Pajar
+C Dinero en cuentas=111091.81
+@maria-pilar-alegria-continente
+#2026-02-25|0|-|||24210.05
+R s Ministra del Gobierno de España, neto=82612.23
+R o Alquiler de un inmueble en Zaragoza=6000
+I v;Zaragoza:Zaragoza;2015;100;compra;pleno dominio
+I v;Zaragoza:Zaragoza;2005;100;compra;pleno dominio
+I v;Castellón;1998;33;herencia;;Apartamento
+I v;Zaragoza:La Zaida;1971;50;herencia
+I r;Zaragoza:La Zaida;;33;herencia;;Parcela;r
+I r;Zaragoza:La Zaida;;16.6;herencia;;Parcela;r
+I r;Zaragoza:La Zaida;;33;herencia;;Parcela;r
+I v*2;Zaragoza:Chiprana;2026;33;herencia
+I v;Zaragoza:Zaragoza;2026;33;herencia
+C Dinero en cuentas=37630.23
+A Planes de pensiones=6643.27
+V 2014;Renault Clio
+P Hipoteca de Banco Santander;2014;;100281.7
+@mascun-lorien-ariste-campos
+#2026-03-24|0|-|||1048.54
+R s Boira Monegros SCP=24000
+I v;Huesca:Sariñena;2022;100;compra;pleno dominio;Vivienda unifamiliar
+I l;Huesca:Sariñena;2021;100;compra;pleno dominio;Hostal restaurante
+I v;Huesca:Sariñena;2007;100;compra;pleno dominio;Apartamento turístico
+C Dinero en cuentas=6190.82
+A Planes de pensiones=1188.38
+A Una tercera parte de Boira Monegros SCP=
+A Una parte de Biellos Fogarils SL, casi la cuarta parte=
+A 162 acciones de Banco Santander=1753.89
+V 2021;Renault Talisman
+P Hipoteca de la vivienda;2022;;50948.25
+P Préstamo personal;2025;;22959.93
+N Usa un Alfa Romeo Stelvio que es de su sociedad
+@maria-arino-ejarque
+#2026-03-02|0|-|||
+R s Sueldos=30257
+I v;Teruel:Teruel;2020;100;donación;pleno dominio
+I v;Teruel:Teruel;2020;100;donación;pleno dominio
+I g;Teruel:Teruel;2020;100;donación;pleno dominio
+I r;Teruel:Teruel;2024;50;;nuda propiedad;Parcela
+C Dinero en cuentas=5000
+@maria-elena-allue-de-baro
+#2026-02-27|0|-|||146.97
+I v+t;Huesca;2011;100;;;Piso y trastero
+I g;Huesca;;100
+I v+t;Zaragoza:Zaragoza;2025;100;;;Piso y trastero
+I g;Zaragoza:Zaragoza;2025;100
+I r;Huesca;;20;;;;r
+C Dinero en cuentas=16140
+V 2023;Mercedes GLA
+P Préstamo hipotecario;2025;;186000
+@javier-valentin-alonso-coronel
+#2026-02-25|0|-|||22948.7
+R s Honorarios como abogado=107593.07
+R d Dividendos=1917
+I v;Zaragoza:Zaragoza;2019;100;compra;pleno dominio
+C Dinero en cuentas=131000
+A Planes de pensiones=65000
+A 1.500 participaciones de Coronel & Puch y Asociados SL=
+A 2.849 participaciones de Iberprofil SL=
+P Préstamo hipotecario;2019;;115000
+@carlos-javier-andreu-sanz
+#2026-04-28|0|-|||
+R s Ayuntamiento de Alcañiz=7141.97
+R s Fomento de Alcañiz SLU=292.5
+R s Comarca del Bajo Aragón=1930
+I v;Teruel:Alcañiz;1996;50;compra
+I v+g+t;Teruel:Alcañiz;2001;50;compra
+I v;Castellón:Peñíscola;2020;100;;nuda propiedad;Apartamento
+I g;Castellón:Peñíscola;2020;100;;nuda propiedad
+I r+v;Teruel:Alcañiz;2020;100;;nuda propiedad;Finca de regadío con vivienda;r
+I r;Teruel:Alcañiz;2020;100;;nuda propiedad;Secano y pinar;r
+C Dinero en cuentas=69942.32
+A Participación en Hnos. Somolinos 2026 SL=
+V 2011;Camión Renault
+V 2012;Fiat Doblò
+V 2012;Remolque
+@david-arranz-ballesteros
+#2026-03-02|0|-|||0
+I v;Huesca:Monzón;2005;100;compra
+I v;Zaragoza:Zaragoza;2013;50;compra
+I v;Huesca:Monzón;2011;50;compra
+I v;Madrid:Madrid;2015;25;herencia;nuda propiedad
+I v;Valencia:Gandia;2015;25;herencia;nuda propiedad
+I v;Segovia:La Losa;2015;50;herencia;nuda propiedad
+I t;Huesca:Monzón;2013;100;compra
+I g;Madrid:Madrid;2015;25;herencia;nuda propiedad
+I v;Madrid:Madrid;2015;25;herencia;nuda propiedad
+C Dinero en cuentas=90140.5
+A 507 acciones de BBVA=10127.2
+V 2016;Volvo XC60
+P Préstamo hipotecario;2005;;57716.93
+P Préstamo hipotecario (50 %);2013;;56067.03
+@ester-artieda-puyal
+#2026-02-25|0|-|||10679
+R o Alquileres=13500
+I v+g+t;Huesca:Huesca;2012;100;compra;pleno dominio
+I v;Huesca:Huesca;2016;100;compra;pleno dominio;Piso
+I v;Huesca:Huesca;2022;100;compra;pleno dominio;Piso
+I g;Huesca:Huesca;2023;100;compra;pleno dominio
+C Dinero en cuentas=25436
+A Planes de pensiones=10821
+A Fondos de inversión=52395
+A Acciones=11596
+@jorge-azcon-navarro
+#2026-04-01|0|-|||31867.21
+R s Trabajo=96566.87
+R d Dividendos=468.82
+R i Intereses=4.41
+R o Capital inmobiliario=4718.59
+I v;Zaragoza:Zaragoza;2016;50;compra
+I v;Zaragoza:Zaragoza;2022;100;herencia
+I v;Zaragoza:Zaragoza;2022;8.33;herencia
+I r;Zaragoza:Zaragoza;2022;12.5;herencia;;Terreno en el sector 38
+C Dinero en cuentas=7900.21
+A Planes de pensiones=51434.33
+A Fondos de inversión=469536.21
+A Cartera de inversión=271390.07
+A Cartera de inversión=158858.59
+A La mitad de Gestión Inmobiliaria Garazc SL, por herencia=
+V 2011;Mini Cooper de segunda mano
+@juan-pablo-artero-munoz
+#2026-03-03|0|-|||17927.05
+R s Trabajo=66380.55
+R o Alquileres=8400
+I v+g+t;Zaragoza:Zaragoza;2008;100;compra;pleno dominio;Vivienda protegida
+I g;Zaragoza:Zaragoza;2008;100;compra;pleno dominio
+I v+g;Zaragoza:Zaragoza;2016;16.66;herencia;nuda propiedad
+C Dinero en cuentas=33866.66
+A Planes de pensiones=13208.28
+A Fondos de inversión=115647.68
+V 2018;Opel Crossland
+@luis-jose-arrechea-silvestre
+#2026-05-29|0|-|||11591.77
+R s Diputado en las Cortes de Aragón=50481.1
+I v;Zaragoza:Tarazona;2006;100;compra;pleno dominio;Casa, primera vivienda
+I v;Zaragoza:Tarazona;2008;100;compra;pleno dominio;Piso
+I v;Zaragoza:Tarazona;2008;100;compra;pleno dominio
+I v;Zaragoza:Tarazona;2008;100;compra;pleno dominio
+C Dinero en cuentas=19500
+P Préstamo promotor de Banco Santander;2004;;150831
+@jose-luis-bancalero-flores
+#2026-04-09|0|-|||12249.37
+R s Trabajo=84224.94
+R i Capital mobiliario=615.1
+I v;Zaragoza:Zaragoza;2006;50;;;Piso
+I v;Zaragoza:Zaragoza;1996;50;;;Piso
+I v;Valencia:Valencia;2004;50;;;Piso
+C Dinero en cuentas=112824.52
+A Fondos de inversión=14009
+P Hipoteca;2006;;208683.46
+@maria-del-carmen-bozal-jurado
+#2026-03-10|0|-|||3828.25
+C Dinero en cuentas=1371.54
+V 2005;Nissan Micra
+P Préstamo personal;2022;;1746.81
+@lucia-baruquer-perez
+#2026-03-30|0|-|||-187.1
+R s Administrativa en la Diputación de Huesca=22658.88
+R i Intereses=150
+C Dinero en cuentas=20307.98
+@luis-francisco-biendicho-gracia
+#2026-03-31|0|-|||768.51
+R s Trabajo=75694.48
+R o Capital inmobiliario=7424.88
+I v;Zaragoza:Zaragoza;2021;50;compra
+I v+g;Huesca:Sabiñánigo;2010;50
+I v;Zaragoza:Zaragoza;2022;100;herencia
+I g;Zaragoza:Zaragoza;2004;50
+I v+g;Zaragoza:Zaragoza;1991;50
+I l;Zaragoza:Zaragoza;1986;50
+I g;Zaragoza:Zaragoza;2022;100;herencia
+C Dinero en cuentas=100250.35
+V 2006;SsangYong Rexton
+P Préstamo hipotecario;2010;;69221.75
+@maria-pilar-buj-romero
+#2026-03-02|0|-|||12085.66
+I v;Teruel:Teruel;1999;50
+C Dinero en cuentas (50 %)=27043.76
+A Fondos de inversión (50 %)=11340.98
+V 2018;Opel Insignia (50 %)
+V 2023;Ford Ranger Raptor (50 %)
+P Préstamo para comprar un coche (50 %);2024;;25262.95
+N Dice que todo lo que declara es suyo al 50 %
+@lorena-canales-miralles
+#2026-02-27|0|-|||11720.75
+R s Cortes de Aragón=51729.36
+R s Dietas y rentas exentas de las Cortes=17353.08
+I v;Huesca:Sariñena;2005;50;compra;pleno dominio;Vivienda habitual
+C Dinero en cuentas=71183.42
+A Planes de pensiones=3361.12
+V 2024;Peugeot 5008
+N Tiene un alquiler con opción de compra de 531,60 € al mes
+@silvia-casas-foz
+#2026-03-27|0|-|||
+R d Dividendos=976.9
+R i Intereses=32.44
+I g;Teruel:Teruel;2023;100;compra;pleno dominio
+I v;Teruel:Teruel;2025;;compra
+I l;Zaragoza:Zaragoza;2017;;compra;;Nave
+I l;Teruel:Teruel;2020;;compra;;Nave
+C Dinero en cuentas=79993.34
+A Fondos de inversión=28881.46
+A La mitad de Maderas Calatayud SL=
+A Participaciones pequeñas en Maderas Casas SA y Maderas Racaso SL=
+A 160 acciones de Banco Santander=976.9
+A Participación en Pluscover Solutions, Caruve Comercial Services y Caruve Cork=
+V 2025;Vehículo particular
+P Hipoteca;2025;;108599.6
+@ramon-celma-escuin
+#2026-03-03|0|-|||18151.33
+R s Trabajo=71007.58
+I r;Teruel:Calanda;;50;herencia;;Fincas y nave agrícola;r
+I r;Teruel:Calanda;;25;herencia;;Fincas;r
+I r;Teruel:Alcañiz;;25;herencia;;Fincas;r
+I r;Teruel:Alcañiz;;50;herencia;;Fincas;r
+I r;Teruel:Foz-Calanda;;100;herencia;;;r
+C Dinero en cuentas=8000
+A Fondos de inversión=2500
+A Cooperativa Nuestra Señora de los Pueyos=
+A Acción de Caja Rural de Teruel=60.11
+V 2023;Dos tractores John Deere
+V 2023;Dos coches Mitsubishi
+P Préstamo personal;2025;;18000
+P Préstamo personal;2025;;5400
+@susana-cobos-barrio
+#2026-02-27|0|-|||
+I v;Zaragoza:Zaragoza;2002;100;compra;;Piso
+C Dinero en cuentas=5598.8
+A Planes de pensiones=11486.96
+@carlos-dueso-ventura
+#2026-02-26|0|-|||12224.74
+R s Ferroglobe Monzón=50293
+R d Dividendos=1515.35
+R o Alquiler=8652
+I v;Huesca;2014;100;compra
+I v;Huesca;2020;50;compra
+C Dinero en cuentas=5554
+A Planes de pensiones=23723
+A Fondos de inversión=169893
+A Acciones que cotizan en bolsa=107583
+P Préstamo hipotecario;2014;;107277
+P Préstamo hipotecario (50 %);2020;;186763
+@carmen-dueso-mateo
+#2026-02-25|0|-|||41920
+R s Funcionaria del Ayuntamiento de Zaragoza=63304
+R s Asistencias a las Cortes de Aragón=13057
+I v;Zaragoza:Zaragoza;2010;100;;pleno dominio
+C Dinero en cuentas=119415
+A Acciones y participaciones=72737
+V 2019;BMW X5
+P Hipoteca;2010;;116551
+@javier-domingo-navarro
+#2026-03-04|0|-|||19.09
+R s Gobierno de Aragón=36392.65
+I v+g+t;Teruel:Teruel;2014;100;compra;pleno dominio
+C Dinero en cuentas=3229.66
+V 2021;Seat Tarraco
+P Hipoteca;2014;;66208.35
+@oscar-galeano-gracia
+#2026-02-27|0|-|Casado|Gananciales|12287.68
+R s Diputado en las Cortes de Aragón, neto de 2024=47351.01
+R d Dividendos=2703.39
+R i Intereses=368.3
+I v+g+t;Zaragoza:Zaragoza;2008;50;compra;ganancial;Vivienda habitual
+I g;Zaragoza:Zaragoza;2008;50;compra;ganancial
+I g;Teruel:Híjar;2024;13;;;Cochera y almacén
+C Dinero en cuentas=40000
+A Planes de pensiones=9000
+A Fondos de inversión=72000
+A Obligaciones del Tesoro=15000
+A Valores de la bolsa española=10000
+A Valores de bolsas extranjeras=18000
+V 2016;Seat Alhambra
+P Hipoteca de Ibercaja;2008;;3500
+@jesus-fuertes-jarque
+#2026-05-07|0|-|||14849.37
+R d Dividendos=473.85
+R o Alquiler de un inmueble=3309
+I v+g*2;Teruel:Teruel;1995;50;compra
+I v+g;Valencia:Paterna;2004;50;compra
+I v+g;Valencia:Alboraya;2012;50;compra
+I v;Teruel:El Castellar;2012;7.14;herencia
+I v+r;Teruel;2006;33;herencia;;Vivienda y terreno
+C Dinero en cuentas=90602.5
+A Planes de pensiones=2022.37
+A Fondos de inversión=107754.6
+V 2012;Mini Cooper (50 %)
+V 2019;Volkswagen Golf (50 %)
+V 2019;Moto Yamaha TMAX (50 %)
+V 2026;BMW X2 (50 %)
+@maria-lorena-garcia-lopez
+#2026-03-02|0|-|||468.81
+R s Media jornada en Infotrol SL=14830.84
+R s Dietas del ayuntamiento=577.16
+R s Dietas de la Comarca del Cinca Medio=569.4
+I v;Zaragoza:Zaragoza;2010;16.66;herencia;nuda propiedad;Piso
+I v;Zaragoza:Zaragoza;2025;10;herencia;nuda propiedad;Piso
+C Dinero en cuentas=77193
+A Planes de pensiones=1528.93
+@marta-fernandez-martin
+#2026-03-26|0|-|||
+C Dinero en cuentas=62700
+@susana-gaspar-martinez
+#2026-03-24|0|-|||11595.52
+I v+g+t;Zaragoza:Zaragoza;2019;50;compra;pleno dominio
+I g;Zaragoza:Zaragoza;2019;50;;pleno dominio
+C Dinero en cuentas=24779.08
+A Planes de pensiones=1597.04
+A Cuenta de valores=8313.45
+V ;Skoda Fabia
+P Hipoteca de la vivienda habitual;2019;;170314
+@jose-maria-gimenez-macarulla
+#2026-06-08|0|-|||10573.9
+I v;Huesca:Huesca;2006;100;;pleno dominio;Piso
+I g;Huesca:Huesca;2006;100;;pleno dominio
+I r*11;Huesca;;100;;pleno dominio;Parcelas. Una tiene dos naves agrícolas;r
+C Dinero en cuentas=3106
+A Planes de pensiones=12154.19
+V 2025;Audi Q3 Sportback
+V 2006;Tractor Kubota
+P Préstamo del Banco Europeo de Inversiones;2019;;895.12
+P Préstamo de regadíos;2003;;3010.15
+P Préstamos subrogados;2006;;8139.81
+P Refinanciación de actividades productivas;2013;;20964.37
+P Préstamo para comprar un coche;2025;;34836.95
+N Tiene una sociedad de servicios veterinarios sin actividad desde 2019, con un Land Rover Discovery a su nombre
+@monica-iglesias-prieto
+#2026-02-26|0|-|||
+I v;Zaragoza:Zaragoza;1999;100;compra;pleno dominio;Piso
+I v;Tarragona:La Ràpita;2021;50;compra;;Piso
+C Dinero en cuentas=52767.14
+A Planes de pensiones=7312.85
+V 2014;Renault Mégane
+P Hipoteca de Ibercaja (50 %);2021;;76073.23
+#2026-11-24|1|-|||15668.77
+R s Fundación Aspace Zaragoza, neto=44730.93
+I v;Zaragoza:Zaragoza;1999;100;compra;pleno dominio;Piso
+I v;Tarragona:La Ràpita;2021;50;compra;;Piso
+C Dinero en cuentas=58198.26
+A Planes de pensiones=8187.46
+V 2014;Renault Mégane
+P Préstamo personal (50 %);2026;;23849.28
+P Préstamo hipotecario (50 %);2021;;73699.02
+@marcelino-iglesias-cuartero
+#2026-02-27|0|-|||10693.62
+I v;Huesca:Huesca;2024;50;compra;pleno dominio;Piso
+I g;Huesca:Huesca;2024;50;compra;pleno dominio
+C Dinero en cuentas=71096.69
+V 2022;Volkswagen Tiguan de segunda mano
+P Hipoteca;2024;;102033.74
+@tomas-guitarte-gimeno
+#2026-02-27|0|-|||33923.03
+R i Capital mobiliario=274.61
+R o Alquileres=36005.69
+I v;Teruel;;100;donación;pleno dominio;Casa de pueblo
+I v*2+g*2;Teruel;2003;100;compra;pleno dominio;Dos pisos con garaje, de 2003 y 2011
+I v;Teruel;2026;100;herencia;nuda propiedad;Casa de pueblo
+I v*2+g*3;Valencia;2002;100;compra;pleno dominio;Dos pisos con tres garajes, de 2002 y 2010
+I v+g*2;Valencia;1993;50;compra
+I l;Valencia;2018;100;compra;;Bajo comercial
+I r*16;Teruel;2006;100;donación;pleno dominio;18,38 hectáreas de secano en 16 parcelas;r
+I r*3;Teruel;2006;100;donación;pleno dominio;Una hectárea de regadío en tres parcelas;r
+I v+r;Teruel;2009;50;compra;;Casa y parcela
+C Dinero en cuentas=22000
+A Planes de pensiones=143000
+A La mitad de Patrimonio & Turismo SL, sin actividad=
+V 2012;Volkswagen Tiguan
+P Préstamo hipotecario;2019;;181733
+@miguel-jaime-angos
+#2026-03-04|0|-|||141.58
+R s Asesor en la Diputación de Zaragoza=26323.62
+R s Personal laboral del Gobierno de Aragón=674.44
+R s Asistencias a la Comarca Campo de Cariñena=3420
+R o Capital inmobiliario=1183.5
+I v+g+t;Zaragoza:Zaragoza;2012;100;compra;pleno dominio
+I v+g+t;Zaragoza:Zaragoza;2017;50;compra;pleno dominio
+I g;Zaragoza:Zaragoza;2025;50;compra;pleno dominio
+C Dinero en cuentas=73245.91
+A Planes de pensiones=57118.95
+A Letras del Tesoro=24998.5
+V 2016;Hyundai Tucson
+@fernando-ledesma-gelas
+#2026-03-11|0|-|||18316.12
+R s Seguro que le paga su grupo y las Cortes=642.07
+R d Comunidades de bienes=784.23
+R i Intereses=948.9
+I v;Zaragoza:Zaragoza;2007;50;compra
+I l;Zaragoza:Zaragoza;1999;50;compra;;Oficina
+I l;Zaragoza:Zaragoza;2005;33.33;compra;;Oficina
+I v;Tarragona;2024;50;compra;;Apartamento
+I r;Extranjero:Francia;2003;16.67;compra;;Terreno sin aprovechamiento. No pone el valor
+C Dinero en cuentas=39161.43
+A Planes de pensiones=25642.25
+A Ledesma Gelas Servicios Profesionales SLU=16000
+A Una tercera parte de Phoebus Avan SL=61185
+P Crédito con garantía hipotecaria (50 %);2007;;124636.97
+P Préstamo hipotecario (33.3 %);2005;;68517.08
+P Préstamo hipotecario (50 %);2024;;96444.8
+@teresa-ladrero-parral
+#2026-03-02|0|-|||
+R s Diputación Provincial de Zaragoza=3900
+I v+g;Huesca:Huesca;2008;50
+I v;Zaragoza:Zaragoza;2025;25;;;Piso
+I g*2;Zaragoza:Zaragoza;2025;25
+C Dinero en cuentas (50 %)=32190
+A Planes de pensiones (50 %)=7800
+A Fondos de inversión (50 %)=12600
+V 2012;Vehículo sin especificar (50 %)
+V 2016;Vehículo sin especificar (50 %)
+P Hipoteca;2008;;6800
+N No se dedica solo a las Cortes y ha renunciado a sus dietas, porque cobra por otro cargo
+@isabel-lasobras-pina
+#2026-03-06|0|-|||15844.58
+R s Diputada en las Cortes de Aragón=55419.39
+R o Actividades agrícolas=8871.55
+R o Pensión=21505.82
+I v+g+t;Zaragoza:Ejea de los Caballeros;1988;100;compra;pleno dominio
+I v+g+t;Zaragoza:Zaragoza;2011;50;compra
+I r;Zaragoza:Valareña;1970;100;;usufructo;Finca agrícola de 15 hectáreas;r
+C Dinero en cuentas (33 %)=27040
+A Planes de pensiones=7450
+A Fondos de inversión=105138.76
+A Acciones (50 %)=91.73
+A Acciones=10200.25
+V 2017;Opel Mokka
+V 2005;Opel Corsa
+P Hipoteca de la vivienda de Zaragoza;2011;;4371.64
+@ana-marin-perez
+#2026-03-30|0|-|||
+I v;Teruel:Teruel;2004;50;compra
+I v;Teruel:Teruel;1998;16.67;herencia;;Piso
+C Dinero en cuentas=1236
+P Hipoteca;2004;;69256
+@sergio-marco-jimenez
+#2026-03-16|0|-|||10112.84
+R s Sueldo=47541
+I v;Huesca:Huesca;2002;100;compra;;Piso
+I v;Zaragoza:Zaragoza;1987;50;compra;;Casa
+C Dinero en cuentas=50517.62
+@ana-isabel-pardo-pardos
+#2026-03-25|0|-|||7935.13
+R s Personal eventual del Ayuntamiento de Zaragoza=35522
+R i Plan de ahorro=1177.52
+I v+g+t;Zaragoza:Zaragoza;2017;25;herencia;nuda propiedad;Piso, garaje y almacén
+I v;Tarragona;2017;25;herencia;nuda propiedad;Piso
+I v;Zaragoza:Zaragoza;2017;6.25;herencia;nuda propiedad;Piso y almacén
+I v;Zaragoza:Zaragoza;2022;100;compra;;Piso
+C Dinero en cuentas=15274.81
+A Fondos de inversión=60645.96
+V 2009;Peugeot 207
+@santiago-moron-sanjuan
+#2026-03-02|0|-|||15498.47
+I v;Zaragoza:Zaragoza;2003;50
+I l;Zaragoza:Zaragoza;2016;12.5
+C Dinero en cuentas=48433
+V 2015;Toyota Yaris híbrido
+V 2019;Toyota RAV4 híbrido
+@jesus-morales-lleixa
+#2026-02-26|0|-|||9978.69
+R s Alcalde de Quinto=33409.61
+R s Comarca Ribera Baja del Ebro=3400
+R s Camarero, al 10 % de la jornada=2573.54
+I v;Zaragoza:Quinto;2012;50;autoconstrucción;pleno dominio;Vivienda unifamiliar
+I v+g;Zaragoza:Quinto;2024;50;herencia;nuda propiedad
+I v+g+t;Tarragona:Alcanar;2024;50;herencia;nuda propiedad;Apartamento
+C Dinero en cuentas=8163.49
+A Participación en Caja Rural de Aragón=60.36
+V 2017;SsangYong Tivoli
+V 2022;Volkswagen Tiguan
+P Hipoteca de la primera vivienda;2012;;87299.16
+P Préstamo para comprar un coche;2022;;24615.45
+@alejandro-nolasco-asensio
+#2026-03-02|0|-|||6057.49
+R s Portavoz de Vox en las Cortes de Aragón=73221.15
+I v;Teruel:Teruel;2023;100;compra;pleno dominio;Piso
+C Dinero en cuentas=14300
+A Planes de pensiones=7530
+P Préstamo hipotecario;2023;;108000
+@jorge-juan-pastor-perez
+#2026-03-03|0|-|||22128.8
+R s Delegación del Gobierno=56397.07
+R s Curso en la Universidad de Zaragoza=2609.5
+R o Alquiler de un piso=7256.02
+I v;Zaragoza;2022;50
+I v;Zaragoza;2008;50;;;Piso
+I g;Zaragoza;2008;50
+C Dinero en cuentas=6005.2
+A Planes de pensiones=8883.12
+V 2023;Kia Ceed Tourer
+P Hipoteca de la vivienda;2022;;150665
+P Deuda con un familiar;2023;;12500
+P Deuda con un familiar;2023;;9750
+@jorge-pueyo-sanz
+#2026-04-01|0|-|||19524.5
+R s Sueldo, en neto=52777.41
+C Dinero en cuentas=92213.6
+A Planes de pensiones=4516.41
+@claudia-perez-fornies
+#2026-03-23|0|-|||25460.76
+R s Consejera del Gobierno de Aragón=83166.34
+R i Intereses=167.01
+I v;Zaragoza:Zaragoza;2000;50;compra;ganancial
+I v+g+t;Huesca:Jaca;2012;50;compra;ganancial
+I v;Zaragoza:Zaragoza;2025;25;herencia;nuda propiedad
+I v;Castellón:Oropesa del Mar;2025;25;herencia;nuda propiedad
+C Dinero en cuentas=18994.65
+A Planes de pensiones=16929.36
+A Fondos de inversión=53438.14
+@pedro-manuel-polo-inigo
+#2026-02-25|0|-|||11224.4
+R s Sueldo, en neto=47717.22
+R d Dividendos=1.76
+R i Intereses de cuentas=61.73
+R o Otras rentas=688.8
+I v;Zaragoza:Zaragoza;2021;100;;pleno dominio
+C Dinero en cuentas=9907.88
+V 2024;Volkswagen Passat 2.0 TDI
+@maria-del-mar-rodrigo-pla
+#2026-03-06|0|-|||
+I v;Huesca;2006;100;;pleno dominio
+C Dinero en cuentas=5314.16
+V 2018;Peugeot 2008
+P Hipoteca de la vivienda;2006;;110625.49
+P Préstamo personal;2024;;4375.63
+@aroha-rochela-romero
+#2026-03-16|0|-|||4947.87
+R s Transportes César Mora y Logística de Lignitos Andorra=39508.68
+R i Rendimiento de cuentas=169.98
+I v;Teruel:Andorra;2017;50;;;Vivienda unifamiliar
+C Dinero en cuentas=28437.57
+A Una tercera parte de Logística de Lignitos Andorra=
+V 2019;Hyundai Tucson
+V 2015;Remolque agrícola
+P Hipoteca;2017;;139658.61
+@antonio-romero-santolaria
+#2026-02-26|0|-|||12170.84
+I r;Huesca;1990;50;compra;ganancial;Solar;s
+C Dinero en cuentas=4939.12
+A Planes de pensiones=19606.81
+A La mitad de Rodiexca SL, sin actividad=
+A La cuarta parte de Producciones Agrarias Romero, sin actividad=
+V 2024;Opel Grandland híbrido enchufable
+P Préstamo hipotecario;2006;;27671.12
+P Crédito para comprar un coche;2024;;5067.95
+@carlos-ros-monfort
+#2026-06-01|0|-|||
+I v;Teruel:Ariño;2002;100;compra
+I v;Teruel:Ariño;2004;25;;nuda propiedad
+I g;Teruel:Ariño;2004;100;compra;;Cochera
+I g;Teruel:Ariño;2025;50;compra;;Cochera
+I g;Teruel:Ariño;2004;25;;nuda propiedad;Cochera
+C Dinero en cuentas=13732.44
+V 2025;Mercedes GLA 200
+P Préstamo para comprar un coche;2025;;21969.1
+@maria-jesus-sarinena-anchelergues
+#2026-06-08|0|-|||
+R s Diputación de Zaragoza, dedicación parcial=27449
+R o Actividad profesional por cuenta propia=35000
+R d Dividendos y otros rendimientos=11000
+R o Pensión=7168
+R s Asistencias al Ayuntamiento de Utebo=7400
+R s Asistencias a la comarca=2200
+I v;Zaragoza:Utebo;;50;herencia;nuda propiedad
+I v;Zaragoza:Utebo;2004;100;compra;;Piso
+I r;Zaragoza:Utebo;1997;100;herencia;nuda propiedad;Solar pendiente de urbanizar;s
+I v;Zaragoza:Zaragoza;1998;20;compra;pleno dominio;Piso
+C Dinero en cuentas=86000
+A Planes de pensiones=120000
+A Fondos de inversión=210000
+V 2025;Mercedes 180
+@aranzazu-simon-perez
+#2026-03-19|0|-|||4066.9
+R s Nóminas=28851.6
+R d Dividendos=3037.2
+I r;Huesca;2006;66;compra y herencia;;Solar. Una tercera parte en propiedad y otra en nuda propiedad;s
+I r;Huesca;2006;66;compra y herencia;;Solar. Una tercera parte en propiedad y otra en nuda propiedad;s
+I v;Huesca;2024;65;compra;;Piso
+I r;Huesca;2006;66;compra y herencia;;Finca. Una tercera parte en propiedad y otra en nuda propiedad;r
+I r;Huesca;2022;53;herencia;nuda propiedad;Finca;r
+C Dinero en cuentas=3000
+V 2011;Dodge Journey
+P Hipoteca;2006;;39000
+P Hipoteca;2024;;100000
+@carmen-soler-monfort
+#2026-03-25|0|-|||3570.34
+R s Sexenios y trienios de la Comunidad Valenciana=3377.82
+I v;Castellón:Borriol;2010;100;compra;pleno dominio
+I v;Teruel:Mirambel;2019;100;compra;pleno dominio
+I o;Teruel:Mirambel;2025;50;compra;;Pajar
+C Dinero en cuentas=65859.59
+A Planes de pensiones=663.16
+P Hipoteca;2010;;64359.72
+@carmen-maria-susin-gabarre
+#2026-07-10|0|-|||21447.15
+R s Nómina del Gobierno de Aragón=73686.15
+I v;Huesca:Huesca;2010;50;compra;ganancial
+I g;Huesca:Huesca;2010;50;compra;ganancial
+I t;Huesca:Huesca;2007;50;compra;ganancial
+I v+g*2;Huesca:Huesca;2017;50;compra;ganancial;Vivienda y garajes
+C Dinero en cuentas=21765.52
+A Planes de pensiones=9536.74
+V 2007;Volkswagen Golf
+P Hipoteca (50 %);2010;;77466.32
+P Hipoteca (50 %);2017;;168899.33
+@juan-francisco-vidal-jimenez-alfaro
+#2026-03-26|0|-|||
+R s Diputado en las Cortes de Aragón=51788.01
+I v+g*3;Zaragoza:Zaragoza;1986;50;compra;ganancial
+I v+g;Tarragona;2004;50;compra;ganancial
+C Dinero en cuentas=787.23
+V 2011;Range Rover
+V 2020;Moto BMW R 1250 GS
+@maria-del-mar-vaquero-perianez
+#2026-07-14|0|-|||26016.76
+R s Sueldo bruto anual=81446.26
+R o Alquiler de inmuebles=15072.17
+I v;Zaragoza:Zaragoza;2004;100;compra;privativa;Vivienda unifamiliar
+I l;Zaragoza:Zaragoza;2007;100;compra;privativa;Oficina
+I l;Zaragoza:Zaragoza;2007;100;compra;privativa;Local comercial
+I v;Zaragoza:Zaragoza;2023;25;herencia;nuda propiedad
+I v;Zaragoza:Zaragoza;2023;25;herencia;nuda propiedad
+I r;Ávila;2023;50;herencia;nuda propiedad;Finca rústica;r
+I r;Ávila;2023;50;herencia;nuda propiedad;Finca rústica;r
+I l;Zaragoza:Zaragoza;2005;100;compra;privativa;Oficina
+I g;Zaragoza:Zaragoza;2006;50;compra;comunidad de bienes;No dice qué parte es suya. Contada la mitad
+C Dinero en cuentas=38000
+A Planes de pensiones=23000
+A Parte de una comunidad de bienes=
+A Participaciones en una sociedad sin actividad=
+V 2022;Mazda CX-5
+P Préstamo hipotecario;2004;;58000
+P Préstamo hipotecario;2007;;48000
+P Préstamo hipotecario;2007;;17000
+@veronica-villagrasa-dolsa
+#2026-03-04|0|-|||9981.32
+R s Sueldo=48127.62
+R i Capital mobiliario=3.58
+R o Alquiler de una vivienda=4000
+I v+t;Huesca;2005;100;compra;pleno dominio
+I v+g+t;Huesca;2017;50;compra
+C Dinero en cuentas=34308.59
+A Acciones de Mapfre=84.92
+V 2010;Moto Derbi Senda
+P Préstamo hipotecario (50 %);2017;;38269.15
+@lorena-tabanera-asensio
+#2026-03-16|0|-|||37646.09
+R s Abogada del Estado en 2025=114895.82
+R s Ponente del Tribunal Administrativo Central de Recursos Contractuales=2339.14
+R s Preparadora de opositores al Cuerpo de Abogados del Estado=1350
+I v;Zaragoza:Zaragoza;2017;50;compra;pleno dominio;Piso
+C Dinero en cuentas=3786
+A Planes de pensiones=535.82
+A Fondos de inversión=238.91
+V 2025;Peugeot 5008
+P Préstamo hipotecario de dos titulares (50 %);2023;;308775.08
+@maria-jose-vicente-poy
+#2026-03-27|0|-|||12244.2
+R s Diputada provincial en la Diputación de Huesca=40341.5
+I v;Huesca:Zaidín;2017;50;compra;pleno dominio
+I r*3;Huesca:Osso de Cinca;2017;100;compra;pleno dominio;Tres fincas rústicas. En el documento no se llega a leer qué parte es suya;r
+I r;Huesca:Zaidín;2017;100;compra;pleno dominio;Finca rústica. En el documento no se llega a leer qué parte es suya;r
+I r;Huesca:Zaidín;2012;100;compra;pleno dominio;Finca rústica. En el documento no se llega a leer qué parte es suya;r
+C Dinero en cuentas=97282
+A Planes de pensiones=80919.52
+V 2012;Volkswagen Touran (50 %)
+V 2025;Volkswagen Golf de ocasión (50 %)
+@dario-villagrasa-villagrasa
+#2026-03-02|0|-|||12053.82
+R o Derechos de autor de libros=800
+I v+g+t;Zaragoza:Zaragoza;2024;50;compra;pleno dominio;Piso comprado entre dos personas al 70 y al 30 %. No dice cuál es su parte: contada la mitad
+C Dinero en cuentas=38187.78
+V 2023;Hyundai Tucson
+P Hipoteca del piso, de dos titulares (50 %);2024;;227776.36
