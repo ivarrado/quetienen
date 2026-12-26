@@ -1,0 +1,572 @@
+[
+{
+"id": "juan-jesus-vivas-lara",
+"co": "juan-jesus-vivas-lara",
+"n": "Juan Jesús Vivas Lara",
+"ap": "Vivas Lara",
+"pt": "PP",
+"g": "Popular",
+"pr": "Ceuta",
+"bio": [
+"Presidente de Ceuta desde 2001."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Sueldo como presidente de Ceuta",
+93354.79,
+"cta",
+"Cantidad oficial de 2026"
+]
+],
+"a": 93354.79
+}
+},
+{
+"id": "alejandro-ramirez-hurtado",
+"co": "alejandro-ramirez-hurtado",
+"n": "Alejandro Ramírez Hurtado",
+"ap": "Ramírez Hurtado",
+"pt": "PP",
+"g": "Popular",
+"pr": "Ceuta",
+"bio": [
+"Vicepresidente primero y consejero de Medio Ambiente, Servicios Urbanos y Vivienda."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Sueldo como vicepresidente del Gobierno de Ceuta",
+85617.29,
+"cta",
+"Cantidad oficial de 2026"
+]
+],
+"a": 85617.29
+}
+},
+{
+"id": "kissy-chandiramani-ramesh",
+"co": "kissy-chandiramani-ramesh",
+"n": "Kissy Chandiramani Ramesh",
+"ap": "Chandiramani Ramesh",
+"pt": "PP",
+"g": "Popular",
+"pr": "Ceuta",
+"bio": [
+"Vicepresidenta segunda y consejera de Hacienda.",
+"Tutora de la UNED desde octubre de 2026."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Sueldo como vicepresidenta del Gobierno de Ceuta",
+85617.29,
+"cta",
+"Cantidad oficial de 2026"
+]
+],
+"a": 85617.29
+}
+},
+{
+"id": "alberto-ramon-gaitan-rodriguez",
+"co": "alberto-ramon-gaitan-rodriguez",
+"n": "Alberto Ramón Gaitán Rodríguez",
+"ap": "Gaitán Rodríguez",
+"pt": "PP",
+"g": "Popular",
+"pr": "Ceuta",
+"bio": [
+"Consejero de Presidencia y Gobernación."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Sueldo como consejero del Gobierno de Ceuta",
+85617.29,
+"cta",
+"Cantidad oficial de 2026"
+]
+],
+"a": 85617.29
+}
+},
+{
+"id": "pilar-orozco-valverde",
+"co": "pilar-orozco-valverde",
+"n": "Pilar Orozco Valverde",
+"ap": "Orozco Valverde",
+"pt": "PP",
+"g": "Popular",
+"pr": "Ceuta",
+"bio": [
+"Consejera de Educación, Cultura y Juventud."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Sueldo como consejera del Gobierno de Ceuta",
+85617.29,
+"cta",
+"Cantidad oficial de 2026"
+]
+],
+"a": 85617.29
+}
+},
+{
+"id": "rafael-martinez-penalver-mateos",
+"co": "rafael-martinez-penalver-mateos",
+"n": "Rafael Martínez-Peñalver Mateos",
+"ap": "Martínez-Peñalver Mateos",
+"pt": "PP",
+"g": "Popular",
+"pr": "Ceuta",
+"bio": [
+"Consejero de Urbanismo y Transporte."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Sueldo como consejero del Gobierno de Ceuta",
+85617.29,
+"cta",
+"Cantidad oficial de 2026"
+]
+],
+"a": 85617.29
+}
+},
+{
+"id": "nabila-benzina-pavon",
+"co": "nabila-benzina-pavon",
+"n": "Nabila Benzina Pavón",
+"ap": "Benzina Pavón",
+"pt": "PP",
+"g": "Popular",
+"pr": "Ceuta",
+"bio": [
+"Consejera de Sanidad y Servicios Sociales."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Sueldo como consejera del Gobierno de Ceuta",
+85617.29,
+"cta",
+"Cantidad oficial de 2026"
+]
+],
+"a": 85617.29
+}
+},
+{
+"id": "nicola-cecchi-bisoni",
+"co": "nicola-cecchi-bisoni",
+"n": "Nicola Cecchi Bisoni",
+"ap": "Cecchi Bisoni",
+"pt": "PP",
+"g": "Popular",
+"pr": "Ceuta",
+"bio": [
+"Consejero de Comercio, Turismo, Empleo y Deporte."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Sueldo como consejero del Gobierno de Ceuta",
+85617.29,
+"cta",
+"Cantidad oficial de 2026"
+]
+],
+"a": 85617.29
+}
+},
+{
+"id": "mina-mohamed-laarbi",
+"co": "mina-mohamed-laarbi",
+"n": "Mina Mohamed Laarbi",
+"ap": "Mohamed Laarbi",
+"pt": "PP",
+"g": "Popular",
+"pr": "Ceuta",
+"bio": [
+"Viceconsejera de Medio Ambiente, Servicios Urbanos y Transporte."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Sueldo como viceconsejera del Gobierno de Ceuta",
+85617.29,
+"cta",
+"Cantidad oficial de 2026"
+]
+],
+"a": 85617.29
+}
+},
+{
+"id": "melchor-leon-encomienda",
+"co": "melchor-leon-encomienda",
+"n": "Melchor León Encomienda",
+"ap": "León Encomienda",
+"pt": "PSOE",
+"g": "Socialista",
+"pr": "Ceuta",
+"bio": [
+"Vicepresidente primero de la Mesa de la Asamblea."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Sueldo como vicepresidente primero de la Mesa",
+85617.29,
+"cta",
+"Cantidad oficial de 2026"
+]
+],
+"a": 85617.29
+}
+},
+{
+"id": "sebastian-guerrero-martin",
+"co": "sebastian-guerrero-martin",
+"n": "Sebastián Guerrero Martín",
+"ap": "Guerrero Martín",
+"pt": "PSOE",
+"g": "Socialista",
+"pr": "Ceuta",
+"su": {
+"an": 1,
+"l": [
+[
+"Asistencias como diputado",
+20484.0,
+"cta",
+"Cantidad oficial de 2026 para quien no está en el Gobierno ni en la Mesa. El portavoz de cada grupo cobra 27.684 €"
+]
+],
+"a": 20484.0
+}
+},
+{
+"id": "hanan-ahmed-ouahid",
+"co": "hanan-ahmed-ouahid",
+"n": "Hanan Ahmed Ouahid",
+"ap": "Ahmed Ouahid",
+"pt": "PSOE",
+"g": "Socialista",
+"pr": "Ceuta",
+"su": {
+"an": 1,
+"l": [
+[
+"Asistencias como diputada",
+20484.0,
+"cta",
+"Cantidad oficial de 2026 para quien no está en el Gobierno ni en la Mesa. El portavoz de cada grupo cobra 27.684 €"
+]
+],
+"a": 20484.0
+}
+},
+{
+"id": "juan-sergio-redondo-pacheco",
+"co": "juan-sergio-redondo-pacheco",
+"n": "Juan Sergio Redondo Pacheco",
+"ap": "Redondo Pacheco",
+"pt": "VOX",
+"g": "Vox",
+"pr": "Ceuta",
+"su": {
+"an": 1,
+"l": [
+[
+"Asistencias como diputado",
+20484.0,
+"cta",
+"Cantidad oficial de 2026 para quien no está en el Gobierno ni en la Mesa. El portavoz de cada grupo cobra 27.684 €"
+]
+],
+"a": 20484.0
+}
+},
+{
+"id": "francisco-jose-ruiz-enriquez",
+"co": "francisco-jose-ruiz-enriquez",
+"n": "Francisco José Ruiz Enríquez",
+"ap": "Ruiz Enríquez",
+"pt": "VOX",
+"g": "Vox",
+"pr": "Ceuta",
+"bio": [
+"Policía nacional."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asistencias como diputado",
+20484.0,
+"cta",
+"Cantidad oficial de 2026 para quien no está en el Gobierno ni en la Mesa. El portavoz de cada grupo cobra 27.684 €"
+]
+],
+"a": 20484.0
+}
+},
+{
+"id": "ana-belen-cifuentes-canovas",
+"co": "ana-belen-cifuentes-canovas",
+"n": "Ana Belén Cifuentes Cánovas",
+"ap": "Cifuentes Cánovas",
+"pt": "VOX",
+"g": "Vox",
+"pr": "Ceuta",
+"su": {
+"an": 1,
+"l": [
+[
+"Asistencias como diputada",
+20484.0,
+"cta",
+"Cantidad oficial de 2026 para quien no está en el Gobierno ni en la Mesa. El portavoz de cada grupo cobra 27.684 €"
+]
+],
+"a": 20484.0
+}
+},
+{
+"id": "yolanda-merelo-palomares",
+"co": "yolanda-merelo-palomares",
+"n": "Yolanda Merelo Palomares",
+"ap": "Merelo Palomares",
+"pt": "VOX",
+"g": "Vox",
+"pr": "Ceuta",
+"su": {
+"an": 1,
+"l": [
+[
+"Asistencias como diputada",
+20484.0,
+"cta",
+"Cantidad oficial de 2026 para quien no está en el Gobierno ni en la Mesa. El portavoz de cada grupo cobra 27.684 €"
+]
+],
+"a": 20484.0
+}
+},
+{
+"id": "carlos-francisco-verdejo-ferrer",
+"co": "carlos-francisco-verdejo-ferrer",
+"n": "Carlos Francisco Verdejo Ferrer",
+"ap": "Verdejo Ferrer",
+"pt": "No adscritos",
+"g": "No adscritos",
+"pr": "Ceuta",
+"bio": [
+"Llegó con Vox.",
+"Profesor de secundaria."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asistencias como diputado",
+20484.0,
+"cta",
+"Cantidad oficial de 2026 para quien no está en el Gobierno ni en la Mesa. El portavoz de cada grupo cobra 27.684 €"
+]
+],
+"a": 20484.0
+}
+},
+{
+"id": "fatima-hamed-hossain",
+"co": "fatima-hamed-hossain",
+"n": "Fátima Hamed Hossain",
+"ap": "Hamed Hossain",
+"pt": "MDyC",
+"g": "MDyC",
+"pr": "Ceuta",
+"bio": [
+"Vicepresidenta segunda de la Mesa de la Asamblea.",
+"Abogada."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Sueldo como vicepresidenta segunda de la Mesa",
+85617.29,
+"cta",
+"Cantidad oficial de 2026"
+]
+],
+"a": 85617.29
+}
+},
+{
+"id": "nadia-mohamed-abdel-lah",
+"co": "nadia-mohamed-abdel-lah",
+"n": "Nadia Mohamed Abdel-Lah",
+"ap": "Mohamed Abdel-Lah",
+"pt": "MDyC",
+"g": "MDyC",
+"pr": "Ceuta",
+"su": {
+"an": 1,
+"l": [
+[
+"Asistencias como diputada",
+20484.0,
+"cta",
+"Cantidad oficial de 2026 para quien no está en el Gobierno ni en la Mesa. El portavoz de cada grupo cobra 27.684 €"
+]
+],
+"a": 20484.0
+}
+},
+{
+"id": "mohamed-mohamed-ali-duas",
+"co": "mohamed-mohamed-ali-duas",
+"n": "Mohamed Mohamed Ali Duas",
+"ap": "Mohamed Ali Duas",
+"pt": "MDyC",
+"g": "MDyC",
+"pr": "Ceuta",
+"su": {
+"an": 1,
+"l": [
+[
+"Asistencias como diputado",
+20484.0,
+"cta",
+"Cantidad oficial de 2026 para quien no está en el Gobierno ni en la Mesa. El portavoz de cada grupo cobra 27.684 €"
+]
+],
+"a": 20484.0
+}
+},
+{
+"id": "mohamed-mustafa-ahmed",
+"co": "mohamed-mustafa-ahmed",
+"n": "Mohamed Mustafa Ahmed",
+"ap": "Mustafa Ahmed",
+"pt": "Ceuta Ya!",
+"g": "Ceuta Ya!",
+"pr": "Ceuta",
+"su": {
+"an": 1,
+"l": [
+[
+"Asistencias como diputado",
+20484.0,
+"cta",
+"Cantidad oficial de 2026 para quien no está en el Gobierno ni en la Mesa. El portavoz de cada grupo cobra 27.684 €"
+]
+],
+"a": 20484.0
+}
+},
+{
+"id": "julia-alejandra-ferreras-guerra",
+"co": "julia-alejandra-ferreras-guerra",
+"n": "Julia Alejandra Ferreras Guerra",
+"ap": "Ferreras Guerra",
+"pt": "Ceuta Ya!",
+"g": "Ceuta Ya!",
+"pr": "Ceuta",
+"bio": [
+"Psicóloga."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asistencias como diputada",
+20484.0,
+"cta",
+"Cantidad oficial de 2026 para quien no está en el Gobierno ni en la Mesa. El portavoz de cada grupo cobra 27.684 €"
+]
+],
+"a": 20484.0
+}
+},
+{
+"id": "mohamed-navil-rahal-abdelkrim",
+"co": "mohamed-navil-rahal-abdelkrim",
+"n": "Mohamed Navil Rahal Abdelkrim",
+"ap": "Rahal Abdelkrim",
+"pt": "No adscritos",
+"g": "No adscritos",
+"pr": "Ceuta",
+"su": {
+"an": 1,
+"l": [
+[
+"Asistencias como diputado",
+20484.0,
+"cta",
+"Cantidad oficial de 2026 para quien no está en el Gobierno ni en la Mesa. El portavoz de cada grupo cobra 27.684 €"
+]
+],
+"a": 20484.0
+}
+},
+{
+"id": "fidda-mustafa-hossain",
+"co": "fidda-mustafa-hossain",
+"n": "Fidda Mustafa Hossain",
+"ap": "Mustafa Hossain",
+"pt": "No adscritos",
+"g": "No adscritos",
+"pr": "Ceuta",
+"su": {
+"an": 1,
+"l": [
+[
+"Asistencias como diputada",
+20484.0,
+"cta",
+"Cantidad oficial de 2026 para quien no está en el Gobierno ni en la Mesa. El portavoz de cada grupo cobra 27.684 €"
+]
+],
+"a": 20484.0
+}
+},
+{
+"id": "hikma-mohamed-mohamed",
+"co": "hikma-mohamed-mohamed",
+"n": "Hikma Mohamed Mohamed",
+"ap": "Mohamed Mohamed",
+"pt": "No adscritos",
+"g": "No adscritos",
+"pr": "Ceuta",
+"su": {
+"an": 1,
+"l": [
+[
+"Asistencias como diputada",
+20484.0,
+"cta",
+"Cantidad oficial de 2026 para quien no está en el Gobierno ni en la Mesa. El portavoz de cada grupo cobra 27.684 €"
+]
+],
+"a": 20484.0
+}
+}
+]

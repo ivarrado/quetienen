@@ -1,0 +1,33 @@
+// Asamblea de Melilla, 2023-2027. Solo hay cinco declaraciones publicadas (una, de alguien que ya se fue). Van a la página oficial del registro y no al PDF: llevan DNI, domicilio o números de cuenta.
+=Asamblea de Melilla, 2023-2027|Asamblea de Melilla||https://sede.melilla.es/sta/CarpetaPublic/doEvent?APP_CODE=STA&PAGE_CODE=PTS2_REGDIRECTIVO&EVENT_SCREEN_ID=PTS2_REGDIRECTIVO&EVENT_OBJECT=LISTATABLON&EVENT_ACTION=LISTATABLON&KEY=3223501107029349507187
+@daniel-ventura-rizo
+#2022-11-22|0|-|Casado|Gananciales|
+I v;Melilla:Melilla;2002;50;;;Primera vivienda;;103241.23
+I v;Málaga:Fuente de Piedra;2020;50;;;Segunda vivienda, pareada;;76106.67
+C Dinero en cuentas=69000
+O Dinero prestado sin intereses a un familiar para comprar una vivienda=53000
+V 2016;Toyota RAV4 híbrido (50 %)
+V 2012;Peugeot 208 (50 %)
+@pedro-maria-fernandez-anton
+#2026-07-20|0|-|Casado|Gananciales|
+I g+t;Melilla:Melilla;;100;;privativo;Plaza de aparcamiento con trastero. Valor provisional;;20000
+C Dinero en cuentas=16100
+A Fondos de inversión=36169.68
+A Plan de ahorro=6964.36
+V 2021;Mitsubishi Outlander híbrido enchufable (50 %)
+V 2023;Nissan Juke (50 %)
+@nora-hamed-abdelkader
+#2026-12-15|0|-|||
+C Dinero en cuentas=387
+A Cuenta de ahorro=5000
+V 2017;Mitsubishi
+@diego-francisco-munoz-jaen
+#2026-09-10|0|-|||
+I v;Melilla:Melilla;;100;;;;;62171.89
+C Dinero en cuentas=4793.24
+A Plan de pensiones=12897.68
+V 2013;Hyundai ix35
+V 2006;Hyundai Getz
+P Préstamo;;;51426.69
+P Préstamo;;;34822.84
+P Tarjeta de crédito;;;633.33
