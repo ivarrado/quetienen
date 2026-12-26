@@ -1,0 +1,586 @@
+// Cortes de Castilla y León, XII legislatura. Leídas a mano una a una de los PDF de cada ficha. Con «-» van a la ficha las que llevan el DNI en la firma o una matrícula.
+=Cortes de Castilla y León, XII legislatura|Castilla y León|https://www.ccyl.es/Content/documentos/transparencia/declaraciones12/|https://www.ccyl.es/Parlamento/Procuradores
+@david-beltran-martin
+#2026-05-25|0|PRC12P10084.pdf|||
+C Dinero en cuentas=6759
+V 2024;Renault Espace
+P Préstamo de la financiera de El Corte Inglés;;;1533.64
+@maria-del-carmen-iglesias-parra
+#2026-06-01~2026|0|PRC12P12023.pdf|||
+I v;Ávila:Arenas de San Pedro;;;;;Es de varios dueños y no dice qué parte tiene. No pone el valor
+I r;Ávila:Arenas de San Pedro;;;;;Es de varios dueños y no dice qué parte tiene. No pone el valor
+I l;Ávila:Arenas de San Pedro;;;;;Es de varios dueños y no dice qué parte tiene. No pone el valor
+C Dinero en cuentas=2970
+V 2021;Citroën
+V 2018;Toyota
+P Préstamo hipotecario;;;19356
+@jose-antonio-palomo-martin
+#2026-06-02|0|PRC12P11021.pdf|||
+I v;Ávila:Ávila;;100
+I v;Ávila:Ávila;;;;;Es de varios dueños y no dice qué parte tiene. No pone el valor
+C Dinero en cuentas=13860
+V 2016;Mercedes S 350
+V 2017;Renault Mégane
+P Hipoteca de la vivienda;;;86872
+P Préstamo personal;;;21440
+@pedro-jose-pascual-munoz
+#2026-04-21|0|PRC12P10007.pdf|||
+I v;Ávila:Ávila;;100
+V 2018;BMW X3
+!cuentas
+@maria-de-los-angeles-prieto-sanchez
+#2026-05-31|0|PRC12P11003.pdf|||
+I v;Madrid:Madrid;;100;;;Vivienda unifamiliar
+I v;Ávila:Zapardiel;;100;;;Vivienda unifamiliar
+I v;Ávila:Zapardiel;;100;herencia
+V 2022;Turismo
+V 2016;Turismo
+!cuentas
+@cristina-sanchidrian-blazquez
+#2026-05-26|0|PRC12P12008.pdf|||
+I v;Ávila:Ávila;;;;;Es de varios dueños y no dice qué parte tiene. No pone el valor
+I v;Ávila:Ávila;;;;;Es de varios dueños y no dice qué parte tiene. No pone el valor
+I v;Ávila:Ávila;;;;;Es de varios dueños y no dice qué parte tiene. No pone el valor
+I v;Madrid:Madrid;;;;;Es de varios dueños y no dice qué parte tiene. No pone el valor
+C Dinero en cuentas=96000
+A Ahorros=25000
+O Plan de pensiones=20000
+V 2017;Mercedes C 220
+P Préstamos hipotecarios;;;350000
+@ivan-zazo-de-la-cruz
+#2026-04-29|0|PRC12P12024.pdf|||
+I v;Salamanca:Peñaranda de Bracamonte;;100
+I v;Ávila:Ávila;;100
+C Dinero en cuentas=100103.66
+V 2011;Coche
+@marta-alegria-martinez
+#2026-04-08|0|PRC12P12003.pdf|||
+I v;Burgos:Burgos;;;;;Es de varios dueños y no dice qué parte tiene. No pone el valor
+I o;Burgos:Burgos;;;;;Es de varios dueños y no dice qué parte tiene. No pone el valor
+C Dinero en cuentas=55655.46
+@marta-pilar-arroyo-ortega
+#2026-05-05|0|PRC12P12014.pdf|||
+I v;Burgos:Burgos;;100
+I o;Burgos:Burgos;;100
+I o;Burgos:Burgos;;100
+I o;Madrid:;;100
+C Dinero en cuentas=186807.54
+V 2007;Vehículo
+P Préstamo hipotecario;;;74325.61
+@luis-briones-martinez
+#2026-04-27|0|PRC12P9042.pdf|||
+I v;Burgos:Aranda de Duero;;;;;Es de varios dueños y no dice qué parte tiene. No pone el valor
+I o;Burgos:Aranda de Duero;;;;;Es de varios dueños y no dice qué parte tiene. No pone el valor
+I o;Burgos:Aranda de Duero;;;;;Es de varios dueños y no dice qué parte tiene. No pone el valor
+I r;Burgos:Aranda de Duero;;;;;Es de varios dueños y no dice qué parte tiene. No pone el valor
+C Dinero en cuentas=280000
+V 2019;BMW X5
+V 2023;BMW 530e
+@virginia-jimenez-campano
+#2026-04-27|0|PRC12P9041.pdf|||
+I v;Burgos:Miranda de Ebro;;100
+I v;Burgos:Miranda de Ebro;;;;;Es de varios dueños y no dice qué parte tiene. No pone el valor
+C Dinero en cuentas=18971
+V 2016;Hyundai i30
+V 2026;Hyundai i30 Fastback
+P Préstamo hipotecario;;;24693.99
+P Préstamo del vehículo;;;16097.62
+@aida-estrella-paredes-garcia
+#2026-05-08|0|PRC12P12027.pdf|||
+I v;Burgos:Burgos;;;;;Es de varios dueños y no dice qué parte tiene. No pone el valor
+!cuentas
+@luis-alberto-rasero-san-martin
+#2026-06-01|0|PRC12P12015.pdf|||
+I v;Burgos:Villalba de Duero;;100
+I l;Burgos:Villalba de Duero;;;;;Es de varios dueños y no dice qué parte tiene. No pone el valor
+C Dinero en cuentas=2169.32
+A Toda la empresa Oliense Aranda=
+P Hipoteca;;;163000
+P Préstamo;;;2178.34
+P Hipoteca;;;78500
+@daniel-de-la-rosa-villahoz
+#2026-05-05|0|PRC12P12025.pdf|||
+I v;Burgos:Burgos;;;;;Es de varios dueños y no dice qué parte tiene. No pone el valor
+C Dinero en cuentas=7439.34
+V 2018;Opel Astra
+P Préstamos de Banco Santander;;;47198.67
+@maria-del-carmen-santillana-del-rio
+#2026-06-01~2026|0|PRC12P12020.pdf|||
+C Cuenta en BBVA=6189.63
+O Seguro de ahorro PIAS de BBVA=14161.05
+V 2019;Audi A3 Sedán
+@alejandro-vazquez-ramos
+#2026-05-20|0|PRC12P9006.pdf|||
+I v;Burgos:Burgos;;100
+I v;Valladolid:Tudela de Duero;;;;;Es de varios dueños y no dice qué parte tiene. No pone el valor
+C Dinero en cuentas=293436.72
+A 410 acciones de Banco Santander=4173
+O Planes de pensiones=64996
+V 2024;Renault Austral
+V 2005;Citroën C3
+P Crédito hipotecario;;;56276.15
+@maria-belen-velez-puente
+#2026-05-18|0|PRC12P12017.pdf|||
+I v;Burgos:Miranda de Ebro;;100
+C Dinero en cuentas=29656.78
+A Inversiones en Banco Santander=20901.94
+A Inversiones en Renta 4=22873.02
+O Seguro de ahorro=9600
+V 2017;Hyundai i10
+@maria-jose-alvarez-casais
+#2026-04-24|0|PRC12P12009.pdf|||
+I v;León:León;;100
+C Dinero en cuentas=55000
+A Parte de la empresa Hermanos Álvarez Casáis, es suyo el 20 %=
+V 2012;Mercedes Clase C
+V 2018;Moto Suzuki Burgman
+@elena-bollo-de-miguel
+#2026-05-20|0|https://www.ccyl.es/Organizacion/Procurador?Legislatura=12&CodigoPersona=P12011|||
+I v;León:León;;100
+I o;Cuenca:Priego;;100
+I o;Cuenca:Priego;;100
+C Dinero en cuentas=15668.96
+A Acciones de Banco Santander=223.06
+V 2004;Mercedes S 500
+V 2006;BMW 120i
+P Préstamo personal;;;4032.25
+@neftali-fernandez-barba
+#2026-06-03|0|PRC12P12013.pdf|||
+I v;León:Ponferrada;;100
+I o;León:Ponferrada;;100
+C Dinero en cuentas=183250
+V 2006;Toyota Avensis
+V 2016;Kia Sportage
+@benjamin-fernandez-martinez
+#2026-05-04|0|PRC12P12030.pdf|||
+C Dinero en cuentas=31327.85
+V 2019;Hyundai Kona
+@maria-isabel-fernandez-rodriguez
+#2026-04-25|0|https://www.ccyl.es/Organizacion/Procurador?Legislatura=12&CodigoPersona=P12029|||
+I v;León:Ponferrada;;100;;nuda propiedad
+I v;León:Ponferrada;;100;;nuda propiedad
+I v;León:Ponferrada;;100;;nuda propiedad
+I v;León:Ponferrada;;100;;nuda propiedad
+I l;Ourense:;;100;;nuda propiedad
+C Dinero en cuentas=61912.07
+V 2018;Hyundai Ioniq
+@alicia-gallego-gonzalez
+#2026-06-11|0|PRC12P11001.pdf|||
+I v;León:León;;100
+I o;León:León;;100
+I o;León:León;;100
+C Dinero en cuentas=130000
+O Fondo de pensiones=33000
+V 2004;Renault Mégane Sedán
+V 2018;BMW X1
+@antonio-jaime-mendoza-toribio
+#2026-05-20|0|PRC12P11030.pdf|||
+I v;León:Oseja de Sajambre;;50
+I o;León:Oseja de Sajambre;;50
+I o;León:Oseja de Sajambre;;50
+I v;León:Soto de Sajambre;;50
+I v;León:Soto de Sajambre;;50
+V 2005;Todoterreno
+!cuentas
+@carlos-pollan-fernandez
+#2026-06-01|0|PRC12P11022.pdf|||
+I v;León:Carbajal de la Legua;;100
+I v;León:León;;100;;nuda propiedad
+I o;León:León;;100;;nuda propiedad
+C Dinero en cuentas=49968.21
+V 2018;BMW X2
+V 1999;Moto Suzuki Burgman 250
+P Préstamo hipotecario;;;73155.35
+@rosa-maria-quintanilla-gonzalez
+#2026-06-15|0|PRC12P12016.pdf|||
+I v;Las Palmas:Vecindario
+I v;León:León;;;;;Es de varios dueños y no dice qué parte tiene. No pone el valor
+C Dinero en cuentas=2100
+V 2024;Citroën C4 eléctrico
+@mario-rivas-lopez
+#2026-04-28|0|PRC12P12028.pdf|||
+I v;León:Villablino;;;;;Es de varios dueños y no dice qué parte tiene. No pone el valor
+I v;León:Villablino;;100
+I o;León:Villablino;;100
+I r;León:Villablino;;100
+I r;León:Villablino;;100
+I r;León:Villablino;;100
+C Dinero en cuentas=177077
+V 2020;Audi Q2
+V 2010;Jeep Cherokee
+@nuria-rubio-garcia
+#2026-05-06|0|PRC12P10025.pdf|||
+I v;León:León;;100
+I o;León:León;;100
+C Dinero en cuentas=40933
+V 2024;Seat Ateca
+P Hipoteca de la vivienda;;;113354.83
+@luis-mariano-santos-reyero
+#2026-06-18|0|PRC12P9056.pdf|||
+I v;León:Cistierna;;;;;Es de varios dueños y no dice qué parte tiene. No pone el valor
+I o;León:Cistierna;;;;;Es de varios dueños y no dice qué parte tiene. No pone el valor
+I v;León:Azadinos;;;;;Es de varios dueños y no dice qué parte tiene. No pone el valor
+C Dinero en cuentas=207147.65
+V 2024;Volvo EX30
+V 2026;Lynk & Co 08
+@miguel-angel-blanco-pastor
+#2026-04-28|0|PRC12P12031.pdf|||
+I v;Palencia:Dueñas;;;;;Es de varios dueños y no dice qué parte tiene. No pone el valor
+I v;Palencia:Dueñas;;;;;Es de varios dueños y no dice qué parte tiene. No pone el valor
+I o;Palencia:Dueñas;;100
+C Dinero en cuentas=72617.22
+V 2023;Seat Ateca
+V 2015;Volkswagen Sharan
+P Préstamo hipotecario;;;36859.16
+@maria-de-las-mercedes-cofreces-martin
+#2026-06-10|0|PRC12P10035.pdf|||
+I v;Palencia:Palencia;;100
+I v;Palencia:Palencia;;100
+I v;Cantabria:Cóbreces;;100
+C Dinero en cuentas=140000
+V 2001;Volkswagen Passat
+V 2023;Mercedes GLA 180
+@cristian-delgado-alves
+#2026-05-01|0|PRC12P12033.pdf|||
+I v;Palencia:Barruelo de Santullán;;100
+I l;Palencia:Barruelo de Santullán;;100
+C Dinero en cuentas=22950.38
+A Seguro de inversión en renta variable=1740.75
+O Seguro de ahorro de Santalucía=11954.67
+V 2019;Seat Arona
+P Hipoteca;;;19922.02
+P Préstamo personal;;;26885.51
+@carlos-javier-fernandez-carriedo
+#2026-06-01~2026|0|PRC12J5004.pdf|||
+I v;Valladolid:Valladolid;;83
+I v;Valladolid:Valladolid;;50
+I r;Palencia:Monzón de Campos;;;herencia;nuda propiedad;Parte de una herencia sin repartir. No pone el valor
+I g;Valladolid:Valladolid;;100
+C Dinero en cuentas=47833
+A Fondos de inversión, acciones y participaciones=123697
+V 2012;Audi A6 (50 %)
+V 2019;Audi Q3 (50 %)
+V 2026;Volkswagen T-Roc (50 %)
+@maria-del-pilar-garcia-colmenero
+#2026-04-24|0|PRC12P12032.pdf|||
+I v;Palencia:Astudillo;;;;;Es de varios dueños y no dice qué parte tiene. No pone el valor
+I v;Palencia:Astudillo;;;;;Es de varios dueños y no dice qué parte tiene. No pone el valor
+I v;Palencia:Palencia;;;;;Es de varios dueños y no dice qué parte tiene. No pone el valor
+I l;Palencia:Astudillo;;;;;Es de varios dueños y no dice qué parte tiene. No pone el valor
+I l;Palencia:Astudillo;;;;;Es de varios dueños y no dice qué parte tiene. No pone el valor
+I r;Palencia:Astudillo;;;;;Es de varios dueños y no dice qué parte tiene. No pone el valor
+V 2018;Coche
+V 1996;Tractor
+!cuentas
+@david-hierro-santos
+#2026-06-01~2026|0|PRC12P11018.pdf|||
+C Dinero en cuentas=96840.18
+A 20 acciones de Tenet Healthcare=2806.17
+A Acciones de Petrobras=2598.64
+A Acciones de Oklo=2257.96
+A 109 acciones de Nvidia=19224.68
+A 323 acciones de Elecnor=12547.87
+V 2023;Lynk & Co 01
+@ana-reyes-san-millan-vallejo
+#2026-04-30|0|PRC12P12007.pdf|||
+I r*5;Palencia:Herrera de Pisuerga;;100;;;Cinco parcelas
+I r*2+o;Palencia:Herrera de Pisuerga;;50;;;Dos parcelas y una edificación
+I r;Palencia:Herrera de Pisuerga;;50
+I r;Palencia:Herrera de Pisuerga;;25
+C Dinero en cuentas=89447.81
+A Acciones=4408.81
+@francisco-diaz-munoz
+#2026-04-28|0|PRC12P12034.pdf|||
+C Dinero en cuentas=150000
+V 2023;Peugeot 408
+@rosa-maria-esteban-ayuso
+#2026-06-03|0|PRC12P10044.pdf|||
+I v;Salamanca:Gomecello;;100
+I l;Salamanca:Gomecello;;100
+I r;Salamanca:Gomecello;;100
+I r;Salamanca:Moriscos;;100
+I v;Salamanca:Gomecello;;;;;Es de varios dueños y no dice qué parte tiene. No pone el valor
+I r;Salamanca:Gomecello;;;;;Es de varios dueños y no dice qué parte tiene. No pone el valor
+C Dinero en cuentas=8620.9
+O Mutualidad de la Abogacía=29740.56
+V 2012;Audi Q5
+P Hipoteca;;;120000
+@alfonso-fernandez-manueco
+#2026-06-05|0|PRC12J5001.pdf|||
+I v;Salamanca:Salamanca;;100
+I v;Salamanca:Salamanca;;50
+I r;Segovia:;;4.761
+C Dinero en cuentas=168014
+V 2006;BMW 530xd (50 %)
+V 2024;Audi Q3 (50 %)
+P Hipoteca de Banco Santander;;;193869.08
+@raul-hernandez-lopez
+#2026-04-25|0|PRC12P10090.pdf|||
+I v;Salamanca:Béjar;;100
+I v;Salamanca:Béjar;;100
+I r;Salamanca:Navacarros;;100
+I v;Salamanca:Béjar;;100
+C Dinero en cuentas=25000
+V 2024;Turismo
+P Hipoteca;;;30300
+P Préstamo personal;;;47000
+@miguel-angel-luengo-becerro
+#2026-05-14|0|PRC12P12043.pdf|||
+I v;Salamanca:La Alberca;;100
+C Dinero en cuentas=9671.67
+O Fondo de pensiones=24400
+V 2025;Turismo
+V 2001;Todoterreno
+@maria-dolores-mateo-mateos
+#2026-06-02|0|PRC12P12022.pdf|||
+I v;Salamanca:Santa Marta de Tormes;;;;;Es de varios dueños y no dice qué parte tiene. No pone el valor
+C Dinero en cuentas=35409.56
+V 2021;Turismo
+P Hipoteca de la vivienda, no dice cuánto debe;2023;;
+P Préstamo del vehículo, no dice cuánto debe;2022;;
+@carlos-menendez-blanco
+#2026-06-11|0|PRC12P11019.pdf|||
+I v;Salamanca:Santa Marta de Tormes;;100
+C Dinero en cuentas=3488.73
+A Su mitad del despacho Estudio Jurídico Alonso y Menéndez=33167.37
+A Su tercio de la sociedad Gesprocyl=1823.01
+O Plan de la Mutualidad de la Abogacía=51472.91
+O Seguros de ahorro PIAS=26219.43
+V 2025;Mini John Cooper Works
+P Préstamos hipotecarios;;;163531.19
+P Préstamos personales;;;17971.72
+@noelia-merino-hernandez
+#2026-05-11|0|https://www.ccyl.es/Organizacion/Procurador?Legislatura=12&CodigoPersona=P12035|||
+I v;Salamanca:Carrascal de Barregas;;;;;Es de varios dueños y no dice qué parte tiene. No pone el valor
+I v;Salamanca:Ciudad Rodrigo;;;;;Es de varios dueños y no dice qué parte tiene. No pone el valor
+I o;Salamanca:Carrascal de Barregas;;;;;Es de varios dueños y no dice qué parte tiene. No pone el valor
+C Dinero en cuentas=20000
+V 2017;Audi Q2
+P Préstamos hipotecarios;;;67138.11
+@angel-ricardo-porras-de-la-fuente
+#2026-04-26|0|PRC12P12019.pdf|||
+I v;Salamanca:Salamanca;;100
+I o;Salamanca:Linares de Riofrío;;;;;Es de varios dueños y no dice qué parte tiene. No pone el valor
+C Dinero en cuentas=16759
+A Fondo Fidelity MSCI World=935.03
+V 2024;Moto Mitt Legrand 125
+P Préstamo hipotecario;;;229000
+P Préstamo entre particulares;;;21000
+@maria-del-carmen-sanchez-bellota
+#2026-05-26|0|PRC12P10042.pdf|||
+I v;Salamanca:Santa Marta de Tormes;;100
+I o;Salamanca:Salamanca;;100
+I v;Salamanca:;;100
+V 2000;Mercedes 320 C
+V 2017;Moto Suzuki Burgman 400
+!cuentas
+@carlos-fraile-de-benito
+#2026-05-03|0|PRC12P12026.pdf|||
+C Dinero en cuentas=15685
+A Cartera de valores=40708
+@sergio-iglesias-herrera
+#2026-03-26|0|PRC12P10054.pdf|||
+I v;Segovia:Segovia;;100
+I v;Segovia:Segovia;;100
+C Dinero en cuentas=59000
+V 2019;Toyota Corolla
+@paloma-ramirez-calle
+#2026-05-04|0|https://www.ccyl.es/Organizacion/Procurador?Legislatura=12&CodigoPersona=P12036|||
+I v;Madrid:Majadahonda;;50;;;Está en venta
+V 2009;Vehículo
+!cuentas
+@elena-rincon-iglesias
+#2026-04-29|0|PRC12P11029.pdf|||
+I v;Segovia:Palazuelos de Eresma;;100
+C Dinero en cuentas=30000
+V 2025;Vehículo
+V 2000;Vehículo
+P Préstamo del vehículo, no dice cuánto debe;;;
+@jose-luis-sanz-merino
+#2026-04-24|0|PRC12P11004.pdf|||
+I v;Segovia:Segovia;;;;;Es de varios dueños y no dice qué parte tiene. No pone el valor
+I o;Segovia:Segovia;;;;;Es de varios dueños y no dice qué parte tiene. No pone el valor
+C Dinero en cuentas=49743
+A Fondos de inversión=105573
+A Acciones=101
+V 2026;Turismo
+N Dice que está tramitando una herencia.
+@susana-suarez-villagra
+#2026-06-12|0|PRC12P11026.pdf|||
+I v;Valladolid:Zaratán;;100
+I o;Valladolid:Zaratán;;100
+I o;Valladolid:Zaratán;;100
+I v;Valladolid:Moral de la Reina;;100;;nuda propiedad
+C Dinero en cuentas=57199.3
+A 915 acciones de Inditex=51715.8
+V 2019;Mercedes GLC Coupé
+P Préstamo hipotecario;;;55961.06
+@francisco-javier-vazquez-requero
+#2026-05-04|0|PRC12P0112.pdf|||
+I v;Segovia:Segovia;;100
+I r;Segovia:Sotosalbos;;;;;Es de varios dueños y no dice qué parte tiene. No pone el valor
+C Dinero en cuentas=200000
+O Plan de pensiones=50000
+V 2022;Mercedes
+@jose-angel-cena-tutor
+#2026-04-22|0|https://www.ccyl.es/Organizacion/Procurador?Legislatura=12&CodigoPersona=P11014|||
+I v;Soria:Soria;;100
+I v;Valencia:Oliva;;100
+C Dinero en cuentas=172329.65
+V 2012;Toyota Auris
+@maria-del-rocio-lucas-navas
+#2026-06-02|0|PRC12P11005.pdf|||
+I v;Valladolid:Valladolid;;50
+C Dinero en cuentas (50 %)=92500
+V 2005;Audi (50 %)
+V 2015;Audi (50 %)
+V 2025;Mercedes (50 %)
+P Préstamo bancario (50 %);;;25000
+@carlos-martinez-minguez
+#2026-04-28|0|PRC12P6020.pdf|||
+I v;Soria:Tera;;100
+I v;Soria:Soria;;100
+I o;Soria:Soria;;100
+C Dinero en cuentas=4614.97
+V 2006;Audi A4
+P Hipoteca de Unicaja;;;70136.01
+P Préstamo de Caja Rural de Soria;;;110275.61
+@esther-perez-perez
+#2026-04-28|0|PRC12P7259.pdf|||
+I v;Soria:Soria;;;;;Es de varios dueños y no dice qué parte tiene. No pone el valor
+I v;Soria:La Póveda de Soria;;;;;Es de varios dueños y no dice qué parte tiene. No pone el valor
+I o;Soria:La Póveda de Soria;;;;;Es de varios dueños y no dice qué parte tiene. No pone el valor
+I r;Soria:La Póveda de Soria;;;;;Es de varios dueños y no dice qué parte tiene. No pone el valor
+C Dinero en cuentas=202717.07
+@victor-david-alonso-monge
+#2026-04-28|0|PRC12P12012.pdf|||
+I v;Valladolid:Valladolid;;100
+I r;Valladolid:Fombellida;;100;;nuda propiedad
+I r;Palencia:Cevico;;100;;nuda propiedad
+I v;Valladolid:Valladolid;;100
+I v;Valladolid:Valladolid;;100
+I v;Valladolid:Fombellida;;100
+C Dinero en cuentas, pone «más de 20.000 €»=20000
+A Fondos y acciones de Banco Santander e Ibercaja, pone «más de 100.000 €»=100000
+V 2020;Audi A5
+P Préstamo hipotecario, no dice cuánto debe;;;
+N No pone las cantidades exactas: dice que tiene más de 20.000 € en cuentas y más de 100.000 € en fondos y acciones. Aquí cuentan esas cifras, así que seguramente tiene más.
+@borja-del-barrio-casado
+#2026-05-12|0|PRC12P12018.pdf|||
+C Dinero en cuentas=6466.33
+A Participación en sociedades=3000
+A Participación en entidades de crédito=1281
+O Plan de jubilación=8148.35
+V 2015;Moto Triumph Bonneville T100
+P Préstamo;;;49218.78
+@ana-isabel-casado-ridruejo
+#2026-04-28|0|PRC12P12038.pdf|||
+C Dinero en cuentas=6691.61
+O Plan de pensiones de CaixaBank=35676.73
+V 2011;Peugeot 207 SW
+P Préstamo de CaixaBank;;;5755
+@jose-alberto-diaz-pico
+#2026-05-28|0|PRC12P12001.pdf|||
+I v;Valladolid:Valladolid;;100
+C Dinero en cuentas=98000
+V 2010;BMW 320
+P Hipoteca (50 %);;;98000
+@jose-maria-eiros-bouza
+#2026-05-21|0|PRC12P12006.pdf|||
+I v;Valladolid:Valladolid;;100
+I r;Lugo:Mondoñedo;;;;;Es de varios dueños y no dice qué parte tiene. No pone el valor
+V 2012;Lancia Voyager
+!cuentas
+@sergio-garcia-herrero
+#2026-05-04|0|PRC12P12037.pdf|||
+I v;Valladolid:Cabezón de Pisuerga;;50
+C Dinero en cuentas=18035
+V 2020;Renault Scénic
+V 2009;Nissan Qashqai
+P Hipoteca de la vivienda;;;157071.39
+@elisa-patricia-gomez-urban
+#2026-05-04|0|PRC12P10068.pdf|||
+C Dinero en cuentas=15209.96
+O Plan de la Mutualidad de los Procuradores=32527.37
+O Plan de pensiones de Banco Santander=12100
+@pedro-luis-gonzalez-reglero
+#2026-05-06|0|PRC12P8072.pdf|||
+O Plan de pensiones de Mutua Renault=18455.53
+V 2018;Renault Kadjar
+!cuentas
+@laura-pelegrina-cortijo
+#2026-05-07|0|PRC12P9023.pdf|||
+I v;Valladolid:Valladolid;;100
+I v;Valladolid:Valladolid;;100;;nuda propiedad
+C Dinero en cuentas=51815.46
+V 2006;Moto
+V 2015;Vehículo
+V 2022;Vehículo
+P Préstamo hipotecario;;;40489.57
+@noemi-rojo-sahagun
+#2026-05-20|0|PRC12P10083.pdf|||
+C Dinero en cuentas=1900.76
+V 2017;BMW 320
+P Préstamo bancario;;;1226.98
+@diego-vallejo-martinez
+#2026-04-24|0|PRC12P12039.pdf|||
+C Dinero en cuentas=59854
+@maria-paloma-vallejo-quevedo
+#2026-05-28|0|PRC12P9197.pdf|||
+I v;Valladolid:Valladolid;;100
+I r;Valladolid:Valoria la Buena;;100
+I r;Valladolid:Cigüeñuela y Wamba;;100
+C Dinero en cuentas=4000
+A Parte de una empresa familiar de energías renovables=
+V ;Audi Q3
+@jose-luis-barrigon-vega
+#2026-05-28|0|PRC12P12004.pdf|||
+I v;Zamora:Benavente;;50
+I g;Zamora:Benavente;;50
+C Dinero en cuentas=113156
+A Acciones y depósitos=70000
+V ;BMW 320d
+@maria-isabel-blanco-llamas
+#2026-05-25|0|PRC12P8022.pdf|||
+I v;Zamora:Zamora;;100
+I v;Madrid:Madrid;;100
+I l;Zamora:Zamora;;100
+C Dinero en cuentas=188514
+V 2009;Mercedes C 180
+@javier-garcia-martin
+#2026-04-29|0|https://www.ccyl.es/Organizacion/Procurador?Legislatura=12&CodigoPersona=P12042|||
+I v;Zamora:Zamora;;100
+C Dinero en cuentas=4345.99
+A Participación en Caja Rural de Zamora=60.11
+P Hipoteca de la vivienda, de Caja Rural de Zamora;;;110170.94
+P Préstamo de consumo de Caja Rural de Zamora;;;16916.56
+@leticia-garcia-sanchez
+#2026-04-04|0|PRC12P10076.pdf|||
+I v;Zamora:Zamora;;100
+I v;Zamora:Gema;;100
+I v;Zamora:Gema;;100
+I l;Zamora:Morales del Vino;;100
+C Dinero en cuentas=19986.08
+A Acciones=488
+V 2005;Audi A4 Avant
+P Préstamo hipotecario (50 %);;;133802.81
+@jesus-inaki-gomez-dominguez
+#2026-04-26|0|PRC12P12040.pdf|||
+I v;Zamora:Zamora;;100
+I o;Zamora:Zamora;;100
+I o;Zamora:Zamora;;100
+I v;Zamora:Zamora;;;;;Es de varios dueños y no dice qué parte tiene. No pone el valor
+I l;Zamora:Zamora;;;;;Es de varios dueños y no dice qué parte tiene. No pone el valor
+C Dinero en cuentas=25100
+A Participaciones en una sociedad limitada=110000
+V 2020;Volkswagen Touran
+P Préstamo hipotecario;;;139000
+P Préstamo hipotecario;;;103000
+P Préstamo del vehículo;;;9700
+@patricia-martin-guerra
+#2026-04-24|0|PRC12P12041.pdf|||
+C Dinero en cuentas=19473.86
+A Asesoría David=22299.42
+V 2016;Peugeot 308
+V 2025;Peugeot
+P Préstamo personal;;;29131.7

@@ -1,0 +1,1439 @@
+[
+{
+"id": "david-beltran-martin",
+"co": "P10084",
+"n": "David Beltrán Martín",
+"ap": "Beltrán Martín",
+"pt": "PP",
+"g": "Popular",
+"pr": "Ávila",
+"bio": [
+"Alcalde de El Hoyo de Pinares (Ávila)."
+],
+"su": {
+"q": "No tiene sueldo fijo de las Cortes. Cobra 220 € por cada sesión a la que va, más los kilómetros."
+}
+},
+{
+"id": "maria-del-carmen-iglesias-parra",
+"co": "P12023",
+"n": "María del Carmen Iglesias Parra",
+"ap": "del Carmen Iglesias Parra",
+"pt": "PSOE",
+"g": "Socialista",
+"pr": "Ávila",
+"bio": [
+"Portavoz socialista en la Diputación de Ávila.",
+"Concejala de Arenas de San Pedro."
+],
+"su": {
+"q": "No tiene sueldo fijo de las Cortes. Cobra 220 € por cada sesión a la que va, más los kilómetros."
+}
+},
+{
+"id": "jose-antonio-palomo-martin",
+"co": "P11021",
+"n": "José Antonio Palomo Martín",
+"ap": "Antonio Palomo Martín",
+"pt": "VOX",
+"g": "Vox",
+"pr": "Ávila",
+"bio": [
+"Ávila, 1978.",
+"Profesional del sector cárnico desde 1996.",
+"Banderillero desde 1998.",
+"Procurador en la legislatura XI."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Sueldo de procurador con dedicación exclusiva",
+81831.26,
+"cta",
+"Igual para todos los que se dedican solo a las Cortes"
+]
+],
+"a": 81831.26
+}
+},
+{
+"id": "pedro-jose-pascual-munoz",
+"co": "P10007",
+"n": "Pedro José Pascual Muñoz",
+"ap": "José Pascual Muñoz",
+"pt": "Por Ávila",
+"g": "Mixto",
+"pr": "Ávila",
+"bio": [
+"Nacido en Ávila.",
+"Médico especialista en Urgencias y Emergencias del Servicio de Salud de Castilla y León.",
+"Licenciado en Medicina y Cirugía por la Universidad de Salamanca.",
+"Máster en Dirección y Gestión Sanitaria.",
+"Procurador en las legislaturas X y XI."
+],
+"su": {
+"q": "No tiene sueldo fijo de las Cortes. Cobra 220 € por cada sesión a la que va, más los kilómetros."
+}
+},
+{
+"id": "maria-de-los-angeles-prieto-sanchez",
+"co": "P11003",
+"n": "María de los Ángeles Prieto Sánchez",
+"ap": "de los Ángeles Prieto Sánchez",
+"pt": "PP",
+"g": "Popular",
+"pr": "Ávila",
+"bio": [
+"Funcionaria."
+],
+"su": {
+"q": "No tiene sueldo fijo de las Cortes. Cobra 220 € por cada sesión a la que va, más los kilómetros."
+}
+},
+{
+"id": "cristina-sanchidrian-blazquez",
+"co": "P12008",
+"n": "Cristina Sanchidrián Blázquez",
+"ap": "Sanchidrián Blázquez",
+"pt": "PP",
+"g": "Popular",
+"pr": "Ávila",
+"bio": [
+"Funcionaria, jefa de Servicio de Movilidad y Transformación Digital en Ávila.",
+"Consejera de Movilidad y Transformación Digital desde 2026."
+],
+"su": {
+"x": "Consejera de Movilidad y Transformación Digital",
+"a": 90340.92
+}
+},
+{
+"id": "ivan-zazo-de-la-cruz",
+"co": "P12024",
+"n": "Iván Zazo de la Cruz",
+"ap": "Zazo de la Cruz",
+"pt": "PSOE",
+"g": "Socialista",
+"pr": "Ávila",
+"bio": [
+"Trabajador de Nissan."
+],
+"su": {
+"q": "No tiene sueldo fijo de las Cortes. Cobra 220 € por cada sesión a la que va, más los kilómetros."
+}
+},
+{
+"id": "marta-alegria-martinez",
+"co": "P12003",
+"n": "Marta Alegría Martínez",
+"ap": "Alegría Martínez",
+"pt": "VOX",
+"g": "Vox",
+"pr": "Burgos",
+"bio": [
+"Licenciada en Derecho por la Universidad de Burgos.",
+"Abogada con despacho propio.",
+"Concejala del Ayuntamiento de Burgos (2023-2026), encargada de Cultura y Educación en 2023 y 2024."
+],
+"su": {
+"q": "No tiene sueldo fijo de las Cortes. Cobra 220 € por cada sesión a la que va, más los kilómetros."
+}
+},
+{
+"id": "marta-pilar-arroyo-ortega",
+"co": "P12014",
+"n": "Marta Pilar Arroyo Ortega",
+"ap": "Pilar Arroyo Ortega",
+"pt": "PP",
+"g": "Popular",
+"pr": "Burgos",
+"bio": [
+"Funcionaria de la Diputación Provincial de Burgos."
+],
+"su": {
+"q": "No tiene sueldo fijo de las Cortes. Cobra 220 € por cada sesión a la que va, más los kilómetros."
+}
+},
+{
+"id": "luis-briones-martinez",
+"co": "P9042",
+"n": "Luis Briones Martínez",
+"ap": "Briones Martínez",
+"pt": "PSOE",
+"g": "Socialista",
+"pr": "Burgos",
+"bio": [
+"Abogado."
+],
+"su": {
+"q": "No tiene sueldo fijo de las Cortes. Cobra 220 € por cada sesión a la que va, más los kilómetros."
+}
+},
+{
+"id": "virginia-jimenez-campano",
+"co": "P9041",
+"n": "Virginia Jiménez Campano",
+"ap": "Jiménez Campano",
+"pt": "PSOE",
+"g": "Socialista",
+"pr": "Burgos",
+"su": {
+"an": 1,
+"l": [
+[
+"Sueldo de procurador con dedicación exclusiva",
+81831.26,
+"cta",
+"Igual para todos los que se dedican solo a las Cortes"
+]
+],
+"a": 81831.26
+}
+},
+{
+"id": "javier-martinez-lozano",
+"co": "P12045",
+"n": "Javier Martínez Lozano",
+"ap": "Martínez Lozano",
+"pt": "VOX",
+"g": "Vox",
+"pr": "Burgos",
+"su": {
+"q": "No tiene sueldo fijo de las Cortes. Cobra 220 € por cada sesión a la que va, más los kilómetros."
+}
+},
+{
+"id": "aida-estrella-paredes-garcia",
+"co": "P12027",
+"n": "Aída Estrella Paredes García",
+"ap": "Estrella Paredes García",
+"pt": "PSOE",
+"g": "Socialista",
+"pr": "Burgos",
+"su": {
+"q": "No tiene sueldo fijo de las Cortes. Cobra 220 € por cada sesión a la que va, más los kilómetros."
+}
+},
+{
+"id": "luis-alberto-rasero-san-martin",
+"co": "P12015",
+"n": "Luis Alberto Rasero San Martín",
+"ap": "Alberto Rasero San Martín",
+"pt": "PP",
+"g": "Popular",
+"pr": "Burgos",
+"bio": [
+"Responsable de logística en una empresa de transportes."
+],
+"su": {
+"q": "No tiene sueldo fijo de las Cortes. Cobra 220 € por cada sesión a la que va, más los kilómetros."
+}
+},
+{
+"id": "daniel-de-la-rosa-villahoz",
+"co": "P12025",
+"n": "Daniel de la Rosa Villahoz",
+"ap": "de la Rosa Villahoz",
+"pt": "PSOE",
+"g": "Socialista",
+"pr": "Burgos",
+"su": {
+"an": 1,
+"l": [
+[
+"Sueldo como secretario primero de las Cortes",
+81831.26,
+"cta",
+"Igual para todos los miembros de la Mesa"
+]
+],
+"a": 81831.26
+}
+},
+{
+"id": "maria-del-carmen-santillana-del-rio",
+"co": "P12020",
+"n": "María del Carmen Santillana del Río",
+"ap": "del Carmen Santillana del Río",
+"pt": "PP",
+"g": "Popular",
+"pr": "Burgos",
+"su": {
+"q": "No tiene sueldo fijo de las Cortes. Cobra 220 € por cada sesión a la que va, más los kilómetros."
+}
+},
+{
+"id": "alejandro-vazquez-ramos",
+"co": "P9006",
+"n": "Alejandro Vázquez Ramos",
+"ap": "Vázquez Ramos",
+"pt": "PP",
+"g": "Popular",
+"pr": "Burgos",
+"bio": [
+"Consejero de Sanidad de la Junta de Castilla y León."
+],
+"su": {
+"x": "Consejero de Sanidad y Bienestar Social",
+"a": 101911.2
+}
+},
+{
+"id": "maria-belen-velez-puente",
+"co": "P12017",
+"n": "María Belén Vélez Puente",
+"ap": "Belén Vélez Puente",
+"pt": "PP",
+"g": "Popular",
+"pr": "Burgos",
+"bio": [
+"Profesora de Secundaria."
+],
+"su": {
+"q": "No tiene sueldo fijo de las Cortes. Cobra 220 € por cada sesión a la que va, más los kilómetros."
+}
+},
+{
+"id": "maria-jose-alvarez-casais",
+"co": "P12009",
+"n": "María José Álvarez Casáis",
+"ap": "José Álvarez Casáis",
+"pt": "PP",
+"g": "Popular",
+"pr": "León",
+"bio": [
+"Socia de la empresa familiar Hermanos Álvarez Casáis."
+],
+"su": {
+"q": "No tiene sueldo fijo de las Cortes. Cobra 220 € por cada sesión a la que va, más los kilómetros."
+}
+},
+{
+"id": "elena-bollo-de-miguel",
+"co": "P12011",
+"n": "Elena Bollo de Miguel",
+"ap": "Bollo de Miguel",
+"pt": "PP",
+"g": "Popular",
+"pr": "León",
+"bio": [
+"Directora médica del Complejo Asistencial Universitario de León."
+],
+"su": {
+"q": "No tiene sueldo fijo de las Cortes. Cobra 220 € por cada sesión a la que va, más los kilómetros."
+}
+},
+{
+"id": "laura-dorreis-alonso",
+"co": "P12010",
+"n": "Laura Dorreis Alonso",
+"ap": "Dorreis Alonso",
+"pt": "VOX",
+"g": "Vox",
+"pr": "León",
+"su": {
+"q": "No tiene sueldo fijo de las Cortes. Cobra 220 € por cada sesión a la que va, más los kilómetros."
+}
+},
+{
+"id": "neftali-fernandez-barba",
+"co": "P12013",
+"n": "Neftalí Fernández Barba",
+"ap": "Fernández Barba",
+"pt": "PP",
+"g": "Popular",
+"pr": "León",
+"su": {
+"q": "No tiene sueldo fijo de las Cortes. Cobra 220 € por cada sesión a la que va, más los kilómetros."
+}
+},
+{
+"id": "benjamin-fernandez-martinez",
+"co": "P12030",
+"n": "Benjamín Fernández Martínez",
+"ap": "Fernández Martínez",
+"pt": "PSOE",
+"g": "Socialista",
+"pr": "León",
+"bio": [
+"Ingeniero industrial autónomo.",
+"Secretario-interventor de la Junta Vecinal de Trobajo del Camino."
+],
+"su": {
+"q": "No tiene sueldo fijo de las Cortes. Cobra 220 € por cada sesión a la que va, más los kilómetros."
+}
+},
+{
+"id": "maria-isabel-fernandez-rodriguez",
+"co": "P12029",
+"n": "María Isabel Fernández Rodríguez",
+"ap": "Isabel Fernández Rodríguez",
+"pt": "PSOE",
+"g": "Socialista",
+"pr": "León",
+"bio": [
+"Profesora en un centro de Formación Profesional."
+],
+"su": {
+"q": "No tiene sueldo fijo de las Cortes. Cobra 220 € por cada sesión a la que va, más los kilómetros."
+}
+},
+{
+"id": "alicia-gallego-gonzalez",
+"co": "P11001",
+"n": "Alicia Gallego González",
+"ap": "Gallego González",
+"pt": "UPL",
+"g": "Mixto",
+"pr": "León",
+"su": {
+"an": 1,
+"l": [
+[
+"Sueldo de procurador con dedicación exclusiva",
+81831.26,
+"cta",
+"Igual para todos los que se dedican solo a las Cortes"
+]
+],
+"a": 81831.26
+}
+},
+{
+"id": "antonio-jaime-mendoza-toribio",
+"co": "P11030",
+"n": "Antonio Jaime Mendoza Toribio",
+"ap": "Jaime Mendoza Toribio",
+"pt": "PP",
+"g": "Popular",
+"pr": "León",
+"bio": [
+"Alcalde de Oseja de Sajambre (León).",
+"Personal laboral de la Junta de Castilla y León."
+],
+"su": {
+"q": "No tiene sueldo fijo de las Cortes. Cobra 220 € por cada sesión a la que va, más los kilómetros."
+}
+},
+{
+"id": "carlos-pollan-fernandez",
+"co": "P11022",
+"n": "Carlos Pollán Fernández",
+"ap": "Pollán Fernández",
+"pt": "VOX",
+"g": "Vox",
+"pr": "León",
+"su": {
+"x": "Vicepresidente primero y consejero de Familia y Desregulación",
+"a": 86101.32
+}
+},
+{
+"id": "rosa-maria-quintanilla-gonzalez",
+"co": "P12016",
+"n": "Rosa María Quintanilla González",
+"ap": "María Quintanilla González",
+"pt": "UPL",
+"g": "Mixto",
+"pr": "León",
+"bio": [
+"Maestra, funcionaria de la Junta de Castilla y León."
+],
+"su": {
+"q": "No tiene sueldo fijo de las Cortes. Cobra 220 € por cada sesión a la que va, más los kilómetros."
+}
+},
+{
+"id": "mario-rivas-lopez",
+"co": "P12028",
+"n": "Mario Rivas López",
+"ap": "Rivas López",
+"pt": "PSOE",
+"g": "Socialista",
+"pr": "León",
+"bio": [
+"Alcalde de Villablino (León)."
+],
+"su": {
+"q": "No tiene sueldo fijo de las Cortes. Cobra 220 € por cada sesión a la que va, más los kilómetros."
+}
+},
+{
+"id": "nuria-rubio-garcia",
+"co": "P10025",
+"n": "Nuria Rubio García",
+"ap": "Rubio García",
+"pt": "PSOE",
+"g": "Socialista",
+"pr": "León",
+"su": {
+"an": 1,
+"l": [
+[
+"Sueldo como vicepresidenta segunda de las Cortes",
+81831.26,
+"cta",
+"Igual para todos los miembros de la Mesa"
+]
+],
+"a": 81831.26
+}
+},
+{
+"id": "luis-mariano-santos-reyero",
+"co": "P9056",
+"n": "Luis Mariano Santos Reyero",
+"ap": "Mariano Santos Reyero",
+"pt": "UPL",
+"g": "Mixto",
+"pr": "León",
+"su": {
+"an": 1,
+"l": [
+[
+"Sueldo de procurador con dedicación exclusiva",
+81831.26,
+"cta",
+"Igual para todos los que se dedican solo a las Cortes"
+]
+],
+"a": 81831.26
+}
+},
+{
+"id": "miguel-angel-blanco-pastor",
+"co": "P12031",
+"n": "Miguel Ángel Blanco Pastor",
+"ap": "Ángel Blanco Pastor",
+"pt": "PSOE",
+"g": "Socialista",
+"pr": "Palencia",
+"bio": [
+"Alcalde de Dueñas (Palencia)."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Sueldo de procurador con dedicación exclusiva",
+81831.26,
+"cta",
+"Igual para todos los que se dedican solo a las Cortes"
+]
+],
+"a": 81831.26
+}
+},
+{
+"id": "maria-de-las-mercedes-cofreces-martin",
+"co": "P10035",
+"n": "María de las Mercedes Cófreces Martín",
+"ap": "de las Mercedes Cófreces Martín",
+"pt": "PP",
+"g": "Popular",
+"pr": "Palencia",
+"bio": [
+"Nacida en Palencia.",
+"Ingeniera de Montes e ingeniera técnica agrícola por la Universidad de Valladolid.",
+"Funcionaria de la Diputación de Palencia desde 1989.",
+"Jefa del Servicio de Infraestructuras de la Diputación de Palencia (2009-2012).",
+"Gerente del Consorcio para la gestión turística del Canal de Castilla (2006-2012)."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Sueldo de procurador con dedicación exclusiva",
+81831.26,
+"cta",
+"Igual para todos los que se dedican solo a las Cortes"
+]
+],
+"a": 81831.26
+}
+},
+{
+"id": "cristian-delgado-alves",
+"co": "P12033",
+"n": "Cristian Delgado Alves",
+"ap": "Delgado Alves",
+"pt": "PSOE",
+"g": "Socialista",
+"pr": "Palencia",
+"bio": [
+"Alcalde de Barruelo de Santullán (Palencia)."
+],
+"su": {
+"q": "No tiene sueldo fijo de las Cortes. Cobra 220 € por cada sesión a la que va, más los kilómetros."
+}
+},
+{
+"id": "carlos-javier-fernandez-carriedo",
+"co": "J5004",
+"n": "Carlos Javier Fernández Carriedo",
+"ap": "Javier Fernández Carriedo",
+"pt": "PP",
+"g": "Popular",
+"pr": "Palencia",
+"bio": [
+"Consejero de Economía y Hacienda y portavoz de la Junta."
+],
+"su": {
+"x": "Consejero de Economía y Hacienda y portavoz",
+"a": 102350.83
+}
+},
+{
+"id": "maria-del-pilar-garcia-colmenero",
+"co": "P12032",
+"n": "María del Pilar García Colmenero",
+"ap": "del Pilar García Colmenero",
+"pt": "PSOE",
+"g": "Socialista",
+"pr": "Palencia",
+"bio": [
+"Agricultora y apicultora.",
+"Tiene casas rurales en alquiler."
+],
+"su": {
+"q": "No tiene sueldo fijo de las Cortes. Cobra 220 € por cada sesión a la que va, más los kilómetros."
+}
+},
+{
+"id": "david-hierro-santos",
+"co": "P11018",
+"n": "David Hierro Santos",
+"ap": "Hierro Santos",
+"pt": "VOX",
+"g": "Vox",
+"pr": "Palencia",
+"bio": [
+"Palencia, 1978.",
+"Licenciado en Historia por la Universidad de Valladolid.",
+"Arqueólogo y gestor de patrimonio cultural.",
+"Cofundador de una empresa de servicios jurídicos.",
+"Procurador en la legislatura XI."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Sueldo de procurador con dedicación exclusiva",
+81831.26,
+"cta",
+"Igual para todos los que se dedican solo a las Cortes"
+]
+],
+"a": 81831.26
+}
+},
+{
+"id": "ana-reyes-san-millan-vallejo",
+"co": "P12007",
+"n": "Ana Reyes San Millán Vallejo",
+"ap": "Reyes San Millán Vallejo",
+"pt": "PP",
+"g": "Popular",
+"pr": "Palencia",
+"bio": [
+"Trabaja en una empresa de ingeniería.",
+"Concejala de Herrera de Pisuerga (Palencia)."
+],
+"su": {
+"q": "No tiene sueldo fijo de las Cortes. Cobra 220 € por cada sesión a la que va, más los kilómetros."
+}
+},
+{
+"id": "francisco-diaz-munoz",
+"co": "P12034",
+"n": "Francisco Díaz Muñoz",
+"ap": "Díaz Muñoz",
+"pt": "PSOE",
+"g": "Socialista",
+"pr": "Salamanca",
+"bio": [
+"Concejal de Peñaranda de Bracamonte (Salamanca)."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Sueldo de procurador con dedicación exclusiva",
+81831.26,
+"cta",
+"Igual para todos los que se dedican solo a las Cortes"
+]
+],
+"a": 81831.26
+}
+},
+{
+"id": "rosa-maria-esteban-ayuso",
+"co": "P10044",
+"n": "Rosa María Esteban Ayuso",
+"ap": "María Esteban Ayuso",
+"pt": "PP",
+"g": "Popular",
+"pr": "Salamanca",
+"bio": [
+"Abogada con despacho propio."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Sueldo de procurador con dedicación exclusiva",
+81831.26,
+"cta",
+"Igual para todos los que se dedican solo a las Cortes"
+]
+],
+"a": 81831.26
+}
+},
+{
+"id": "alfonso-fernandez-manueco",
+"co": "J5001",
+"n": "Alfonso Fernández Mañueco",
+"ap": "Fernández Mañueco",
+"pt": "PP",
+"g": "Popular",
+"pr": "Salamanca",
+"bio": [
+"Presidente de la Junta de Castilla y León desde 2019."
+],
+"su": {
+"x": "Presidente de la Junta de Castilla y León",
+"a": 82621.56
+}
+},
+{
+"id": "raul-hernandez-lopez",
+"co": "P10090",
+"n": "Raúl Hernández López",
+"ap": "Hernández López",
+"pt": "PP",
+"g": "Popular",
+"pr": "Salamanca",
+"bio": [
+"Jefe del servicio de gestión integral de aguas."
+],
+"su": {
+"q": "No tiene sueldo fijo de las Cortes. Cobra 220 € por cada sesión a la que va, más los kilómetros."
+}
+},
+{
+"id": "miguel-angel-luengo-becerro",
+"co": "P12043",
+"n": "Miguel Ángel Luengo Becerro",
+"ap": "Ángel Luengo Becerro",
+"pt": "PSOE",
+"g": "Socialista",
+"pr": "Salamanca",
+"bio": [
+"Alcalde de La Alberca (Salamanca).",
+"Autónomo en actividades turísticas y ambientales."
+],
+"su": {
+"q": "No tiene sueldo fijo de las Cortes. Cobra 220 € por cada sesión a la que va, más los kilómetros."
+}
+},
+{
+"id": "maria-dolores-mateo-mateos",
+"co": "P12022",
+"n": "María Dolores Mateo Mateos",
+"ap": "Dolores Mateo Mateos",
+"pt": "VOX",
+"g": "Vox",
+"pr": "Salamanca",
+"bio": [
+"Segovia, 1972.",
+"Licenciada en Farmacia por la Universidad de Salamanca.",
+"Farmacéutica, con una cuarta parte de una farmacia."
+],
+"su": {
+"q": "No tiene sueldo fijo de las Cortes. Cobra 220 € por cada sesión a la que va, más los kilómetros."
+}
+},
+{
+"id": "carlos-menendez-blanco",
+"co": "P11019",
+"n": "Carlos Menéndez Blanco",
+"ap": "Menéndez Blanco",
+"pt": "VOX",
+"g": "Vox",
+"pr": "Salamanca",
+"bio": [
+"León, 1975.",
+"Licenciado en Derecho por la Universidad de Salamanca.",
+"Abogado, socio del despacho Estudio Jurídico Alonso y Menéndez.",
+"Procurador en la legislatura XI, en la que fue portavoz de Vox."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Sueldo como vicepresidente primero de las Cortes",
+81831.26,
+"cta",
+"Igual para todos los miembros de la Mesa"
+]
+],
+"a": 81831.26
+}
+},
+{
+"id": "noelia-merino-hernandez",
+"co": "P12035",
+"n": "Noelia Merino Hernández",
+"ap": "Merino Hernández",
+"pt": "PSOE",
+"g": "Socialista",
+"pr": "Salamanca",
+"bio": [
+"Abogada.",
+"Coordinadora del grupo socialista en la Diputación de Salamanca."
+],
+"su": {
+"q": "No tiene sueldo fijo de las Cortes. Cobra 220 € por cada sesión a la que va, más los kilómetros."
+}
+},
+{
+"id": "angel-ricardo-porras-de-la-fuente",
+"co": "P12019",
+"n": "Ángel Ricardo Porras de la Fuente",
+"ap": "Ricardo Porras de la Fuente",
+"pt": "PP",
+"g": "Popular",
+"pr": "Salamanca",
+"bio": [
+"Funcionario en prácticas del Ministerio de Transformación Digital y Función Pública."
+],
+"su": {
+"q": "No tiene sueldo fijo de las Cortes. Cobra 220 € por cada sesión a la que va, más los kilómetros."
+}
+},
+{
+"id": "maria-del-carmen-sanchez-bellota",
+"co": "P10042",
+"n": "María del Carmen Sánchez Bellota",
+"ap": "del Carmen Sánchez Bellota",
+"pt": "PP",
+"g": "Popular",
+"pr": "Salamanca",
+"bio": [
+"Funcionaria de la Junta de Castilla y León en la Inspección Educativa."
+],
+"su": {
+"q": "No tiene sueldo fijo de las Cortes. Cobra 220 € por cada sesión a la que va, más los kilómetros."
+}
+},
+{
+"id": "carlos-fraile-de-benito",
+"co": "P12026",
+"n": "Carlos Fraile de Benito",
+"ap": "Fraile de Benito",
+"pt": "PSOE",
+"g": "Socialista",
+"pr": "Segovia",
+"bio": [
+"Alcalde de Cuéllar (Segovia).",
+"Diputado provincial de Segovia."
+],
+"su": {
+"q": "No tiene sueldo fijo de las Cortes. Cobra 220 € por cada sesión a la que va, más los kilómetros."
+}
+},
+{
+"id": "sergio-iglesias-herrera",
+"co": "P10054",
+"n": "Sergio Iglesias Herrera",
+"ap": "Iglesias Herrera",
+"pt": "PSOE",
+"g": "Socialista",
+"pr": "Segovia",
+"su": {
+"q": "No tiene sueldo fijo de las Cortes. Cobra 220 € por cada sesión a la que va, más los kilómetros."
+}
+},
+{
+"id": "paloma-ramirez-calle",
+"co": "P12036",
+"n": "Paloma Ramírez Calle",
+"ap": "Ramírez Calle",
+"pt": "PSOE",
+"g": "Socialista",
+"pr": "Segovia",
+"bio": [
+"Abogada.",
+"Teniente de alcalde del Real Sitio de San Ildefonso (Segovia)."
+],
+"su": {
+"q": "No tiene sueldo fijo de las Cortes. Cobra 220 € por cada sesión a la que va, más los kilómetros."
+}
+},
+{
+"id": "elena-rincon-iglesias",
+"co": "P11029",
+"n": "Elena Rincón Iglesias",
+"ap": "Rincón Iglesias",
+"pt": "PP",
+"g": "Popular",
+"pr": "Segovia",
+"bio": [
+"Profesora interina de Secundaria."
+],
+"su": {
+"q": "No tiene sueldo fijo de las Cortes. Cobra 220 € por cada sesión a la que va, más los kilómetros."
+}
+},
+{
+"id": "jose-luis-sanz-merino",
+"co": "P11004",
+"n": "José Luis Sanz Merino",
+"ap": "Luis Sanz Merino",
+"pt": "PP",
+"g": "Popular",
+"pr": "Segovia",
+"bio": [
+"Fue consejero de la Junta de Castilla y León."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Sueldo de procurador con dedicación exclusiva",
+81831.26,
+"cta",
+"Igual para todos los que se dedican solo a las Cortes"
+]
+],
+"a": 81831.26
+}
+},
+{
+"id": "susana-suarez-villagra",
+"co": "P11026",
+"n": "Susana Suárez Villagrá",
+"ap": "Suárez Villagrá",
+"pt": "VOX",
+"g": "Vox",
+"pr": "Segovia",
+"bio": [
+"Técnica superior en Informática.",
+"Ha trabajado en varias multinacionales tecnológicas.",
+"Alcaldesa durante seis años y concejala durante cuatro.",
+"Procuradora en la legislatura XI."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Sueldo como secretaria tercera de las Cortes",
+81831.26,
+"cta",
+"Igual para todos los miembros de la Mesa"
+]
+],
+"a": 81831.26
+}
+},
+{
+"id": "francisco-javier-vazquez-requero",
+"co": "P0112",
+"n": "Francisco Javier Vázquez Requero",
+"ap": "Javier Vázquez Requero",
+"pt": "PP",
+"g": "Popular",
+"pr": "Segovia",
+"bio": [
+"Licenciado en Derecho por la Universidad Complutense de Madrid.",
+"Funcionario del Cuerpo Superior de la Administración de Castilla y León.",
+"Senador por Segovia (2004-2011).",
+"Presidente de la Diputación de Segovia (2011-2019).",
+"Procurador en las Cortes de Castilla y León (1995-2004 y desde 2019)."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Sueldo como presidente de las Cortes",
+81831.26,
+"cta",
+"Igual para todos los miembros de la Mesa"
+]
+],
+"a": 81831.26
+}
+},
+{
+"id": "jose-angel-cena-tutor",
+"co": "P11014",
+"n": "José Ángel Ceña Tutor",
+"ap": "Ángel Ceña Tutor",
+"pt": "Soria ¡Ya!",
+"g": "Mixto",
+"pr": "Soria",
+"bio": [
+"Soria, 1967.",
+"Licenciado en Derecho y en Historia por la Universidad de Valladolid.",
+"Funcionario de la Junta de Castilla y León desde 1992.",
+"Procurador desde 2022."
+],
+"su": {
+"q": "No tiene sueldo fijo de las Cortes. Cobra 220 € por cada sesión a la que va, más los kilómetros."
+}
+},
+{
+"id": "miguel-contreras-martinez",
+"co": "P12021",
+"n": "Miguel Contreras Martínez",
+"ap": "Contreras Martínez",
+"pt": "VOX",
+"g": "Vox",
+"pr": "Soria",
+"bio": [
+"Nacido en 1976.",
+"Agricultor autónomo.",
+"Alcalde de Villasayas."
+],
+"su": {
+"q": "No tiene sueldo fijo de las Cortes. Cobra 220 € por cada sesión a la que va, más los kilómetros."
+}
+},
+{
+"id": "maria-del-rocio-lucas-navas",
+"co": "P11005",
+"n": "María del Rocío Lucas Navas",
+"ap": "del Rocío Lucas Navas",
+"pt": "PP",
+"g": "Popular",
+"pr": "Soria",
+"bio": [
+"Natural de Villálvaro (Soria).",
+"Licenciada en Derecho por la Universidad de Valladolid.",
+"Funcionaria del Cuerpo Superior de la Administración de Castilla y León.",
+"Directora general de Recursos Humanos de la Consejería de Educación.",
+"Viceconsejera de Función Pública.",
+"Gerente del Servicio Público de Empleo de Castilla y León.",
+"Consejera de Educación de la Junta."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Sueldo como secretaria segunda de las Cortes",
+81831.26,
+"cta",
+"Igual para todos los miembros de la Mesa"
+]
+],
+"a": 81831.26
+}
+},
+{
+"id": "carlos-martinez-minguez",
+"co": "P6020",
+"n": "Carlos Martínez Mínguez",
+"ap": "Martínez Mínguez",
+"pt": "PSOE",
+"g": "Socialista",
+"pr": "Soria",
+"su": {
+"an": 1,
+"l": [
+[
+"Sueldo de procurador con dedicación exclusiva",
+81831.26,
+"cta",
+"Igual para todos los que se dedican solo a las Cortes"
+]
+],
+"a": 81831.26
+}
+},
+{
+"id": "esther-perez-perez",
+"co": "P7259",
+"n": "Esther Pérez Pérez",
+"ap": "Pérez Pérez",
+"pt": "PSOE",
+"g": "Socialista",
+"pr": "Soria",
+"bio": [
+"Trabaja en la Fundación Soria Activa.",
+"Copropietaria de una casa rural."
+],
+"su": {
+"q": "No tiene sueldo fijo de las Cortes. Cobra 220 € por cada sesión a la que va, más los kilómetros."
+}
+},
+{
+"id": "victor-david-alonso-monge",
+"co": "P12012",
+"n": "Víctor David Alonso Monge",
+"ap": "David Alonso Monge",
+"pt": "PP",
+"g": "Popular",
+"pr": "Valladolid",
+"bio": [
+"Diputado provincial de Valladolid."
+],
+"su": {
+"q": "No tiene sueldo fijo de las Cortes. Cobra 220 € por cada sesión a la que va, más los kilómetros."
+}
+},
+{
+"id": "borja-del-barrio-casado",
+"co": "P12018",
+"n": "Borja del Barrio Casado",
+"ap": "del Barrio Casado",
+"pt": "PP",
+"g": "Popular",
+"pr": "Valladolid",
+"su": {
+"q": "No tiene sueldo fijo de las Cortes. Cobra 220 € por cada sesión a la que va, más los kilómetros."
+}
+},
+{
+"id": "ana-isabel-casado-ridruejo",
+"co": "P12038",
+"n": "Ana Isabel Casado Ridruejo",
+"ap": "Isabel Casado Ridruejo",
+"pt": "PSOE",
+"g": "Socialista",
+"pr": "Valladolid",
+"bio": [
+"Empleada de la sociedad municipal de vivienda de Valladolid."
+],
+"su": {
+"q": "No tiene sueldo fijo de las Cortes. Cobra 220 € por cada sesión a la que va, más los kilómetros."
+}
+},
+{
+"id": "jose-alberto-diaz-pico",
+"co": "P12001",
+"n": "José Alberto Díaz Pico",
+"ap": "Alberto Díaz Pico",
+"pt": "VOX",
+"g": "Vox",
+"pr": "Valladolid",
+"bio": [
+"Licenciado en Derecho por la Universidad de Valladolid.",
+"Oficial del Cuerpo Jurídico Militar.",
+"Asesor jurídico de la Guardia Civil para Castilla y León (1998-2008).",
+"Jefe de servicio en el Servicio Público de Empleo de Castilla y León (2008-2011).",
+"Secretario general de la Consejería de Industria, Comercio y Empleo (2022-2024).",
+"Consejero de Cultura, Turismo y Deporte desde 2026."
+],
+"su": {
+"x": "Consejero de Cultura, Turismo y Deporte",
+"a": 82576.06
+}
+},
+{
+"id": "jose-maria-eiros-bouza",
+"co": "P12006",
+"n": "José María Eiros Bouza",
+"ap": "María Eiros Bouza",
+"pt": "PP",
+"g": "Popular",
+"pr": "Valladolid",
+"bio": [
+"Catedrático de la Facultad de Medicina de la Universidad de Valladolid."
+],
+"su": {
+"q": "No tiene sueldo fijo de las Cortes. Cobra 220 € por cada sesión a la que va, más los kilómetros."
+}
+},
+{
+"id": "sergio-garcia-herrero",
+"co": "P12037",
+"n": "Sergio García Herrero",
+"ap": "García Herrero",
+"pt": "PSOE",
+"g": "Socialista",
+"pr": "Valladolid",
+"bio": [
+"Alcalde de Cabezón de Pisuerga (Valladolid)."
+],
+"su": {
+"q": "No tiene sueldo fijo de las Cortes. Cobra 220 € por cada sesión a la que va, más los kilómetros."
+}
+},
+{
+"id": "elisa-patricia-gomez-urban",
+"co": "P10068",
+"n": "Elisa Patricia Gómez Urbán",
+"ap": "Patricia Gómez Urbán",
+"pt": "PSOE",
+"g": "Socialista",
+"pr": "Valladolid",
+"su": {
+"an": 1,
+"l": [
+[
+"Sueldo de procurador con dedicación exclusiva",
+81831.26,
+"cta",
+"Igual para todos los que se dedican solo a las Cortes"
+]
+],
+"a": 81831.26
+}
+},
+{
+"id": "pedro-luis-gonzalez-reglero",
+"co": "P8072",
+"n": "Pedro Luis González Reglero",
+"ap": "Luis González Reglero",
+"pt": "PSOE",
+"g": "Socialista",
+"pr": "Valladolid",
+"bio": [
+"Concejal de Simancas (Valladolid)."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Sueldo de procurador con dedicación exclusiva",
+81831.26,
+"cta",
+"Igual para todos los que se dedican solo a las Cortes"
+]
+],
+"a": 81831.26
+}
+},
+{
+"id": "silvia-guilarte-ayuso",
+"co": "P12044",
+"n": "Silvia Guilarte Ayuso",
+"ap": "Guilarte Ayuso",
+"pt": "VOX",
+"g": "Vox",
+"pr": "Valladolid",
+"su": {
+"q": "No tiene sueldo fijo de las Cortes. Cobra 220 € por cada sesión a la que va, más los kilómetros."
+}
+},
+{
+"id": "maria-antonia-lopez-saenz-de-santa-maria",
+"co": "P11033",
+"n": "María Antonia López Sáenz de Santa María",
+"ap": "Antonia López Sáenz de Santa María",
+"pt": "PP",
+"g": "Popular",
+"pr": "Valladolid",
+"su": {
+"q": "No tiene sueldo fijo de las Cortes. Cobra 220 € por cada sesión a la que va, más los kilómetros."
+}
+},
+{
+"id": "laura-pelegrina-cortijo",
+"co": "P9023",
+"n": "Laura Pelegrina Cortijo",
+"ap": "Pelegrina Cortijo",
+"pt": "PSOE",
+"g": "Socialista",
+"pr": "Valladolid",
+"bio": [
+"Trabaja con contrato administrativo en el Ayuntamiento de Laguna de Duero."
+],
+"su": {
+"q": "No tiene sueldo fijo de las Cortes. Cobra 220 € por cada sesión a la que va, más los kilómetros."
+}
+},
+{
+"id": "noemi-rojo-sahagun",
+"co": "P10083",
+"n": "Noemí Rojo Sahagún",
+"ap": "Rojo Sahagún",
+"pt": "PP",
+"g": "Popular",
+"pr": "Valladolid",
+"su": {
+"q": "No tiene sueldo fijo de las Cortes. Cobra 220 € por cada sesión a la que va, más los kilómetros."
+}
+},
+{
+"id": "diego-vallejo-martinez",
+"co": "P12039",
+"n": "Diego Vallejo Martínez",
+"ap": "Vallejo Martínez",
+"pt": "PSOE",
+"g": "Socialista",
+"pr": "Valladolid",
+"bio": [
+"Maestro de la Junta de Castilla y León."
+],
+"su": {
+"q": "No tiene sueldo fijo de las Cortes. Cobra 220 € por cada sesión a la que va, más los kilómetros."
+}
+},
+{
+"id": "maria-paloma-vallejo-quevedo",
+"co": "P9197",
+"n": "María Paloma Vallejo Quevedo",
+"ap": "Paloma Vallejo Quevedo",
+"pt": "PP",
+"g": "Popular",
+"pr": "Valladolid",
+"su": {
+"q": "No tiene sueldo fijo de las Cortes. Cobra 220 € por cada sesión a la que va, más los kilómetros."
+}
+},
+{
+"id": "mariano-veganzones-diez",
+"co": "P12046",
+"n": "Mariano Veganzones Díez",
+"ap": "Veganzones Díez",
+"pt": "VOX",
+"g": "Vox",
+"pr": "Valladolid",
+"bio": [
+"Licenciado en Filosofía y Letras por la Universidad de Valladolid.",
+"Jefe de Área Técnica del Consejo Económico y Social de Castilla y León.",
+"Consejero de Industria, Comercio y Empleo de la Junta (2022-2024)."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Sueldo de procurador con dedicación exclusiva",
+81831.26,
+"cta",
+"Igual para todos los que se dedican solo a las Cortes"
+]
+],
+"a": 81831.26
+}
+},
+{
+"id": "jose-luis-barrigon-vega",
+"co": "P12004",
+"n": "José Luis Barrigón Vega",
+"ap": "Luis Barrigón Vega",
+"pt": "PP",
+"g": "Popular",
+"pr": "Zamora",
+"bio": [
+"Administrador de una empresa familiar."
+],
+"su": {
+"q": "No tiene sueldo fijo de las Cortes. Cobra 220 € por cada sesión a la que va, más los kilómetros."
+}
+},
+{
+"id": "maria-isabel-blanco-llamas",
+"co": "P8022",
+"n": "María Isabel Blanco Llamas",
+"ap": "Isabel Blanco Llamas",
+"pt": "PP",
+"g": "Popular",
+"pr": "Zamora",
+"bio": [
+"Vicepresidenta segunda de la Junta de Castilla y León.",
+"Fue consejera de Familia e Igualdad de Oportunidades."
+],
+"su": {
+"x": "Vicepresidenta segunda de la Junta",
+"a": 91754.12
+}
+},
+{
+"id": "maria-luisa-calvo-enriquez",
+"co": "P11012",
+"n": "María Luisa Calvo Enríquez",
+"ap": "Luisa Calvo Enríquez",
+"pt": "VOX",
+"g": "Vox",
+"pr": "Zamora",
+"bio": [
+"Nacida en Muelas del Pan (Zamora).",
+"Profesora de Educación Especial.",
+"Procuradora en la legislatura XI."
+],
+"su": {
+"q": "No tiene sueldo fijo de las Cortes. Cobra 220 € por cada sesión a la que va, más los kilómetros."
+}
+},
+{
+"id": "javier-garcia-martin",
+"co": "P12042",
+"n": "Javier García Martín",
+"ap": "García Martín",
+"pt": "PSOE",
+"g": "Socialista",
+"pr": "Zamora",
+"bio": [
+"Profesor de Secundaria de la Junta de Castilla y León."
+],
+"su": {
+"q": "No tiene sueldo fijo de las Cortes. Cobra 220 € por cada sesión a la que va, más los kilómetros."
+}
+},
+{
+"id": "leticia-garcia-sanchez",
+"co": "P10076",
+"n": "Leticia García Sánchez",
+"ap": "García Sánchez",
+"pt": "PP",
+"g": "Popular",
+"pr": "Zamora",
+"su": {
+"an": 1,
+"l": [
+[
+"Sueldo de procurador con dedicación exclusiva",
+81831.26,
+"cta",
+"Igual para todos los que se dedican solo a las Cortes"
+]
+],
+"a": 81831.26
+}
+},
+{
+"id": "jesus-inaki-gomez-dominguez",
+"co": "P12040",
+"n": "Jesús Iñaki Gómez Domínguez",
+"ap": "Iñaki Gómez Domínguez",
+"pt": "PSOE",
+"g": "Socialista",
+"pr": "Zamora",
+"bio": [
+"Profesor de la Universidad de Salamanca.",
+"Trabajó en el Ministerio de Política Territorial."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Sueldo de procurador con dedicación exclusiva",
+81831.26,
+"cta",
+"Igual para todos los que se dedican solo a las Cortes"
+]
+],
+"a": 81831.26
+}
+},
+{
+"id": "patricia-martin-guerra",
+"co": "P12041",
+"n": "Patricia Martín Guerra",
+"ap": "Martín Guerra",
+"pt": "PSOE",
+"g": "Socialista",
+"pr": "Zamora",
+"bio": [
+"Asesora laboral, fiscal y contable."
+],
+"su": {
+"q": "No tiene sueldo fijo de las Cortes. Cobra 220 € por cada sesión a la que va, más los kilómetros."
+}
+}
+]
