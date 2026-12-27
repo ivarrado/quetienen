@@ -144,7 +144,25 @@ html{overflow-x:clip}main::before{content:"";display:block;height:var(--alto,0);
 /* portada */
 .insts{margin:24px 0 6px}
 #elige ul,.insts ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:10px}#elige .ancho{grid-column:1/-1}.insts section{margin-top:20px}.insts h3{margin:0 0 10px;font-size:17px;color:var(--mut)}
-@media (min-width:820px){#elige ul{grid-template-columns:repeat(3,1fr)}.insts{display:flex;flex-wrap:wrap;gap:0 28px}.insts section{flex:1 1 auto;min-width:0;max-width:100%}.insts ul{grid-template-columns:repeat(auto-fit,minmax(170px,1fr))}}
+.insts ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+.insts li:only-child{grid-column:1/-1}
+.insts a{height:100%;overflow-wrap:anywhere}
+@media (min-width:600px){
+ .insts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:12px}
+ .insts section{display:grid;grid-template-columns:subgrid;grid-column:span 2;grid-template-rows:auto 1fr}
+ .insts section:has(li:only-child){grid-column:span 1}
+ .insts section:has(li:nth-child(3)){grid-column:1/-1}
+ .insts h3,.insts ul{grid-column:1/-1}
+ .insts ul{grid-template-columns:subgrid;column-gap:inherit}
+}
+@media (min-width:820px){
+ #elige ul{grid-template-columns:repeat(3,1fr)}
+ .insts{grid-template-columns:repeat(5,minmax(0,1fr))}
+}
+@media (min-width:600px) and (max-width:959px){
+ .insts a{padding:24px 12px 12px}
+ .insts a b{font-size:18px}
+}
 .teaser{display:flex;align-items:center;justify-content:space-between;gap:14px;margin:22px 0 4px;padding:18px 20px;border-radius:22px;background:var(--brand);color:var(--brand-ink);text-decoration:none}.teaser b{display:block;font:700 21px/1.15 var(--h);letter-spacing:-.01em}.teaser small{display:block;margin-top:4px;font-size:14.5px}.teaser svg{width:44px;height:44px;flex:none}
 .marcas{list-style:none;margin:0;padding:0;display:grid;gap:11px}.marcas li{display:grid;grid-template-columns:108px 1fr 34px;align-items:center;gap:10px}.marcas i{height:12px;border-radius:0 4px 4px 0;background:var(--brand)}.marcas b{text-align:right;font-variant-numeric:tabular-nums}
 .it .val{font:700 17px/1.25 var(--h);margin-top:7px}.it .val.no{color:var(--mut);font-weight:600;font-size:15px}.it.solo{display:block;color:var(--mut)}h3.soc{margin:20px 0 10px}
