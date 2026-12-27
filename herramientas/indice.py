@@ -10,4 +10,6 @@ for k,f in INST:
         O.append({'k':k,'i':r['id'],'c':r['co'],'n':r['n'],'a':r['ap'],'t':r['pt'],'r':r['pr'],'f':r.get('fin',0),'m':[m.get(x) for x in('dep','inv','deu','inm','viv','veh')]+[None if k=='europa' or su.get('p') else su.get('a') or None,m.get('cat',m.get('cae')) if m.get('cat') is not None else m.get('cae'),m.get('vh')]+([m['otr']] if m.get('otr') is not None else [])})
 i=J.index('  const FAM = [['); 
 for n,v,q in re.findall(r"\['([^']+)', (\d+(?:\.\d+)?), '([^']+)'(?:, \d+)?\]",J[i:J.index('const Q = ',i)]): O.append({'k':'casareal','i':'','c':0,'n':n,'a':n.split(' ',1)[-1],'t':'Casa Real','r':q,'f':1,'m':[None]*6+[float(v)]})
+# La Comisión publica intereses, sin una cuantía patrimonial comparable.
+O.append(dict(k='comision',i='',c=335,n='Teresa Ribera Rodríguez',a='Ribera Rodríguez',t='PSOE',r='España',f=1,m=[None]*9))
 json.dump(O,open(R+'/data/indice.json','w'),ensure_ascii=False,separators=(',',':')); print(len(O),'personas',os.path.getsize(R+'/data/indice.json')//1024,'KB',{k:sum(x['k']==k for x in O) for k in {x['k'] for x in O}})
