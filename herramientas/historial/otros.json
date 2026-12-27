@@ -12754,6 +12754,314 @@
 }
 }
 ],
+"ceuta/juan-jesus-vivas-lara": [
+{
+"f": "2015-06-11",
+"t": 0,
+"u": "https://www.ceuta.es/ceuta/institucional/registro-de-intereses",
+"oi": "local",
+"o": "Asamblea de Ceuta, 2015-2019",
+"oc": "Ceuta",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1,
+"garaje": 1
+},
+"p": "Ceuta",
+"l": "Ceuta",
+"y": 1987,
+"pc": 80.0,
+"d": "pleno dominio",
+"q": "Vivienda y plaza de garaje"
+},
+{
+"t": {
+"vivienda": 2,
+"local": 2
+},
+"y": 2012,
+"pc": 33.0,
+"h": "herencia",
+"d": "pleno dominio",
+"q": "El registro oculta la ubicación. Se usa la media nacional."
+}
+],
+"val": [
+{
+"d": "Fondo de inversión",
+"v": 30000.0
+}
+],
+"otros": [],
+"veh": [
+{
+"d": "Audi A3",
+"y": 2005
+}
+],
+"pre": [],
+"dep": {
+"d": "Dos cuentas",
+"v": 13120.0
+},
+"irpf": null
+},
+"nt": "El anexo distingue los bienes exclusivos de otra persona. No se suman.",
+"m": {
+"dep": 13120.0,
+"inv": 30000.0,
+"deu": null,
+"inm": 6,
+"viv": 3,
+"veh": 1,
+"irpf": null
+}
+},
+{
+"f": "2016-03-18",
+"t": 1,
+"u": "https://www.ceuta.es/ceuta/institucional/registro-de-intereses",
+"oi": "local",
+"o": "Asamblea de Ceuta, 2015-2019",
+"oc": "Ceuta",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1,
+"garaje": 1
+},
+"p": "Ceuta",
+"l": "Ceuta",
+"y": 1987,
+"pc": 80.0,
+"d": "pleno dominio",
+"q": "Vivienda y plaza de garaje"
+},
+{
+"t": {
+"vivienda": 2,
+"local": 2
+},
+"y": 2012,
+"pc": 33.0,
+"h": "herencia",
+"d": "pleno dominio",
+"q": "El registro oculta la ubicación. Se usa la media nacional."
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Audi A3",
+"y": 2005
+}
+],
+"pre": [],
+"dep": {
+"d": "Dos cuentas",
+"v": 13120.0
+},
+"irpf": null
+},
+"nt": "Canceló el fondo en febrero de 2016. El anexo menciona un préstamo para comprar una vivienda de otra persona, sin precisar quién lo debe. No se suma.",
+"m": {
+"dep": 13120.0,
+"inv": null,
+"deu": null,
+"inm": 6,
+"viv": 3,
+"veh": 1,
+"irpf": null
+}
+},
+{
+"f": "2018-07-13",
+"t": 1,
+"u": "https://www.ceuta.es/ceuta/institucional/registro-de-intereses",
+"oi": "local",
+"o": "Asamblea de Ceuta, 2015-2019",
+"oc": "Ceuta",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1,
+"garaje": 1
+},
+"p": "Ceuta",
+"l": "Ceuta",
+"y": 1987,
+"pc": 80.0,
+"d": "pleno dominio",
+"q": "Vivienda y plaza de garaje"
+},
+{
+"t": {
+"vivienda": 2,
+"local": 1
+},
+"y": 2012,
+"pc": 33.0,
+"h": "herencia",
+"d": "pleno dominio",
+"q": "El registro oculta la ubicación. Se usa la media nacional."
+}
+],
+"val": [
+{
+"d": "Préstamo concedido",
+"v": 48000.0
+}
+],
+"otros": [],
+"veh": [
+{
+"d": "Audi A3",
+"y": 2005
+}
+],
+"pre": [],
+"dep": {
+"d": "Dos cuentas",
+"v": 13120.0
+},
+"irpf": null
+},
+"nt": "Vendió su parte de un local por 50.000 € y prestó 48.000 €. Es dinero que le deben. No hay un saldo nuevo de las cuentas. Los demás datos proceden de las declaraciones anteriores.",
+"m": {
+"dep": 13120.0,
+"inv": 48000.0,
+"deu": null,
+"inm": 5,
+"viv": 3,
+"veh": 1,
+"irpf": null
+}
+},
+{
+"f": "2019",
+"ft": "Salida de 2015 a 2019",
+"t": 2,
+"u": "https://www.ceuta.es/ceuta/institucional/registro-de-intereses",
+"oi": "local",
+"o": "Asamblea de Ceuta, 2015-2019",
+"oc": "Ceuta",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1,
+"garaje": 1
+},
+"p": "Ceuta",
+"l": "Ceuta",
+"y": 1987,
+"pc": 80.0,
+"d": "pleno dominio",
+"q": "Vivienda y plaza de garaje"
+},
+{
+"t": {
+"vivienda": 2,
+"local": 1
+},
+"y": 2012,
+"pc": 33.0,
+"h": "herencia",
+"d": "pleno dominio",
+"q": "El registro oculta la ubicación. Se usa la media nacional."
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Audi A3",
+"y": 2005
+}
+],
+"pre": [],
+"dep": {
+"d": "Dos cuentas",
+"v": 13120.0
+},
+"irpf": null
+},
+"nt": "Remite a la declaración de 2018 para los inmuebles y a la de 2015 para las cuentas y el coche. No consta si recuperó el préstamo que concedió. No figura el día de la firma.",
+"m": {
+"dep": 13120.0,
+"inv": null,
+"deu": null,
+"inm": 5,
+"viv": 3,
+"veh": 1,
+"irpf": null
+}
+},
+{
+"f": "2019",
+"ft": "Entrada de 2019 a 2023",
+"t": 0,
+"u": "https://www.ceuta.es/ceuta/institucional/registro-de-intereses",
+"oi": "local",
+"o": "Asamblea de Ceuta, 2019-2023",
+"oc": "Ceuta",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1,
+"garaje": 1
+},
+"p": "Ceuta",
+"l": "Ceuta",
+"y": 1987,
+"pc": 80.0,
+"d": "pleno dominio",
+"q": "Vivienda y plaza de garaje"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Audi A3",
+"y": 2005
+}
+],
+"pre": [
+{
+"d": "Préstamo personal",
+"p": 5000.0
+}
+],
+"dep": {
+"d": "Dos cuentas",
+"v": 4200.0
+},
+"irpf": null
+},
+"nt": "El documento no indica el día de la firma. Los enlaces de entrada y salida llevan al mismo documento de entrada.",
+"m": {
+"dep": 4200.0,
+"inv": null,
+"deu": 5000.0,
+"inm": 2,
+"viv": 1,
+"veh": 1,
+"irpf": null
+}
+}
+],
 "cataluna/eva-m-menor-cantador": [
 {
 "f": "2023-07-03",

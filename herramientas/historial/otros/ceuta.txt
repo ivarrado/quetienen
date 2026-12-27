@@ -1,0 +1,34 @@
+// Los documentos contienen datos personales. Enlazar siempre el registro.
+// Para 2019 solo consta el mandato. La salida de 2019-2023 enlaza de nuevo a la entrada.
+=Asamblea de Ceuta, 2015-2019|Ceuta||https://www.ceuta.es/ceuta/institucional/registro-de-intereses
+@ceuta/juan-jesus-vivas-lara
+#2015-06-11|0|-
+I v+g;Ceuta:Ceuta;1987;80;;pleno dominio;Vivienda y plaza de garaje
+I v*2+l*2;;2012;33;herencia;pleno dominio;El registro oculta la ubicación. Se usa la media nacional.
+C Dos cuentas=13120
+A Fondo de inversión=30000
+V 2005;Audi A3
+N El anexo distingue los bienes exclusivos de otra persona. No se suman.
+#2016-03-18|1|-
+=
+-A
+N Canceló el fondo en febrero de 2016. El anexo menciona un préstamo para comprar una vivienda de otra persona, sin precisar quién lo debe. No se suma.
+#2018-07-13|1|-
+=
+-I
+I v+g;Ceuta:Ceuta;1987;80;;pleno dominio;Vivienda y plaza de garaje
+I v*2+l;;2012;33;herencia;pleno dominio;El registro oculta la ubicación. Se usa la media nacional.
+A Préstamo concedido=48000
+N Vendió su parte de un local por 50.000 € y prestó 48.000 €. Es dinero que le deben. No hay un saldo nuevo de las cuentas. Los demás datos proceden de las declaraciones anteriores.
+#2019~Salida de 2015 a 2019|2|-
+=
+-A
+N Remite a la declaración de 2018 para los inmuebles y a la de 2015 para las cuentas y el coche. No consta si recuperó el préstamo que concedió. No figura el día de la firma.
+=Asamblea de Ceuta, 2019-2023|Ceuta||https://www.ceuta.es/ceuta/institucional/registro-de-intereses
+@ceuta/juan-jesus-vivas-lara
+#2019~Entrada de 2019 a 2023|0|-
+I v+g;Ceuta:Ceuta;1987;80;;pleno dominio;Vivienda y plaza de garaje
+C Dos cuentas=4200
+V 2005;Audi A3
+P Préstamo personal;;;5000
+N El documento no indica el día de la firma. Los enlaces de entrada y salida llevan al mismo documento de entrada.

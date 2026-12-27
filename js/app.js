@@ -177,9 +177,9 @@ const nf = new Intl.NumberFormat('es-ES', { maximumFractionDigits: 0, useGroupin
 const eur = v => v == null ? 'No declara' : nf.format(Math.round(v)) + ' €';
 const corto = v => { const a = Math.abs(v), g = v < 0 ? '−' : ''; return a >= 1e6 ? g + (a / 1e6).toLocaleString('es-ES', { maximumFractionDigits: 2 }) + ' M€' : a >= 1e4 ? g + nf.format(Math.round(a / 1e3)) + ' mil €' : g + nf.format(Math.round(a)) + ' €'; };
 const MES = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
-const fecha = f => { const [a, m, d] = f.split('-'); return `${+d} de ${MES[m - 1]} de ${a}`; };
+const fecha = f => { if (f.length === 4) return f; const [a, m, d] = f.split('-'); return `${+d} de ${MES[m - 1]} de ${a}`; };
 const dia = x => x.ft || fecha(x.f), mes = x => x.ft ? x.ft[0].toUpperCase() + x.ft.slice(1) : mesAnio(x.f);
-const mesAnio = f => { const [a, m] = f.split('-'); const s = MES[m - 1]; return s[0].toUpperCase() + s.slice(1) + ' ' + a; };
+const mesAnio = f => { if (f.length === 4) return f; const [a, m] = f.split('-'); const s = MES[m - 1]; return s[0].toUpperCase() + s.slice(1) + ' ' + a; };
 const plural = (n, u, p) => `${nf.format(n)} ${n === 1 ? u : p}`;
 const mediana = l => { const a = l.filter(x => x != null).sort((x, y) => x - y); if (!a.length) return null; const m = a.length >> 1; return a.length % 2 ? a[m] : (a[m - 1] + a[m]) / 2; };
 
