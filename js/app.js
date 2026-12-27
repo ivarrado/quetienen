@@ -12,6 +12,13 @@ const INST = [
     sueldo: 'Importe anual con 14 pagas. Incluye la indemnización para gastos y los complementos de la Mesa. No incluye posibles renuncias ni otros complementos pendientes de confirmar.',
     ns: 'Estimación para un año completo con las <a href="https://www.senado.es/web/composicionorganizacion/senadores/regimeneconomico/index.html">cuantías oficiales de 2026</a>. Incluye los gastos y, si corresponde, la Mesa. Puede variar por otros cargos o renuncias.',
     notas: `<h2>Los bienes</h2><p>El <a href="https://www.senado.es/web/composicionorganizacion/senadores/declaracionbienesactividades/index.html">registro de la XVI legislatura</a> ya enlaza declaraciones de actividades. A 26 de diciembre aún faltaban las de bienes. Cuando hay datos anteriores, la ficha indica la institución y la fecha.</p><h2>Cómo se calcula el sueldo</h2><p>El <a href="https://www.senado.es/web/composicionorganizacion/senadores/regimeneconomico/index.html">Senado</a> fija una asignación de 3.417,54 € por paga. Para gastos añade 1.046,08 € por Madrid y 2.193,50 € por las demás circunscripciones. Ambas cantidades se reciben en 14 pagas.</p><p>Sumamos los importes de los siete cargos de la <a href="https://www.senado.es/web/composicionorganizacion/organossenado/mesa/composicion/index.html">Mesa</a>. Quedan por confirmar las portavocías, las comisiones y las posibles renuncias. La cifra anual indica lo que correspondería por un año completo.</p><h2>Partidos y fotografías</h2><p>El partido y el retrato proceden de la ficha oficial de cada senador. Los grupos parlamentarios aún no figuraban en las fichas.</p>` },
+  { id: 'europa', gr: 'Unión Europea', l: 'Parlamento Europeo', n: 'Parlamento Europeo', c: 'Parlamento Europeo', an: 'desde 2024', archivo: 'data/europa-10.json', fuente: 'https://www.europarl.europa.eu', fotos: 'https://www.europarl.europa.eu/mepphoto/', cs: [90e3, 110e3, 130e3, 150e3], sinBienes: 'No hemos encontrado declaraciones de patrimonio públicas de esta legislatura. Las declaraciones de intereses privados no indican el valor total de los bienes.',
+    ficha: r => `/meps/es/${r.co}/`,
+    lead: n => `España tiene 61 escaños. El 26 de diciembre de 2026 el registro de miembros en activo recoge ${n}. Faltan dos por confirmar. El sueldo es el mismo para todos y se muestra la cifra de referencia de 2025.`,
+    hemi: 'Solo se muestran los representantes españoles confirmados, agrupados por partido. El orden es orientativo.',
+    sueldo: 'Asignación bruta de referencia de 2025 en doce mensualidades. No hemos podido verificar la cuantía de 2026. No se incluyen dietas ni reembolsos.',
+    ns: 'La <a href="https://www.europarl.europa.eu/meps/es/about/meps">asignación publicada para 2025</a> se multiplica por doce. Es una referencia para el cargo. No indica cuánto recibió esta persona. Falta confirmar 2026.',
+    notas: `<h2>Los representantes españoles</h2><p>España cuenta con <a href="https://madrid.europarl.europa.eu/es">61 escaños</a>. Hay 59 fichas españolas en el <a href="https://data.europarl.europa.eu/api/v2/meps/show-current?format=application%2Fld%2Bjson&amp;limit=1000">registro de miembros en activo</a> consultado el 26 de diciembre de 2026. No hemos podido confirmar los otros dos. Los partidos y grupos corresponden al mandato actual.</p><h2>El sueldo</h2><p>El <a href="https://www.europarl.europa.eu/meps/es/about/meps">Parlamento Europeo</a> publica una asignación de 10.255,26 € brutos al mes para 2025. Se muestra su equivalente anual hasta confirmar la cifra de 2026. Las dietas y los reembolsos se quedan fuera.</p><h2>Los bienes</h2><p>El <a href="https://www.europarl.europa.eu/at-your-service/es/transparency/appropriate-behaviour">código de conducta</a> distingue entre intereses privados y patrimonio. No hemos encontrado una relación pública de sus bienes. Los retratos se cargan desde el Parlamento. Si no están disponibles aparecen las iniciales.</p>` },
   { id: 'andalucia', gr: 'Parlamentos autonómicos', l: 'Andalucía', n: 'Parlamento de Andalucía', c: 'Parlamento andaluz', an: 'desde 2026', archivo: 'data/andalucia-13.json', fuente: 'https://www.parlamentodeandalucia.es', fotos: 'fotos/andalucia/', plano: true, catastral: true,
     lead: n => `Casas, ahorros, inversiones y préstamos que ${n} diputados andaluces han declarado al Parlamento de Andalucía desde las elecciones de mayo de 2026.`,
     hemi: 'Los diputados que ya tienen su declaración publicada. Toca un escaño para ver de quién es.',
@@ -194,7 +201,7 @@ const I = {
 };
 const ico = n => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${I[n] || I.otro}</svg>`;
 const TIPO = { vivienda: ['vivienda', 'viviendas'], garaje: ['garaje', 'garajes'], trastero: ['trastero', 'trasteros'], local: ['local, oficina o nave', 'locales, oficinas o naves'], terreno: ['terreno o finca', 'terrenos o fincas'], otro: ['otro inmueble', 'otros inmuebles'] };
-const PART = { Compromís: '#e86616', PSdeG: '#d8232a', GxF: '#669738', Independiente: '#777782', MDyC: '#1f8f8a', 'Ceuta Ya!': '#8a4fb0', CpM: '#1f9d6b', 'Somos Melilla': '#e08a1e', CHA: '#8a1538', 'Aragón Existe': '#0b8457', IU: '#e0552b', 'PSE-EE': '#d8232a', PRC: '#e08a1e', 'MÉS per Mallorca': '#7fa21a', 'Més per Menorca': '#c79a00', 'Sa Unió': '#2f8fb8', Podemos: '#6b2d8f', 'No adscritos': '#7a7a86', UPL: '#8e1f62', 'Soria ¡Ya!': '#0e8f7d', 'Por Ávila': '#d08a00', 'Geroa Bai': '#c0247a', 'Contigo Navarra': '#7a3b9a', 'Más Madrid': '#00998c', CUP: '#c9a100', Adelante: '#0f8f7a', 'Por Andalucía': '#d6246e', 'Podemos-IU': '#7a3b9a', 'Unidas por Extremadura': '#7a3b9a', Sumar: '#d6246e', Comunes: '#a02c8f', 'EH Bildu': '#7a9b16', BNG: '#5f9fd4', ERC: '#c98a00', PSOE: '#d8232a', PSC: '#d8232a', PNV: '#1c7a3e', Junts: '#12918a', CCa: '#c4a000', NC: '#5f9e1c', ASG: '#e0592a', AHI: '#3f8fbf', 'Democracia Ourensana': '#e08a1e', 'No adscrita': '#7a7a86', UPN: '#2a4b9b', PP: '#1668c7', VOX: '#4a9a1f', 'Aliança': '#0f3f73' };
+const PART = { SALF: '#775b91', Compromís: '#e86616', PSdeG: '#d8232a', GxF: '#669738', Independiente: '#777782', MDyC: '#1f8f8a', 'Ceuta Ya!': '#8a4fb0', CpM: '#1f9d6b', 'Somos Melilla': '#e08a1e', CHA: '#8a1538', 'Aragón Existe': '#0b8457', IU: '#e0552b', 'PSE-EE': '#d8232a', PRC: '#e08a1e', 'MÉS per Mallorca': '#7fa21a', 'Més per Menorca': '#c79a00', 'Sa Unió': '#2f8fb8', Podemos: '#6b2d8f', 'No adscritos': '#7a7a86', UPL: '#8e1f62', 'Soria ¡Ya!': '#0e8f7d', 'Por Ávila': '#d08a00', 'Geroa Bai': '#c0247a', 'Contigo Navarra': '#7a3b9a', 'Más Madrid': '#00998c', CUP: '#c9a100', Adelante: '#0f8f7a', 'Por Andalucía': '#d6246e', 'Podemos-IU': '#7a3b9a', 'Unidas por Extremadura': '#7a3b9a', Sumar: '#d6246e', Comunes: '#a02c8f', 'EH Bildu': '#7a9b16', BNG: '#5f9fd4', ERC: '#c98a00', PSOE: '#d8232a', PSC: '#d8232a', PNV: '#1c7a3e', Junts: '#12918a', CCa: '#c4a000', NC: '#5f9e1c', ASG: '#e0592a', AHI: '#3f8fbf', 'Democracia Ourensana': '#e08a1e', 'No adscrita': '#7a7a86', UPN: '#2a4b9b', PP: '#1668c7', VOX: '#4a9a1f', 'Aliança': '#0f3f73' };
 let ORDEN = [];
 
 let D = [], porId = new Map();
@@ -239,7 +246,7 @@ const est = { m: 'patrimonio', p: '', q: '', asc: false, n: 15 };
 function inicio() {
   const viv = r => K.sinTipo ? r.m.inm : r.m.viv, casa = D.filter(r => viv(r) > 0).length, deuda = D.filter(r => r.m.deu > 0).length, dos = D.filter(r => viv(r) > 1).length;
   pinta('inicio', K.id === 'senado' ? 'Qué tienen y qué cobran los senadores' : K.sinBienes ? 'Qué cobran los diputados' : 'Qué tienen los diputados', `
-  <h1>¿Qué ${K.id === 'senado' ? 'tienen y qué cobran' : K.sinBienes ? 'cobran' : 'tienen'} los ${K.id === 'senado' ? 'senadores' : 'diputados'}?</h1>
+  <h1>¿Qué ${K.id === 'senado' ? 'tienen y qué cobran' : K.sinBienes ? 'cobran' : 'tienen'} los ${K.id === 'senado' ? 'senadores' : K.id === 'europa' ? 'eurodiputados' : 'diputados'}?</h1>
   <p class="lead">${K.lead(D.length)}</p>
   <div class="find" role="search"><i>${ico('lupa')}</i><input id="q" type="search" placeholder="Nombre, partido o provincia" aria-label="Buscar por nombre, partido o provincia" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="sug"><div class="sug" id="sug" role="listbox" hidden></div></div>
   ${K.sinBienes ? `<p class="note" style="margin:18px 0 26px">${K.sinBienes}</p>` : `<div class="facts">${K.resumen ? `
@@ -251,7 +258,7 @@ function inicio() {
     <div class="fact"><b>${Math.round(dos / D.length * 100)} %</b><span>declara dos ${K.sinTipo ? 'inmuebles' : 'viviendas'} o más</span></div>`}
     <div class="fact"><b>${Math.round(deuda / D.length * 100)} %</b><span>está pagando una hipoteca u otro préstamo</span></div>
   </div>`}
-  <section style="margin-top:0"><h2>${K.sinBienes && !K.historia ? 'Quién gana más' : 'Quién tiene más y quién gana más'}</h2><div id="rk"></div></section>`);
+  <section style="margin-top:0"><h2>${K.id === 'europa' ? 'Asignación anual de referencia de 2025' : K.sinBienes && !K.historia ? 'Quién gana más' : 'Quién tiene más y quién gana más'}</h2><div id="rk"></div></section>`);
   buscador(); ranking();
 }
 function ranking() {
@@ -540,7 +547,7 @@ function casaReal() { // una sola página: publican pocas cifras y todas caben a
 function sueldoGen(s) { // s.l: partidas [nombre, cantidad, color, explicación] al mes; s.x: cargo de gobierno, con su sueldo al año
   if (s.q) return `<section class="sue"><div class="hd"><h2>Lo que cobra</h2></div><p class="none">${s.q}</p></section>`;
   const P = s.x ? [[s.x, s.a, 'cta', 'En todo el año']] : s.l, T = P.reduce((a, x) => a + x[1], 0);
-  return `<section class="sue"><div class="hd"><h2>Lo que cobra</h2><span class="sum">${eur(s.a)} al año</span></div>
+  return `<section class="sue"><div class="hd"><h2>${K.id === 'europa' ? 'Referencia de 2025' : 'Lo que cobra'}</h2><span class="sum">${eur(s.a)} al año</span></div>
   <div class="panel">${s.x || s.an ? '' : `<div class="l"><span>${s.np === 14 ? 'En cada una de las 14 pagas' : 'Cada mes'}</span><b>${eur(s.t)}</b></div>`}<div class="track">${P.map(([, v, c]) => `<span style="width:${v / T * 100}%;background:var(--${c})"></span>`).join('')}</div>
   <ul class="nom">${P.map(([t, v, c, q]) => `<li><i style="background:var(--${c})"></i><span><b>${esc(t)}</b><small>${q}</small></span><span class="v">${eur2(v)}</span></li>`).join('')}</ul></div>
   <p class="note">${s.x ? K.nx : K.ns}</p></section>`;
@@ -652,7 +659,7 @@ function datosAndalucia() {
 
 /* ---------- navegación ---------- */
 let prev = false, ultimo = '';
-const GR = [['Corona', 'Corona'], ['Cortes Generales', 'Cortes Generales'], ['Parlamentos autonómicos', 'Parlamento autonómico'], ['Ciudades autónomas', 'Ciudad autónoma']];
+const GR = [['Unión Europea', 'Unión Europea'], ['Corona', 'Corona'], ['Cortes Generales', 'Cortes Generales'], ['Parlamentos autonómicos', 'Parlamento autonómico'], ['Ciudades autónomas', 'Ciudad autónoma']];
 function marca(k) { // botón central con la institución que se está viendo
   $('#inst').dataset.inst = k.id; $('#inst small').textContent = (GR.find(g => g[0] === k.gr) || [, 'Estás viendo'])[1]; $('#inst b').textContent = k.l;
   $$('#elige a').forEach(a => a.dataset.inst === k.id ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current'));
