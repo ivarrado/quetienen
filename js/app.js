@@ -307,13 +307,10 @@ function buscador(L0 = D, ir = r => h('d/' + r.id), cara = av, linea = sub, nada
 
 /* ---------- hemiciclo ---------- */
 let hm = 'partido';
-function escanos(n) {
-  const F = Math.max(3, Math.round(Math.sqrt(n / 4.3))), r0 = 150, dr = 248 / (F - 1), R = [...Array(F)].map((_, i) => r0 + i * dr), tot = R.reduce((a, b) => a + b, 0); let c = R.map(r => Math.round(n * r / tot)); c[F - 1] += n - c.reduce((a, b) => a + b, 0);
-  return R.flatMap((r, i) => [...Array(c[i])].map((_, j) => { const a = Math.PI * (1 - j / (c[i] - 1)); return { x: 420 + r * Math.cos(a), y: 415 - r * Math.sin(a), a, r }; })).sort((p, q) => q.a - p.a || p.r - q.r);
-}
-function dibujo(S, col, dice, num, txt, que, P, rad) { // con plano oficial, cada uno en su asiento; sin él, repartidos en arcos
+// Solo planos con asignaciones individuales documentadas para esa legislatura.
+const planosNominales = new Set(['congreso-15', 'andalucia-13', 'cataluna-15', 'larioja-11', 'galicia-12', 'extremadura-12', 'madrid-13', 'cyl-12', 'baleares-11', 'asturias-12'].map(id => 'data/' + id + '.json'));
+function dibujo(S, col, dice, num, txt, que) {
   const t = (x, y, f, g) => `<text x="${x}" y="${y}" text-anchor="middle" font-size="${f}" font-weight="700">${num}</text><text x="${x}" y="${y + g * 1.5}" text-anchor="middle" font-size="${g}">${txt}</text>`, at = i => `style="fill:${col(S[i])}" data-id="${S[i].id}" tabindex="${i % 50 ? -1 : 0}" role="button" aria-label="${S[i].falta ? esc(S[i].n) + ', sin declaración publicada' : dice(i)}"`;
-  if (!PL) return `<svg class="hemi" viewBox="0 -8 840 448" role="group" aria-label="Escaños coloreados por ${esc(que)}">${P.map((p, i) => `<circle cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="${rad.toFixed(1)}" ${at(i)}/>`).join('')}${t(420, 386, 52, 19)}</svg>`;
   const [w, hh, rx] = PL.s, en = new Set(S.map(r => PL.d[r.co])), caja = ([x, y, g], ex) => `<rect x="${(x - w / 2).toFixed(1)}" y="${(y - hh / 2).toFixed(1)}" width="${w}" height="${hh}" rx="${rx}"${g ? ` transform="rotate(${g} ${x} ${y})"` : ''} ${ex}/>`;
   return `<svg class="hemi plano" style="max-width:${PL.v[2] > PL.v[3] * 1.2 ? 820 : 520}px" viewBox="${PL.v.join(' ')}" role="group" aria-label="Asientos coloreados por ${esc(que)}">${PL.a.map((p, i) => en.has(i) ? '' : caja(p, 'class="vac"')).join('')}${S.map((r, i) => PL.d[r.co] == null ? '' : caja(PL.a[PL.d[r.co]], at(i))).join('')}${t(...PL.t)}</svg>`;
 }
@@ -321,10 +318,16 @@ function cerca(e) { // en el móvil los asientos son pequeños: vale tocar al la
   let m = 16, c = null; $$('.hemi [data-id]').forEach(x => { const b = x.getBoundingClientRect(), d = Math.hypot(b.x + b.width / 2 - e.clientX, b.y + b.height / 2 - e.clientY); if (d < m) { m = d; c = x; } }); return c;
 }
 function hemiciclo() {
-  const L = [...D.filter(r => r.fin), ...(K.faltan || []).map(r => ({ ...r, m: {}, falta: 1 }))].sort((a, b) => ORDEN.indexOf(a.pt) - ORDEN.indexOf(b.pt)), P = escanos(L.length), med = [{ id: 'partido', t: 'Partido', i: 'part' }, ...M.filter(m => !m.solo && (!K.historia || m.id === 'sueldo'))];
-  // dentro de cada partido se ordena por la medida para que se vea el reparto
+  const L = [...D.filter(r => r.fin), ...(K.faltan || []).map(r => ({ ...r, m: {}, falta: 1 }))];
+  if (!PL) {
+    L.sort((a, b) => a.n.localeCompare(b.n, 'es'));
+    return pinta('hemiciclo', 'Hemiciclo', `<h1>El hemiciclo</h1>
+      <p class="lead">Falta confirmar dónde se sienta cada representante. Mientras tanto, puedes consultar sus fichas por orden alfabético.</p>
+      <ul class="directorio">${L.map(r => `<li>${r.falta ? esc(r.n) : `<a href="${h('d/' + r.id)}">${esc(r.n)}</a>`} · ${esc(r.pt)}</li>`).join('')}</ul>`, true);
+  }
+  const med = [{ id: 'partido', t: 'Partido', i: 'part' }, ...M.filter(m => !m.solo && (!K.historia || m.id === 'sueldo'))];
   const dib = () => {
-    const m = med.find(x => x.id === hm), S = [...L], cor = (m.id === 'sueldo' && K.cs) || m.cortes?.[K.id] || m.cortes, rad = Math.min(20, 248 / (Math.max(3, Math.round(Math.sqrt(L.length / 4.3))) - 1) * .371); if (hm !== 'partido') S.sort((a, b) => ORDEN.indexOf(a.pt) - ORDEN.indexOf(b.pt) || (m.g(b) ?? -1) - (m.g(a) ?? -1));
+    const m = med.find(x => x.id === hm), S = [...L], cor = (m.id === 'sueldo' && K.cs) || m.cortes?.[K.id] || m.cortes;
     const nivel = v => v == null ? 0 : m.u ? (v === 0 ? 0 : 1 + cor.slice(1).filter(c => v > c).length) : 1 + cor.filter(c => v >= c).length;
     const col = r => hm === 'partido' ? PART[r.pt] : `var(--r${Math.min(5, nivel(m.g(r)))})`;
     const con = hm === 'partido' ? 0 : L.filter(r => m.g(r) != null && (!m.u || m.g(r) > 0)).length;
@@ -334,9 +337,9 @@ function hemiciclo() {
     else { const c = cor; ley = [['var(--r0)', m.nada || 'No declara'], ['var(--r1)', `Menos de ${corto(c[0])}`], ...c.slice(1).map((x, i) => [`var(--r${i + 2})`, `Hasta ${corto(x)}`]), ['var(--r5)', `Más de ${corto(c.at(-1))}`]]; }
     pinta('hemiciclo', 'Hemiciclo', `<h1>El hemiciclo${K.sinBienes ? '' : ', por lo que declara'}</h1><p class="lead">${K.hemi}</p>
     <div id="hc" style="margin-top:14px">${selMedida(med, hm)}</div>
-    <div class="panel">${dibujo(S, col, i => `${esc(S[i].n)}, ${esc(S[i].pt)}${hm === 'partido' ? '' : ', ' + valor(m, m.g(S[i]))}`, hm === 'partido' ? L.length : con, hm === 'partido' ? 'escaños' : m.u ? 'declaran alguno' : m.nada ? 'lo cobran' : 'lo declaran', m.t.toLowerCase(), P, rad)}
+    <div class="panel">${dibujo(S, col, i => `${esc(S[i].n)}, ${esc(S[i].pt)}${hm === 'partido' ? '' : ', ' + valor(m, m.g(S[i]))}`, hm === 'partido' ? L.length : con, hm === 'partido' ? 'escaños' : m.u ? 'declaran alguno' : m.nada ? 'lo cobran' : 'lo declaran', m.t.toLowerCase())}
     <div class="legend">${ley.map(([c, t]) => `<span><i style="background:${c}"></i>${t}</span>`).join('')}</div></div>
-    <p class="note">${PL && K.plano !== true ? K.plano : PL ? 'Es el asiento real de cada diputado, según el plano que publica el parlamento. Los que están vacíos no tienen a nadie o son de alguien sin declaración publicada.' : 'Los escaños van de izquierda a derecha por partido y, dentro de cada partido, de más a menos. No es el asiento real de cada uno' + (K.sinplano || '') + '.'} ${que(m)}</p>`, true);
+    <p class="note">${K.plano !== true ? K.plano : 'Los asientos proceden del plano oficial. Los huecos indican plazas sin ocupante identificado.'} ${que(m)}</p>`, true);
     escuchaMedida($('#hc'), id => { hm = id; cierra(); dib(); });
     $('.hemi').onclick = e => { const c = e.target.closest('[data-id]') || cerca(e); if (c) abre(L.find(r => r.id === c.dataset.id), hm === 'partido' ? (K.historia ? medida('sueldo') : M[0]) : m, c); };
     $('.hemi').onkeydown = e => { const c = e.target.closest('[data-id]'); if (!c) return; const n = e.key === 'ArrowRight' ? c.nextElementSibling : e.key === 'ArrowLeft' ? c.previousElementSibling : null; if (n?.dataset.id) { e.preventDefault(); n.focus(); } if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); c.dispatchEvent(new MouseEvent('click', { bubbles: true })); } };
@@ -764,7 +767,7 @@ async function carga(k) {
   const L = cache[k.id] ||= await fetch(k.archivo + V).then(r => { if (!r.ok) throw r.status; return r.json(); });
   const his = await (cache.his ||= fetch('data/historial.json' + V).then(r => r.json()).catch(() => ({})));
   const planos = k.plano ? await (cache.planos ||= fetch('data/escanos.json' + V).then(r => r.json()).catch(() => ({}))) : {};
-  K = k; FUENTE = k.fuente; if (k.sinBienes) L.forEach(r => { delete r.falta; r.m ||= {}; r.docs ||= []; }); D = k.sinBienes ? L : L.filter(r => !r.falta); if (D.length < L.length) K.faltan = L.filter(r => r.falta); PL = planos[k.id] || null; porId = new Map(); ORDEN = Object.keys(PART).filter(p => D.some(r => r.pt === p)); M = TM.filter(m => k.sinBienes ? m.id === 'sueldo' || (k.historia && m.id === 'patrimonio') : k.sinTipo && m.id === 'viviendas' ? false : k.med ? k.med.includes(m.id) : !m.solo_en || m.solo_en.split(' ').includes(k.id) || k.ex?.includes(m.id)); TM.find(m => m.id === 'sueldo').nada = k.nada || 'No cobra'; TM.find(m => m.id === 'catastral').t = k.tv ? 'Valor de inmuebles' : 'Valor catastral';
+  K = k; FUENTE = k.fuente; if (k.sinBienes) L.forEach(r => { delete r.falta; r.m ||= {}; r.docs ||= []; }); D = k.sinBienes ? L : L.filter(r => !r.falta); if (D.length < L.length) K.faltan = L.filter(r => r.falta); PL = planosNominales.has(k.archivo) ? planos[k.id] : null; porId = new Map(); ORDEN = Object.keys(PART).filter(p => D.some(r => r.pt === p)); M = TM.filter(m => k.sinBienes ? m.id === 'sueldo' || (k.historia && m.id === 'patrimonio') : k.sinTipo && m.id === 'viviendas' ? false : k.med ? k.med.includes(m.id) : !m.solo_en || m.solo_en.split(' ').includes(k.id) || k.ex?.includes(m.id)); TM.find(m => m.id === 'sueldo').nada = k.nada || 'No cobra'; TM.find(m => m.id === 'catastral').t = k.tv ? 'Valor de inmuebles' : 'Valor catastral';
   D.forEach(r => { porId.set(r.id, r); r.todo ||= [...(his[k.id + '/' + r.id]?.docs || []), ...r.docs].sort((a, b) => a.f < b.f ? -1 : a.f > b.f ? 1 : 0); r.busca ||= [...plano(`${r.n} ${r.pt} ${r.pr} ${r.g}`).split(/[^a-z0-9]+/), plano(r.pr)]; const e = r.docs.filter(d => d.m && !d.h?.includes('dep') && d.m.dep != null); r.dif = e.length > 1 ? e.at(-1).m.dep - e[0].m.dep : null; });
   Object.assign(est, { p: '', q: '', n: 15 }); if (k.historia || !M.includes(medida(est.m)) || !M.some(m => m.id === est.m)) est.m = k.sinBienes && !k.historia ? 'sueldo' : 'patrimonio'; if (k.historia || (hm !== 'partido' && !M.some(m => m.id === hm))) hm = 'partido'; if (k.historia || !M.some(m => m.id === pm)) pm = k.sinBienes ? 'sueldo' : 'patrimonio';
   $$('.tabs a').forEach(a => { a.href = h(a.dataset.t === 'inicio' ? '' : a.dataset.t); a.hidden = a.dataset.t === 'inmuebles' && !!(k.resumen || k.sinBienes); }); marca(k); 
