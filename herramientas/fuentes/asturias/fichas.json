@@ -1,0 +1,1314 @@
+[
+ {
+  "id": "rafael-alonso-alonso",
+  "n": "Rafael Alonso Alonso",
+  "ap": "Alonso Alonso",
+  "co": "31663",
+  "pt": "PP",
+  "g": "Popular",
+  "pr": "Central",
+  "bio": [
+   "Escaño 61 de la XII legislatura."
+  ],
+  "su": {
+   "an": 1,
+   "a": 70987.33,
+   "l": [
+    [
+     "Asignación básica",
+     67720.66,
+     "cta",
+     "14 pagas de 4837,19 €"
+    ],
+    [
+     "Complemento por circunscripción",
+     3266.67,
+     "inv",
+     "11 mensualidades de 296,97 €"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "alba-alvarez-nunez",
+  "n": "Alba Álvarez Núñez",
+  "ap": "Álvarez Núñez",
+  "co": "31914",
+  "pt": "PSOE",
+  "g": "Socialista",
+  "pr": "Occidental",
+  "bio": [
+   "Escaño 32 de la XII legislatura."
+  ],
+  "su": {
+   "an": 1,
+   "a": 73575.96,
+   "l": [
+    [
+     "Asignación básica",
+     67720.66,
+     "cta",
+     "14 pagas de 4837,19 €"
+    ],
+    [
+     "Complemento por circunscripción",
+     5855.3,
+     "inv",
+     "11 mensualidades de 532,30 €"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "sara-concepcion-alvarez-rouco",
+  "n": "Sara Concepción Álvarez Rouco",
+  "ap": "Álvarez Rouco",
+  "co": "31805",
+  "pt": "VOX",
+  "g": "Vox",
+  "pr": "Central",
+  "bio": [
+   "Escaño 45 de la XII legislatura."
+  ],
+  "su": {
+   "an": 1,
+   "a": 70987.33,
+   "l": [
+    [
+     "Asignación básica",
+     67720.66,
+     "cta",
+     "14 pagas de 4837,19 €"
+    ],
+    [
+     "Complemento por circunscripción",
+     3266.67,
+     "inv",
+     "11 mensualidades de 296,97 €"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "adrian-barbon-rodriguez",
+  "n": "Adrián Barbón Rodríguez",
+  "ap": "Barbón Rodríguez",
+  "co": "31999",
+  "pt": "PSOE",
+  "g": "Socialista",
+  "pr": "Central",
+  "bio": [
+   "Presidente del Principado.",
+   "Escaño 21 de la XII legislatura."
+  ],
+  "su": {
+   "x": "Presidente del Principado",
+   "a": 76297.76
+  }
+ },
+ {
+  "id": "jacinto-brana-santos",
+  "n": "Jacinto Braña Santos",
+  "ap": "Braña Santos",
+  "co": "31811",
+  "pt": "PSOE",
+  "g": "Socialista",
+  "pr": "Central",
+  "bio": [
+   "Escaño 72 de la XII legislatura."
+  ],
+  "su": {
+   "an": 1,
+   "a": 70987.33,
+   "l": [
+    [
+     "Asignación básica",
+     67720.66,
+     "cta",
+     "14 pagas de 4837,19 €"
+    ],
+    [
+     "Complemento por circunscripción",
+     3266.67,
+     "inv",
+     "11 mensualidades de 296,97 €"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "sandra-maria-camino-rodriguez",
+  "n": "Sandra María Camino Rodríguez",
+  "ap": "Camino Rodríguez",
+  "co": "31682",
+  "pt": "PP",
+  "g": "Popular",
+  "pr": "Central",
+  "bio": [
+   "Escaño 59 de la XII legislatura."
+  ],
+  "su": {
+   "an": 1,
+   "a": 70987.33,
+   "l": [
+    [
+     "Asignación básica",
+     67720.66,
+     "cta",
+     "14 pagas de 4837,19 €"
+    ],
+    [
+     "Complemento por circunscripción",
+     3266.67,
+     "inv",
+     "11 mensualidades de 296,97 €"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "delia-campomanes-isidoro",
+  "n": "Delia Campomanes Isidoro",
+  "ap": "Campomanes Isidoro",
+  "co": "31982",
+  "pt": "Convocatoria por Asturias",
+  "g": "Convocatoria por Asturias",
+  "pr": "Central",
+  "bio": [
+   "Secretaria primera.",
+   "Escaño 3 de la XII legislatura."
+  ],
+  "su": {
+   "an": 1,
+   "a": 80318.19,
+   "l": [
+    [
+     "Asignación básica",
+     77051.52,
+     "cta",
+     "14 pagas de 5503,68 €"
+    ],
+    [
+     "Complemento por circunscripción",
+     3266.67,
+     "inv",
+     "11 mensualidades de 296,97 €"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "maria-dolores-carcedo-garcia",
+  "n": "María Dolores Carcedo García",
+  "ap": "Carcedo García",
+  "co": "31998",
+  "pt": "PSOE",
+  "g": "Socialista",
+  "pr": "Central",
+  "bio": [
+   "Portavoz titular.",
+   "Escaño 36 de la XII legislatura."
+  ],
+  "su": {
+   "an": 1,
+   "a": 80318.19,
+   "l": [
+    [
+     "Asignación básica",
+     77051.52,
+     "cta",
+     "14 pagas de 5503,68 €"
+    ],
+    [
+     "Complemento por circunscripción",
+     3266.67,
+     "inv",
+     "11 mensualidades de 296,97 €"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "gonzalo-centeno-martin",
+  "n": "Gonzalo Centeno Martín",
+  "ap": "Centeno Martín",
+  "co": "31856",
+  "pt": "VOX",
+  "g": "Vox",
+  "pr": "Central",
+  "bio": [
+   "Escaño 44 de la XII legislatura."
+  ],
+  "su": {
+   "an": 1,
+   "a": 70987.33,
+   "l": [
+    [
+     "Asignación básica",
+     67720.66,
+     "cta",
+     "14 pagas de 4837,19 €"
+    ],
+    [
+     "Complemento por circunscripción",
+     3266.67,
+     "inv",
+     "11 mensualidades de 296,97 €"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "manuel-cifuentes-corujo",
+  "n": "Manuel Cifuentes Corujo",
+  "ap": "Cifuentes Corujo",
+  "co": "31819",
+  "pt": "PP",
+  "g": "Popular",
+  "pr": "Central",
+  "bio": [
+   "Escaño 60 de la XII legislatura."
+  ],
+  "su": {
+   "an": 1,
+   "a": 70987.33,
+   "l": [
+    [
+     "Asignación básica",
+     67720.66,
+     "cta",
+     "14 pagas de 4837,19 €"
+    ],
+    [
+     "Complemento por circunscripción",
+     3266.67,
+     "inv",
+     "11 mensualidades de 296,97 €"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "juan-manuel-cofino-gonzalez",
+  "n": "Juan Manuel Cofiño González",
+  "ap": "Cofiño González",
+  "co": "31751",
+  "pt": "PSOE",
+  "g": "Socialista",
+  "pr": "Central",
+  "bio": [
+   "Presidente de la Junta General.",
+   "Escaño 1 de la XII legislatura."
+  ],
+  "su": {
+   "an": 1,
+   "a": 85802.83,
+   "l": [
+    [
+     "Asignación básica",
+     82536.16,
+     "cta",
+     "14 pagas de 5895,44 €"
+    ],
+    [
+     "Complemento por circunscripción",
+     3266.67,
+     "inv",
+     "11 mensualidades de 296,97 €"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "jose-luis-costillas-gutierrez",
+  "n": "José Luis Costillas Gutiérrez",
+  "ap": "Costillas Gutiérrez",
+  "co": "31680",
+  "pt": "PP",
+  "g": "Popular",
+  "pr": "Central",
+  "bio": [
+   "Escaño 43 de la XII legislatura."
+  ],
+  "su": {
+   "an": 1,
+   "a": 70987.33,
+   "l": [
+    [
+     "Asignación básica",
+     67720.66,
+     "cta",
+     "14 pagas de 4837,19 €"
+    ],
+    [
+     "Complemento por circunscripción",
+     3266.67,
+     "inv",
+     "11 mensualidades de 296,97 €"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "jose-agustin-cuervas-mons-garcia-braga",
+  "n": "José Agustín Cuervas-Mons García-Braga",
+  "ap": "Cuervas-Mons García-Braga",
+  "co": "31665",
+  "pt": "PP",
+  "g": "Popular",
+  "pr": "Central",
+  "bio": [
+   "Vicepresidente segundo.",
+   "Escaño 6 de la XII legislatura."
+  ],
+  "su": {
+   "an": 1,
+   "a": 80318.19,
+   "l": [
+    [
+     "Asignación básica",
+     77051.52,
+     "cta",
+     "14 pagas de 5503,68 €"
+    ],
+    [
+     "Complemento por circunscripción",
+     3266.67,
+     "inv",
+     "11 mensualidades de 296,97 €"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "pedro-de-rueda-gallardo",
+  "n": "Pedro de Rueda Gallardo",
+  "ap": "de Rueda Gallardo",
+  "co": "31821",
+  "pt": "PP",
+  "g": "Popular",
+  "pr": "Central",
+  "bio": [
+   "Escaño 40 de la XII legislatura."
+  ],
+  "su": {
+   "an": 1,
+   "a": 70987.33,
+   "l": [
+    [
+     "Asignación básica",
+     67720.66,
+     "cta",
+     "14 pagas de 4837,19 €"
+    ],
+    [
+     "Complemento por circunscripción",
+     3266.67,
+     "inv",
+     "11 mensualidades de 296,97 €"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "jose-manuel-felgueres-abad",
+  "n": "José Manuel Felgueres Abad",
+  "ap": "Felgueres Abad",
+  "co": "31809",
+  "pt": "PP",
+  "g": "Popular",
+  "pr": "Oriental",
+  "bio": [
+   "Escaño 37 de la XII legislatura."
+  ],
+  "su": {
+   "an": 1,
+   "a": 73575.96,
+   "l": [
+    [
+     "Asignación básica",
+     67720.66,
+     "cta",
+     "14 pagas de 4837,19 €"
+    ],
+    [
+     "Complemento por circunscripción",
+     5855.3,
+     "inv",
+     "11 mensualidades de 532,30 €"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "susana-fernandez-arias",
+  "n": "Susana Fernández Arias",
+  "ap": "Fernández Arias",
+  "co": "31903",
+  "pt": "PP",
+  "g": "Popular",
+  "pr": "Central",
+  "bio": [
+   "Escaño 42 de la XII legislatura."
+  ],
+  "su": {
+   "an": 1,
+   "a": 70987.33,
+   "l": [
+    [
+     "Asignación básica",
+     67720.66,
+     "cta",
+     "14 pagas de 4837,19 €"
+    ],
+    [
+     "Complemento por circunscripción",
+     3266.67,
+     "inv",
+     "11 mensualidades de 296,97 €"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "maria-celia-fernandez-fernandez",
+  "n": "María Celia Fernández Fernández",
+  "ap": "Fernández Fernández",
+  "co": "31891",
+  "pt": "PSOE",
+  "g": "Socialista",
+  "pr": "Central",
+  "bio": [
+   "Vicepresidenta primera.",
+   "Escaño 2 de la XII legislatura."
+  ],
+  "su": {
+   "an": 1,
+   "a": 80318.19,
+   "l": [
+    [
+     "Asignación básica",
+     77051.52,
+     "cta",
+     "14 pagas de 5503,68 €"
+    ],
+    [
+     "Complemento por circunscripción",
+     3266.67,
+     "inv",
+     "11 mensualidades de 296,97 €"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "lidia-fernandez-fernandez",
+  "n": "Lidia Fernández Fernández",
+  "ap": "Fernández Fernández",
+  "co": "31949",
+  "pt": "PSOE",
+  "g": "Socialista",
+  "pr": "Occidental",
+  "bio": [
+   "Escaño 33 de la XII legislatura."
+  ],
+  "su": {
+   "an": 1,
+   "a": 73575.96,
+   "l": [
+    [
+     "Asignación básica",
+     67720.66,
+     "cta",
+     "14 pagas de 4837,19 €"
+    ],
+    [
+     "Complemento por circunscripción",
+     5855.3,
+     "inv",
+     "11 mensualidades de 532,30 €"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "luis-ramon-fernandez-huerga",
+  "n": "Luis Ramón Fernández Huerga",
+  "ap": "Fernández Huerga",
+  "co": "31904",
+  "pt": "PSOE",
+  "g": "Socialista",
+  "pr": "Central",
+  "bio": [
+   "Primer portavoz suplente.",
+   "Escaño 35 de la XII legislatura."
+  ],
+  "su": {
+   "an": 1,
+   "a": 76599.09,
+   "l": [
+    [
+     "Asignación básica",
+     73332.42,
+     "cta",
+     "14 pagas de 5238,03 €"
+    ],
+    [
+     "Complemento por circunscripción",
+     3266.67,
+     "inv",
+     "11 mensualidades de 296,97 €"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "maria-del-pilar-fernandez-pardo",
+  "n": "María del Pilar Fernández Pardo",
+  "ap": "Fernández Pardo",
+  "co": "31907",
+  "pt": "PP",
+  "g": "Popular",
+  "pr": "Central",
+  "bio": [
+   "Secretaria segunda.",
+   "Escaño 7 de la XII legislatura."
+  ],
+  "su": {
+   "an": 1,
+   "a": 77327.79,
+   "l": [
+    [
+     "Asignación básica",
+     74061.12,
+     "cta",
+     "14 pagas de 5290,08 €"
+    ],
+    [
+     "Complemento por circunscripción",
+     3266.67,
+     "inv",
+     "11 mensualidades de 296,97 €"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "ricardo-fernandez-rodriguez",
+  "n": "Ricardo Fernández Rodríguez",
+  "ap": "Fernández Rodríguez",
+  "co": "31806",
+  "pt": "PSOE",
+  "g": "Socialista",
+  "pr": "Central",
+  "bio": [
+   "Escaño 71 de la XII legislatura."
+  ],
+  "su": {
+   "an": 1,
+   "a": 70987.33,
+   "l": [
+    [
+     "Asignación básica",
+     67720.66,
+     "cta",
+     "14 pagas de 4837,19 €"
+    ],
+    [
+     "Complemento por circunscripción",
+     3266.67,
+     "inv",
+     "11 mensualidades de 296,97 €"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "maria-esther-freile-fernandez",
+  "n": "María Esther Freile Fernández",
+  "ap": "Freile Fernández",
+  "co": "31943",
+  "pt": "PSOE",
+  "g": "Socialista",
+  "pr": "Oriental",
+  "bio": [
+   "Escaño 51 de la XII legislatura."
+  ],
+  "su": {
+   "an": 1,
+   "a": 73575.96,
+   "l": [
+    [
+     "Asignación básica",
+     67720.66,
+     "cta",
+     "14 pagas de 4837,19 €"
+    ],
+    [
+     "Complemento por circunscripción",
+     5855.3,
+     "inv",
+     "11 mensualidades de 532,30 €"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "maria-gloria-garcia-fernandez",
+  "n": "María Gloria García Fernández",
+  "ap": "García Fernández",
+  "co": "31854",
+  "pt": "PP",
+  "g": "Popular",
+  "pr": "Central",
+  "bio": [
+   "Escaño 25 de la XII legislatura."
+  ],
+  "su": {
+   "an": 1,
+   "a": 70987.33,
+   "l": [
+    [
+     "Asignación básica",
+     67720.66,
+     "cta",
+     "14 pagas de 4837,19 €"
+    ],
+    [
+     "Complemento por circunscripción",
+     3266.67,
+     "inv",
+     "11 mensualidades de 296,97 €"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "jose-ramon-garcia-gonzalez",
+  "n": "José Ramón García González",
+  "ap": "García González",
+  "co": "31823",
+  "pt": "PSOE",
+  "g": "Socialista",
+  "pr": "Central",
+  "bio": [
+   "Escaño 57 de la XII legislatura."
+  ],
+  "su": {
+   "an": 1,
+   "a": 70987.33,
+   "l": [
+    [
+     "Asignación básica",
+     67720.66,
+     "cta",
+     "14 pagas de 4837,19 €"
+    ],
+    [
+     "Complemento por circunscripción",
+     3266.67,
+     "inv",
+     "11 mensualidades de 296,97 €"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "ana-isabel-gonzalez-cachero",
+  "n": "Ana Isabel González Cachero",
+  "ap": "González Cachero",
+  "co": "31858",
+  "pt": "PSOE",
+  "g": "Socialista",
+  "pr": "Central",
+  "bio": [
+   "Escaño 52 de la XII legislatura."
+  ],
+  "su": {
+   "an": 1,
+   "a": 70987.33,
+   "l": [
+    [
+     "Asignación básica",
+     67720.66,
+     "cta",
+     "14 pagas de 4837,19 €"
+    ],
+    [
+     "Complemento por circunscripción",
+     3266.67,
+     "inv",
+     "11 mensualidades de 296,97 €"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "nuria-gonzalez-nuevo-vazquez",
+  "n": "Nuria González-Nuevo Vázquez",
+  "ap": "González-Nuevo Vázquez",
+  "co": "31993",
+  "pt": "PP",
+  "g": "Popular",
+  "pr": "Central",
+  "bio": [
+   "Escaño 38 de la XII legislatura."
+  ],
+  "su": {
+   "an": 1,
+   "a": 70987.33,
+   "l": [
+    [
+     "Asignación básica",
+     67720.66,
+     "cta",
+     "14 pagas de 4837,19 €"
+    ],
+    [
+     "Complemento por circunscripción",
+     3266.67,
+     "inv",
+     "11 mensualidades de 296,97 €"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "javier-gonzalez-vegas",
+  "n": "Javier González Vegas",
+  "ap": "González Vegas",
+  "co": "31952",
+  "pt": "Convocatoria por Asturias",
+  "g": "Convocatoria por Asturias",
+  "pr": "Central",
+  "bio": [
+   "Portavoz titular.",
+   "Escaño 30 de la XII legislatura."
+  ],
+  "su": {
+   "an": 1,
+   "a": 80318.19,
+   "l": [
+    [
+     "Asignación básica",
+     77051.52,
+     "cta",
+     "14 pagas de 5503,68 €"
+    ],
+    [
+     "Complemento por circunscripción",
+     3266.67,
+     "inv",
+     "11 mensualidades de 296,97 €"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "javier-jove-sandoval",
+  "n": "Javier Jové Sandoval",
+  "ap": "Jové Sandoval",
+  "co": "31660",
+  "pt": "VOX",
+  "g": "Vox",
+  "pr": "Central",
+  "bio": [
+   "Primer portavoz suplente.",
+   "Escaño 46 de la XII legislatura."
+  ],
+  "su": {
+   "an": 1,
+   "a": 76599.09,
+   "l": [
+    [
+     "Asignación básica",
+     73332.42,
+     "cta",
+     "14 pagas de 5238,03 €"
+    ],
+    [
+     "Complemento por circunscripción",
+     3266.67,
+     "inv",
+     "11 mensualidades de 296,97 €"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "jimena-llamedo-gonzalez",
+  "n": "Jimena Llamedo González",
+  "ap": "Llamedo González",
+  "co": "31945",
+  "pt": "PSOE",
+  "g": "Socialista",
+  "pr": "Oriental",
+  "bio": [
+   "Vicepresidenta del Principado.",
+   "Escaño 20 de la XII legislatura."
+  ],
+  "su": {
+   "x": "Vicepresidenta del Principado",
+   "a": 76297.76
+  }
+ },
+ {
+  "id": "carolina-lopez-fernandez",
+  "n": "Carolina López Fernández",
+  "ap": "López Fernández",
+  "co": "31689",
+  "pt": "VOX",
+  "g": "Vox",
+  "pr": "Central",
+  "bio": [
+   "Portavoz titular.",
+   "Escaño 47 de la XII legislatura."
+  ],
+  "su": {
+   "an": 1,
+   "a": 80318.19,
+   "l": [
+    [
+     "Asignación básica",
+     77051.52,
+     "cta",
+     "14 pagas de 5503,68 €"
+    ],
+    [
+     "Complemento por circunscripción",
+     3266.67,
+     "inv",
+     "11 mensualidades de 296,97 €"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "noelia-macias-mariano",
+  "n": "Noelia Macías Mariano",
+  "ap": "Macías Mariano",
+  "co": "32003",
+  "pt": "PSOE",
+  "g": "Socialista",
+  "pr": "Central",
+  "bio": [
+   "Escaño 34 de la XII legislatura."
+  ],
+  "su": {
+   "an": 1,
+   "a": 70987.33,
+   "l": [
+    [
+     "Asignación básica",
+     67720.66,
+     "cta",
+     "14 pagas de 4837,19 €"
+    ],
+    [
+     "Complemento por circunscripción",
+     3266.67,
+     "inv",
+     "11 mensualidades de 296,97 €"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "marcelino-marcos-lindez",
+  "n": "Marcelino Marcos Líndez",
+  "ap": "Marcos Líndez",
+  "co": "31675",
+  "pt": "PSOE",
+  "g": "Socialista",
+  "pr": "Occidental",
+  "bio": [
+   "Consejero del Principado.",
+   "Escaño 12 de la XII legislatura."
+  ],
+  "su": {
+   "x": "Consejero del Principado",
+   "a": 76297.76
+  }
+ },
+ {
+  "id": "salvador-mendez-mendez",
+  "n": "Salvador Méndez Méndez",
+  "ap": "Méndez Méndez",
+  "co": "31882",
+  "pt": "PP",
+  "g": "Popular",
+  "pr": "Occidental",
+  "bio": [
+   "Escaño 39 de la XII legislatura."
+  ],
+  "su": {
+   "an": 1,
+   "a": 73575.96,
+   "l": [
+    [
+     "Asignación básica",
+     67720.66,
+     "cta",
+     "14 pagas de 4837,19 €"
+    ],
+    [
+     "Complemento por circunscripción",
+     5855.3,
+     "inv",
+     "11 mensualidades de 532,30 €"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "angel-ricardo-morales-fuentecilla",
+  "n": "Ángel Ricardo Morales Fuentecilla",
+  "ap": "Morales Fuentecilla",
+  "co": "31978",
+  "pt": "PSOE",
+  "g": "Socialista",
+  "pr": "Oriental",
+  "bio": [
+   "Escaño 55 de la XII legislatura."
+  ],
+  "su": {
+   "an": 1,
+   "a": 73575.96,
+   "l": [
+    [
+     "Asignación básica",
+     67720.66,
+     "cta",
+     "14 pagas de 4837,19 €"
+    ],
+    [
+     "Complemento por circunscripción",
+     5855.3,
+     "inv",
+     "11 mensualidades de 532,30 €"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "beatriz-polledo-enriquez",
+  "n": "Beatriz Polledo Enríquez",
+  "ap": "Polledo Enríquez",
+  "co": "31947",
+  "pt": "PP",
+  "g": "Popular",
+  "pr": "Central",
+  "bio": [
+   "Escaño 24 de la XII legislatura."
+  ],
+  "su": {
+   "an": 1,
+   "a": 70987.33,
+   "l": [
+    [
+     "Asignación básica",
+     67720.66,
+     "cta",
+     "14 pagas de 4837,19 €"
+    ],
+    [
+     "Complemento por circunscripción",
+     3266.67,
+     "inv",
+     "11 mensualidades de 296,97 €"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "ana-isabel-puerto-prado",
+  "n": "Ana Isabel Puerto Prado",
+  "ap": "Puerto Prado",
+  "co": "31814",
+  "pt": "PSOE",
+  "g": "Socialista",
+  "pr": "Central",
+  "bio": [
+   "Escaño 54 de la XII legislatura."
+  ],
+  "su": {
+   "an": 1,
+   "a": 70987.33,
+   "l": [
+    [
+     "Asignación básica",
+     67720.66,
+     "cta",
+     "14 pagas de 4837,19 €"
+    ],
+    [
+     "Complemento por circunscripción",
+     3266.67,
+     "inv",
+     "11 mensualidades de 296,97 €"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "adrian-pumares-suarez",
+  "n": "Adrián Pumares Suárez",
+  "ap": "Pumares Suárez",
+  "co": "31933",
+  "pt": "Foro Asturias",
+  "g": "Mixto",
+  "pr": "Central",
+  "bio": [
+   "Portavoz titular.",
+   "Escaño 70 de la XII legislatura."
+  ],
+  "su": {
+   "an": 1,
+   "a": 80318.19,
+   "l": [
+    [
+     "Asignación básica",
+     77051.52,
+     "cta",
+     "14 pagas de 5503,68 €"
+    ],
+    [
+     "Complemento por circunscripción",
+     3266.67,
+     "inv",
+     "11 mensualidades de 296,97 €"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "alvaro-queipo-somoano",
+  "n": "Álvaro Queipo Somoano",
+  "ap": "Queipo Somoano",
+  "co": "31915",
+  "pt": "PP",
+  "g": "Popular",
+  "pr": "Occidental",
+  "bio": [
+   "Portavoz titular.",
+   "Escaño 22 de la XII legislatura."
+  ],
+  "su": {
+   "an": 1,
+   "a": 82906.82,
+   "l": [
+    [
+     "Asignación básica",
+     77051.52,
+     "cta",
+     "14 pagas de 5503,68 €"
+    ],
+    [
+     "Complemento por circunscripción",
+     5855.3,
+     "inv",
+     "11 mensualidades de 532,30 €"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "monica-ronderos-garcia",
+  "n": "Mónica Ronderos García",
+  "ap": "Ronderos García",
+  "co": "31929",
+  "pt": "PSOE",
+  "g": "Socialista",
+  "pr": "Central",
+  "bio": [
+   "Escaño 56 de la XII legislatura."
+  ],
+  "su": {
+   "an": 1,
+   "a": 70987.33,
+   "l": [
+    [
+     "Asignación básica",
+     67720.66,
+     "cta",
+     "14 pagas de 4837,19 €"
+    ],
+    [
+     "Complemento por circunscripción",
+     3266.67,
+     "inv",
+     "11 mensualidades de 296,97 €"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "andres-david-ruiz-riestra",
+  "n": "Andrés David Ruiz Riestra",
+  "ap": "Ruiz Riestra",
+  "co": "31955",
+  "pt": "PP",
+  "g": "Popular",
+  "pr": "Central",
+  "bio": [
+   "Escaño 41 de la XII legislatura."
+  ],
+  "su": {
+   "an": 1,
+   "a": 70987.33,
+   "l": [
+    [
+     "Asignación básica",
+     67720.66,
+     "cta",
+     "14 pagas de 4837,19 €"
+    ],
+    [
+     "Complemento por circunscripción",
+     3266.67,
+     "inv",
+     "11 mensualidades de 296,97 €"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "salome-sanchez-hernandez",
+  "n": "Salomé Sánchez Hernández",
+  "ap": "Sánchez Hernández",
+  "co": "31950",
+  "pt": "PP",
+  "g": "Popular",
+  "pr": "Occidental",
+  "bio": [
+   "Escaño 26 de la XII legislatura."
+  ],
+  "su": {
+   "an": 1,
+   "a": 73575.96,
+   "l": [
+    [
+     "Asignación básica",
+     67720.66,
+     "cta",
+     "14 pagas de 4837,19 €"
+    ],
+    [
+     "Complemento por circunscripción",
+     5855.3,
+     "inv",
+     "11 mensualidades de 532,30 €"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "rene-suarez-fernandez",
+  "n": "René Suárez Fernández",
+  "ap": "Suárez Fernández",
+  "co": "31684",
+  "pt": "PSOE",
+  "g": "Socialista",
+  "pr": "Central",
+  "bio": [
+   "Escaño 53 de la XII legislatura."
+  ],
+  "su": {
+   "an": 1,
+   "a": 70987.33,
+   "l": [
+    [
+     "Asignación básica",
+     67720.66,
+     "cta",
+     "14 pagas de 4837,19 €"
+    ],
+    [
+     "Complemento por circunscripción",
+     3266.67,
+     "inv",
+     "11 mensualidades de 296,97 €"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "covadonga-tome-nestal",
+  "n": "Covadonga Tomé Nestal",
+  "ap": "Tomé Nestal",
+  "co": "31940",
+  "pt": "Mixto",
+  "g": "Mixto",
+  "pr": "Central",
+  "bio": [
+   "Portavoz suplente.",
+   "Escaño 68 de la XII legislatura."
+  ],
+  "su": {
+   "an": 1,
+   "a": 76599.09,
+   "l": [
+    [
+     "Asignación básica",
+     73332.42,
+     "cta",
+     "14 pagas de 5238,03 €"
+    ],
+    [
+     "Complemento por circunscripción",
+     3266.67,
+     "inv",
+     "11 mensualidades de 296,97 €"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "luis-miguel-venta-cueli",
+  "n": "Luis Miguel Venta Cueli",
+  "ap": "Venta Cueli",
+  "co": "31979",
+  "pt": "PP",
+  "g": "Popular",
+  "pr": "Oriental",
+  "bio": [
+   "Primer portavoz suplente.",
+   "Escaño 23 de la XII legislatura."
+  ],
+  "su": {
+   "an": 1,
+   "a": 79187.72,
+   "l": [
+    [
+     "Asignación básica",
+     73332.42,
+     "cta",
+     "14 pagas de 5238,03 €"
+    ],
+    [
+     "Complemento por circunscripción",
+     5855.3,
+     "inv",
+     "11 mensualidades de 532,30 €"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "ovidio-zapico-gonzalez",
+  "n": "Ovidio Zapico González",
+  "ap": "Zapico González",
+  "co": "31926",
+  "pt": "Convocatoria por Asturias",
+  "g": "Convocatoria por Asturias",
+  "pr": "Central",
+  "bio": [
+   "Consejero del Principado.",
+   "Escaño 18 de la XII legislatura."
+  ],
+  "su": {
+   "x": "Consejero del Principado",
+   "a": 76297.76
+  }
+ }
+]
