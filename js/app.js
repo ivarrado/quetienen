@@ -137,6 +137,12 @@ const INST = [
     sueldo: 'Lo que cobra al año antes de impuestos por su cargo, con 14 pagas. Son las cantidades de 2024, las últimas que ha publicado el Parlamento.',
     ns: 'Es la cantidad oficial de 2024 para ese cargo, la última que ha <a href="https://www.legebiltzarra.eus/portal/es/web/eusko-legebiltzarra/transparencia/informacion-activa" target="_blank" rel="noopener">publicado el Parlamento</a>, antes de impuestos. Si es funcionario puede cobrar además la antigüedad, pero el Parlamento no dice quién.',
     notas: `<h2>Los bienes</h2><p>El Parlamento Vasco no publica las declaraciones de bienes de sus parlamentarios. Solo publica las de actividades: qué otros trabajos y cargos tienen. Cuando las publique, se añadirán aquí.</p><h2>Los sueldos</h2><p>El Parlamento publica cuánto cobra cada cargo. La última tabla es de 2024, así que ahora cobrarán algo más. El sueldo del lehendakari es de 2026 y lo paga el Gobierno Vasco.</p><ul><li>Presidenta del Parlamento: 113.836,24 € al año.</li><li>Mesa y portavoces: 96.879,44 € al año.</li><li>Los demás: 82.306,42 € al año.</li></ul>` },
+  { id: 'valencia', gr: 'Parlamentos autonómicos', l: 'Comunidad Valenciana', n: 'Cortes Valencianas', c: 'Cortes Valencianas', art: 'las', an: 'desde 2023', archivo: 'data/valencia-11.json', fuente: 'https://www.cortsvalencianes.es', fotos: 'fotos/valencia/', web: true, directorio: true, sinBienes: 'Estamos revisando las declaraciones y los sueldos. Aún no hay cifras verificadas en esta ficha.',
+    ficha: r => r.url,
+    lead: n => `Los ${n} diputados de la XI legislatura. Consulta su ficha o busca su asiento en el hemiciclo.`,
+    plano: 'El <a href="https://www.cortsvalencianes.es/es/composicion/organos/pleno">plano oficial</a> permite situar a 98 de los 99 diputados. Falta confirmar el asiento de <a href="#/valencia/d/luis-peris-vigo">Luis Peris Vigo</a>. Los círculos sin color incluyen puestos del Gobierno.',
+    hemi: 'Toca un asiento para ver a quién corresponde. La Mesa está en el centro, abajo.',
+    notas: `<h2>Los diputados</h2><p>Los nombres, grupos, provincias y fotografías proceden del <a href="https://www.cortsvalencianes.es/es/composicion/diputados">directorio oficial</a>. Los asientos se han comprobado en el plano del Pleno, incluida la Mesa y la presidencia del Gobierno valenciano.</p><h2>Bienes y sueldos</h2><p>La revisión está en curso. Las fichas enlazan con las Cortes Valencianas.</p>` },
   { id: 'asturias', gr: 'Parlamentos autonómicos', l: 'Asturias', n: 'Junta General del Principado de Asturias', c: 'Junta General', art: 'la', an: 'desde 2023', archivo: 'data/asturias-12.json', fuente: 'https://www.jgpa.es', fotos: 'fotos/asturias/', historia: true, web: true, cs: [71e3, 74e3, 77e3, 81e3], sinBienes: 'La Junta publica las declaraciones en el registro de intereses de cada ficha. La revisión está en curso. Solo figuran en la clasificación patrimonial las personas con datos disponibles.',
     ficha: r => `/diputados-y-diputadas?p_p_id=jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&p_r_p_2113237475_diputadoId=${r.co}&_jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k_display=diputado`,
     lead: n => `Los ${n} diputados de la XII legislatura, sus escaños y las retribuciones de 2026.`,
@@ -254,6 +260,13 @@ const est = { m: 'patrimonio', p: '', q: '', asc: false, n: 15 };
 
 /* ---------- inicio: buscador y rankings ---------- */
 function inicio() {
+  if (K.directorio) {
+    pinta('inicio', K.n, `<h1>${K.n}</h1><p class="lead">${K.lead(D.length)}</p>
+  <div class="find" role="search"><i>${ico('lupa')}</i><input id="q" type="search" placeholder="Nombre, partido o provincia" aria-label="Buscar por nombre, partido o provincia" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="sug"><div class="sug" id="sug" role="listbox" hidden></div></div>
+    <a class="btn" href="${h('hemiciclo')}">Ver el hemiciclo</a><p class="note">${K.sinBienes}</p>
+    <ul class="directorio">${D.map(r => `<li><a href="${h('d/'+r.id)}">${av(r)} ${esc(r.n)}</a> · ${esc(r.pt)}</li>`).join('')}</ul>`);
+    buscador(); return;
+  }
   const viv = r => K.sinTipo ? r.m.inm : r.m.viv, casa = D.filter(r => viv(r) > 0).length, deuda = D.filter(r => r.m.deu > 0).length, dos = D.filter(r => viv(r) > 1).length;
   pinta('inicio', K.id === 'senado' ? 'Qué tienen y qué cobran los senadores' : K.historia ? 'Qué tienen y qué cobran los diputados' : K.sinBienes ? 'Qué cobran los diputados' : 'Qué tienen los diputados', `
   <h1>¿Qué ${K.historia ? 'tienen y qué cobran' : K.sinBienes ? 'cobran' : 'tienen'} los ${K.id === 'senado' ? 'senadores' : K.id === 'europa' ? 'eurodiputados' : 'diputados'}?</h1>
@@ -308,7 +321,7 @@ function buscador(L0 = D, ir = r => h('d/' + r.id), cara = av, linea = sub, nada
 /* ---------- hemiciclo ---------- */
 let hm = 'partido';
 // Solo planos con asignaciones individuales documentadas para esa legislatura.
-const planosNominales = new Set(['congreso-15', 'andalucia-13', 'cataluna-15', 'larioja-11', 'galicia-12', 'extremadura-12', 'madrid-13', 'cyl-12', 'baleares-11', 'asturias-12'].map(id => 'data/' + id + '.json'));
+const planosNominales = new Set(['valencia-11', 'congreso-15', 'andalucia-13', 'cataluna-15', 'larioja-11', 'galicia-12', 'extremadura-12', 'madrid-13', 'cyl-12', 'baleares-11', 'asturias-12'].map(id => 'data/' + id + '.json'));
 function dibujo(S, col, dice, num, txt, que) {
   const t = (x, y, f, g) => `<text x="${x}" y="${y}" text-anchor="middle" font-size="${f}" font-weight="700">${num}</text><text x="${x}" y="${y + g * 1.5}" text-anchor="middle" font-size="${g}">${txt}</text>`, at = i => `style="fill:${col(S[i])}" data-id="${S[i].id}" tabindex="${i % 50 ? -1 : 0}" role="button" aria-label="${S[i].falta ? esc(S[i].n) + ', sin declaración publicada' : dice(i)}"`;
   const [w, hh, rx] = PL.s, en = new Set(S.map(r => PL.d[r.co])), caja = ([x, y, g], ex) => `<rect x="${(x - w / 2).toFixed(1)}" y="${(y - hh / 2).toFixed(1)}" width="${w}" height="${hh}" rx="${rx}"${g ? ` transform="rotate(${g} ${x} ${y})"` : ''} ${ex}/>`;
@@ -325,7 +338,7 @@ function hemiciclo() {
       <p class="lead">Falta confirmar dónde se sienta cada representante. Mientras tanto, puedes consultar sus fichas por orden alfabético.</p>
       <ul class="directorio">${L.map(r => `<li>${r.falta ? esc(r.n) : `<a href="${h('d/' + r.id)}">${esc(r.n)}</a>`} · ${esc(r.pt)}</li>`).join('')}</ul>`, true);
   }
-  const med = [{ id: 'partido', t: 'Partido', i: 'part' }, ...M.filter(m => !m.solo && (!K.historia || m.id === 'sueldo'))];
+  const med = [{ id: 'partido', t: 'Partido', i: 'part' }, ...M.filter(m => !K.directorio && !m.solo && (!K.historia || m.id === 'sueldo'))];
   const dib = () => {
     const m = med.find(x => x.id === hm), S = [...L], cor = (m.id === 'sueldo' && K.cs) || m.cortes?.[K.id] || m.cortes;
     const nivel = v => v == null ? 0 : m.u ? (v === 0 ? 0 : 1 + cor.slice(1).filter(c => v > c).length) : 1 + cor.filter(c => v >= c).length;
@@ -337,7 +350,7 @@ function hemiciclo() {
     else { const c = cor; ley = [['var(--r0)', m.nada || 'No declara'], ['var(--r1)', `Menos de ${corto(c[0])}`], ...c.slice(1).map((x, i) => [`var(--r${i + 2})`, `Hasta ${corto(x)}`]), ['var(--r5)', `Más de ${corto(c.at(-1))}`]]; }
     pinta('hemiciclo', 'Hemiciclo', `<h1>El hemiciclo${K.sinBienes ? '' : ', por lo que declara'}</h1><p class="lead">${K.hemi}</p>
     <div id="hc" style="margin-top:14px">${selMedida(med, hm)}</div>
-    <div class="panel">${dibujo(S, col, i => `${esc(S[i].n)}, ${esc(S[i].pt)}${hm === 'partido' ? '' : ', ' + valor(m, m.g(S[i]))}`, hm === 'partido' ? L.length : con, hm === 'partido' ? 'escaños' : m.u ? 'declaran alguno' : m.nada ? 'lo cobran' : 'lo declaran', m.t.toLowerCase())}
+    <div class="panel">${dibujo(S, col, i => `${esc(S[i].n)}, ${esc(S[i].pt)}${hm === 'partido' ? '' : ', ' + valor(m, m.g(S[i]))}`, hm === 'partido' ? L.filter(r => PL.d[r.co] != null).length : con, hm === 'partido' ? 'escaños' : m.u ? 'declaran alguno' : m.nada ? 'lo cobran' : 'lo declaran', m.t.toLowerCase())}
     <div class="legend">${ley.map(([c, t]) => `<span><i style="background:${c}"></i>${t}</span>`).join('')}</div></div>
     <p class="note">${K.plano !== true ? K.plano : 'Los asientos proceden del plano oficial. Los huecos indican plazas sin ocupante identificado.'} ${que(m)}</p>`, true);
     escuchaMedida($('#hc'), id => { hm = id; cierra(); dib(); });
@@ -348,7 +361,7 @@ function hemiciclo() {
 }
 function abre(r, m, el) {
   $$('.on').forEach(x => x.classList.remove('on')); el?.classList.add('on'); const s = $('#sheet');
-  s.innerHTML = `<div class="r">${av(r)}<div><b>${esc(r.n)}</b><br><small style="color:var(--mut)">${sub(r)}${PL?.n[r.co] ? `. Escaño ${PL.n[r.co]}` : ''}</small></div><button class="x" aria-label="Cerrar">×</button></div>${r.falta ? '<p>Sin declaración publicada.</p>' : `<p class="big">${valor(m, m.g(r), true)}</p><small style="color:var(--mut)">${m.t}</small><a class="btn" href="${h('d/' + r.id)}">Ver ficha</a>`}`;
+  s.innerHTML = `<div class="r">${av(r)}<div><b>${esc(r.n)}</b><br><small style="color:var(--mut)">${sub(r)}${PL?.n[r.co] ? `. Escaño ${PL.n[r.co]}` : ''}</small></div><button class="x" aria-label="Cerrar">×</button></div>${K.directorio ? `<a class="btn" href="${h('d/'+r.id)}">Ver ficha</a>` : r.falta ? '<p>Sin declaración publicada.</p>' : `<p class="big">${valor(m, m.g(r), true)}</p><small style="color:var(--mut)">${m.t}</small><a class="btn" href="${h('d/' + r.id)}">Ver ficha</a>`}`;
   s.hidden = false; s.style.animation = 'none'; s.offsetWidth; s.style.animation = ''; $('.x', s).onclick = cierra;
 }
 const cierra = () => { $('#sheet').hidden = true; $$('.on').forEach(x => x.classList.remove('on')); };
@@ -356,6 +369,7 @@ const cierra = () => { $('#sheet').hidden = true; $$('.on').forEach(x => x.class
 /* ---------- partidos ---------- */
 let pm = 'patrimonio';
 function partidos() {
+  if (K.directorio) return pinta('partidos', 'Partidos', `<h1>Diputados por partido</h1>${ORDEN.map(pt => `<p>${esc(pt)} · ${D.filter(r => r.fin && r.pt === pt).length}</p>`).join('')}<p class="note">${K.sinBienes}</p>`);
   const A = D.filter(r => r.fin), med = M.filter(m => !m.solo && (!K.historia || m.id === 'sueldo')), dib = () => { // A: solo quien tenía el escaño al acabar la legislatura (o lo tiene hoy)
     const m = medida(pm), W = 680, sig = m.id === 'patrimonio', din = m.eje === 'dinero', X0 = 8, X1 = W - 12;
     const conMed = ['patrimonio', 'liquido', 'cuentas', 'deuda', 'deudas', 'prestamos', 'otrosb', 'catastral', 'irpf'].includes(m.id);
@@ -617,7 +631,7 @@ function datosCanarias() {
   $('#csv').onclick = csv;
 }
 function datosGen() {
-  pinta('datos', 'Los datos', `<div class="prose"><h1>De dónde sale todo esto</h1><p class="lead">${K.sinBienes ? 'De las fichas y retribuciones que publica' : 'De las declaraciones de bienes que publica'} ${K.art || 'el'} ${K.n}.</p>${K.notas}
+  pinta('datos', 'Los datos', `<div class="prose"><h1>De dónde sale todo esto</h1><p class="lead">${K.directorio ? 'Del directorio y del plano de' : K.sinBienes ? 'De las fichas y retribuciones que publica' : 'De las declaraciones de bienes que publica'} ${K.art || 'el'} ${K.n}.</p>${K.notas}
   <h2>Descargar</h2><p>Puedes usar los datos libremente citando la fuente: ${K.n}, elaboración de quetienen.</p><p><button class="btn" id="csv">Descargar tabla (CSV)</button><a class="btn sec" href="${K.archivo}" download>Datos completos (JSON)</a></p>
   <h2>¿Ves un error?</h2><p>Escribe a <a href="mailto:yo@ivarrado.me?subject=Error%20en%20quetienen">yo@ivarrado.me</a> con el nombre de la persona y lo que no cuadra.</p></div>`);
   $('#csv').onclick = csv;
@@ -769,7 +783,7 @@ async function carga(k) {
   const planos = k.plano ? await (cache.planos ||= fetch('data/escanos.json' + V).then(r => r.json()).catch(() => ({}))) : {};
   K = k; FUENTE = k.fuente; if (k.sinBienes) L.forEach(r => { delete r.falta; r.m ||= {}; r.docs ||= []; }); D = k.sinBienes ? L : L.filter(r => !r.falta); if (D.length < L.length) K.faltan = L.filter(r => r.falta); PL = planosNominales.has(k.archivo) ? planos[k.id] : null; porId = new Map(); ORDEN = Object.keys(PART).filter(p => D.some(r => r.pt === p)); M = TM.filter(m => k.sinBienes ? m.id === 'sueldo' || (k.historia && m.id === 'patrimonio') : k.sinTipo && m.id === 'viviendas' ? false : k.med ? k.med.includes(m.id) : !m.solo_en || m.solo_en.split(' ').includes(k.id) || k.ex?.includes(m.id)); TM.find(m => m.id === 'sueldo').nada = k.nada || 'No cobra'; TM.find(m => m.id === 'catastral').t = k.tv ? 'Valor de inmuebles' : 'Valor catastral';
   D.forEach(r => { porId.set(r.id, r); r.todo ||= [...(his[k.id + '/' + r.id]?.docs || []), ...r.docs].sort((a, b) => a.f < b.f ? -1 : a.f > b.f ? 1 : 0); r.busca ||= [...plano(`${r.n} ${r.pt} ${r.pr} ${r.g}`).split(/[^a-z0-9]+/), plano(r.pr)]; const e = r.docs.filter(d => d.m && !d.h?.includes('dep') && d.m.dep != null); r.dif = e.length > 1 ? e.at(-1).m.dep - e[0].m.dep : null; });
-  Object.assign(est, { p: '', q: '', n: 15 }); if (k.historia || !M.includes(medida(est.m)) || !M.some(m => m.id === est.m)) est.m = k.sinBienes && !k.historia ? 'sueldo' : 'patrimonio'; if (k.historia || (hm !== 'partido' && !M.some(m => m.id === hm))) hm = 'partido'; if (k.historia || !M.some(m => m.id === pm)) pm = k.sinBienes ? 'sueldo' : 'patrimonio';
+  Object.assign(est, { p: '', q: '', n: 15 }); if (k.historia || !M.includes(medida(est.m)) || !M.some(m => m.id === est.m)) est.m = k.sinBienes && !k.historia ? 'sueldo' : 'patrimonio'; if (k.directorio || k.historia || (hm !== 'partido' && !M.some(m => m.id === hm))) hm = 'partido'; if (k.historia || !M.some(m => m.id === pm)) pm = k.sinBienes ? 'sueldo' : 'patrimonio';
   $$('.tabs a').forEach(a => { a.href = h(a.dataset.t === 'inicio' ? '' : a.dataset.t); a.hidden = a.dataset.t === 'inmuebles' && !!(k.resumen || k.sinBienes); }); marca(k); 
 }
 let volviendo = false; addEventListener('popstate', () => volviendo = true);

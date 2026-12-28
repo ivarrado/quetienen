@@ -11,4 +11,7 @@ for k in sys.argv[1:]:
             d['u']=d['u'].removeprefix(web)
         M=[d['m'] for d in docs if d.get('m')]
         L.append({**r,'fin':1,'docs':docs,'m':dict(M[-1]) if M else {x:None for x in('dep','inv','deu','irpf')}|{'inm':0,'viv':0,'veh':0}})
+    if k=='valencia':
+        for r in L:
+            if not r['docs']: r['m']={key:None for key in r['m']}
     json.dump(L,open(f'{A}/../data/{ar}.json','w'),ensure_ascii=False,separators=(',',':')); print(k,len(L),'personas',sum(len(r['docs']) for r in L),'documentos; sin declaración:',[r['n'] for r in L if not r['docs']],'sobran',list(D))
