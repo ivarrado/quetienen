@@ -1,0 +1,187 @@
+// Altos cargos del Gobierno de Canarias (Boletín Oficial de Canarias, una resolución al año). El formulario solo da el total de cada apartado.
+=Gobierno de Canarias|Gob. de Canarias||https://www.gobiernodecanarias.org/transparencia/temas/institucional-organizativa/altos-cargos/declaraciones
+@congreso16/marta-arocha-correa
+#2016-07-22~Al dejar la Secretaría General de Empleo, 22 de julio de 2016|2|https://sede.gobiernodecanarias.org/boc/boc-a-2016-190-3503.pdf#page=21
+C Dinero en cuentas y depósitos=4600
+#2016-07-22~Como directora general de Dependencia, 22 de julio de 2016|0|https://sede.gobiernodecanarias.org/boc/boc-a-2016-190-3503.pdf#page=15
+C Dinero en cuentas y depósitos=4600
+#2017-06-09|2|https://sede.gobiernodecanarias.org/boc/boc-a-2017-189-4613.pdf#page=149
+C Dinero en cuentas y depósitos=3000
+#2022-02-14|0|https://sede.gobiernodecanarias.org/boc/boc-a-2022-186-2907.pdf#page=80
+I o;;;;;;Solo da el valor de todos sus inmuebles juntos, sin decir cuántos son;;69592.68
+C Dinero en cuentas y depósitos=28300
+O Seguros de vida y planes de pensiones=50000
+P Créditos, préstamos y deudas;;;83783.5
+#2024-04-30|2|https://sede.gobiernodecanarias.org/boc/boc-a-2024-192-3092.pdf#page=50
+I o;;;;;;Solo da el valor de todos sus inmuebles juntos, sin decir cuántos son;;69592.68
+C Dinero en cuentas y depósitos=30927.44
+O Seguros de vida y planes de pensiones=50000
+P Créditos, préstamos y deudas;;;159179
+@congreso16/jose-antonio-valbuena-alonso
+#2019-07-19~Al entrar en el Gobierno de Canarias en 2019|0|https://sede.gobiernodecanarias.org/boc/boc-a-2020-199-3422.pdf#page=149
+I o;;;;;;Solo da el valor de todos sus inmuebles juntos, sin decir cuántos son;;71823.56
+C Dinero en cuentas y depósitos=10535.6
+A Acciones y participaciones=35546.95
+P Créditos, préstamos y deudas;;;192091.75
+#2023-07-14~Al dejar el Gobierno de Canarias en 2023|2|https://sede.gobiernodecanarias.org/boc/boc-a-2024-192-3092.pdf#page=903
+I o;;;;;;Solo da el valor de todos sus inmuebles juntos, sin decir cuántos son;;71823.58
+C Dinero en cuentas y depósitos=5085.04
+O Seguros de vida y planes de pensiones=41561.56
+O Vehículos, joyas y similares=10000
+P Créditos, préstamos y deudas;;;152402.17
+@congreso16/gustavo-gonzalez-de-vega
+#2023-07-28~Al entrar en el Gobierno de Canarias en 2023|0|https://sede.gobiernodecanarias.org/boc/boc-a-2024-192-3092.pdf#page=339
+I o;;;;;;Solo da el valor de todos sus inmuebles juntos, sin decir cuántos son;;154173.5
+C Dinero en cuentas y depósitos=80620.29
+A Acciones y participaciones=9934.91
+P Créditos, préstamos y deudas;;;10998.91
+@congreso16/vanesa-maria-cabrera-ramos
+#2019-07-19~Al entrar en el Gobierno de Canarias en 2019|0|https://sede.gobiernodecanarias.org/boc/boc-a-2020-199-3422.pdf#page=236
+C Dinero en cuentas y depósitos=89395
+#2023-07-14~Al dejar el Gobierno de Canarias en 2023|2|https://sede.gobiernodecanarias.org/boc/boc-a-2024-192-3092.pdf#page=134
+C Dinero en cuentas y depósitos=117976.32
+O Vehículos, joyas y similares=19656
+@congreso16/teresa-ortega-granados
+#2025-04-02|0|https://sede.gobiernodecanarias.org/boc/boc-a-2025-192-3376.pdf#page=236
+I o;;;;;;Solo da el valor de todos sus inmuebles juntos, sin decir cuántos son;;262780.87
+C Dinero en cuentas y depósitos=59663.8
+A Acciones y participaciones=195594.17
+O Seguros de vida y planes de pensiones=160000
+O Vehículos, joyas y similares=20300
+P Créditos, préstamos y deudas;;;157383.43
+N Dice que 99.598,66 € de los inmuebles y todas las participaciones le vienen de herencia o donación.
+@congreso16/sergio-carlos-matos-castro
+#2022-03-22|0|https://sede.gobiernodecanarias.org/boc/boc-a-2022-186-2907.pdf#page=109
+C Dinero en cuentas y depósitos=1482.77
+O Rentas temporales o vitalicias=10042.77
+O Vehículos, joyas y similares=18279.38
+P Créditos, préstamos y deudas;;;5219.14
+@congreso16/cristina-valido-garcia
+#2017-04-04|0|https://sede.gobiernodecanarias.org/boc/boc-a-2017-189-4613.pdf#page=23
+O Vehículos, joyas y similares=13160
+P Créditos, préstamos y deudas;;;13160
+#2019-07-17~Al dejar el Gobierno de Canarias en 2019|2|https://sede.gobiernodecanarias.org/boc/boc-a-2020-199-3422.pdf#page=22
+P Créditos, préstamos y deudas;;;16061
+@senado/yaiza-castilla-herrera
+#2019-07-19~Al entrar en el Gobierno de Canarias en 2019|0|https://sede.gobiernodecanarias.org/boc/boc-a-2020-199-3422.pdf#page=242
+C Dinero en cuentas y depósitos=23054.09
+O Rentas temporales o vitalicias=1223
+O Vehículos, joyas y similares=16800
+P Créditos, préstamos y deudas;;;33865.29
+#2023-07-14~Al dejar el Gobierno de Canarias en 2023|2|https://sede.gobiernodecanarias.org/boc/boc-a-2024-192-3092.pdf#page=149
+I o;;;;;;Solo da el valor de todos sus inmuebles juntos, sin decir cuántos son;;126005.46
+C Dinero en cuentas y depósitos=56877.39
+O Seguros de vida y planes de pensiones=50000
+O Rentas temporales o vitalicias=1260
+O Vehículos, joyas y similares=5100
+P Créditos, préstamos y deudas;;;90796.61
+N Los inmuebles le vienen de herencia o donación.
+@senado/aniceto-javier-armas-gonzalez
+#2017-10-18|0|https://sede.gobiernodecanarias.org/boc/boc-a-2018-153-3763.pdf#page=6
+I o;;;;;;Solo da el valor de todos sus inmuebles juntos, sin decir cuántos son;;68353
+C Dinero en cuentas y depósitos=1385
+A Bienes de su actividad profesional o empresarial=60000
+O Seguros de vida y planes de pensiones=11000
+O Vehículos, joyas y similares=4550
+P Créditos, préstamos y deudas;;;47520
+@senado/angel-victor-torres-perez
+#2019-07-19~Al entrar en el Gobierno de Canarias en 2019|0|https://sede.gobiernodecanarias.org/boc/boc-a-2020-199-3422.pdf#page=105
+I o;;;;;;Solo da el valor de todos sus inmuebles juntos, sin decir cuántos son;;96612.48
+C Dinero en cuentas y depósitos=24074.41
+O Seguros de vida y planes de pensiones=10230.29
+O Vehículos, joyas y similares=30000
+#2023-07-14~Al dejar el Gobierno de Canarias en 2023|2|https://sede.gobiernodecanarias.org/boc/boc-a-2024-192-3092.pdf#page=884
+I o;;;;;;Solo da el valor de todos sus inmuebles juntos, sin decir cuántos son;;108612.48
+C Dinero en cuentas y depósitos=33041.25
+O Seguros de vida y planes de pensiones=15439.8
+O Rentas temporales o vitalicias=6600
+O Vehículos, joyas y similares=16422
+@canarias/fernando-clavijo-batlle
+#2016-01-25|0|https://sede.gobiernodecanarias.org/boc/boc-a-2016-045-818.pdf#page=52
+I o;;;;;;Solo da el valor de todos sus inmuebles juntos, sin decir cuántos son;;123490
+C Dinero en cuentas y depósitos=24800
+O Seguros de vida y planes de pensiones=60000
+O Vehículos, joyas y similares=15000
+P Créditos, préstamos y deudas;;;110000
+@canarias/jose-miguel-barragan-cabrera
+#2017-04-04|0|https://sede.gobiernodecanarias.org/boc/boc-a-2017-189-4613.pdf#page=47
+C Dinero en cuentas y depósitos=3648.49
+O Seguros de vida y planes de pensiones=19034
+P Créditos, préstamos y deudas;;;1523
+#2019-07-17~Al dejar el Gobierno de Canarias en 2019|2|https://sede.gobiernodecanarias.org/boc/boc-a-2020-199-3422.pdf#page=49
+C Dinero en cuentas y depósitos=3131
+O Seguros de vida y planes de pensiones=13279
+P Créditos, préstamos y deudas;;;11644
+@canarias/nieves-lady-barreto-hernandez
+#2019-07-17~Al dejar el Gobierno de Canarias en 2019|2|https://sede.gobiernodecanarias.org/boc/boc-a-2019-188-4642.pdf#page=4
+I o;;;;;;Solo da el valor de todos sus inmuebles juntos, sin decir cuántos son;;40000
+C Dinero en cuentas y depósitos=5300
+P Créditos, préstamos y deudas;;;20000
+#2024-01-30|0|https://sede.gobiernodecanarias.org/boc/boc-a-2024-192-3092.pdf#page=81
+I o;;;;;;Solo da el valor de todos sus inmuebles juntos, sin decir cuántos son;;202219.01
+C Dinero en cuentas y depósitos=5600
+O Seguros de vida y planes de pensiones=12674
+P Créditos, préstamos y deudas;;;145601.4
+@canarias/manuel-dominguez-gonzalez
+#2025-03-17|0|https://sede.gobiernodecanarias.org/boc/boc-a-2025-192-3376.pdf#page=99
+I o;;;;;;Solo da el valor de todos sus inmuebles juntos, sin decir cuántos son;;103786.02
+C Dinero en cuentas y depósitos=1563.7
+A Acciones y participaciones=4677
+O Seguros de vida y planes de pensiones=12000
+O Vehículos, joyas y similares=24500
+O Otros bienes=170.4
+P Créditos, préstamos y deudas;;;142793.66
+@canarias/miguel-yonathan-martin-fumero
+#2018-08-08~Publicada en agosto de 2018, al ser nombrado director general|0|https://sede.gobiernodecanarias.org/boc/boc-a-2018-153-3763.pdf#page=28
+C Dinero en cuentas y depósitos=4000
+O Vehículos, joyas y similares=23000
+P Créditos, préstamos y deudas;;;12000
+@canarias/gustavo-adolfo-santana-martel
+#2019-07-19~Al entrar en el Gobierno de Canarias en 2019|0|https://sede.gobiernodecanarias.org/boc/boc-a-2020-199-3422.pdf#page=141
+I o;;;;;;Solo da el valor de todos sus inmuebles juntos, sin decir cuántos son;;41312
+#2023-07-14~Al dejar el Gobierno de Canarias en 2023|2|https://sede.gobiernodecanarias.org/boc/boc-a-2024-192-3092.pdf#page=825
+I o;;;;;;Solo da el valor de todos sus inmuebles juntos, sin decir cuántos son;;107950.36
+C Dinero en cuentas y depósitos=16561
+O Rentas temporales o vitalicias=9142
+O Vehículos, joyas y similares=4352
+P Créditos, préstamos y deudas;;;304663
+@canarias/alicia-vanoostende-simili
+#2019-07-19~Al entrar en el Gobierno de Canarias en 2019|0|https://sede.gobiernodecanarias.org/boc/boc-a-2020-199-3422.pdf#page=99
+I o;;;;;;Solo da el valor de todos sus inmuebles juntos, sin decir cuántos son;;680000
+C Dinero en cuentas y depósitos=24000
+A Acciones y participaciones=311167
+O Vehículos, joyas y similares=5000
+P Créditos, préstamos y deudas;;;187000
+N Dice que 300.000 € de los inmuebles y todas las participaciones le vienen de herencia o donación.
+#2024-05-08~Al dejar el Gobierno de Canarias (presentada el 8 de mayo de 2024)|2|https://sede.gobiernodecanarias.org/boc/boc-a-2024-192-3092.pdf#page=905
+I o;;;;;;Solo da el valor de todos sus inmuebles juntos, sin decir cuántos son;;577737.6
+C Dinero en cuentas y depósitos=83096.91
+A Deuda pública, bonos, depósitos y similares=312683.7
+O Vehículos, joyas y similares=3000
+P Créditos, préstamos y deudas;;;52000
+N Separa lo suyo (120.000 € en inmuebles y 76.096,91 € en cuentas) de lo que le viene de herencia o donación (457.737,60 € y 7.000 €). Aquí está sumado.
+@canarias/elena-manez-rodriguez
+#2019-07-19~Al entrar en el Gobierno de Canarias en 2019|0|https://sede.gobiernodecanarias.org/boc/boc-a-2020-199-3422.pdf#page=129
+I o;;;;;;Solo da el valor de todos sus inmuebles juntos, sin decir cuántos son;;150000
+C Dinero en cuentas y depósitos=15231
+O Seguros de vida y planes de pensiones=51000
+O Vehículos, joyas y similares=16975
+P Créditos, préstamos y deudas;;;111323
+#2023-07-14~Al dejar el Gobierno de Canarias en 2023|2|https://sede.gobiernodecanarias.org/boc/boc-a-2024-192-3092.pdf#page=496
+I o;;;;;;Solo da el valor de todos sus inmuebles juntos, sin decir cuántos son;;150000
+C Dinero en cuentas y depósitos=10766.83
+O Seguros de vida y planes de pensiones=51000
+O Vehículos, joyas y similares=16975
+P Créditos, préstamos y deudas;;;82857.43
+@canarias/sebastian-franquis-vera
+#2019-07-19~Al entrar en el Gobierno de Canarias en 2019|0|https://sede.gobiernodecanarias.org/boc/boc-a-2020-199-3422.pdf#page=231
+I o;;;;;;Solo da el valor de todos sus inmuebles juntos, sin decir cuántos son;;37355
+C Dinero en cuentas y depósitos=144867
+#2021-09-27|1|https://sede.gobiernodecanarias.org/boc/boc-a-2022-186-2907.pdf#page=161
+I o;;;;;;Solo da el valor de todos sus inmuebles juntos, sin decir cuántos son;;58324.24
+C Dinero en cuentas y depósitos=148834
+#2023-07-14~Al dejar el Gobierno de Canarias en 2023|2|https://sede.gobiernodecanarias.org/boc/boc-a-2024-192-3092.pdf#page=294
+I o;;;;;;Solo da el valor de todos sus inmuebles juntos, sin decir cuántos son;;291765.83
+A Deuda pública, bonos, depósitos y similares=205835.34
+O Seguros de vida y planes de pensiones=29324.77
+O Vehículos, joyas y similares=3500

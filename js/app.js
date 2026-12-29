@@ -264,7 +264,7 @@ function av(r) {
   const casa = k.id === 'casareal';
   const archivo = casa ? plano(r.n).replaceAll(' ', '-') : r.co;
   const foto = !casa || fotosCasa.has(archivo);
-  return `<span class="av" style="background:${PCOL[r.pt]}" aria-hidden="true">${ini(r)}${foto ? `<img src="${k.fotos}${archivo}.jpg" alt="" loading="lazy" decoding="async" onerror="this.remove()">` : ''}</span>`;
+  return `<span class="av" style="background:${PCOL[r.pt]}" aria-hidden="true">${ini(r)}${foto ? `<img src="${r.fo || k.fotos + archivo + '.jpg'}" alt="" loading="lazy" decoding="async" onerror="this.remove()">` : ''}</span>`;
 }
 const sub = r => `${esc(r.pt)}, ${esc(r.pr)}`;
 const est = { m: 'patrimonio', p: '', q: '', asc: false, n: 15 };
@@ -727,7 +727,7 @@ const tarjetas = () => GR.map(([g]) => [g, institucionesPorNombre.filter(k => k.
 /* portada: todas las instituciones juntas */
 let T = null; const est0 = { m: 'patrimonio', k: '', p: '', n: 15 };
 async function indice() { // cada persona, con la forma que esperan las medidas de TM
-  T ||= (await fetch('data/indice.json' + V).then(r => { if (!r.ok) throw r.status; return r.json(); })).map(x => { const [dep, inv, deu, inm, viv, veh, a, cat, vh, otr] = x.m, k = INST.find(i => i.id === x.k); return { ...x, id: x.i, kk: k, co: x.c, pt: x.t, pr: x.r, ap: x.a, m: { dep, inv, deu, inm, viv, veh, cat, vh, otr }, su: { a }, busca: [...plano(`${x.n} ${x.t} ${x.r} ${k.l}`).split(/[^a-z0-9]+/), plano(k.l), plano(x.r)] }; });
+  T ||= (await fetch('data/indice.json' + V).then(r => { if (!r.ok) throw r.status; return r.json(); })).map(x => { const [dep, inv, deu, inm, viv, veh, a, cat, vh, otr] = x.m, k = INST.find(i => i.id === x.k); return { ...x, id: x.i, kk: k, co: x.c, fo: x.o, pt: x.t, pr: x.r, ap: x.a, m: { dep, inv, deu, inm, viv, veh, cat, vh, otr }, su: { a }, busca: [...plano(`${x.n} ${x.t} ${x.r} ${k.l}`).split(/[^a-z0-9]+/), plano(k.l), plano(x.r)] }; });
 }
 const PCOL = { ...PART, 'Casa Real': '#64288c' };
 const subT = r => `${r.k === 'casareal' ? '' : esc(r.pt) + ', '}${esc(r.k === 'casareal' ? r.pr : r.kk.l)}`, dir = r => `#/${r.k}${r.id ? '/d/' + r.id : ''}`;

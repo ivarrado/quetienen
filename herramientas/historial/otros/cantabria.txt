@@ -1,0 +1,105 @@
+// Altos cargos del Gobierno de Cantabria (portal de transparencia). La de diciembre de 2022 solo da el total de cada apartado; la de julio de 2026 da cada bien.
+=Gobierno de Cantabria|Gob. de Cantabria|https://transparencia.cantabria.es/documents/3551375/13875083/|https://transparencia.cantabria.es/detalle/-/journal_content/56_INSTANCE_DETALLE/3551375/13819112
+@cantabria/ana-belen-alvarez-fernandez
+#2022-12-21~Publicada en diciembre de 2022, como alto cargo del Gobierno|0|https://transparencia.cantabria.es/documents/3551375/13875083/Declaraci%C3%B3n+de+Bienes+y+Derechos+Patrimoniales+21-12-2022.docx/18be7661-1576-281e-8c16-9452786243db
+I o;;;;;;Solo da el valor de todos sus inmuebles juntos, sin decir cuántos son;;73955
+C Dinero en cuentas y depósitos=17445
+A Acciones y participaciones=4304
+O Seguros de vida y planes de pensiones=13357
+O Demás bienes (vehículos, joyas y otros)=6936
+@cantabria/jorge-gutierrez-martin
+#2022-12-21~Publicada en diciembre de 2022, como alto cargo del Gobierno|0|https://transparencia.cantabria.es/documents/3551375/13875083/Declaraci%C3%B3n+de+Bienes+y+Derechos+Patrimoniales+21-12-2022.docx/18be7661-1576-281e-8c16-9452786243db
+I o;;;;;;Solo da el valor de todos sus inmuebles juntos, sin decir cuántos son;;51542
+C Dinero en cuentas y depósitos=3968
+P Hipotecas y préstamos;;;19441
+@cantabria/juan-guillermo-blanco-gomez
+#2022-12-21~Publicada en diciembre de 2022, como alto cargo del Gobierno|0|https://transparencia.cantabria.es/documents/3551375/13875083/Declaraci%C3%B3n+de+Bienes+y+Derechos+Patrimoniales+21-12-2022.docx/18be7661-1576-281e-8c16-9452786243db
+I o;;;;;;Solo da el valor de todos sus inmuebles juntos, sin decir cuántos son;;85698
+C Dinero en cuentas y depósitos=13106
+A Acciones y participaciones=2390
+O Seguros de vida y planes de pensiones=6937
+O Demás bienes (vehículos, joyas y otros)=6000
+P Hipotecas y préstamos;;;19778
+@cantabria/mario-iglesias-iglesias
+#2022-12-21~Publicada en diciembre de 2022, como alto cargo del Gobierno|0|https://transparencia.cantabria.es/documents/3551375/13875083/Declaraci%C3%B3n+de+Bienes+y+Derechos+Patrimoniales+21-12-2022.docx/18be7661-1576-281e-8c16-9452786243db
+I o;;;;;;Solo da el valor de todos sus inmuebles juntos, sin decir cuántos son;;56601
+C Dinero en cuentas y depósitos=61387
+P Hipotecas y préstamos;;;16456
+@cantabria/miguel-angel-revilla-roiz
+#2022-12-21~Publicada en diciembre de 2022, como alto cargo del Gobierno|0|https://transparencia.cantabria.es/documents/3551375/13875083/Declaraci%C3%B3n+de+Bienes+y+Derechos+Patrimoniales+21-12-2022.docx/18be7661-1576-281e-8c16-9452786243db
+I o;;;;;;Solo da el valor de todos sus inmuebles juntos, sin decir cuántos son;;148165
+C Dinero en cuentas y depósitos=82014
+A Acciones y participaciones=152847
+O Seguros de vida y planes de pensiones=95067
+O Demás bienes (vehículos, joyas y otros)=32136
+@cantabria/pablo-zuloaga-martinez
+#2022-12-21~Publicada en diciembre de 2022, como alto cargo del Gobierno|0|https://transparencia.cantabria.es/documents/3551375/13875083/Declaraci%C3%B3n+de+Bienes+y+Derechos+Patrimoniales+21-12-2022.docx/18be7661-1576-281e-8c16-9452786243db
+I o;;;;;;Solo da el valor de todos sus inmuebles juntos, sin decir cuántos son;;145357
+C Dinero en cuentas y depósitos=34357
+O Seguros de vida y planes de pensiones=60000
+O Demás bienes (vehículos, joyas y otros)=12000
+P Hipotecas y préstamos;;;94560
+@cantabria/paula-fernandez-viana
+#2022-12-21~Publicada en diciembre de 2022, como alto cargo del Gobierno|0|https://transparencia.cantabria.es/documents/3551375/13875083/Declaraci%C3%B3n+de+Bienes+y+Derechos+Patrimoniales+21-12-2022.docx/18be7661-1576-281e-8c16-9452786243db
+I o;;;;;;Solo da el valor de todos sus inmuebles juntos, sin decir cuántos son;;78995
+C Dinero en cuentas y depósitos=23918
+O Demás bienes (vehículos, joyas y otros)=22500
+P Hipotecas y préstamos;;;16000
+@cantabria/raul-pesquera-cabezas
+#2022-12-21~Publicada en diciembre de 2022, como alto cargo del Gobierno|0|https://transparencia.cantabria.es/documents/3551375/13875083/Declaraci%C3%B3n+de+Bienes+y+Derechos+Patrimoniales+21-12-2022.docx/18be7661-1576-281e-8c16-9452786243db
+I o;;;;;;Solo da el valor de todos sus inmuebles juntos, sin decir cuántos son;;166743
+C Dinero en cuentas y depósitos=79999
+A Acciones y participaciones=469.8
+O Demás bienes (vehículos, joyas y otros)=6000
+P Hipotecas y préstamos;;;45250
+@cantabria/jose-luis-blanco-fomperosa
+#2023-12-19|0|https://transparencia.cantabria.es/documents/3551375/13875083/09+Declaraci%C3%B3n+de+Bienes+y+Derechos+Patrimoniales+17-07-2026.pdf/75ce3758-5c0e-9bda-4070-84b0064a9c09#page=13
+I v;Cantabria;;;;;Piso;;80770.63
+I g;Cantabria;;;;;;;4611.77
+I v;Cantabria;;25;;;Casa;;109611.14
+I r;Cantabria;;;;;Finca urbana. No dice su valor
+I r;Cantabria;;50;;;Finca;r;22665.58
+I r;Cantabria;;50;;;Finca;r;8575.17
+I r;Cantabria;;50;;;Finca;r;2442.23
+C Dos cuentas corrientes=92612.34
+O Fondo de pensiones=19024.38
+V ;Vehículo, sin decir cuál;16000
+P Hipoteca;;;80556.27
+@cantabria/maria-jose-saenz-de-buruaga-gomez
+#2023-10-11|0|https://transparencia.cantabria.es/documents/3551375/13875083/09+Declaraci%C3%B3n+de+Bienes+y+Derechos+Patrimoniales+17-07-2026.pdf/75ce3758-5c0e-9bda-4070-84b0064a9c09#page=122
+I v;Cantabria;;;;;Piso;;42557.49
+I v;Cantabria;;50;;;Piso;;124800.19
+I g;Cantabria;;50;;;;;7364.54
+I g;Cantabria;;50;;;;;6873.62
+I t;Cantabria;;50;;;;;1957.13
+C Cuenta corriente=38000
+O Plan de previsión social=48670
+V ;Vehículo, sin decir cuál (50 %);15000
+V ;Otro vehículo, que valora en 0 €
+P Hipoteca (50 %);;;36000
+@congreso16/maria-isabel-urrutia-de-los-mozos
+#2023-10-02|0|https://transparencia.cantabria.es/documents/3551375/13875083/09+Declaraci%C3%B3n+de+Bienes+y+Derechos+Patrimoniales+17-07-2026.pdf/75ce3758-5c0e-9bda-4070-84b0064a9c09#page=142
+I v;Cantabria;;;;;Piso;;81016.57
+I l;Cantabria;;;;;;;80846.12
+C Cuenta corriente y una cuenta de ahorro compartida=14500
+A 5 acciones cotizadas=17
+V ;Vehículo, sin decir cuál;6000
+P Hipoteca;;;63800
+#2024-02-09|1|https://transparencia.cantabria.es/documents/3551375/13875083/09+Declaraci%C3%B3n+de+Bienes+y+Derechos+Patrimoniales+17-07-2026.pdf/75ce3758-5c0e-9bda-4070-84b0064a9c09#page=142
+=
+P Financiación de un vehículo;;;12800
+N Comunica que ha financiado un vehículo. Lo demás es de la declaración anterior.
+@senado/luis-venancio-martinez-abad
+#2024-12-18|0|https://transparencia.cantabria.es/documents/3551375/13875083/09+Declaraci%C3%B3n+de+Bienes+y+Derechos+Patrimoniales+17-07-2026.pdf/75ce3758-5c0e-9bda-4070-84b0064a9c09#page=78
+I v+g;Cantabria;;;;;Dúplex con garaje;;15504.03
+I v;Cantabria;;;;;;;33926.19
+I v;Cantabria;;;;;Terreno con vivienda;;4295.27
+I r;Cantabria;;;;;Parcela de 1.148 m²;r;146.70
+C Dos cuentas de ahorro=52659.29
+O Plan de pensiones=10497
+A Plan de ahorro (PIAS)=5726
+A Fondo de seguro=20380
+A Pólizas de ahorro=30000
+V ;Vehículo, sin decir cuál;9300
+V ;Vehículo, sin decir cuál;27000
+V ;Vehículo, sin decir cuál;12200

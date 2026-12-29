@@ -47530,6 +47530,112 @@
 "veh": null,
 "irpf": null
 }
+},
+{
+"f": "2019-07-19",
+"ft": "Al entrar en el Gobierno de Canarias en 2019",
+"t": 0,
+"u": "https://sede.gobiernodecanarias.org/boc/boc-a-2020-199-3422.pdf#page=129",
+"oi": "local",
+"o": "Gobierno de Canarias",
+"oc": "Gob. de Canarias",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"otro": 1
+},
+"q": "Solo da el valor de todos sus inmuebles juntos, sin decir cuántos son",
+"vc": 150000.0
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Seguros de vida y planes de pensiones",
+"v": 51000.0
+},
+{
+"d": "Vehículos, joyas y similares",
+"v": 16975.0
+}
+],
+"veh": [],
+"pre": [
+{
+"d": "Créditos, préstamos y deudas",
+"p": 111323.0
+}
+],
+"dep": {
+"d": "Dinero en cuentas y depósitos",
+"v": 15231.0
+},
+"irpf": null
+},
+"m": {
+"dep": 15231.0,
+"inv": 67975.0,
+"deu": 111323.0,
+"inm": 1,
+"viv": 0,
+"veh": 0,
+"irpf": null
+}
+},
+{
+"f": "2023-07-14",
+"ft": "Al dejar el Gobierno de Canarias en 2023",
+"t": 2,
+"u": "https://sede.gobiernodecanarias.org/boc/boc-a-2024-192-3092.pdf#page=496",
+"oi": "local",
+"o": "Gobierno de Canarias",
+"oc": "Gob. de Canarias",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"otro": 1
+},
+"q": "Solo da el valor de todos sus inmuebles juntos, sin decir cuántos son",
+"vc": 150000.0
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Seguros de vida y planes de pensiones",
+"v": 51000.0
+},
+{
+"d": "Vehículos, joyas y similares",
+"v": 16975.0
+}
+],
+"veh": [],
+"pre": [
+{
+"d": "Créditos, préstamos y deudas",
+"p": 82857.43
+}
+],
+"dep": {
+"d": "Dinero en cuentas y depósitos",
+"v": 10766.83
+},
+"irpf": null
+},
+"m": {
+"dep": 10766.83,
+"inv": 67975.0,
+"deu": 82857.43,
+"inm": 1,
+"viv": 0,
+"veh": 0,
+"irpf": null
+}
 }
 ],
 "congreso16/fernando-beltran-blazquez": [
@@ -49329,6 +49435,106 @@
 "veh": null,
 "irpf": null
 }
+},
+{
+"f": "2019-07-19",
+"ft": "Al entrar en el Gobierno de Canarias en 2019",
+"t": 0,
+"u": "https://sede.gobiernodecanarias.org/boc/boc-a-2020-199-3422.pdf#page=105",
+"oi": "local",
+"o": "Gobierno de Canarias",
+"oc": "Gob. de Canarias",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"otro": 1
+},
+"q": "Solo da el valor de todos sus inmuebles juntos, sin decir cuántos son",
+"vc": 96612.48
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Seguros de vida y planes de pensiones",
+"v": 10230.29
+},
+{
+"d": "Vehículos, joyas y similares",
+"v": 30000.0
+}
+],
+"veh": [],
+"pre": [],
+"dep": {
+"d": "Dinero en cuentas y depósitos",
+"v": 24074.41
+},
+"irpf": null
+},
+"m": {
+"dep": 24074.41,
+"inv": 40230.29,
+"deu": null,
+"inm": 1,
+"viv": 0,
+"veh": 0,
+"irpf": null
+}
+},
+{
+"f": "2023-07-14",
+"ft": "Al dejar el Gobierno de Canarias en 2023",
+"t": 2,
+"u": "https://sede.gobiernodecanarias.org/boc/boc-a-2024-192-3092.pdf#page=884",
+"oi": "local",
+"o": "Gobierno de Canarias",
+"oc": "Gob. de Canarias",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"otro": 1
+},
+"q": "Solo da el valor de todos sus inmuebles juntos, sin decir cuántos son",
+"vc": 108612.48
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Seguros de vida y planes de pensiones",
+"v": 15439.8
+},
+{
+"d": "Rentas temporales o vitalicias",
+"v": 6600.0
+},
+{
+"d": "Vehículos, joyas y similares",
+"v": 16422.0
+}
+],
+"veh": [],
+"pre": [],
+"dep": {
+"d": "Dinero en cuentas y depósitos",
+"v": 33041.25
+},
+"irpf": null
+},
+"m": {
+"dep": 33041.25,
+"inv": 38461.8,
+"deu": null,
+"inm": 1,
+"viv": 0,
+"veh": 0,
+"irpf": null
+}
 }
 ],
 "europa/dolors-montserrat": [
@@ -49803,6 +50009,59 @@
 "inm": null,
 "viv": null,
 "veh": null,
+"irpf": null
+}
+},
+{
+"f": "2022-12-21",
+"ft": "Publicada en diciembre de 2022, como alto cargo del Gobierno",
+"t": 0,
+"u": "https://transparencia.cantabria.es/documents/3551375/13875083/Declaraci%C3%B3n+de+Bienes+y+Derechos+Patrimoniales+21-12-2022.docx/18be7661-1576-281e-8c16-9452786243db",
+"oi": "local",
+"o": "Gobierno de Cantabria",
+"oc": "Gob. de Cantabria",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"otro": 1
+},
+"q": "Solo da el valor de todos sus inmuebles juntos, sin decir cuántos son",
+"vc": 145357.0
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Seguros de vida y planes de pensiones",
+"v": 60000.0
+},
+{
+"d": "Demás bienes (vehículos, joyas y otros)",
+"v": 12000.0
+}
+],
+"veh": [],
+"pre": [
+{
+"d": "Hipotecas y préstamos",
+"p": 94560.0
+}
+],
+"dep": {
+"d": "Dinero en cuentas y depósitos",
+"v": 34357.0
+},
+"irpf": null
+},
+"m": {
+"dep": 34357.0,
+"inv": 72000.0,
+"deu": 94560.0,
+"inm": 1,
+"viv": 0,
+"veh": 0,
 "irpf": null
 }
 }
@@ -51349,6 +51608,87 @@
 "veh": 1,
 "irpf": 19590.48
 }
+},
+{
+"f": "2017-04-04",
+"t": 0,
+"u": "https://sede.gobiernodecanarias.org/boc/boc-a-2017-189-4613.pdf#page=47",
+"oi": "local",
+"o": "Gobierno de Canarias",
+"oc": "Gob. de Canarias",
+"ren": [],
+"s": {
+"inm": [],
+"val": [],
+"otros": [
+{
+"d": "Seguros de vida y planes de pensiones",
+"v": 19034.0
+}
+],
+"veh": [],
+"pre": [
+{
+"d": "Créditos, préstamos y deudas",
+"p": 1523.0
+}
+],
+"dep": {
+"d": "Dinero en cuentas y depósitos",
+"v": 3648.49
+},
+"irpf": null
+},
+"m": {
+"dep": 3648.49,
+"inv": 19034.0,
+"deu": 1523.0,
+"inm": 0,
+"viv": 0,
+"veh": 0,
+"irpf": null
+}
+},
+{
+"f": "2019-07-17",
+"ft": "Al dejar el Gobierno de Canarias en 2019",
+"t": 2,
+"u": "https://sede.gobiernodecanarias.org/boc/boc-a-2020-199-3422.pdf#page=49",
+"oi": "local",
+"o": "Gobierno de Canarias",
+"oc": "Gob. de Canarias",
+"ren": [],
+"s": {
+"inm": [],
+"val": [],
+"otros": [
+{
+"d": "Seguros de vida y planes de pensiones",
+"v": 13279.0
+}
+],
+"veh": [],
+"pre": [
+{
+"d": "Créditos, préstamos y deudas",
+"p": 11644.0
+}
+],
+"dep": {
+"d": "Dinero en cuentas y depósitos",
+"v": 3131.0
+},
+"irpf": null
+},
+"m": {
+"dep": 3131.0,
+"inv": 13279.0,
+"deu": 11644.0,
+"inm": 0,
+"viv": 0,
+"veh": 0,
+"irpf": null
+}
 }
 ],
 "canarias/nieves-lady-barreto-hernandez": [
@@ -51555,6 +51895,98 @@
 "viv": 4,
 "veh": 0,
 "irpf": 12236.94
+}
+},
+{
+"f": "2019-07-17",
+"ft": "Al dejar el Gobierno de Canarias en 2019",
+"t": 2,
+"u": "https://sede.gobiernodecanarias.org/boc/boc-a-2019-188-4642.pdf#page=4",
+"oi": "local",
+"o": "Gobierno de Canarias",
+"oc": "Gob. de Canarias",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"otro": 1
+},
+"q": "Solo da el valor de todos sus inmuebles juntos, sin decir cuántos son",
+"vc": 40000.0
+}
+],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [
+{
+"d": "Créditos, préstamos y deudas",
+"p": 20000.0
+}
+],
+"dep": {
+"d": "Dinero en cuentas y depósitos",
+"v": 5300.0
+},
+"irpf": null
+},
+"m": {
+"dep": 5300.0,
+"inv": null,
+"deu": 20000.0,
+"inm": 1,
+"viv": 0,
+"veh": 0,
+"irpf": null
+}
+},
+{
+"f": "2024-01-30",
+"t": 0,
+"u": "https://sede.gobiernodecanarias.org/boc/boc-a-2024-192-3092.pdf#page=81",
+"oi": "local",
+"o": "Gobierno de Canarias",
+"oc": "Gob. de Canarias",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"otro": 1
+},
+"q": "Solo da el valor de todos sus inmuebles juntos, sin decir cuántos son",
+"vc": 202219.01
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Seguros de vida y planes de pensiones",
+"v": 12674.0
+}
+],
+"veh": [],
+"pre": [
+{
+"d": "Créditos, préstamos y deudas",
+"p": 145601.4
+}
+],
+"dep": {
+"d": "Dinero en cuentas y depósitos",
+"v": 5600.0
+},
+"irpf": null
+},
+"m": {
+"dep": 5600.0,
+"inv": 12674.0,
+"deu": 145601.4,
+"inm": 1,
+"viv": 0,
+"veh": 0,
+"irpf": null
 }
 }
 ],
@@ -52529,6 +52961,58 @@
 "viv": 2,
 "veh": 2,
 "irpf": 24581.49
+}
+},
+{
+"f": "2016-01-25",
+"t": 0,
+"u": "https://sede.gobiernodecanarias.org/boc/boc-a-2016-045-818.pdf#page=52",
+"oi": "local",
+"o": "Gobierno de Canarias",
+"oc": "Gob. de Canarias",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"otro": 1
+},
+"q": "Solo da el valor de todos sus inmuebles juntos, sin decir cuántos son",
+"vc": 123490.0
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Seguros de vida y planes de pensiones",
+"v": 60000.0
+},
+{
+"d": "Vehículos, joyas y similares",
+"v": 15000.0
+}
+],
+"veh": [],
+"pre": [
+{
+"d": "Créditos, préstamos y deudas",
+"p": 110000.0
+}
+],
+"dep": {
+"d": "Dinero en cuentas y depósitos",
+"v": 24800.0
+},
+"irpf": null
+},
+"m": {
+"dep": 24800.0,
+"inv": 75000.0,
+"deu": 110000.0,
+"inm": 1,
+"viv": 0,
+"veh": 0,
+"irpf": null
 }
 },
 {
@@ -54038,6 +54522,67 @@
 "viv": 2,
 "veh": 2,
 "irpf": 22772.11
+}
+},
+{
+"f": "2025-03-17",
+"t": 0,
+"u": "https://sede.gobiernodecanarias.org/boc/boc-a-2025-192-3376.pdf#page=99",
+"oi": "local",
+"o": "Gobierno de Canarias",
+"oc": "Gob. de Canarias",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"otro": 1
+},
+"q": "Solo da el valor de todos sus inmuebles juntos, sin decir cuántos son",
+"vc": 103786.02
+}
+],
+"val": [
+{
+"d": "Acciones y participaciones",
+"v": 4677.0
+}
+],
+"otros": [
+{
+"d": "Seguros de vida y planes de pensiones",
+"v": 12000.0
+},
+{
+"d": "Vehículos, joyas y similares",
+"v": 24500.0
+},
+{
+"d": "Otros bienes",
+"v": 170.4
+}
+],
+"veh": [],
+"pre": [
+{
+"d": "Créditos, préstamos y deudas",
+"p": 142793.66
+}
+],
+"dep": {
+"d": "Dinero en cuentas y depósitos",
+"v": 1563.7
+},
+"irpf": null
+},
+"m": {
+"dep": 1563.7,
+"inv": 41347.4,
+"deu": 142793.66,
+"inm": 1,
+"viv": 0,
+"veh": 0,
+"irpf": null
 }
 }
 ],
@@ -56463,6 +57008,133 @@
 "veh": 1,
 "irpf": 21162.34
 }
+},
+{
+"f": "2019-07-19",
+"ft": "Al entrar en el Gobierno de Canarias en 2019",
+"t": 0,
+"u": "https://sede.gobiernodecanarias.org/boc/boc-a-2020-199-3422.pdf#page=231",
+"oi": "local",
+"o": "Gobierno de Canarias",
+"oc": "Gob. de Canarias",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"otro": 1
+},
+"q": "Solo da el valor de todos sus inmuebles juntos, sin decir cuántos son",
+"vc": 37355.0
+}
+],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": {
+"d": "Dinero en cuentas y depósitos",
+"v": 144867.0
+},
+"irpf": null
+},
+"m": {
+"dep": 144867.0,
+"inv": null,
+"deu": null,
+"inm": 1,
+"viv": 0,
+"veh": 0,
+"irpf": null
+}
+},
+{
+"f": "2021-09-27",
+"t": 1,
+"u": "https://sede.gobiernodecanarias.org/boc/boc-a-2022-186-2907.pdf#page=161",
+"oi": "local",
+"o": "Gobierno de Canarias",
+"oc": "Gob. de Canarias",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"otro": 1
+},
+"q": "Solo da el valor de todos sus inmuebles juntos, sin decir cuántos son",
+"vc": 58324.24
+}
+],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": {
+"d": "Dinero en cuentas y depósitos",
+"v": 148834.0
+},
+"irpf": null
+},
+"m": {
+"dep": 148834.0,
+"inv": null,
+"deu": null,
+"inm": 1,
+"viv": 0,
+"veh": 0,
+"irpf": null
+}
+},
+{
+"f": "2023-07-14",
+"ft": "Al dejar el Gobierno de Canarias en 2023",
+"t": 2,
+"u": "https://sede.gobiernodecanarias.org/boc/boc-a-2024-192-3092.pdf#page=294",
+"oi": "local",
+"o": "Gobierno de Canarias",
+"oc": "Gob. de Canarias",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"otro": 1
+},
+"q": "Solo da el valor de todos sus inmuebles juntos, sin decir cuántos son",
+"vc": 291765.83
+}
+],
+"val": [
+{
+"d": "Deuda pública, bonos, depósitos y similares",
+"v": 205835.34
+}
+],
+"otros": [
+{
+"d": "Seguros de vida y planes de pensiones",
+"v": 29324.77
+},
+{
+"d": "Vehículos, joyas y similares",
+"v": 3500.0
+}
+],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": 238660.11,
+"deu": null,
+"inm": 1,
+"viv": 0,
+"veh": 0,
+"irpf": null
+}
 }
 ],
 "canarias/jorge-tomas-gonzalez-cabrera": [
@@ -58285,6 +58957,802 @@
 "viv": 3,
 "veh": 1,
 "irpf": 11926.84
+}
+}
+],
+"cantabria/ana-belen-alvarez-fernandez": [
+{
+"f": "2022-12-21",
+"ft": "Publicada en diciembre de 2022, como alto cargo del Gobierno",
+"t": 0,
+"u": "https://transparencia.cantabria.es/documents/3551375/13875083/Declaraci%C3%B3n+de+Bienes+y+Derechos+Patrimoniales+21-12-2022.docx/18be7661-1576-281e-8c16-9452786243db",
+"oi": "local",
+"o": "Gobierno de Cantabria",
+"oc": "Gob. de Cantabria",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"otro": 1
+},
+"q": "Solo da el valor de todos sus inmuebles juntos, sin decir cuántos son",
+"vc": 73955.0
+}
+],
+"val": [
+{
+"d": "Acciones y participaciones",
+"v": 4304.0
+}
+],
+"otros": [
+{
+"d": "Seguros de vida y planes de pensiones",
+"v": 13357.0
+},
+{
+"d": "Demás bienes (vehículos, joyas y otros)",
+"v": 6936.0
+}
+],
+"veh": [],
+"pre": [],
+"dep": {
+"d": "Dinero en cuentas y depósitos",
+"v": 17445.0
+},
+"irpf": null
+},
+"m": {
+"dep": 17445.0,
+"inv": 24597.0,
+"deu": null,
+"inm": 1,
+"viv": 0,
+"veh": 0,
+"irpf": null
+}
+}
+],
+"cantabria/jorge-gutierrez-martin": [
+{
+"f": "2022-12-21",
+"ft": "Publicada en diciembre de 2022, como alto cargo del Gobierno",
+"t": 0,
+"u": "https://transparencia.cantabria.es/documents/3551375/13875083/Declaraci%C3%B3n+de+Bienes+y+Derechos+Patrimoniales+21-12-2022.docx/18be7661-1576-281e-8c16-9452786243db",
+"oi": "local",
+"o": "Gobierno de Cantabria",
+"oc": "Gob. de Cantabria",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"otro": 1
+},
+"q": "Solo da el valor de todos sus inmuebles juntos, sin decir cuántos son",
+"vc": 51542.0
+}
+],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [
+{
+"d": "Hipotecas y préstamos",
+"p": 19441.0
+}
+],
+"dep": {
+"d": "Dinero en cuentas y depósitos",
+"v": 3968.0
+},
+"irpf": null
+},
+"m": {
+"dep": 3968.0,
+"inv": null,
+"deu": 19441.0,
+"inm": 1,
+"viv": 0,
+"veh": 0,
+"irpf": null
+}
+}
+],
+"cantabria/juan-guillermo-blanco-gomez": [
+{
+"f": "2022-12-21",
+"ft": "Publicada en diciembre de 2022, como alto cargo del Gobierno",
+"t": 0,
+"u": "https://transparencia.cantabria.es/documents/3551375/13875083/Declaraci%C3%B3n+de+Bienes+y+Derechos+Patrimoniales+21-12-2022.docx/18be7661-1576-281e-8c16-9452786243db",
+"oi": "local",
+"o": "Gobierno de Cantabria",
+"oc": "Gob. de Cantabria",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"otro": 1
+},
+"q": "Solo da el valor de todos sus inmuebles juntos, sin decir cuántos son",
+"vc": 85698.0
+}
+],
+"val": [
+{
+"d": "Acciones y participaciones",
+"v": 2390.0
+}
+],
+"otros": [
+{
+"d": "Seguros de vida y planes de pensiones",
+"v": 6937.0
+},
+{
+"d": "Demás bienes (vehículos, joyas y otros)",
+"v": 6000.0
+}
+],
+"veh": [],
+"pre": [
+{
+"d": "Hipotecas y préstamos",
+"p": 19778.0
+}
+],
+"dep": {
+"d": "Dinero en cuentas y depósitos",
+"v": 13106.0
+},
+"irpf": null
+},
+"m": {
+"dep": 13106.0,
+"inv": 15327.0,
+"deu": 19778.0,
+"inm": 1,
+"viv": 0,
+"veh": 0,
+"irpf": null
+}
+}
+],
+"cantabria/mario-iglesias-iglesias": [
+{
+"f": "2022-12-21",
+"ft": "Publicada en diciembre de 2022, como alto cargo del Gobierno",
+"t": 0,
+"u": "https://transparencia.cantabria.es/documents/3551375/13875083/Declaraci%C3%B3n+de+Bienes+y+Derechos+Patrimoniales+21-12-2022.docx/18be7661-1576-281e-8c16-9452786243db",
+"oi": "local",
+"o": "Gobierno de Cantabria",
+"oc": "Gob. de Cantabria",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"otro": 1
+},
+"q": "Solo da el valor de todos sus inmuebles juntos, sin decir cuántos son",
+"vc": 56601.0
+}
+],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [
+{
+"d": "Hipotecas y préstamos",
+"p": 16456.0
+}
+],
+"dep": {
+"d": "Dinero en cuentas y depósitos",
+"v": 61387.0
+},
+"irpf": null
+},
+"m": {
+"dep": 61387.0,
+"inv": null,
+"deu": 16456.0,
+"inm": 1,
+"viv": 0,
+"veh": 0,
+"irpf": null
+}
+}
+],
+"cantabria/miguel-angel-revilla-roiz": [
+{
+"f": "2022-12-21",
+"ft": "Publicada en diciembre de 2022, como alto cargo del Gobierno",
+"t": 0,
+"u": "https://transparencia.cantabria.es/documents/3551375/13875083/Declaraci%C3%B3n+de+Bienes+y+Derechos+Patrimoniales+21-12-2022.docx/18be7661-1576-281e-8c16-9452786243db",
+"oi": "local",
+"o": "Gobierno de Cantabria",
+"oc": "Gob. de Cantabria",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"otro": 1
+},
+"q": "Solo da el valor de todos sus inmuebles juntos, sin decir cuántos son",
+"vc": 148165.0
+}
+],
+"val": [
+{
+"d": "Acciones y participaciones",
+"v": 152847.0
+}
+],
+"otros": [
+{
+"d": "Seguros de vida y planes de pensiones",
+"v": 95067.0
+},
+{
+"d": "Demás bienes (vehículos, joyas y otros)",
+"v": 32136.0
+}
+],
+"veh": [],
+"pre": [],
+"dep": {
+"d": "Dinero en cuentas y depósitos",
+"v": 82014.0
+},
+"irpf": null
+},
+"m": {
+"dep": 82014.0,
+"inv": 280050.0,
+"deu": null,
+"inm": 1,
+"viv": 0,
+"veh": 0,
+"irpf": null
+}
+}
+],
+"cantabria/paula-fernandez-viana": [
+{
+"f": "2022-12-21",
+"ft": "Publicada en diciembre de 2022, como alto cargo del Gobierno",
+"t": 0,
+"u": "https://transparencia.cantabria.es/documents/3551375/13875083/Declaraci%C3%B3n+de+Bienes+y+Derechos+Patrimoniales+21-12-2022.docx/18be7661-1576-281e-8c16-9452786243db",
+"oi": "local",
+"o": "Gobierno de Cantabria",
+"oc": "Gob. de Cantabria",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"otro": 1
+},
+"q": "Solo da el valor de todos sus inmuebles juntos, sin decir cuántos son",
+"vc": 78995.0
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Demás bienes (vehículos, joyas y otros)",
+"v": 22500.0
+}
+],
+"veh": [],
+"pre": [
+{
+"d": "Hipotecas y préstamos",
+"p": 16000.0
+}
+],
+"dep": {
+"d": "Dinero en cuentas y depósitos",
+"v": 23918.0
+},
+"irpf": null
+},
+"m": {
+"dep": 23918.0,
+"inv": 22500.0,
+"deu": 16000.0,
+"inm": 1,
+"viv": 0,
+"veh": 0,
+"irpf": null
+}
+}
+],
+"cantabria/raul-pesquera-cabezas": [
+{
+"f": "2022-12-21",
+"ft": "Publicada en diciembre de 2022, como alto cargo del Gobierno",
+"t": 0,
+"u": "https://transparencia.cantabria.es/documents/3551375/13875083/Declaraci%C3%B3n+de+Bienes+y+Derechos+Patrimoniales+21-12-2022.docx/18be7661-1576-281e-8c16-9452786243db",
+"oi": "local",
+"o": "Gobierno de Cantabria",
+"oc": "Gob. de Cantabria",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"otro": 1
+},
+"q": "Solo da el valor de todos sus inmuebles juntos, sin decir cuántos son",
+"vc": 166743.0
+}
+],
+"val": [
+{
+"d": "Acciones y participaciones",
+"v": 469.8
+}
+],
+"otros": [
+{
+"d": "Demás bienes (vehículos, joyas y otros)",
+"v": 6000.0
+}
+],
+"veh": [],
+"pre": [
+{
+"d": "Hipotecas y préstamos",
+"p": 45250.0
+}
+],
+"dep": {
+"d": "Dinero en cuentas y depósitos",
+"v": 79999.0
+},
+"irpf": null
+},
+"m": {
+"dep": 79999.0,
+"inv": 6469.8,
+"deu": 45250.0,
+"inm": 1,
+"viv": 0,
+"veh": 0,
+"irpf": null
+}
+}
+],
+"cantabria/jose-luis-blanco-fomperosa": [
+{
+"f": "2023-12-19",
+"t": 0,
+"u": "https://transparencia.cantabria.es/documents/3551375/13875083/09+Declaraci%C3%B3n+de+Bienes+y+Derechos+Patrimoniales+17-07-2026.pdf/75ce3758-5c0e-9bda-4070-84b0064a9c09#page=13",
+"oi": "local",
+"o": "Gobierno de Cantabria",
+"oc": "Gob. de Cantabria",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Cantabria",
+"q": "Piso",
+"vc": 80770.63
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Cantabria",
+"vc": 4611.77
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Cantabria",
+"pc": 25.0,
+"q": "Casa",
+"vc": 109611.14
+},
+{
+"t": {
+"terreno": 1
+},
+"p": "Cantabria",
+"q": "Finca urbana. No dice su valor"
+},
+{
+"t": {
+"terreno": 1
+},
+"p": "Cantabria",
+"pc": 50.0,
+"q": "Finca",
+"s": "r",
+"vc": 22665.58
+},
+{
+"t": {
+"terreno": 1
+},
+"p": "Cantabria",
+"pc": 50.0,
+"q": "Finca",
+"s": "r",
+"vc": 8575.17
+},
+{
+"t": {
+"terreno": 1
+},
+"p": "Cantabria",
+"pc": 50.0,
+"q": "Finca",
+"s": "r",
+"vc": 2442.23
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Fondo de pensiones",
+"v": 19024.38
+}
+],
+"veh": [
+{
+"d": "Vehículo, sin decir cuál",
+"v": 16000.0
+}
+],
+"pre": [
+{
+"d": "Hipoteca",
+"p": 80556.27
+}
+],
+"dep": {
+"d": "Dos cuentas corrientes",
+"v": 92612.34
+},
+"irpf": null
+},
+"m": {
+"dep": 92612.34,
+"inv": 19024.38,
+"deu": 80556.27,
+"inm": 7,
+"viv": 2,
+"veh": 1,
+"irpf": null
+}
+}
+],
+"cantabria/maria-jose-saenz-de-buruaga-gomez": [
+{
+"f": "2023-10-11",
+"t": 0,
+"u": "https://transparencia.cantabria.es/documents/3551375/13875083/09+Declaraci%C3%B3n+de+Bienes+y+Derechos+Patrimoniales+17-07-2026.pdf/75ce3758-5c0e-9bda-4070-84b0064a9c09#page=122",
+"oi": "local",
+"o": "Gobierno de Cantabria",
+"oc": "Gob. de Cantabria",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Cantabria",
+"q": "Piso",
+"vc": 42557.49
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Cantabria",
+"pc": 50.0,
+"q": "Piso",
+"vc": 124800.19
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Cantabria",
+"pc": 50.0,
+"vc": 7364.54
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Cantabria",
+"pc": 50.0,
+"vc": 6873.62
+},
+{
+"t": {
+"trastero": 1
+},
+"p": "Cantabria",
+"pc": 50.0,
+"vc": 1957.13
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Plan de previsión social",
+"v": 48670.0
+}
+],
+"veh": [
+{
+"d": "Vehículo, sin decir cuál (50 %)",
+"v": 15000.0
+},
+{
+"d": "Otro vehículo, que valora en 0 €"
+}
+],
+"pre": [
+{
+"d": "Hipoteca (50 %)",
+"p": 36000.0
+}
+],
+"dep": {
+"d": "Cuenta corriente",
+"v": 38000.0
+},
+"irpf": null
+},
+"m": {
+"dep": 38000.0,
+"inv": 48670.0,
+"deu": 36000.0,
+"inm": 5,
+"viv": 2,
+"veh": 2,
+"irpf": null
+}
+}
+],
+"congreso16/maria-isabel-urrutia-de-los-mozos": [
+{
+"f": "2023-10-02",
+"t": 0,
+"u": "https://transparencia.cantabria.es/documents/3551375/13875083/09+Declaraci%C3%B3n+de+Bienes+y+Derechos+Patrimoniales+17-07-2026.pdf/75ce3758-5c0e-9bda-4070-84b0064a9c09#page=142",
+"oi": "local",
+"o": "Gobierno de Cantabria",
+"oc": "Gob. de Cantabria",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Cantabria",
+"q": "Piso",
+"vc": 81016.57
+},
+{
+"t": {
+"local": 1
+},
+"p": "Cantabria",
+"vc": 80846.12
+}
+],
+"val": [
+{
+"d": "5 acciones cotizadas",
+"v": 17.0
+}
+],
+"otros": [],
+"veh": [
+{
+"d": "Vehículo, sin decir cuál",
+"v": 6000.0
+}
+],
+"pre": [
+{
+"d": "Hipoteca",
+"p": 63800.0
+}
+],
+"dep": {
+"d": "Cuenta corriente y una cuenta de ahorro compartida",
+"v": 14500.0
+},
+"irpf": null
+},
+"m": {
+"dep": 14500.0,
+"inv": 17.0,
+"deu": 63800.0,
+"inm": 2,
+"viv": 1,
+"veh": 1,
+"irpf": null
+}
+},
+{
+"f": "2024-02-09",
+"t": 1,
+"u": "https://transparencia.cantabria.es/documents/3551375/13875083/09+Declaraci%C3%B3n+de+Bienes+y+Derechos+Patrimoniales+17-07-2026.pdf/75ce3758-5c0e-9bda-4070-84b0064a9c09#page=142",
+"oi": "local",
+"o": "Gobierno de Cantabria",
+"oc": "Gob. de Cantabria",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Cantabria",
+"q": "Piso",
+"vc": 81016.57
+},
+{
+"t": {
+"local": 1
+},
+"p": "Cantabria",
+"vc": 80846.12
+}
+],
+"val": [
+{
+"d": "5 acciones cotizadas",
+"v": 17.0
+}
+],
+"otros": [],
+"veh": [
+{
+"d": "Vehículo, sin decir cuál",
+"v": 6000.0
+}
+],
+"pre": [
+{
+"d": "Hipoteca",
+"p": 63800.0
+},
+{
+"d": "Financiación de un vehículo",
+"p": 12800.0
+}
+],
+"dep": {
+"d": "Cuenta corriente y una cuenta de ahorro compartida",
+"v": 14500.0
+},
+"irpf": null
+},
+"nt": "Comunica que ha financiado un vehículo. Lo demás es de la declaración anterior.",
+"m": {
+"dep": 14500.0,
+"inv": 17.0,
+"deu": 76600.0,
+"inm": 2,
+"viv": 1,
+"veh": 1,
+"irpf": null
+}
+}
+],
+"senado/luis-venancio-martinez-abad": [
+{
+"f": "2024-12-18",
+"t": 0,
+"u": "https://transparencia.cantabria.es/documents/3551375/13875083/09+Declaraci%C3%B3n+de+Bienes+y+Derechos+Patrimoniales+17-07-2026.pdf/75ce3758-5c0e-9bda-4070-84b0064a9c09#page=78",
+"oi": "local",
+"o": "Gobierno de Cantabria",
+"oc": "Gob. de Cantabria",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1,
+"garaje": 1
+},
+"p": "Cantabria",
+"q": "Dúplex con garaje",
+"vc": 15504.03
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Cantabria",
+"vc": 33926.19
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Cantabria",
+"q": "Terreno con vivienda",
+"vc": 4295.27
+},
+{
+"t": {
+"terreno": 1
+},
+"p": "Cantabria",
+"q": "Parcela de 1.148 m²",
+"s": "r",
+"vc": 146.7
+}
+],
+"val": [
+{
+"d": "Plan de ahorro (PIAS)",
+"v": 5726.0
+},
+{
+"d": "Fondo de seguro",
+"v": 20380.0
+},
+{
+"d": "Pólizas de ahorro",
+"v": 30000.0
+}
+],
+"otros": [
+{
+"d": "Plan de pensiones",
+"v": 10497.0
+}
+],
+"veh": [
+{
+"d": "Vehículo, sin decir cuál",
+"v": 9300.0
+},
+{
+"d": "Vehículo, sin decir cuál",
+"v": 27000.0
+},
+{
+"d": "Vehículo, sin decir cuál",
+"v": 12200.0
+}
+],
+"pre": [],
+"dep": {
+"d": "Dos cuentas de ahorro",
+"v": 52659.29
+},
+"irpf": null
+},
+"m": {
+"dep": 52659.29,
+"inv": 66603.0,
+"deu": null,
+"inm": 5,
+"viv": 3,
+"veh": 3,
+"irpf": null
 }
 }
 ],
@@ -66658,6 +68126,1008 @@
 "viv": 4,
 "veh": 1,
 "irpf": 13406.86
+}
+}
+],
+"congreso16/marta-arocha-correa": [
+{
+"f": "2016-07-22",
+"ft": "Al dejar la Secretaría General de Empleo, 22 de julio de 2016",
+"t": 2,
+"u": "https://sede.gobiernodecanarias.org/boc/boc-a-2016-190-3503.pdf#page=21",
+"oi": "local",
+"o": "Gobierno de Canarias",
+"oc": "Gob. de Canarias",
+"ren": [],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": {
+"d": "Dinero en cuentas y depósitos",
+"v": 4600.0
+},
+"irpf": null
+},
+"m": {
+"dep": 4600.0,
+"inv": null,
+"deu": null,
+"inm": 0,
+"viv": 0,
+"veh": 0,
+"irpf": null
+}
+},
+{
+"f": "2016-07-22",
+"ft": "Como directora general de Dependencia, 22 de julio de 2016",
+"t": 0,
+"u": "https://sede.gobiernodecanarias.org/boc/boc-a-2016-190-3503.pdf#page=15",
+"oi": "local",
+"o": "Gobierno de Canarias",
+"oc": "Gob. de Canarias",
+"ren": [],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": {
+"d": "Dinero en cuentas y depósitos",
+"v": 4600.0
+},
+"irpf": null
+},
+"m": {
+"dep": 4600.0,
+"inv": null,
+"deu": null,
+"inm": 0,
+"viv": 0,
+"veh": 0,
+"irpf": null
+}
+},
+{
+"f": "2017-06-09",
+"t": 2,
+"u": "https://sede.gobiernodecanarias.org/boc/boc-a-2017-189-4613.pdf#page=149",
+"oi": "local",
+"o": "Gobierno de Canarias",
+"oc": "Gob. de Canarias",
+"ren": [],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": {
+"d": "Dinero en cuentas y depósitos",
+"v": 3000.0
+},
+"irpf": null
+},
+"m": {
+"dep": 3000.0,
+"inv": null,
+"deu": null,
+"inm": 0,
+"viv": 0,
+"veh": 0,
+"irpf": null
+}
+},
+{
+"f": "2022-02-14",
+"t": 0,
+"u": "https://sede.gobiernodecanarias.org/boc/boc-a-2022-186-2907.pdf#page=80",
+"oi": "local",
+"o": "Gobierno de Canarias",
+"oc": "Gob. de Canarias",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"otro": 1
+},
+"q": "Solo da el valor de todos sus inmuebles juntos, sin decir cuántos son",
+"vc": 69592.68
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Seguros de vida y planes de pensiones",
+"v": 50000.0
+}
+],
+"veh": [],
+"pre": [
+{
+"d": "Créditos, préstamos y deudas",
+"p": 83783.5
+}
+],
+"dep": {
+"d": "Dinero en cuentas y depósitos",
+"v": 28300.0
+},
+"irpf": null
+},
+"m": {
+"dep": 28300.0,
+"inv": 50000.0,
+"deu": 83783.5,
+"inm": 1,
+"viv": 0,
+"veh": 0,
+"irpf": null
+}
+},
+{
+"f": "2024-04-30",
+"t": 2,
+"u": "https://sede.gobiernodecanarias.org/boc/boc-a-2024-192-3092.pdf#page=50",
+"oi": "local",
+"o": "Gobierno de Canarias",
+"oc": "Gob. de Canarias",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"otro": 1
+},
+"q": "Solo da el valor de todos sus inmuebles juntos, sin decir cuántos son",
+"vc": 69592.68
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Seguros de vida y planes de pensiones",
+"v": 50000.0
+}
+],
+"veh": [],
+"pre": [
+{
+"d": "Créditos, préstamos y deudas",
+"p": 159179.0
+}
+],
+"dep": {
+"d": "Dinero en cuentas y depósitos",
+"v": 30927.44
+},
+"irpf": null
+},
+"m": {
+"dep": 30927.44,
+"inv": 50000.0,
+"deu": 159179.0,
+"inm": 1,
+"viv": 0,
+"veh": 0,
+"irpf": null
+}
+}
+],
+"congreso16/jose-antonio-valbuena-alonso": [
+{
+"f": "2019-07-19",
+"ft": "Al entrar en el Gobierno de Canarias en 2019",
+"t": 0,
+"u": "https://sede.gobiernodecanarias.org/boc/boc-a-2020-199-3422.pdf#page=149",
+"oi": "local",
+"o": "Gobierno de Canarias",
+"oc": "Gob. de Canarias",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"otro": 1
+},
+"q": "Solo da el valor de todos sus inmuebles juntos, sin decir cuántos son",
+"vc": 71823.56
+}
+],
+"val": [
+{
+"d": "Acciones y participaciones",
+"v": 35546.95
+}
+],
+"otros": [],
+"veh": [],
+"pre": [
+{
+"d": "Créditos, préstamos y deudas",
+"p": 192091.75
+}
+],
+"dep": {
+"d": "Dinero en cuentas y depósitos",
+"v": 10535.6
+},
+"irpf": null
+},
+"m": {
+"dep": 10535.6,
+"inv": 35546.95,
+"deu": 192091.75,
+"inm": 1,
+"viv": 0,
+"veh": 0,
+"irpf": null
+}
+},
+{
+"f": "2023-07-14",
+"ft": "Al dejar el Gobierno de Canarias en 2023",
+"t": 2,
+"u": "https://sede.gobiernodecanarias.org/boc/boc-a-2024-192-3092.pdf#page=903",
+"oi": "local",
+"o": "Gobierno de Canarias",
+"oc": "Gob. de Canarias",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"otro": 1
+},
+"q": "Solo da el valor de todos sus inmuebles juntos, sin decir cuántos son",
+"vc": 71823.58
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Seguros de vida y planes de pensiones",
+"v": 41561.56
+},
+{
+"d": "Vehículos, joyas y similares",
+"v": 10000.0
+}
+],
+"veh": [],
+"pre": [
+{
+"d": "Créditos, préstamos y deudas",
+"p": 152402.17
+}
+],
+"dep": {
+"d": "Dinero en cuentas y depósitos",
+"v": 5085.04
+},
+"irpf": null
+},
+"m": {
+"dep": 5085.04,
+"inv": 51561.56,
+"deu": 152402.17,
+"inm": 1,
+"viv": 0,
+"veh": 0,
+"irpf": null
+}
+}
+],
+"congreso16/gustavo-gonzalez-de-vega": [
+{
+"f": "2023-07-28",
+"ft": "Al entrar en el Gobierno de Canarias en 2023",
+"t": 0,
+"u": "https://sede.gobiernodecanarias.org/boc/boc-a-2024-192-3092.pdf#page=339",
+"oi": "local",
+"o": "Gobierno de Canarias",
+"oc": "Gob. de Canarias",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"otro": 1
+},
+"q": "Solo da el valor de todos sus inmuebles juntos, sin decir cuántos son",
+"vc": 154173.5
+}
+],
+"val": [
+{
+"d": "Acciones y participaciones",
+"v": 9934.91
+}
+],
+"otros": [],
+"veh": [],
+"pre": [
+{
+"d": "Créditos, préstamos y deudas",
+"p": 10998.91
+}
+],
+"dep": {
+"d": "Dinero en cuentas y depósitos",
+"v": 80620.29
+},
+"irpf": null
+},
+"m": {
+"dep": 80620.29,
+"inv": 9934.91,
+"deu": 10998.91,
+"inm": 1,
+"viv": 0,
+"veh": 0,
+"irpf": null
+}
+}
+],
+"congreso16/vanesa-maria-cabrera-ramos": [
+{
+"f": "2019-07-19",
+"ft": "Al entrar en el Gobierno de Canarias en 2019",
+"t": 0,
+"u": "https://sede.gobiernodecanarias.org/boc/boc-a-2020-199-3422.pdf#page=236",
+"oi": "local",
+"o": "Gobierno de Canarias",
+"oc": "Gob. de Canarias",
+"ren": [],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": {
+"d": "Dinero en cuentas y depósitos",
+"v": 89395.0
+},
+"irpf": null
+},
+"m": {
+"dep": 89395.0,
+"inv": null,
+"deu": null,
+"inm": 0,
+"viv": 0,
+"veh": 0,
+"irpf": null
+}
+},
+{
+"f": "2023-07-14",
+"ft": "Al dejar el Gobierno de Canarias en 2023",
+"t": 2,
+"u": "https://sede.gobiernodecanarias.org/boc/boc-a-2024-192-3092.pdf#page=134",
+"oi": "local",
+"o": "Gobierno de Canarias",
+"oc": "Gob. de Canarias",
+"ren": [],
+"s": {
+"inm": [],
+"val": [],
+"otros": [
+{
+"d": "Vehículos, joyas y similares",
+"v": 19656.0
+}
+],
+"veh": [],
+"pre": [],
+"dep": {
+"d": "Dinero en cuentas y depósitos",
+"v": 117976.32
+},
+"irpf": null
+},
+"m": {
+"dep": 117976.32,
+"inv": 19656.0,
+"deu": null,
+"inm": 0,
+"viv": 0,
+"veh": 0,
+"irpf": null
+}
+}
+],
+"congreso16/teresa-ortega-granados": [
+{
+"f": "2025-04-02",
+"t": 0,
+"u": "https://sede.gobiernodecanarias.org/boc/boc-a-2025-192-3376.pdf#page=236",
+"oi": "local",
+"o": "Gobierno de Canarias",
+"oc": "Gob. de Canarias",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"otro": 1
+},
+"q": "Solo da el valor de todos sus inmuebles juntos, sin decir cuántos son",
+"vc": 262780.87
+}
+],
+"val": [
+{
+"d": "Acciones y participaciones",
+"v": 195594.17
+}
+],
+"otros": [
+{
+"d": "Seguros de vida y planes de pensiones",
+"v": 160000.0
+},
+{
+"d": "Vehículos, joyas y similares",
+"v": 20300.0
+}
+],
+"veh": [],
+"pre": [
+{
+"d": "Créditos, préstamos y deudas",
+"p": 157383.43
+}
+],
+"dep": {
+"d": "Dinero en cuentas y depósitos",
+"v": 59663.8
+},
+"irpf": null
+},
+"nt": "Dice que 99.598,66 € de los inmuebles y todas las participaciones le vienen de herencia o donación.",
+"m": {
+"dep": 59663.8,
+"inv": 375894.17,
+"deu": 157383.43,
+"inm": 1,
+"viv": 0,
+"veh": 0,
+"irpf": null
+}
+}
+],
+"congreso16/sergio-carlos-matos-castro": [
+{
+"f": "2022-03-22",
+"t": 0,
+"u": "https://sede.gobiernodecanarias.org/boc/boc-a-2022-186-2907.pdf#page=109",
+"oi": "local",
+"o": "Gobierno de Canarias",
+"oc": "Gob. de Canarias",
+"ren": [],
+"s": {
+"inm": [],
+"val": [],
+"otros": [
+{
+"d": "Rentas temporales o vitalicias",
+"v": 10042.77
+},
+{
+"d": "Vehículos, joyas y similares",
+"v": 18279.38
+}
+],
+"veh": [],
+"pre": [
+{
+"d": "Créditos, préstamos y deudas",
+"p": 5219.14
+}
+],
+"dep": {
+"d": "Dinero en cuentas y depósitos",
+"v": 1482.77
+},
+"irpf": null
+},
+"m": {
+"dep": 1482.77,
+"inv": 28322.15,
+"deu": 5219.14,
+"inm": 0,
+"viv": 0,
+"veh": 0,
+"irpf": null
+}
+}
+],
+"congreso16/cristina-valido-garcia": [
+{
+"f": "2017-04-04",
+"t": 0,
+"u": "https://sede.gobiernodecanarias.org/boc/boc-a-2017-189-4613.pdf#page=23",
+"oi": "local",
+"o": "Gobierno de Canarias",
+"oc": "Gob. de Canarias",
+"ren": [],
+"s": {
+"inm": [],
+"val": [],
+"otros": [
+{
+"d": "Vehículos, joyas y similares",
+"v": 13160.0
+}
+],
+"veh": [],
+"pre": [
+{
+"d": "Créditos, préstamos y deudas",
+"p": 13160.0
+}
+],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": 13160.0,
+"deu": 13160.0,
+"inm": 0,
+"viv": 0,
+"veh": 0,
+"irpf": null
+}
+},
+{
+"f": "2019-07-17",
+"ft": "Al dejar el Gobierno de Canarias en 2019",
+"t": 2,
+"u": "https://sede.gobiernodecanarias.org/boc/boc-a-2020-199-3422.pdf#page=22",
+"oi": "local",
+"o": "Gobierno de Canarias",
+"oc": "Gob. de Canarias",
+"ren": [],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [
+{
+"d": "Créditos, préstamos y deudas",
+"p": 16061.0
+}
+],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 16061.0,
+"inm": 0,
+"viv": 0,
+"veh": 0,
+"irpf": null
+}
+}
+],
+"senado/yaiza-castilla-herrera": [
+{
+"f": "2019-07-19",
+"ft": "Al entrar en el Gobierno de Canarias en 2019",
+"t": 0,
+"u": "https://sede.gobiernodecanarias.org/boc/boc-a-2020-199-3422.pdf#page=242",
+"oi": "local",
+"o": "Gobierno de Canarias",
+"oc": "Gob. de Canarias",
+"ren": [],
+"s": {
+"inm": [],
+"val": [],
+"otros": [
+{
+"d": "Rentas temporales o vitalicias",
+"v": 1223.0
+},
+{
+"d": "Vehículos, joyas y similares",
+"v": 16800.0
+}
+],
+"veh": [],
+"pre": [
+{
+"d": "Créditos, préstamos y deudas",
+"p": 33865.29
+}
+],
+"dep": {
+"d": "Dinero en cuentas y depósitos",
+"v": 23054.09
+},
+"irpf": null
+},
+"m": {
+"dep": 23054.09,
+"inv": 18023.0,
+"deu": 33865.29,
+"inm": 0,
+"viv": 0,
+"veh": 0,
+"irpf": null
+}
+},
+{
+"f": "2023-07-14",
+"ft": "Al dejar el Gobierno de Canarias en 2023",
+"t": 2,
+"u": "https://sede.gobiernodecanarias.org/boc/boc-a-2024-192-3092.pdf#page=149",
+"oi": "local",
+"o": "Gobierno de Canarias",
+"oc": "Gob. de Canarias",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"otro": 1
+},
+"q": "Solo da el valor de todos sus inmuebles juntos, sin decir cuántos son",
+"vc": 126005.46
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Seguros de vida y planes de pensiones",
+"v": 50000.0
+},
+{
+"d": "Rentas temporales o vitalicias",
+"v": 1260.0
+},
+{
+"d": "Vehículos, joyas y similares",
+"v": 5100.0
+}
+],
+"veh": [],
+"pre": [
+{
+"d": "Créditos, préstamos y deudas",
+"p": 90796.61
+}
+],
+"dep": {
+"d": "Dinero en cuentas y depósitos",
+"v": 56877.39
+},
+"irpf": null
+},
+"nt": "Los inmuebles le vienen de herencia o donación.",
+"m": {
+"dep": 56877.39,
+"inv": 56360.0,
+"deu": 90796.61,
+"inm": 1,
+"viv": 0,
+"veh": 0,
+"irpf": null
+}
+}
+],
+"senado/aniceto-javier-armas-gonzalez": [
+{
+"f": "2017-10-18",
+"t": 0,
+"u": "https://sede.gobiernodecanarias.org/boc/boc-a-2018-153-3763.pdf#page=6",
+"oi": "local",
+"o": "Gobierno de Canarias",
+"oc": "Gob. de Canarias",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"otro": 1
+},
+"q": "Solo da el valor de todos sus inmuebles juntos, sin decir cuántos son",
+"vc": 68353.0
+}
+],
+"val": [
+{
+"d": "Bienes de su actividad profesional o empresarial",
+"v": 60000.0
+}
+],
+"otros": [
+{
+"d": "Seguros de vida y planes de pensiones",
+"v": 11000.0
+},
+{
+"d": "Vehículos, joyas y similares",
+"v": 4550.0
+}
+],
+"veh": [],
+"pre": [
+{
+"d": "Créditos, préstamos y deudas",
+"p": 47520.0
+}
+],
+"dep": {
+"d": "Dinero en cuentas y depósitos",
+"v": 1385.0
+},
+"irpf": null
+},
+"m": {
+"dep": 1385.0,
+"inv": 75550.0,
+"deu": 47520.0,
+"inm": 1,
+"viv": 0,
+"veh": 0,
+"irpf": null
+}
+}
+],
+"canarias/miguel-yonathan-martin-fumero": [
+{
+"f": "2018-08-08",
+"ft": "Publicada en agosto de 2018, al ser nombrado director general",
+"t": 0,
+"u": "https://sede.gobiernodecanarias.org/boc/boc-a-2018-153-3763.pdf#page=28",
+"oi": "local",
+"o": "Gobierno de Canarias",
+"oc": "Gob. de Canarias",
+"ren": [],
+"s": {
+"inm": [],
+"val": [],
+"otros": [
+{
+"d": "Vehículos, joyas y similares",
+"v": 23000.0
+}
+],
+"veh": [],
+"pre": [
+{
+"d": "Créditos, préstamos y deudas",
+"p": 12000.0
+}
+],
+"dep": {
+"d": "Dinero en cuentas y depósitos",
+"v": 4000.0
+},
+"irpf": null
+},
+"m": {
+"dep": 4000.0,
+"inv": 23000.0,
+"deu": 12000.0,
+"inm": 0,
+"viv": 0,
+"veh": 0,
+"irpf": null
+}
+}
+],
+"canarias/gustavo-adolfo-santana-martel": [
+{
+"f": "2019-07-19",
+"ft": "Al entrar en el Gobierno de Canarias en 2019",
+"t": 0,
+"u": "https://sede.gobiernodecanarias.org/boc/boc-a-2020-199-3422.pdf#page=141",
+"oi": "local",
+"o": "Gobierno de Canarias",
+"oc": "Gob. de Canarias",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"otro": 1
+},
+"q": "Solo da el valor de todos sus inmuebles juntos, sin decir cuántos son",
+"vc": 41312.0
+}
+],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": null,
+"inm": 1,
+"viv": 0,
+"veh": 0,
+"irpf": null
+}
+},
+{
+"f": "2023-07-14",
+"ft": "Al dejar el Gobierno de Canarias en 2023",
+"t": 2,
+"u": "https://sede.gobiernodecanarias.org/boc/boc-a-2024-192-3092.pdf#page=825",
+"oi": "local",
+"o": "Gobierno de Canarias",
+"oc": "Gob. de Canarias",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"otro": 1
+},
+"q": "Solo da el valor de todos sus inmuebles juntos, sin decir cuántos son",
+"vc": 107950.36
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Rentas temporales o vitalicias",
+"v": 9142.0
+},
+{
+"d": "Vehículos, joyas y similares",
+"v": 4352.0
+}
+],
+"veh": [],
+"pre": [
+{
+"d": "Créditos, préstamos y deudas",
+"p": 304663.0
+}
+],
+"dep": {
+"d": "Dinero en cuentas y depósitos",
+"v": 16561.0
+},
+"irpf": null
+},
+"m": {
+"dep": 16561.0,
+"inv": 13494.0,
+"deu": 304663.0,
+"inm": 1,
+"viv": 0,
+"veh": 0,
+"irpf": null
+}
+}
+],
+"canarias/alicia-vanoostende-simili": [
+{
+"f": "2019-07-19",
+"ft": "Al entrar en el Gobierno de Canarias en 2019",
+"t": 0,
+"u": "https://sede.gobiernodecanarias.org/boc/boc-a-2020-199-3422.pdf#page=99",
+"oi": "local",
+"o": "Gobierno de Canarias",
+"oc": "Gob. de Canarias",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"otro": 1
+},
+"q": "Solo da el valor de todos sus inmuebles juntos, sin decir cuántos son",
+"vc": 680000.0
+}
+],
+"val": [
+{
+"d": "Acciones y participaciones",
+"v": 311167.0
+}
+],
+"otros": [
+{
+"d": "Vehículos, joyas y similares",
+"v": 5000.0
+}
+],
+"veh": [],
+"pre": [
+{
+"d": "Créditos, préstamos y deudas",
+"p": 187000.0
+}
+],
+"dep": {
+"d": "Dinero en cuentas y depósitos",
+"v": 24000.0
+},
+"irpf": null
+},
+"nt": "Dice que 300.000 € de los inmuebles y todas las participaciones le vienen de herencia o donación.",
+"m": {
+"dep": 24000.0,
+"inv": 316167.0,
+"deu": 187000.0,
+"inm": 1,
+"viv": 0,
+"veh": 0,
+"irpf": null
+}
+},
+{
+"f": "2024-05-08",
+"ft": "Al dejar el Gobierno de Canarias (presentada el 8 de mayo de 2024)",
+"t": 2,
+"u": "https://sede.gobiernodecanarias.org/boc/boc-a-2024-192-3092.pdf#page=905",
+"oi": "local",
+"o": "Gobierno de Canarias",
+"oc": "Gob. de Canarias",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"otro": 1
+},
+"q": "Solo da el valor de todos sus inmuebles juntos, sin decir cuántos son",
+"vc": 577737.6
+}
+],
+"val": [
+{
+"d": "Deuda pública, bonos, depósitos y similares",
+"v": 312683.7
+}
+],
+"otros": [
+{
+"d": "Vehículos, joyas y similares",
+"v": 3000.0
+}
+],
+"veh": [],
+"pre": [
+{
+"d": "Créditos, préstamos y deudas",
+"p": 52000.0
+}
+],
+"dep": {
+"d": "Dinero en cuentas y depósitos",
+"v": 83096.91
+},
+"irpf": null
+},
+"nt": "Separa lo suyo (120.000 € en inmuebles y 76.096,91 € en cuentas) de lo que le viene de herencia o donación (457.737,60 € y 7.000 €). Aquí está sumado.",
+"m": {
+"dep": 83096.91,
+"inv": 315683.7,
+"deu": 52000.0,
+"inm": 1,
+"viv": 0,
+"veh": 0,
+"irpf": null
 }
 }
 ],
