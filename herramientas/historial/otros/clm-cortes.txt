@@ -1,0 +1,135 @@
+// Declaraciones de los diputados de las Cortes de Castilla-La Mancha de otros años y otras legislaturas (publicadas en el DOCM y en la ficha de cada diputado). El formulario pregunta aparte por lo que tenían al tomar posesión: de las cuentas se coge el saldo de después.
+=Cortes de Castilla-La Mancha|Castilla-La Mancha|https://www.cortesclm.es/web2/paginas/transparencia/|https://www.cortesclm.es/index.php/portal-de-transparencia
+@congreso16/carolina-agudo-alonso
+#2015-06-30|2|https://www.cortesclm.es/web2/paginas/transparencia/2015/DOCM2015_179.pdf#page=2|||0
+R s Indemnización y asistencias de las Cortes=24700.02
+R o Locomoción de las Cortes=1535.10
+R d Fondo de inversión=87.93
+C Cuenta en Santander=372.07
+A Fondo de inversión=1997.22
+V 2013;Volkswagen Beetle;15456
+#2015-12-23|0|https://www.cortesclm.es/web2/paginas/transparencia/2016/DOCM2016_009.pdf#page=2|||0
+R s Indemnización y asistencias de las Cortes=24700.02
+R o Locomoción de las Cortes=1535.10
+R d Fondo de inversión=87.93
+C Cuenta en Santander=806.34
+V 2013;Volkswagen Beetle;19500
+#2016-07-14|1|https://www.cortesclm.es/web2/paginas/transparencia/2016/DOCM2016_209.pdf#page=5|||0
+R s Cortes de Castilla-La Mancha=12560.96
+R s Dietas de la Diputación de Toledo=4235.28
+R o Locomoción de las Cortes=412.50
+R d Fondo de inversión=17.20
+C Cuenta en Santander=5090.63
+A Seguro de ahorro de Santander=1300
+V 2013;Volkswagen Beetle
+#2017-07-18|1|https://www.cortesclm.es/web2/paginas/transparencia/2017/2017_211.pdf#page=5|||658.80
+R s Cortes de Castilla-La Mancha=20350.79
+R s Dietas de la Diputación de Toledo=7700
+R o Locomoción de las Cortes=990
+R d Fondo de inversión=17.20
+C Cuenta en Santander=7395.91
+A Seguro de ahorro de Santander=2500
+V 2013;Volkswagen Beetle
+#2018-07-12|1|https://www.cortesclm.es/web2/paginas/transparencia/2018/2018_Diputados.pdf#page=5|||6012.24
+R s Cortes de Castilla-La Mancha=50688.64
+R o Locomoción de las Cortes=1292.50
+R d Fondo de inversión=17.20
+C Cuenta en Santander=13370.36
+A Seguro de ahorro de Santander=3764.35
+V 2013;Volkswagen Beetle
+#2019-07-18|2|2019/Agudo2019.pdf|||6754.62
+R s Cortes de Castilla-La Mancha=51095.56
+R o Locomoción de las Cortes=1017.50
+R d Fondo de inversión=17.20
+C Cuenta en Santander=13197.25
+A Seguro de ahorro=8807.94
+A Fondo de inversión=17.20
+V 2013;Volkswagen Beetle
+#2023-07-10|0|2023/AgudoAlonso_tp.pdf|||15041.66
+R s Senado=59471.44
+R o Dietas del Senado=33753.96
+I r;Toledo:Toledo;2020;;compra;;Parcela urbana de 2.500 m²
+C Libreta en Eurocaja Rural=5670.28
+V 2012;Volkswagen Beetle
+P Hipoteca de Eurocaja Rural para construir su casa;;;459142.87
+#2024-07-25|1|2024/2024_AgudoAlonso.pdf|||19292.82
+R s Cortes de Castilla-La Mancha=30765.83
+R s Senado=37106.47
+R s Indemnización de diputada=9283.60
+I r;Toledo:Toledo;2020;;compra;;Parcela urbana de 2.500 m²
+C Libreta en Eurocaja Rural=6970.52
+V 2012;Volkswagen Beetle
+P Hipoteca de Eurocaja Rural para construir su casa;;;450309.60
+#2025-07-15|1|2025/2025_AgudoAlonso.pdf|||14732.70
+R s Cortes de Castilla-La Mancha=61832
+R s Indemnización de diputada=18757
+I r;Toledo:Toledo;2020;;compra;;Parcela urbana de 2.500 m²
+C Libreta en Eurocaja Rural=4237.28
+P Hipoteca de Eurocaja Rural para construir su casa;;;440916
+#2026-07-13|1|2026/2026_AgudoAlonso.pdf|||14055.54
+R s Cortes de Castilla-La Mancha=62211.24
+R s Indemnización de diputada=18757
+R d Eurocaja Rural=6.48
+C Libreta en Eurocaja Rural=29788.12
+V 2012;Volkswagen Beetle
+N Aún apunta la parcela de Toledo y su hipoteca (438.217,42 €), pero avisa de que vendió la parcela y canceló el préstamo el 26 de noviembre de 2025, así que aquí no cuentan.
+@senado/rafael-esteban-santamaria
+#2015-06-30|0|https://www.cortesclm.es/web2/paginas/transparencia/2015/DOCM2015_204.pdf#page=28||Separación de bienes|10233.99
+R s Ayuntamiento de Marchamalo=49358.40
+R o Dietas de la Federación de Municipios=630
+R i Intereses=48.81
+R o Alquiler de una vivienda=4550
+I v;Guadalajara:Marchamalo;1999;;autoconstrucción;;Vivienda habitual de 200 m²
+I g;Guadalajara:Marchamalo;2006;;compra;;12 m²
+I v;Guadalajara:Marchamalo;2011;;compra;;Vivienda de 50 m²
+C Cuentas en BBVA e Ibercaja=11913
+V 2001;Volkswagen Passat;24000
+V 2008;Peugeot 407 SW;15000
+P Hipoteca de la vivienda habitual;1999;;23422.74
+P Hipoteca de la vivienda de 2011;2011;;87069.42
+#2016-09-15|1|https://www.cortesclm.es/web2/paginas/transparencia/2016/DOCM2016_209.pdf#page=27||Separación de bienes|11248.07
+=
+-RCP
+R s Ayuntamiento de Marchamalo=47847.02
+R s Indemnización y asistencias de las Cortes=10508.19
+R o Locomoción de las Cortes=1899.50
+R o Dietas de la Federación de Municipios=180
+R i Intereses=68.25
+R o Alquiler de una vivienda=3600
+C Cuentas en BBVA e Ibercaja=16420.70
+P Hipoteca de la vivienda habitual;1999;;17112.57
+P Hipoteca de la vivienda de 2011;2011;;84108.27
+#2017-07-27|1|https://www.cortesclm.es/web2/paginas/transparencia/2017/2017_211.pdf#page=31||Separación de bienes|10855.44
+=
+-RCP
+R s Ayuntamiento de Marchamalo=45998.30
+R s Indemnización y asistencias de las Cortes=21207
+R o Locomoción de las Cortes=3406
+R i Intereses=69.27
+R o Alquiler de una vivienda=3600
+C Cuentas en BBVA e Ibercaja=11041.64
+P Hipoteca de la vivienda habitual;1999;;12216.82
+P Hipoteca de la vivienda de 2011;2011;;81766.85
+#2018-07-12|1|https://www.cortesclm.es/web2/paginas/transparencia/2018/2018_Diputados.pdf#page=31||Separación de bienes|11813.16
+=
+-RCP
+R s Ayuntamiento de Marchamalo=44619.22
+R s Indemnización y asistencias de las Cortes=23157
+R o Locomoción de las Cortes=4257.50
+R i Intereses=67.57
+R o Alquiler de una vivienda=3600
+C Cuentas en BBVA e Ibercaja=11099
+V 2017;Hyundai i30 SW;24000
+P Hipoteca de la vivienda habitual;1999;;7230.54
+P Hipoteca de la vivienda de 2011;2011;;79276.01
+#2019-06-10|2|2019/Esteban2019.pdf||Separación de bienes|11480.14
+=
+-RCP
+R s Ayuntamiento de Marchamalo=45400.95
+R s Indemnización, asistencias y locomoción de las Cortes=25475
+R i Intereses=59.39
+R o Alquiler de una vivienda=3600
+C Cuentas en BBVA e Ibercaja=12537.84
+P Hipoteca de la vivienda habitual;1999;;2573.86
+P Hipoteca de la vivienda de 2011;2011;;77203.55
+P Dos préstamos personales en el BBVA;;;44215.01

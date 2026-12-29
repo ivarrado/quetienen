@@ -1,0 +1,86 @@
+// Declaraciones de altos cargos de la Generalitat Valenciana (portal GVA Oberta, Registro de Control de Conflictos de Intereses). Los valores catastrales son los enteros: se les aplica el % de titularidad.
+=Generalitat Valenciana|Gob. valenciano|https://gvaoberta.gva.es/es/ficha-alto-cargo?articleId=|https://gvaoberta.gva.es/va/historic-alts-carrecs-legis11
+@congreso16/elena-albalat-aguilella
+#2023-10-04|0|https://gvaoberta.gva.es/es/ficha-alto-cargo?articleId=357996566&tab=bienesinmuebles
+R s Sueldos (renta de 2022)=39051.20
+I v;Castellón;;50;;multipropiedad;;;2811.19
+I v;Castellón;;;;pleno dominio;;;20029.73
+V ;Volkswagen T-Roc;14539.00
+C Cuenta en Caixa Rural d’Onda=20029.81
+#2026-02-06|1|https://gvaoberta.gva.es/es/ficha-alto-cargo?articleId=357996566&tab=bienesinmuebles
+R o Ganancias patrimoniales (renta de 2024)=5000.00
+R i Intereses y otros rendimientos del ahorro (renta de 2024)=470.09
+R s Sueldos (renta de 2024)=70538.47
+I v;Castellón;;;;pleno dominio;;;20029.73
+V ;Volkswagen T-Roc;14539.00
+C Cuenta en Caixa Rural d’Onda=27312.53
+#2026-12-02|2|https://gvaoberta.gva.es/es/ficha-alto-cargo?articleId=357996566&tab=bienesinmuebles
+R o Ganancias patrimoniales (renta de 2024)=5000.00
+R i Intereses y otros rendimientos del ahorro (renta de 2024)=470.09
+R s Sueldos (renta de 2024)=70538.47
+I v;Castellón;;;;pleno dominio;;;20029.73
+V ;Volkswagen T-Roc;14539.00
+C Cuenta en Caixa Rural d’Onda=9500.00
+@senado/jose-luis-aguirre-larrauri
+#2023-10-05|0|https://gvaoberta.gva.es/es/ficha-alto-cargo?articleId=177035329&tab=bienesinmuebles
+R i Intereses y otros rendimientos del ahorro (renta de 2022)=1800.26
+R s Sueldos (renta de 2022)=53471.25
+R o Actividad económica por su cuenta (renta de 2022)=46457.98
+N No declara ningún inmueble, aunque sí la hipoteca de una vivienda.
+V ;Peugeot 5008;30000.00
+P Hipoteca de la vivienda;;;268000.00
+A Fondos de inversión=193810.00
+#2024-11-08|2|https://gvaoberta.gva.es/es/ficha-alto-cargo?articleId=177035329&tab=bienesinmuebles
+R s Sueldos (renta de 2023)=56037.21
+R o Actividad económica por su cuenta (renta de 2023)=20351.64
+N No declara ningún inmueble, aunque sí la hipoteca de una vivienda.
+O Seguro de vida o plan de pensiones de Occident=10153.00
+V ;Peugeot 5008;30000.00
+P Hipoteca de la vivienda;;;268000.00
+A Fondos de inversión=119307.54
+A Seguro de ahorro «unit linked»=29210.83
+@senado/susana-camarero-benitez
+#2023-09-19|0|https://gvaoberta.gva.es/es/ficha-alto-cargo?articleId=358228877&tab=bienesinmuebles
+R o Actividad económica por su cuenta (renta de 2022)=45064.64
+I o;Teruel;;50;;pleno dominio;;;812.80
+I g;Teruel;;50;;pleno dominio;;;3925.17
+I v;Teruel;;50;;pleno dominio;;;38575.25
+I v;Valencia;;50;;pleno dominio;;;248538.78
+V ;Audi Q3;12000.00
+P Hipoteca;;;13000.00
+C Dos cuentas en BBVA=175288.85
+#2026-01-26|1|https://gvaoberta.gva.es/es/ficha-alto-cargo?articleId=358228877&tab=bienesinmuebles
+R i Intereses y otros rendimientos del ahorro (renta de 2024)=3000.02
+R s Sueldos (renta de 2024)=62750.46
+I o;Teruel;;50;;pleno dominio;;;812.80
+I g;Teruel;;50;;pleno dominio;;;3925.17
+I v;Teruel;;50;;pleno dominio;;;38575.25
+V ;Audi Q3;12000.00
+C Tres cuentas en BBVA=389000.00
+#2026-12-15|2|https://gvaoberta.gva.es/es/ficha-alto-cargo?articleId=358228877&tab=bienesinmuebles
+R i Intereses y otros rendimientos del ahorro (renta de 2025)=2953.97
+R s Sueldos (renta de 2025)=64817.44
+I o;Teruel;;50;;pleno dominio;;;812.80
+I g;Teruel;;50;;pleno dominio;;;3925.17
+I v;Teruel;;50;;pleno dominio;;;38575.25
+V ;Audi Q3;12000.00
+C Tres cuentas en BBVA=389000.00
+@valencia/carlos-arturo-mazon-guixot
+#2023-09-13|0|https://gvaoberta.gva.es/es/ficha-alto-cargo?articleId=177794617&tab=bienesinmuebles
+R s Sueldos (renta de 2022)=95521.04
+I g;Alicante;;20;;pleno dominio;;;5661.85
+I v;Alicante;;20;;pleno dominio;;;82066.80
+I v;Alicante;;50;;pleno dominio;;;99335.89
+V ;Mazda CX-30;24000.00
+O Plan de pensiones de Mapfre=40999.68
+C Tres cuentas en Banco Sabadell y Banco Santander=30974.75
+#2026-01-28|2|https://gvaoberta.gva.es/es/ficha-alto-cargo?articleId=177794617&tab=bienesinmuebles
+R s Sueldos (renta de 2024)=86015.30
+I g;Alicante;;20;;pleno dominio;;;5661.00
+I v;Alicante;;20;;pleno dominio;;;82066.00
+I v;Alicante;;50;;pleno dominio;;;99335.00
+V ;Mazda CX-30;14000.00
+P Hipoteca;;;31819.44
+P Financiación del coche;;;19000.00
+O Plan de pensiones de Mapfre=51022.00
+C Tres cuentas en Banco Sabadell y Banco Santander=112811.57

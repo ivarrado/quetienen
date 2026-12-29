@@ -1,0 +1,270 @@
+// Declaraciones de los gestores públicos de la Junta de Castilla-La Mancha (buscador oficial; no deja enlazar cada documento).
+=Junta de Castilla-La Mancha|Gob. de Castilla-La Mancha|https://declaracionesgestores.jccm.es/declgespub/ConsultarDeclaraciones.do?method=init
+@clm/sonia-tierraseca-vizcaino
+#2024-02-14|0|-|||8005.74
+R s Jurado Arbitral Laboral de Castilla-La Mancha=43109.08
+I v;Guadalajara:Guadalajara;2017;50;compra;;Adosado de 223 m²
+I v;Albacete:Peñas de San Pedro;2022;12.5;herencia;;Vivienda de 251 m²
+I r;Albacete:Peñas de San Pedro;2016;50;herencia;;1.415 m²;r
+I r;Albacete:Peñas de San Pedro;2016;50;herencia;;3.403 m²;r
+I g;Albacete:Peñas de San Pedro;2022;25;herencia
+C Cuentas en Santander y Openbank=61289.36
+O Plan de pensiones de Santander=6062.25
+V 2015;Audi A1;12128
+P Hipoteca;;;171631.01
+N El buscador oficial no deja enlazar el documento: hay que escribir en él su nombre y apellidos.
+#2025-07-31|1|-|||17813.70
+=
+-RCOVP
+R s Jurado Arbitral Laboral y Junta de Castilla-La Mancha=71799.71
+C Cuentas en Santander y Openbank=21060.43
+O Plan de pensiones de Santander=7696.14
+V 2015;Audi A1;14500
+P Hipoteca;;;162535.71
+P Préstamo personal sin intereses;;;60000
+-I
+I v;Guadalajara:Guadalajara;2017;;compra;;Adosado de 223 m². En 2024 se quedó con la otra mitad
+I v;Albacete:Peñas de San Pedro;2022;12.5;herencia;;Vivienda de 251 m²
+I r;Albacete:Peñas de San Pedro;2016;50;herencia;;1.415 m²;r
+I r;Albacete:Peñas de San Pedro;2016;50;herencia;;3.403 m²;r
+I g;Albacete:Peñas de San Pedro;2022;25;herencia
+N El buscador oficial no deja enlazar el documento: hay que escribir en él su nombre y apellidos.
+#2026-06-17|2|-|||17313.26
+=
+-RCOVP
+R s Junta de Castilla-La Mancha=72916.19
+C Cuentas en Santander y Openbank=22601.38
+O Plan de pensiones de Santander=9229.98
+V 2015;Audi A1;12500
+P Hipoteca;;;155333.36
+P Préstamo personal sin intereses;;;55000
+N El buscador oficial no deja enlazar el documento: hay que escribir en él su nombre y apellidos.
+@clm/emiliano-garcia-page-sanchez
+#2022-07-21|1|-|Casado|Gananciales|24728.84
+R s Junta de Castilla-La Mancha=83531.14
+R s Indemnización de diputado=16425
+R i Intereses de ING, Liberbank y Globalcaja=16.17
+I v;Toledo:Toledo;1997;50;compra;;Piso de 90 m²
+I t;Toledo:Toledo;1997;50;compra
+I t;Toledo:Toledo;2002;50;compra
+I v;Toledo:Toledo;2017;50;compra;;Piso de 90 m²
+C Cuentas en ING, Liberbank y Globalcaja=39399.86
+A Cuenta Naranja de ING=289175.36
+O Plan de pensiones ligado al S&P 500=213848.44
+V 2002;Volkswagen Polo;400
+V 2020;Mercedes C 220;47000
+P Hipoteca de Globalcaja;;;93812.74
+N El buscador oficial no deja enlazar el documento: hay que escribir en él su nombre y apellidos.
+#2023-07-19|0|-|Casado|Gananciales|26380.80
+=
+-RCAOVP
+R s Junta de Castilla-La Mancha=86454.76
+R s Indemnización de diputado=16425
+R i Intereses de ING, Globalcaja y Deutsche Bank=47.67
+C Cuentas en ING, Deutsche Bank y Globalcaja=41225.25
+A Cuenta Naranja de ING=263295.80
+O Plan de pensiones ligado al S&P 500=226562.76
+V 2002;Volkswagen Polo;400
+V 2020;Mercedes C 220;45000
+P Hipoteca de Globalcaja;;;85480.15
+N El buscador oficial no deja enlazar el documento: hay que escribir en él su nombre y apellidos.
+#2024-07-18|1|-|Casado|Gananciales|27217.60
+=
+-RCAOVP
+R s Junta de Castilla-La Mancha=89048.40
+R s Indemnización de diputado=16436.96
+R i Intereses de ING, Globalcaja y Deutsche Bank=1310.20
+C Cuentas en ING, Deutsche Bank y Globalcaja=51275.72
+A Cuenta Naranja de ING=270537.31
+O Plan de pensiones ligado al S&P 500=239751.35
+V 2002;Volkswagen Polo;400
+V 2020;Mercedes C 220;43500
+P Hipoteca de Globalcaja;;;77818.36
+N El buscador oficial no deja enlazar el documento: hay que escribir en él su nombre y apellidos.
+#2025-07-24|1|-|Casado|Gananciales|28420.46
+=
+-RCAOVP
+R s Junta de Castilla-La Mancha=91702.66
+R s Indemnización de diputado=18757
+R i Intereses de ING, Globalcaja y Deutsche Bank=2024.20
+C Cuentas en ING, Deutsche Bank y Globalcaja=53833.27
+A Cuenta Naranja de ING=272835.98
+O Plan de pensiones ligado al S&P 500=281404.17
+V 2002;Volkswagen Polo;400
+V 2020;Mercedes C 220;41000
+P Hipoteca de Globalcaja;;;66480.44
+N El buscador oficial no deja enlazar el documento: hay que escribir en él su nombre y apellidos.
+@clm/jose-luis-martinez-guijarro
+#2022-07-17|1|-|Casado|Gananciales|16305.24
+R s Junta de Castilla-La Mancha=79354.38
+R s Indemnización de diputado=16425
+R d Acciones de Santander=74.16
+R i Bankinter y Santander=712.50
+I v+g+t;Cuenca:Cuenca;1999;50;compra;;Piso de 136 m² con garaje y trastero
+I v+g+t;Cuenca:Cuenca;2011;50;compra;;Piso de 100 m² con garaje y trastero
+I g;Cuenca:San Lorenzo de la Parrilla;1995;100;herencia
+I r;Cuenca:San Lorenzo de la Parrilla;1995;100;herencia
+I r;Cuenca:Arcas del Villar;2019;50;compra;;Parcela urbana de 1.515 m² en la que estaba construyendo una vivienda
+C Cuentas en Bankinter, Santander y Liberbank=25752.90
+A 93 acciones de Iberdrola=942.41
+A 767 acciones de Santander=1843.82
+A Fondos de Bankinter y Santander=34854.54
+O Seguros de Ocaso y Bankinter=7496.53
+O Planes de pensiones de Bankinter y Santander=197391.76
+V 2020;Range Rover Sport;29016
+V 2021;Ford Fiesta;1030
+P Préstamo hipotecario de Bankinter;;;146369.64
+P Préstamo del coche;;;14904.64
+N El buscador oficial no deja enlazar el documento: hay que escribir en él su nombre y apellidos.
+#2023-07-15|0|-|Casado|Gananciales|18017.48
+R s Junta de Castilla-La Mancha=82131.84
+R s Indemnización de diputado=16425
+R d Acciones de Santander=168.82
+I v+g+t;Cuenca:Cuenca;1999;50;compra;;Piso de 136 m² con garaje y trastero
+I v+g+t;Cuenca:Cuenca;2011;50;compra;;Piso de 100 m² con garaje y trastero
+I g;Cuenca:San Lorenzo de la Parrilla;1995;100;herencia
+I r;Cuenca:San Lorenzo de la Parrilla;1995;100;herencia
+I v;Cuenca:Arcas del Villar;2022;50;autoconstrucción;;Chalé de 268 m²
+C Cuentas en Bankinter, Santander y Unicaja=6995.28
+A 97 acciones de Iberdrola=1132.95
+A 767 acciones de Santander=2652.47
+A Fondos de Bankinter y Santander=23332.96
+O Seguros de Ocaso y Bankinter=8304.13
+O Planes de pensiones de Bankinter y Santander=210894.16
+V 2020;Range Rover Sport;29016
+V 2021;Ford Fiesta;1030
+P Préstamo hipotecario de Bankinter;;;150282.63
+N El buscador oficial no deja enlazar el documento: hay que escribir en él su nombre y apellidos.
+#2024-07-05|1|-|Casado|Gananciales|17868.20
+=
+-RCAOVP
+R s Junta de Castilla-La Mancha=85595.84
+R s Indemnización de diputado=18757
+R o Subvención de autoconsumo de la Junta=7293.40
+R d Acciones de Santander e Iberdrola=215.81
+R i Bankinter=370.28
+C Cuentas en Bankinter, Santander y Unicaja=11684.82
+A Acciones depositadas en Bankinter=5370.88
+A 766 acciones de Santander=3452.69
+A Fondos de Bankinter=20167.47
+A Letras del Tesoro=5000
+O Seguros de Ocaso y Bankinter=8747
+O Planes de pensiones de Bankinter y Santander=235483.51
+V 2020;Range Rover Sport;17736
+V 2023;Seat Arona;14472
+P Préstamo hipotecario de Bankinter;;;136462.19
+P Préstamo del coche;;;17416.42
+N El buscador oficial no deja enlazar el documento: hay que escribir en él su nombre y apellidos.
+#2025-07-13|1|-|Casado|Gananciales|18023.17
+=
+-RCAOVP
+R s Junta de Castilla-La Mancha=87117.24
+R s Indemnización de diputado=18757
+R d Acciones de Santander, Bankinter, Telefónica y Repsol=876.30
+R i Bankinter=422.15
+C Cuentas en Bankinter, Santander y MyInvestor=21986.79
+A Acciones depositadas en MyInvestor=3952.12
+A Fondos cotizados y cartera de MyInvestor=4559.61
+A Fondos de Bankinter=25120.84
+O Seguros de Ocaso y Bankinter=9160.02
+O Planes de pensiones de Bankinter y Santander=254214.80
+V 2020;Range Rover Sport;8964.20
+V 2023;Seat Arona;8388.80
+P Préstamo hipotecario de Bankinter;;;125748.42
+P Préstamo del coche;;;11119.82
+P Préstamo de consumo de Bankinter;;;3880.68
+N El buscador oficial no deja enlazar el documento: hay que escribir en él su nombre y apellidos.
+@clm/alvaro-toconar-calleja
+#2022-07-22|1|-|||14586.44
+R s Junta de Castilla-La Mancha=59793.06
+R i Intereses=61.24
+C Cuenta en Eurocaja Rural=11000
+A Acciones de Santander=1000
+A Fondos de inversión=13128
+V 2019;Volkswagen Golf;15946
+P Financiación del coche;;;14252.52
+N El buscador oficial no deja enlazar el documento: hay que escribir en él su nombre y apellidos.
+#2023-07-19|1|-|||15200.92
+R s Junta de Castilla-La Mancha=61885.86
+C Cuenta en Eurocaja Rural=15300
+A Fondos de inversión=14400
+V 2019;Volkswagen Golf;12000
+P Financiación del coche;;;12000
+N El buscador oficial no deja enlazar el documento: hay que escribir en él su nombre y apellidos.
+#2024-07-26|1|-|||16357.68
+R s Junta de Castilla-La Mancha=63742.46
+R i Fondos de inversión=3068.68
+I v;Toledo:Bargas;2024;;compra;;Piso de 54 m²
+C Cuatro cuentas corrientes=10219.28
+A Fondos de inversión=1973.21
+V 2019;Volkswagen Golf;9494
+P Hipoteca de Eurocaja Rural;;;78740.21
+N El buscador oficial no deja enlazar el documento: hay que escribir en él su nombre y apellidos.
+#2025-05-05|2|-|||16486.92
+R s Junta de Castilla-La Mancha=65642.28
+I v;Toledo:Bargas;2024;;compra;;Piso de 54 m²
+I g;Toledo:Bargas;2024;;compra
+C Cuatro cuentas corrientes=9233.08
+A Fondos de inversión=12312.81
+V 2019;Volkswagen Golf;8326
+P Hipoteca de Eurocaja Rural;;;77434.97
+N El buscador oficial no deja enlazar el documento: hay que escribir en él su nombre y apellidos.
+@clm/jose-manuel-caballero-serrano
+#2023-07-18|0|-|||20734.46
+R s Diputación de Ciudad Real=68620.58
+R o Alquileres=39800
+I r;Ciudad Real:Ciudad Real;1994;100;compra;;Parcela urbana de 1.001 m²
+I v+g+t;Toledo:Toledo;2009;100;compra;;Apartamento de 67 m² con garaje y trastero
+I v;Madrid:Madrid;2011;100;compra;;Estudio de 34 m²
+I v;Madrid:Madrid;2013;100;compra;;Apartamento de 50 m²
+I v;Madrid:Madrid;2015;100;compra;;Inmueble de 103 m²
+I v;Ciudad Real:Ciudad Real;2017;100;compra;;Piso de 114 m²
+I v+g+t;Ciudad Real:Ciudad Real;2023;100;compra;;Apartamento de 61 m² con garaje y trastero
+C Cuentas en tres bancos=36832.60
+N El buscador oficial no deja enlazar el documento: hay que escribir en él su nombre y apellidos.
+#2024-07-19|1|-|||26519.28
+=
+-RC
+R s Diputación de Ciudad Real, Cortes y Junta de Castilla-La Mancha=76074.08
+R s Indemnización de diputado=9283.60
+R i Intereses=12.59
+R o Alquileres=46750.85
+C Cuentas en tres bancos=70000
+N El buscador oficial no deja enlazar el documento: hay que escribir en él su nombre y apellidos.
+#2025-07-22|1|-|||28381.82
+=
+-RC
+R s Junta de Castilla-La Mancha=86896.06
+R s Indemnización de diputado=18757
+R i Intereses=7.09
+R o Alquileres=43567
+C Cuentas en tres bancos=94413.53
+A 4 acciones de Santander=18.04
+A 1 acción de Eurocaja Rural=70.10
+N El buscador oficial no deja enlazar el documento: hay que escribir en él su nombre y apellidos.
+@clm/silvia-fernandez-garcia
+#2023-08-03|0|-|Casada|Gananciales|8469.44
+R s Ayuntamiento de Seseña=45000.06
+I v;Toledo:Seseña;2004;50;compra;;Chalé de 280 m²
+I v;Segovia:Donhierro;2021;50;compra;;Vivienda unifamiliar
+I v;Segovia:Donhierro;2022;50;compra;;Vivienda unifamiliar
+C Cuentas en CaixaBank=11465.78
+V 2008;Citroën C4 Grand Picasso;2500
+P Hipoteca de CaixaBank;;;47982
+N El buscador oficial no deja enlazar el documento: hay que escribir en él su nombre y apellidos.
+#2024-07-10|1|-|Casada|Gananciales|5270.61
+=
+-RCVP
+R s Ayuntamiento de Seseña y Delegación Provincial de la Junta=51399.20
+C Cuentas en CaixaBank=5829
+V 2008;Citroën C4 Grand Picasso;2100
+P Hipoteca de CaixaBank;;;47837.96
+N El buscador oficial no deja enlazar el documento: hay que escribir en él su nombre y apellidos.
+#2025-04-08|2|-|Casada|Gananciales|7874.51
+=
+-RCVP
+R s Ayuntamiento de Seseña y Delegación Provincial de la Junta=66720.62
+C Cuentas en CaixaBank=3888
+V 2008;Citroën C4 Grand Picasso;1900
+P Hipoteca de CaixaBank;;;42677.84
+N El buscador oficial no deja enlazar el documento: hay que escribir en él su nombre y apellidos.

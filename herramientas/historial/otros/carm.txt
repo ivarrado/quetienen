@@ -1,0 +1,170 @@
+// Declaraciones de altos cargos de la Región de Murcia (portal de transparencia, procedimiento 2599).
+=Región de Murcia|Gob. Murcia|https://transparencia.carm.es/rest-services/services/restFileDB/altosCargosFicheroDeclaracion/|https://transparencia.carm.es/web/transparencia/declaraciones-de-bienes-de-altos-cargos
+@congreso16/ascension-gomez-lorente
+#2023-09-25|0|1445/DAIBP-AC-2023-GómezLorente.pdf
+C Cuenta corriente=7504.07
+@congreso16/carmen-maria-conesa-nieto
+#2023-06-12|0|1484/DAIBP-AC-2023-ConesaNieto.pdf|||4292.30
+R s Onda Regional de Murcia=28987.86
+R o Alquiler de un bajo comercial=250
+I l;Murcia:Murcia;2018;;;;Tiene la mitad y el valor es solo el de su parte;;93706.11
+I v;Murcia:Murcia;2007;;;;Tiene la mitad y el valor es solo el de su parte. Vivienda habitual;;48835.08
+C Dos cuentas en el Santander, una compartida (solo su parte)=3962.82
+A Acciones del Santander=192.50
+P Hipoteca de la vivienda (50 %);2007;250000;163891.46
+#2026-02-02|1|1875/DAIBP-AC-2026.ConesaNieto.pdf
+R o Rendimientos de inmuebles=3000
+I l;Murcia:Murcia;2018;;;;Tiene la mitad y el valor es solo el de su parte;;93703.11
+I v;Murcia:Murcia;2007;;;;Tiene la mitad y el valor es solo el de su parte;;48835.08
+I v;Murcia:San Javier;2025;;;;En La Manga. Tiene la mitad y el valor es solo el de su parte;;88498.07
+I g;Murcia:San Javier;2025;;;;En La Manga. Tiene la mitad y el valor es solo el de su parte;;13103.69
+C Dos cuentas en el Santander, una compartida (solo su parte)=10111.35
+A Acciones del Santander=601.89
+P Hipoteca de la vivienda (50 %);2007;250000;152216.35
+P Hipoteca de la vivienda (50 %);2025;124000;123361.50
+#2026-11-03|2|2025/DAIBP-AC-2026-ConesaNieto.pdf
+=
+@senado/antonio-luengo-zapata
+#2019-09-20|0|78/DAIBP-AC-2019-LuengoZapata.pdf
+R o Rendimientos de inmuebles=1572.30
+I v;Murcia:San Javier;;50;compra;;;;42840.66
+I v;Murcia:San Pedro del Pinatar;;33;compra;;;;48946
+I t;Murcia:San Pedro del Pinatar;;33;compra;;;;3877
+I v;Murcia:San Javier;;33;donación;;;;33128.52
+I v;Murcia:San Javier;;33;donación;;;;37662.91
+I v;Murcia:San Javier;;100;compra;;;;105890.87
+C Cinco cuentas a la vista, tres compartidas (solo su parte)=90177.27
+A Fondo de pensiones de Cajamar=1001.13
+A Aportación al capital social de Cajamar=2013
+A Idyt Ingeniería, S.L. (tiene más de la mitad de la sociedad)=2200
+O ~Seguro de vida de Cajamar=15000
+O ~Seguro de vida de Cajamar=18811.96
+P Préstamo hipotecario (50 %);2007;100000;9070.96
+P Préstamo hipotecario (50 %);2007;60000;33577.13
+#2020-08-14|1|79/DAIBP-AC-2019-LuengoZapata_20200814.pdf
+R o Rendimientos de inmuebles=1431.90
+I v;Murcia:San Javier;;50;compra;;;;42840.66
+I v;Murcia:San Pedro del Pinatar;;33;compra;;;;48946
+I t;Murcia:San Pedro del Pinatar;;33;compra;;;;3877
+I v;Murcia:San Javier;2020;50;compra;;;;525000
+I v;Murcia:San Javier;;33;donación;;;;33128.52
+I v;Murcia:San Javier;;33;donación;;;;37662.91
+C Seis cuentas a la vista, cuatro compartidas (solo su parte)=36718.70
+A Fondo de pensiones de Cajamar=1018.17
+A Aportación al capital social de Cajamar=2013
+A Idyt Ingeniería, S.L. (tiene más de la mitad de la sociedad)=2200
+O ~Seguro de vida de Cajamar=15000
+O ~Seguro de vida de Cajamar=18811.96
+O ~Seguro de vida ligado a la hipoteca, de Cajamar=60000
+P Préstamo hipotecario (50 %);2007;100000;5291.36
+P Préstamo hipotecario (50 %);2007;60000;31629.13
+P Préstamo hipotecario (50 %);2020;300000;299339.64
+#2023-03-01|0|1180/DAIBP-AC-2023-LuengoZapata.pdf
+R o Rendimientos de inmuebles=1115.07
+I v;Murcia:San Javier;;50;compra;;;;42840.66
+I v;Murcia:San Pedro del Pinatar;;33;compra;;;;48946
+I t;Murcia:San Pedro del Pinatar;;33;compra;;;;3877
+I v;Murcia:San Javier;2020;50;compra;;;;525000
+I v;Murcia:San Javier;;33;donación;;;;33128.52
+I v;Murcia:San Javier;;33;donación;;;;33662.91
+C Seis cuentas a la vista, cuatro compartidas (solo su parte)=9769.15
+A Fondo de pensiones de Cajamar=6147.85
+A Aportación al capital social de Cajamar=2013
+A Idyt Ingeniería, S.L. (tiene más de la mitad de la sociedad)=2200
+O ~Seguro de vida de Cajamar=15000
+O ~Seguro de vida de Cajamar=18811.96
+O ~Seguro de vida ligado a la hipoteca, de Cajamar=60000
+O ~Seguro de vida de Zurich=200000
+P Préstamo hipotecario (50 %);2007;60000;25818.49
+P Préstamo hipotecario (50 %);2020;300000;247973.01
+#2023-09-04|2|1211/DAIBP-AC-2023-LuengoZapata.pdf
+=
+-C
+-P
+C Seis cuentas a la vista, cuatro compartidas (solo su parte)=6607.99
+P Préstamo hipotecario (50 %);2007;60000;24218.49
+P Préstamo hipotecario (50 %);2020;300000;245171.03
+@senado/jose-ramon-diez-de-revenga-albacete
+#2018-09-19|1|https://transparencia.carm.es/documents/184026/3022438/DAIBP-AC-2018-DiezdeRevengaAlbacete.pdf
+* Dice que nada ha cambiado desde la anterior, que no está publicada
+#2019-10-21|0|108/DAIBP-AC-2019-DiezdeRevenga.pdf
+I v;Murcia:Murcia;;50;;;Unifamiliar. Vivienda habitual;;350000
+C Un depósito y cuatro cuentas compartidas (solo su parte)=13349.34
+A Digital Asset Deployment, S.A., a través de su sociedad Bucentaure Inversiones=15000
+A Spain Startup Factory, S.L., a través de su sociedad Bucentaure Inversiones=10000
+A 2 Up Seed Capital, S.L., a través de su sociedad Bucentaure Inversiones=15000
+A Tres seguros de ahorro=3047.46
+V 2005;Suzuki Swift
+V 2009;Peugeot 5008
+P Préstamo hipotecario (50 %);2003;350000;20396
+#2023-10-02|2|1274/DAIBP-AC-2023-DiezdeRevenga.pdf
+I v;Murcia:Murcia;;50;;;Unifamiliar. Vivienda habitual;;350000
+C Tres cuentas compartidas (solo su parte)=3685.58
+A Fondo de pensiones de CaixaBank, Crecimiento=609.24
+A Fondo de pensiones de CaixaBank, renta fija a corto plazo=6764.86
+A Digital Asset Deployment, S.A., a través de su sociedad Bucentaure Inversiones=15000
+A Spain Startup Factory, S.L., a través de su sociedad Bucentaure Inversiones=10000
+A 2 Up Seed Capital, S.L., a través de su sociedad Bucentaure Inversiones=15000
+V 2009;Peugeot 5008
+V 2021;Hyundai i30
+@murcia/fernando-lopez-miras
+#2019-10-10|0|48/DAIBP-AC-2019-LopezMiras.pdf
+I v;Murcia:Águilas;;100;;;;;79325.98
+I g;Murcia:Águilas;;100;;;;;3850
+C Cuenta corriente=139858.46
+A Acciones de Bankinter (364)=2060.24
+V 2010;SsangYong Actyon
+#2024-02-20|0|1586/DAIBP-AC-2023-LopezMiras.pdf
+I v;Murcia:Águilas;;100;;;;;79325.98
+I g;Murcia:Águilas;;100;;;;;3850
+C Cuenta corriente=74904.08
+A Acciones de Bankinter (364)=2355.81
+V 2010;SsangYong Actyon
+@murcia/jose-angel-antelo-paredes
+#2023-09-14|0|1486/DAIBP-AC-2023-AnteloParedes.pdf
+R o Rendimientos de inmuebles=4246.98
+I v;Murcia:Molina de Segura;;50;;;;;144168.97
+I v;La Coruña:Santiago de Compostela;;100;;;;;86767.90
+I v;La Coruña:Santiago de Compostela;;100;;;;;100975.48
+I v;La Coruña:Santiago de Compostela;;25;;;;;104587
+I g;La Coruña:Santiago de Compostela;;100;;;;;8785.06
+I g;La Coruña:Santiago de Compostela;;100;;;;;8157.90
+I g;La Coruña:Santiago de Compostela;;100;;;;;5426.59
+C Varias cuentas compartidas (50 %)=30000
+A Mutualidad de Deportistas Profesionales=200000
+A Plan de pensiones=55000
+A Watervil Residence, S.L. (tiene la cuarta parte y no pone cuánto vale)=
+O Derecho de cobro sobre un terreno urbano=650000
+V 2009;BMW Serie 3 Coupé
+V 2016;BMW X5
+P Préstamo del Deutsche Bank;2008;231200;141162
+P Préstamo del Sabadell (50 %);2020;381209.23;373282.13
+P Préstamo del Sabadell (50 %);2021;40000;34290.23
+@murcia/carlos-albaladejo-alarcon
+#2019-09-26|0|https://transparencia.carm.es/documents/184026/3022438/DAIBP-AC-2019-ALBALADEJO-ALARCON.pdf
+I v;Murcia:San Javier;;100;;;;;140000
+C Dos cuentas y un depósito de ahorro=51373
+A Santander=1000
+V 2011;Kia Sportage
+V 2016;Moto Piaggio de 400 cc
+P Hipoteca de la vivienda;2005;140000;20000
+@murcia/maria-luisa-casajus-galvache
+#2018-06-14|1|https://transparencia.carm.es/documents/184026/3022438/DAIBP-AC-2018-CasajusGalvache.pdf
+I v;Murcia:San Javier;;50;;;;;288115.75
+C Dos cuentas corrientes=4568.72
+A Fondo de pensiones de Bankia=2692.07
+O ~Seguro de vida de Catalana Occidente=107300
+O ~Seguro de vida de Generali=30500
+V 2010;Peugeot 3008
+V 2016;Peugeot 2008
+V 2013;Mercedes E320 de 2004
+P Préstamo hipotecario (50 %);2008;243000;202051.41
+#2022-02-28|0|963/DAIBP-AC-2022-CasajusGalvache.pdf
+I v;Murcia:San Javier;;50;;;;;288115.75
+C Dos cuentas corrientes=4176.35
+A Dos fondos de pensiones de CaixaBank=2674.21
+O ~Seguro de vida de Catalana Occidente=100000
+O ~Seguro de vida de Generali=30500
+V 2010;Peugeot 3008
+V 2016;Peugeot 2008
+P Préstamo hipotecario (50 %);2008;243000;174267.65
