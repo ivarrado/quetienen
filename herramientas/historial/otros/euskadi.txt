@@ -1,0 +1,66 @@
+// Bases imponibles de los altos cargos del Gobierno Vasco. No dicen qué bienes tienen, solo la renta y el patrimonio que declaran a Hacienda.
+=Gobierno Vasco|Gob. Vasco||https://www.euskadi.eus/informacion/indicadores-de-transparencia/r33-2287/es/
+@congreso16/igor-salazar-ochoa
+#2016-12-31~Renta de 2016|1|https://www.euskadi.eus/contenidos/informacion/publicidad_activa/es_def/Base_imponible_publicacion_2016_es.xlsx
+* El Gobierno Vasco no publica sus bienes, solo la renta que declaró a Hacienda en 2016: 36.117,51 €
+#2017-12-31~Renta de 2017|1|https://www.euskadi.eus/contenidos/informacion/publicidad_activa/es_def/Base_imponible_publicaci%C3%B3n_2017_es.xlsx
+* El Gobierno Vasco no publica sus bienes, solo la renta que declaró a Hacienda en 2017: 58.928,98 €
+#2018-12-31~Renta de 2018|1|https://www.euskadi.eus/contenidos/informacion/publicidad_activa/es_def/Base_imponible_publicacion_2018_es.xlsx
+* El Gobierno Vasco no publica sus bienes, solo la renta que declaró a Hacienda en 2018: 60.705,86 €
+#2019-12-31~Renta de 2019|1|https://www.euskadi.eus/contenidos/informacion/publicidad_activa/es_def/Base_imponible_publicacion_2019_es.xlsx
+* El Gobierno Vasco no publica sus bienes, solo la renta que declaró a Hacienda en 2019: 62.946,24 €
+#2020-12-31~Renta de 2020|1|https://www.euskadi.eus/contenidos/informacion/publicidad_activa/es_def/adjuntos/Bases_Imponibles_2020_es.xlsx
+* El Gobierno Vasco no publica sus bienes, solo la renta que declaró a Hacienda en 2020: 58.591,25 €
+#2021-12-31~Renta de 2021|1|https://www.euskadi.eus/contenidos/informacion/publicidad_activa/es_def/adjuntos/Bases_Imponibles_2021_es.xlsx
+* El Gobierno Vasco no publica sus bienes, solo la renta que declaró a Hacienda en 2021: 58.201,13 € y nada en el impuesto de patrimonio
+@congreso16/javier-hurtado-dominguez
+#2020-12-31~Renta de 2020|1|https://www.euskadi.eus/contenidos/informacion/publicidad_activa/es_def/adjuntos/Bases_Imponibles_2020_es.xlsx
+* El Gobierno Vasco no publica sus bienes, solo la renta que declaró a Hacienda en 2020: 46.366,21 €
+#2022-12-31~Renta de 2022|1|https://www.euskadi.eus/contenidos/informacion/publicidad_activa/es_def/adjuntos/Bases_Imponibles_2022_es.xlsx
+* El Gobierno Vasco no publica sus bienes, solo la renta que declaró a Hacienda en 2022: 91.449,39 € y nada en el impuesto de patrimonio
+@paisvasco/ander-anibarro-maestre
+#2016-12-31~Renta de 2016|1|https://www.euskadi.eus/contenidos/informacion/publicidad_activa/es_def/Base_imponible_publicacion_2016_es.xlsx
+* El Gobierno Vasco no publica sus bienes, solo la renta que declaró a Hacienda en 2016: 31.782,87 €
+#2017-12-31~Renta de 2017|1|https://www.euskadi.eus/contenidos/informacion/publicidad_activa/es_def/Base_imponible_publicaci%C3%B3n_2017_es.xlsx
+* El Gobierno Vasco no publica sus bienes, solo la renta que declaró a Hacienda en 2017: 70.681,71 €
+#2018-12-31~Renta de 2018|1|https://www.euskadi.eus/contenidos/informacion/publicidad_activa/es_def/Base_imponible_publicacion_2018_es.xlsx
+* El Gobierno Vasco no publica sus bienes, solo la renta que declaró a Hacienda en 2018: 69.920,32 €
+#2019-12-31~Renta de 2019|1|https://www.euskadi.eus/contenidos/informacion/publicidad_activa/es_def/Base_imponible_publicacion_2019_es.xlsx
+* El Gobierno Vasco no publica sus bienes, solo la renta que declaró a Hacienda en 2019: 66.019,53 €
+#2020-12-31~Renta de 2020|1|https://www.euskadi.eus/contenidos/informacion/publicidad_activa/es_def/adjuntos/Bases_Imponibles_2020_es.xlsx
+* El Gobierno Vasco no publica sus bienes, solo la renta que declaró a Hacienda en 2020: 58.312,24 €
+@paisvasco/elena-lete-garcia
+#2013-12-31~Renta de 2013|1|https://www.euskadi.eus/contenidos/informacion/indicador_actividad_bienes/es_def/adjuntos/Bases_Imponibles_2013_20141027_es.xlsx
+* El Gobierno Vasco no publica sus bienes, solo la renta que declaró a Hacienda en 2013: 69.480,76 €
+#2014-12-31~Renta de 2014|1|https://www.euskadi.eus/contenidos/informacion/indicador_actividad_bienes/es_def/adjuntos/Bases_Imponibles_2014_20151117_es.xlsx
+* El Gobierno Vasco no publica sus bienes, solo la renta que declaró a Hacienda en 2014: 68.778,88 €
+@senado/beatriz-artolazabal-albeniz
+#2013-12-31~Renta de 2013|1|https://www.euskadi.eus/contenidos/informacion/indicador_actividad_bienes/es_def/adjuntos/Bases_Imponibles_2013_20141027_es.xlsx
+* El Gobierno Vasco no publica sus bienes, solo la renta que declaró a Hacienda en 2013: 69.246,17 €
+#2016-12-31~Renta de 2016|1|https://www.euskadi.eus/contenidos/informacion/publicidad_activa/es_def/Base_imponible_publicacion_2016_es.xlsx
+* El Gobierno Vasco no publica sus bienes, solo la renta que declaró a Hacienda en 2016: 74.635,19 €
+#2017-12-31~Renta de 2017|1|https://www.euskadi.eus/contenidos/informacion/publicidad_activa/es_def/Base_imponible_publicaci%C3%B3n_2017_es.xlsx
+* El Gobierno Vasco no publica sus bienes, solo la renta que declaró a Hacienda en 2017: 80.004,76 €
+#2018-12-31~Renta de 2018|1|https://www.euskadi.eus/contenidos/informacion/publicidad_activa/es_def/Base_imponible_publicacion_2018_es.xlsx
+* El Gobierno Vasco no publica sus bienes, solo la renta que declaró a Hacienda en 2018: 81.980,64 €
+#2019-12-31~Renta de 2019|1|https://www.euskadi.eus/contenidos/informacion/publicidad_activa/es_def/Base_imponible_publicacion_2019_es.xlsx
+* El Gobierno Vasco no publica sus bienes, solo la renta que declaró a Hacienda en 2019: 84.357,33 €
+#2020-12-31~Renta de 2020|1|https://www.euskadi.eus/contenidos/informacion/publicidad_activa/es_def/adjuntos/Bases_Imponibles_2020_es.xlsx
+* El Gobierno Vasco no publica sus bienes, solo la renta que declaró a Hacienda en 2020: 86.715,39 €
+#2021-12-31~Renta de 2021|1|https://www.euskadi.eus/contenidos/informacion/publicidad_activa/es_def/adjuntos/Bases_Imponibles_2021_es.xlsx
+* El Gobierno Vasco no publica sus bienes, solo la renta que declaró a Hacienda en 2021: 88.024,91 € y nada en el impuesto de patrimonio
+#2022-12-31~Renta de 2022|1|https://www.euskadi.eus/contenidos/informacion/publicidad_activa/es_def/adjuntos/Bases_Imponibles_2022_es.xlsx
+* El Gobierno Vasco no publica sus bienes, solo la renta que declaró a Hacienda en 2022: 91.328,42 € y nada en el impuesto de patrimonio
+@senado/daniel-senderos-oraa
+#2016-12-31~Renta de 2016|1|https://www.euskadi.eus/contenidos/informacion/publicidad_activa/es_def/Base_imponible_publicacion_2016_es.xlsx
+* El Gobierno Vasco no publica sus bienes, solo la renta que declaró a Hacienda en 2016: 17.664,20 €
+#2017-12-31~Renta de 2017|1|https://www.euskadi.eus/contenidos/informacion/publicidad_activa/es_def/Base_imponible_publicaci%C3%B3n_2017_es.xlsx
+* El Gobierno Vasco no publica sus bienes, solo la renta que declaró a Hacienda en 2017: 52.361,33 €
+#2018-12-31~Renta de 2018|1|https://www.euskadi.eus/contenidos/informacion/publicidad_activa/es_def/Base_imponible_publicacion_2018_es.xlsx
+* El Gobierno Vasco no publica sus bienes, solo la renta que declaró a Hacienda en 2018: 64.498,75 €
+#2019-12-31~Renta de 2019|1|https://www.euskadi.eus/contenidos/informacion/publicidad_activa/es_def/Base_imponible_publicacion_2019_es.xlsx
+* El Gobierno Vasco no publica sus bienes, solo la renta que declaró a Hacienda en 2019: 70.636,43 €
+#2020-12-31~Renta de 2020|1|https://www.euskadi.eus/contenidos/informacion/publicidad_activa/es_def/adjuntos/Bases_Imponibles_2020_es.xlsx
+* El Gobierno Vasco no publica sus bienes, solo la renta que declaró a Hacienda en 2020: 54.660,33 €
+#2021-12-31~Renta de 2021|1|https://www.euskadi.eus/contenidos/informacion/publicidad_activa/es_def/adjuntos/Bases_Imponibles_2021_es.xlsx
+* El Gobierno Vasco no publica sus bienes, solo la renta que declaró a Hacienda en 2021: 51.308,46 € y nada en el impuesto de patrimonio

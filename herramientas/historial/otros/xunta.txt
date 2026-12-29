@@ -43,3 +43,70 @@
 @congreso/maria-del-mar-sanchez-sierra
 #2024-10-31|2|https://www.xunta.gal/dog/Publicados/2024/20241031/AnuncioG0597-251024-0002_gl.html
 + 458650.02|1288500.00|18186.36
+@congreso16/fabiola-garcia-martinez
+#2017-03-10|0|https://www.xunta.gal/dog/Publicados/2017/20170310/AnuncioCA01-280217-0002_gl.html
++ 57953.62|40200.00|0.00
+#2018-11-02|1|https://www.xunta.gal/dog/Publicados/2018/20181102/AnuncioCA01-171018-0004_gl.html
++ 87158.88|36787.58|0.00
+#2021-05-14|0|https://www.xunta.gal/dog/Publicados/2021/20210514/AnuncioG0597-070521-0001_gl.html
++ 87158.80|34906.00|0.00
+@congreso16/julio-garcia-comesana
+#2021-05-14|0|https://www.xunta.gal/dog/Publicados/2021/20210514/AnuncioG0597-070521-0001_gl.html
++ 85841.37|11895.00|138966.50
+#2024-08-23|2|https://www.xunta.gal/dog/Publicados/2024/20240823/AnuncioG0597-010824-0003_gl.html
++ 85841.37|11895.00|131352.00
+@galicia/alfonso-rueda-valenzuela
+#2017-03-31|0|https://www.xunta.gal/dog/Publicados/2017/20170331/AnuncioCA01-290317-0001_gl.html
++ 46883.59|55312.71|80172.00
+#2021-05-14|0|https://www.xunta.gal/dog/Publicados/2021/20210514/AnuncioG0597-070521-0001_gl.html
++ 46883.59|45399.00|66750.00
+@galicia/borja-verea-fraiz
+#2020-08-14|2|https://www.xunta.gal/dog/Publicados/2020/20200814/AnuncioCA01-200720-0003_gl.html
++ 17746.68|69445.10|0.00
+@galicia/carmen-maria-pomar-tojo
+#2019-02-01|0|https://www.xunta.gal/dog/Publicados/2019/20190201/AnuncioCA01-170119-0002_gl.html
++ 47829.74|5234.27|126114.62
+#2020-10-16|2|https://www.xunta.gal/dog/Publicados/2020/20201016/AnuncioG0597-051020-0006_gl.html
++ 47829.74|2179.43|120084.94
+@galicia/cecilia-vazquez-suarez
+#2019-04-12|2|https://www.xunta.gal/dog/Publicados/2019/20190412/AnuncioCA01-020419-0001_gl.html
++ 46520.73|15386.57|68948.26
+@galicia/diego-calvo-pouso
+#2016-12-05|2|https://www.xunta.gal/dog/Publicados/2016/20161205/AnuncioCA01-231116-0002_gl.html
++ 59481.99|123315.81|131415.40
+@galicia/gonzalo-trenor-lopez
+#2020-10-16|0|https://www.xunta.gal/dog/Publicados/2020/20201016/AnuncioG0597-051020-0005_gl.html
++ 52099.37|35883.13|152859.72
+#2024-04-26|2|https://www.xunta.gal/dog/Publicados/2024/20240426/AnuncioG0597-150424-0004_gl.html
++ 65950.84|178123.46|247648.04
+@galicia/jose-alberto-pazos-counago
+#2016-12-05|2|https://www.xunta.gal/dog/Publicados/2016/20161205/AnuncioCA01-231116-0002_gl.html
++ 40094.78|29426.79|87062.58
+@galicia/raquel-arias-rodriguez
+#2016-12-23|2|https://www.xunta.gal/dog/Publicados/2016/20161223/AnuncioCA01-131216-0003_gl.html
++ 26048.70|37518.71|1379.17
+@galicia/roberto-rodriguez-martinez
+#2019-03-08|2|https://www.xunta.gal/dog/Publicados/2019/20190308/AnuncioCA01-010319-0001_gl.html
++ 33902.51|105571.59|112225.18
+@galicia/roman-rodriguez-gonzalez
+#2015-06-05|0|https://www.xunta.gal/dog/Publicados/2015/20150605/AnuncioCA01-220515-0002_gl.html
++ 59029.50|66613.98|141035.00
+#2017-03-31|0|https://www.xunta.gal/dog/Publicados/2017/20170331/AnuncioCA01-290317-0001_gl.html
++ 59029.50|70147.00|130663.00
+#2019-02-22|1|https://www.xunta.gal/dog/Publicados/2019/20190222/AnuncioCA01-070219-0001_gl.html
++ 59029.50|93348.00|116872.00
+#2021-05-14|0|https://www.xunta.gal/dog/Publicados/2021/20210514/AnuncioG0597-070521-0001_gl.html
++ 127126.50|105261.00|89641.00
+@senado/jose-antonio-cerdeira-perez
+#2021-02-05|2|https://www.xunta.gal/dog/Publicados/2021/20210205/AnuncioG0597-260121-0001_gl.html
++ 30755.00|51000.00|25000.00
+@senado/jose-manuel-balseiro-orol
+#2017-03-03|0|https://www.xunta.gal/dog/Publicados/2017/20170303/AnuncioCA01-230217-0001_gl.html
++ 9000.00|38784.10|0.00
+#2020-08-14|2|https://www.xunta.gal/dog/Publicados/2020/20200814/AnuncioCA01-200720-0005_gl.html
++ 9000.00|36132.15|21653.04
+@senado/jose-manuel-rey-varela
+#2017-03-31|0|https://www.xunta.gal/dog/Publicados/2017/20170331/AnuncioCA01-290317-0001_gl.html
++ 73838.24|13705.00|93098.37
+#2018-11-02|2|https://www.xunta.gal/dog/Publicados/2018/20181102/AnuncioCA01-171018-0001_gl.html
++ 73838.24|17890.25|71475.47

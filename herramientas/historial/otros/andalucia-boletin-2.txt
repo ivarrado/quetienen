@@ -1,0 +1,3381 @@
+// Declaraciones de candidatos y diputados que publican el Boletín del Parlamento de Andalucía y el BOJA, leídas de su texto. Los inmuebles, por su valor catastral, y cada importe ya según la parte de cada uno.
+=Parlamento de Andalucía|Andalucía|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+@andalucia/agustin-aguilera-galvez
+=Candidatos al Parlamento de Andalucía|Candidatura andaluza|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2022-06-01|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=165134#page=1481
+I v;Sevilla;;50;;;;;36478.00
+C Saldo total de cuentas bancarias=7900.00
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=989
+I v;Sevilla;;;;;;;340000.00
+C Saldo total de cuentas bancarias=28032.58
+V ;Motocicleta;4200.00
+O ~Seguro de vida=149000.00
+P Crédito hipotecario;;;255677.56
+@andalucia/alejandro-moyano-molina
+#2022-06-01|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=165134#page=1415
+I v;Sevilla;;;;;;;11233.47
+C Saldo total de cuentas bancarias=22877.32
+V ;KIA Sportage 1,7 CR1 Ecodynamic X-tech 4X2;21000.00
+O ~Mapfre seguro=166000.00
+P CaixaBank préstamo hipotecario;;;159702.79
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=1009
+I v;Sevilla;;50;;;;;113233.47
+C Saldo total de cuentas bancarias=49010.00
+A Occident gco – inversión multifondos=2235.55
+V ;Omoda 9 Shs;46896.82
+O ~Mapfre=166000.00
+P Vivienda CaixaBank;;;166000.00
+P Santander;;;27494.68
+@andalucia/alejandro-romero-romero
+#2015-03-06|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=102133#page=705
+C Saldo total de cuentas bancarias=8494.00
+P Préstamo personal (Banco popular);;;17430.00
+P Préstamo personal (La Caixa);;;3363.00
+#2022-06-01|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=165134#page=882
+C Saldo total de cuentas bancarias=104910.56
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=571
+I l;Huelva;;50;;;;;49625.00
+C Saldo total de cuentas bancarias (50 %)=130296.00
+V ;Renault Austral 2022;20000.00
+@andalucia/ana-villarejo-gil
+#2018-11-19|0|https://www.juntadeandalucia.es/boja/2018/223/BOJA18-223-00646.pdf#page=330
+I v;Málaga;;25;;;;;25508.44
+C Saldo total de cuentas bancarias=1780.00
+P Hipoteca;;;25000.00
+#2022-06-01|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=165134#page=1158
+I v;Málaga;;;;;;;45331.25
+I v;Málaga;;;;;;;122494.81
+C Saldo total de cuentas bancarias=8200.00
+P Hipoteca vivienda;;;100962.00
+P Hipoteca vivienda;;;89010.00
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=942
+I v;Málaga;;;;;;;50775.94
+I v;Málaga;;;;;;;45331.25
+C Saldo total de cuentas bancarias=56000.00
+A Depósito de ahorro Santa Lucía=30000.00
+V ;Omoda 5;27000.00
+P Hipoteca;;;92297.00
+P Hipoteca;;;76700.00
+P Préstamo coche;;;16000.00
+@andalucia/angeles-diaz-de-la-torre
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=736
+I v;Jaén;;50;;;;;26418.10
+I v;Jaén;;;;;;;70675.90
+I o;Jaén;;;;;;;4048.22
+I o;Jaén;;;;;;;5783.14
+I o;Jaén;;;;;;;5783.14
+C Saldo total de cuentas bancarias=5386.72
+V ;Citroen Grand Picasso 1.6 eHDI;22425.16
+P Hipoteca Vivienda;;;156168.10
+P Hipoteca Vivienda (50 %);;;51958.50
+@andalucia/angeles-martinez-martinez
+#2022-06-01|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=165134#page=84
+I v;Almería;;;;;;;49661.61
+C Saldo total de cuentas bancarias=26238.88
+P Hipoteca vivienda Santander;;;21084.84
+=Parlamento de Andalucía|Andalucía|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2024-07-11|1|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=184534#page=95
+I v;Almería;;;;;;;46661.61
+C Saldo total de cuentas bancarias=13314.00
+V ;AUDI A6;40000.00
+P Banco Santander. adquisición primera vivienda;;;13746.00
+=Candidatos al Parlamento de Andalucía|Candidatura andaluza|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=55
+I v;Almería;;;;;;;46661.61
+C Saldo total de cuentas bancarias=20800.00
+V ;AUDI A6;25000.00
+P Hipoteca vivienda;;;7000.00
+@andalucia/antonio-jesus-repullo-milla
+#2022-06-01|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=165134#page=431
+I v;Córdoba;;50;;;;;68489.29
+I v;Cádiz;;50;;;;;44557.26
+I o;Córdoba;;11.71;;;;;1276024.70
+I o;Córdoba;;25;;;;;69483.44
+I o;Córdoba;;25;;;;;33239.74
+I o;Córdoba;;10;;;;;46413.27
+I o;Córdoba;;10;;;;;10000.00
+C Saldo total de cuentas bancarias=48752.50
+P Caja Rural Granada;;;90000.00
+P BBVA;;;95140.00
+P BBVA;;;21432.00
+=Parlamento de Andalucía|Andalucía|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2023-04-24|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=172735#page=120
+I v;Córdoba;;;;;Tiene una parte y el valor es solo el de esa parte;;34244.64
+I v;Cádiz;;;;;Tiene una parte y el valor es solo el de esa parte;;22278.63
+I o;Córdoba;;;;;Tiene una parte y el valor es solo el de esa parte;;149422.49
+I o;Córdoba;;;;;Tiene una parte y el valor es solo el de esa parte;;17370.86
+I o;Córdoba;;;;;Tiene una parte y el valor es solo el de esa parte;;8309.93
+I o;Córdoba;;;;;Tiene una parte y el valor es solo el de esa parte;;4641.32
+I o;Córdoba;;25;;;;;2500.00
+C Saldo total de cuentas bancarias=48752.50
+P Caja Rural Granada;;;90000.00
+P BBVA;;;95140.00
+P BBVA;;;21432.00
+=Candidatos al Parlamento de Andalucía|Candidatura andaluza|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=360
+I v;Cádiz;;;;;Tiene una parte y el valor es solo el de esa parte;;22278.63
+I v;Córdoba;;;;;Tiene una parte y el valor es solo el de esa parte;;34244.64
+I o;Córdoba;;25;;;;;2500.00
+I o;Córdoba;;;;;Tiene una parte y el valor es solo el de esa parte;;4641.32
+I o;Córdoba;;;;;Tiene una parte y el valor es solo el de esa parte;;8309.93
+I o;Córdoba;;;;;Tiene una parte y el valor es solo el de esa parte;;17370.86
+I o;Córdoba;;;;;Tiene una parte y el valor es solo el de esa parte;;149422.49
+C Saldo total de cuentas bancarias=48752.50
+P Caja Rural Granada;;;90000.00
+P BBVA;;;95140.00
+P BBVA;;;21432.00
+@andalucia/antonio-maillo-canadas
+#2012-03-09|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=66616#page=107
+I v;Huelva;;;;;;;48949.00
+C Saldo total de cuentas bancarias=26340.00
+V ;Ford Focus Tddi 1,8 (año 2000);15000.00
+P Hipoteca vivienda habitual;;;10941.00
+#2015-03-06|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=102133#page=1375
+I v;Huelva;;;;;;;40394.08
+C Saldo total de cuentas bancarias=25344.65
+A Plan de pensiones la Caixa=470.41
+P Hipoteca;;;842.06
+=Parlamento de Andalucía|Andalucía|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2015-04-14|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=117415#page=105
+I v;Huelva;;;;;;;40325.56
+C Saldo total de cuentas bancarias=25992.56
+P Préstamo hipotecario la Caixa;;;561.66
+=Candidatos al Parlamento de Andalucía|Candidatura andaluza|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2018-11-19|0|https://www.juntadeandalucia.es/boja/2018/223/BOJA18-223-00646.pdf#page=370
+I v;Huelva;;;;;;;40394.08
+C Saldo total de cuentas bancarias=38341.21
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=1050
+I v;Sevilla;;75;;;;;30988.87
+I v;Huelva;;;;;;;40394.08
+C Saldo total de cuentas bancarias=43819.00
+V ;AUDI Q2;20000.00
+P Préstamo hipotecario;;;78246.14
+@andalucia/antonio-martin-iglesias
+#2018-11-19|0|https://www.juntadeandalucia.es/boja/2018/223/BOJA18-223-00646.pdf#page=408
+I l;Sevilla;;8.33;;;;;292540.13
+I l;Sevilla;;8.33;;;;;54840.65
+I l;Sevilla;;8.33;;;;;36644.58
+I l;Sevilla;;8.33;;;;;38399.20
+I v;Sevilla;;8.33;;;;;81859.42
+I v;Sevilla;;8.33;;;;;92538.66
+I o;Sevilla;;8.33;;;;;83181.24
+I v;Sevilla;;50;;;;;27200.33
+I o;Sevilla;;50;;;;;7780.36
+C Saldo total de cuentas bancarias=78129.58
+A Martín iglesias s.l=39455.84
+A Oymtk turistic s.l=35000.00
+V ;Turismo;16300.00
+V ;Citroen C4 Grand Picasso 1.6 Vti Tonic (2011);16300.00
+=Parlamento de Andalucía|Andalucía|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2018-12-18|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=146716#page=118
+I l;Sevilla;;8.33;;;;;292540.13
+I l;Sevilla;;8.33;;;;;54840.65
+I l;Sevilla;;8.33;;;;;36644.58
+I l;Sevilla;;8.33;;;;;38399.20
+I v;Sevilla;;8.33;;;;;81589.42
+I v;Sevilla;;8.33;;;;;92538.66
+I o;Sevilla;;8.33;;;;;83181.24
+I v;Sevilla;;50;;;;;27200.33
+I o;Sevilla;;50;;;;;7780.36
+C Saldo total de cuentas bancarias=76120.00
+A Martín Iglesias S.L (tiene el 16 % y el importe es el de su parte)=39458.84
+A OYMTK turistic S.L=35000.00
+V ;Citroen C4 Gran Picasso;16300.00
+#2019-02-18|1|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=146716#page=119
+I l;Sevilla;;8.33;;;;;292540.13
+I l;Sevilla;;8.33;;;;;54840.65
+I l;Sevilla;;8.33;;;;;36644.58
+I l;Sevilla;;8.33;;;;;38399.20
+I v;Sevilla;;8.33;;;;;81589.42
+I v;Sevilla;;8.33;;;;;92538.66
+I o;Sevilla;;8.33;;;;;83181.24
+I v;Sevilla;;50;;;;;27200.33
+I o;Sevilla;;50;;;;;7780.36
+I v;Sevilla;;50;;;;;26697.35
+C Saldo total de cuentas bancarias=85023.00
+A Martín Iglesias S.L=39458.84
+V ;Citroen C4 Gran Picasso;16300.00
+#2019-03-07|1|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=146716#page=120
+I l;Sevilla;;8.33;;;;;292540.13
+I l;Sevilla;;8.33;;;;;54840.65
+I l;Sevilla;;8.33;;;;;36644.58
+I l;Sevilla;;8.33;;;;;38399.20
+I v;Sevilla;;8.33;;;;;81589.42
+I v;Sevilla;;8.33;;;;;92538.66
+I o;Sevilla;;8.33;;;;;83181.24
+I v;Sevilla;;50;;;;;27200.33
+I o;Sevilla;;50;;;;;7780.36
+I v;Sevilla;;50;;;;;26697.35
+C Saldo total de cuentas bancarias=85023.00
+A Martín Iglesias S.L. (valor nominal) (tiene el 7,7 % y el importe es el de su parte)=470.74
+V ;Citroen C4 Gran Picasso;16300.00
+#2022-05-13|1|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=165234#page=41
+I l;Sevilla;;8.33;;;;;54840.65
+I l;Sevilla;;8.33;;;;;36644.58
+I l;Sevilla;;8.33;;;;;38399.20
+I v;Sevilla;;8.33;;;;;81589.42
+I v;Sevilla;;8.33;;;;;92538.66
+I o;Sevilla;;8.33;;;;;83181.24
+I v;Sevilla;;50;;;;;27200.33
+I o;Sevilla;;50;;;;;7780.36
+I v;Sevilla;;50;;;;;26697.35
+C Saldo total de cuentas bancarias=150250.82
+V ;Citroen C4 Gran Picasso;5000.00
+=Candidatos al Parlamento de Andalucía|Candidatura andaluza|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2022-06-01|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=165134#page=1461
+I l;Sevilla;;8.33;;;;;54840.65
+I l;Sevilla;;8.33;;;;;36644.58
+I l;Sevilla;;8.33;;;;;38399.20
+I v;Sevilla;;8.33;;;;;81589.42
+I v;Sevilla;;8.33;;;;;92538.66
+I o;Sevilla;;8.33;;;;;83181.24
+I v;Sevilla;;50;;;;;27200.33
+I v;Sevilla;;50;;;;;26697.35
+I o;Sevilla;;50;;;;;7780.36
+C Saldo total de cuentas bancarias=150250.82
+V ;Citroen C4;5000.00
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=987
+I v;Sevilla;;;;;;;13600.17
+I v;Sevilla;;;;;;;95314.82
+I v;Sevilla;;8.33;;;;;81803.42
+I v;Sevilla;;;;;;;14016.00
+I l;Sevilla;;;;;;;56485.80
+I o;Sevilla;;;;;;;4006.89
+C Saldo total de cuentas bancarias=92377.67
+V ;Citroen C4 Grand Picasso;3000.00
+V ;Moto - Kymco Agility;2000.00
+O ~Mapfre=216364.36
+@andalucia/antonio-saldana-moreno
+#2012-03-09|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=66614#page=220
+I v;Cádiz;;50;;;;;80000.00
+I o;Cádiz;;50;;;;;7000.00
+I o;Cádiz;;50;;;;;14000.00
+I v;Cádiz;;50;;;;;185000.00
+C Saldo total de cuentas bancarias=20000.00
+A Plan de pensiones ING direct=2700.00
+V ;Renault Clio;7000.00
+V ;AUDI A3;6000.00
+O ~Vida hipotecario caser=65000.00
+O ~Vida hipotecario banesto=150000.00
+O Fam caminos=110000.00
+P Hipoteca cajasol (50 %);;;22226.00
+P Hipotecario banesto (50 %);;;87260.00
+#2015-03-06|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=102133#page=204
+I v;Cádiz;;50;;;;;82730.68
+I o;Cádiz;;50;;;;;2264.45
+I o;Cádiz;;50;;;;;10028.30
+I v;Cádiz;;50;;;;;121024.71
+I o;Cádiz;;50;;;;;11961.20
+C Saldo total de cuentas bancarias=18550.00
+A Plan de pensiones ING direct=4282.27
+V ;Turismo;1820.00
+V ;Turismo (50 %);8268.00
+O ~F.a.m caminos=120000.00
+P Hipotecario (CaixaBank);;;36469.42
+P Hipotecario (Santander);;;155071.58
+P Préstamo personal (ING direct);;;11740.40
+=Parlamento de Andalucía|Andalucía|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2015-04-13|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=117415#page=190
+I v;Cádiz;;50;;;;;83031.77
+I o;Cádiz;;50;;;;;11906.22
+I v;Cádiz;;50;;;;;121024.71
+I o;Cádiz;;50;;;;;2378.51
+I o;Cádiz;;50;;;;;10533.59
+C Saldo total de cuentas bancarias=18000.00
+A Plan de Pensiones ING Direct=4568.52
+V ;Turismo;1820.00
+V ;Turismo (50 %);8268.00
+O ~F.A.M. Caminos (Colegio de Ingenieros de Caminos)=120000.00
+P Hipotecario (Caixabank);;;36469.42
+P Hipotecario (Santander);;;155071.58
+P Préstamo personal (ING Direct);;;11740.40
+#2015-07-22|1|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=117415#page=192
+I v;Cádiz;;50;;;;;83031.77
+I o;Cádiz;;50;;;;;11906.22
+I v;Cádiz;;50;;;;;121024.71
+I o;Cádiz;;50;;;;;2378.51
+I o;Cádiz;;50;;;;;10533.59
+C Saldo total de cuentas bancarias=18000.00
+A Plan de Pensiones ING Direct=4568.52
+V ;Turismo;1820.00
+V ;Turismo (50 %);8268.00
+O ~F.A.M. Caminos (Colegio de Ingenieros de Caminos)=120000.00
+P Hipotecario (Caixabank);;;36469.42
+P Hipotecario (Santander);;;155071.58
+P Préstamo personal (ING Direct);;;11740.40
+#2017-05-18|1|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=122374#page=54
+I v;Cádiz;;50;;;;;83031.77
+I o;Cádiz;;50;;;;;11906.22
+I v;Cádiz;;50;;;;;121024.71
+I o;Cádiz;;50;;;;;2378.51
+I o;Cádiz;;50;;;;;10533.59
+I v;Granada;;;;;;;43464.44
+C Saldo total de cuentas bancarias=3500.00
+A Plan de Pensiones ING Direct=5958.14
+V ;Turismo;1820.00
+V ;Turismo (50 %);8268.00
+O ~F.A.M. Caminos (Colegio de Ingenieros de Caminos)=120000.00
+P Hipotecario (Caixabank);;;31280.83
+P Hipotecario (Santander);;;141283.45
+P Préstamo personal (ING Direct);;;35184.72
+=Candidatos al Parlamento de Andalucía|Candidatura andaluza|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2022-06-01|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=165134#page=223
+I v;Cádiz;;50;;;;;82730.68
+I o;Cádiz;;50;;;;;10028.30
+I o;Cádiz;;50;;;;;2264.45
+I v;Cádiz;;50;;;;;117206.46
+I o;Cádiz;;50;;;;;11919.97
+I v;Cádiz;;;;;;;60723.77
+C Saldo total de cuentas bancarias=24597.66
+A Bufete jerez s.l=1000.00
+A Plan de pensiones ING=10335.77
+V ;Automóvil;9000.00
+V ;Motocicleta;1800.00
+O Derechos pendientes de cobro=19500.00
+P Hipoteca Banco Santander (50 %);;;108703.01
+P Hipoteca CaixaBank (50 %);;;18456.06
+P Hipoteca ING direct;;;62277.60
+P Préstamo personal;;;23703.01
+P Préstamo personal;;;7193.08
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=240
+I v;Sevilla;;;;;;;27167.77
+I v;Cádiz;;;;;;;43604.96
+I v;Cádiz;;;;;;;85927.54
+I o;Sevilla;;;;;;;3903.49
+I o;Cádiz;;;;;;;8492.95
+C Saldo total de cuentas bancarias=26400.00
+A Plan pensiones ING direct=19519.75
+V ;Motocicleta;1800.00
+V ;Automóvil;9000.00
+O ~Seguro vida Parlamento de Andalucía=210000.00
+P Hipoteca ING direct;;;140267.35
+P Hipoteca ING direct;;;118962.16
+P Hipoteca ING direct;;;53284.48
+@andalucia/antonio-sanz-cabello
+#2008-02-22|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=25073#page=215
+I v;Cádiz;;50;;;;;29564.00
+I v;Cádiz;;50;;;;;29494.00
+I o;Cádiz;;50;;;;;3702.00
+C Saldo total de cuentas bancarias=12089.00
+V ;Wolkswagen Smanan 2.0 Tdi;15000.00
+P Préstamo Bankinter hipoteca (solo su parte);;;66791.00
+P Préstamo Bankinter Hipoteca (solo su parte);;;33095.00
+=Parlamento de Andalucía|Andalucía|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2008-06-16|1|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=28453#page=109
+I v;Cádiz;;50;;;;;29564.03
+I v;Cádiz;;50;;;;;29494.14
+I o;Cádiz;;50;;;;;3702.82
+C Saldo total de cuentas bancarias=12335.00
+V ;Volkswagen Sharan 2.0 TDI;15000.00
+P Préstamo hipotecario Bankinter (solo su parte);;;66638.50
+P Préstamo hipotecario Bankinter (solo su parte);;;32563.50
+#2011-03-23|1|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=60753#page=34
+I v;Cádiz;;50;;;;;29564.03
+I v;Cádiz;;50;;;;;29494.14
+I o;Cádiz;;50;;;;;3702.82
+C Saldo total de cuentas bancarias=12335.00
+V ;Volkswagen Sharan 2.0 TDI;15000.00
+V ;Skoda Fabia (50 %);6000.00
+P Préstamo hipotecario Bankinter (solo su parte);;;66638.50
+P Préstamo hipotecario Bankinter (solo su parte);;;32563.50
+=Candidatos al Parlamento de Andalucía|Candidatura andaluza|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2012-03-09|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=66614#page=190
+I v;Cádiz;;50;;;;;29564.03
+I v;Cádiz;;50;;;;;29494.14
+I o;Cádiz;;50;;;;;3702.82
+I v;Cádiz;;16.67;;nuda propiedad;;;30600.00
+I v;Cádiz;;16.67;;nuda propiedad;;;20000.00
+I o;Cádiz;;16.67;;nuda propiedad;;;1375.00
+C Saldo total de cuentas bancarias=18141.10
+V ;Volkswagen Sharan;15000.00
+V ;Skoda Fabia (50 %);6000.00
+P Préstamo Bankinter (50 %);;;61168.50
+P Préstamo Bankinter (50 %);;;18141.10
+=Parlamento de Andalucía|Andalucía|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2012-04-03|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=69413#page=135
+I v;Cádiz;;50;;;;;29564.30
+I v;Cádiz;;50;;;;;29494.14
+I o;Cádiz;;50;;;;;3702.82
+I v;Cádiz;;16.67;;nuda propiedad;;;30600.00
+I v;Cádiz;;16.67;;nuda propiedad;;;20000.00
+I o;Cádiz;;16.67;;nuda propiedad;;;1375.00
+C Saldo total de cuentas bancarias (50 %)=20014.00
+V ;Volkswagen Sharan 2.0 TDI;15000.00
+V ;Skoda Fabia (50 %);6000.00
+P Préstamo hipotecario Bankinter (solo su parte);;;61168.50
+P Préstamo hipotecario Bankinter (solo su parte);;;18141.10
+#2012-06-06|1|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=69413#page=136
+I v;Cádiz;;50;;;;;29564.30
+I v;Cádiz;;50;;;;;29494.14
+I o;Cádiz;;50;;;;;3702.82
+I v;Cádiz;;16.67;;nuda propiedad;;;30600.00
+I v;Cádiz;;16.67;;nuda propiedad;;;20000.00
+I o;Cádiz;;16.67;;nuda propiedad;;;1375.00
+C Saldo total de cuentas bancarias (50 %)=20014.00
+V ;Volkswagen Sharan 2.0 TDI;15000.00
+V ;Skoda Fabia (50 %);6000.00
+P Préstamo hipotecario Bankinter (solo su parte);;;61168.50
+P Préstamo hipotecario Bankinter (solo su parte);;;18141.10
+=Candidatos al Parlamento de Andalucía|Candidatura andaluza|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2026-04-28|0|https://www.juntadeandalucia.es/boja/2026/507/BOJA26-507-00006-5757-01_00336993.pdf#page=3
+I v;Cádiz;;50;;;;;90340.67
+I v;Cádiz;;16.67;;;;;68123.81
+I v;Cádiz;;50;;;;;91843.69
+I o;Cádiz;;50;;;;;11314.70
+I o;Cádiz;;16.67;;;;;3037.30
+C Saldo total de cuentas bancarias=33000.00
+V ;Skoda Fabia;12000.00
+V ;Peugeot 2008;4000.00
+V ;Skoda Kodiak;18000.00
+P Préstamo hipotecario Bankinter;;;62188.00
+@andalucia/antonio-sevilla-rodriguez
+#2022-06-01|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=165134#page=1251
+I o;Málaga;;;;;;;30732.82
+I o;Extranjero;;;;;;;10000.00
+C Saldo total de cuentas bancarias=35027.59
+A Tesla=4333.96
+A Melia=2264.10
+A Air europa=1229.00
+A Apple=7513.90
+A Condado del carmen=1500.00
+A Carmen teresa hoteles=30000.00
+A Plan r.f. europea=7188.31
+A Unicorp vida=8433.70
+A Cabk equilibro=30375.94
+A Fondo nacional plus v Mapfre=10206.36
+A Poliza Generali=17000.00
+V ;Searay 290;31000.00
+V ;Hurtan Grand Albaycin;50000.00
+P Santander;;;19708.56
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=814
+I o;Argentina;;;;;;;10000.00
+I o;Málaga;;;;;;;30732.00
+C Saldo total de cuentas bancarias=55000.00
+A Ac alphabet inc=1200.00
+A Air liquide=800.00
+A Airbus=5500.00
+A Apple inc=30000.00
+A Applied material=4000.00
+A Cameco corp=7000.00
+A Cellnex=2000.00
+A Crowostrike holdings inc=2000.00
+A Inditex=1900.00
+A Melia hotels=6000.00
+A Nexgen energ=3500.00
+A Nvidia corp=20000.00
+A Pampa energi=1500.00
+A Banco Santander=550.00
+A Stellantis=800.00
+A Taiwan semiconduct=2500.00
+A Tesla motors=120000.00
+A Isha msci ch=500.00
+A Ishs core ms=10000.00
+A Lyxor stx eu=1500.00
+A State street=7000.00
+A Str stepl=4600.00
+A Ishares pyshical gold=1500.00
+A Xtrackers msci world healthcare=10000.00
+A Ishares global aggregate=9700.00
+A Acción eurostoxx 50 etf=1000.00
+A Unicorp=9200.00
+A Cab equilibrio=38124.00
+A Fondo nacional plus v=10206.00
+A M&g lux eu str val=6000.00
+A Generali=25000.00
+A Condado del carmen=1500.00
+A Carmen teresa hoteles=30000.00
+V ;Searay 290;30000.00
+V ;Hurtan G.a;50000.00
+O ~Mapfre=100000.00
+O ~Caixa=50000.00
+P Santander;;;1382.00
+=Parlamento de Andalucía|Andalucía|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2026-04-29|2|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=207975#page=72
+I o;Málaga;;;;;;;30732.82
+I o;Extranjero;;;;;;;10000.00
+C Saldo total de cuentas bancarias=55000.00
+A Ac alphabet inc-cl a=1200.00
+A Air liquide SA=800.00
+A Airbus=5500.00
+A Apple inc=30000.00
+A Applied materiales inc=4000.00
+A Carmen teresa hoteles=30000.00
+A Cameco corp=7000.00
+A Celinex=2000.00
+A Crowdstrike holdings inc=2000.00
+A Class a Inditex=1900.00
+A Melia hoteles 6..000,00 nexgen energ=3500.00
+A Nvidia corp usd=20000.00
+A Pampa energi=1500.00
+A Santander=550.00
+A Stellantis n=800.00
+A Taiwan semiconduct-adr=2500.00
+A Tesla motors=120000.00
+A Isha msci ch=500.00
+A Isha core ms 10.00,00 lyxor stx eu=1500.00
+A State street=7000.00
+A Xtr stepl us=4600.00
+A Ishares physical gold etc eur=1500.00
+A Xtrackers msci woprld healthcare ucits etf 1C eur=10000.00
+A Ishare global aggregate bd ucits etf hdg acc eur=9700.00
+A Acción eurostoxx 50 etf=1000.00
+A Unicorp=9200.00
+A Cab equilibrio=38124.00
+A Fondo nacional plus v=10206.00
+A M&g lux eu str val=6000.00
+A Generali=25000.00
+A Condado del carmen=1500.00
+V ;Sba Day 290;30000.00
+V ;Murtan G. Albaicin;50000.00
+O ~Mapfre=100000.00
+O ~Caixa=50000.00
+P Santander;;;1382.00
+@andalucia/araceli-cabello-cabrera
+=Candidatos al Parlamento de Andalucía|Candidatura andaluza|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2022-06-01|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=165134#page=429
+I v;Córdoba;;;;;;;138369.15
+I o;Córdoba;;;;;;;3937.53
+C Saldo total de cuentas bancarias=5067.96
+A CajaSur Banco (fondo inversiones)=42925.07
+A CajaSur Banco (plan pensiones)=15738.21
+V ;DS7 Crossback;30000.00
+P Préstamo hipotecario;;;41891.08
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=361
+I v;Córdoba;;;;;;;138369.15
+I o;Córdoba;;;;;;;3937.53
+C Saldo total de cuentas bancarias=7900.00
+A Kutxabank (fondos de inverisones)=70481.15
+A Kutxbank (plan pensiones)=25260.36
+A Industrias pecuarias pedroches (acciones)=29800.00
+V ;DS7 Crossback;15000.00
+V ;KIA Niro;20000.00
+@andalucia/beatriz-sanchez-agustino
+#2018-11-19|0|https://www.juntadeandalucia.es/boja/2018/223/BOJA18-223-00646.pdf#page=183
+A Caja Rural=14031.41
+O ~Seguro de vida santa lucia=34919.17
+O ~Seguro de vida corte ingles=67500.00
+O ~Seguro de vida Allianz Popular=160000.00
+O ~Seguro de vida viudedad Mutua colegio i.c.c.p=282000.00
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=441
+C Saldo total de cuentas bancarias=83556.27
+A Caja Rural de Granada=75.00
+A Caja Rural/rga=22783.93
+A Aviva vida y pensiones, s.a=35197.90
+O ~Seguro de vida y accidentes=67500.00
+O ~Seguro de accidentes=126000.00
+O ~Seguro de vida (viudedad y orfandad)=268000.00
+@andalucia/benito-morillo-alejo
+#2018-11-19|0|https://www.juntadeandalucia.es/boja/2018/223/BOJA18-223-00646.pdf#page=288
+I v;Jaén;;;;nuda propiedad;;;150000.00
+V ;Moto;6500.00
+P Hipoteca;;;150000.00
+=Parlamento de Andalucía|Andalucía|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2018-12-17|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=146716#page=131
+I v;Jaén;;;;;;;150000.00
+C Saldo total de cuentas bancarias=150.00
+V ;Moto;6500.00
+O Crédito hipotecario=150000.00
+#2022-04-27|1|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=165234#page=46
+I v;Jaén;;;;;;;150000.00
+C Saldo total de cuentas bancarias=4300.00
+V ;Automóvil;26000.00
+O Crédito hipotecario CAIXA=150000.00
+=Candidatos al Parlamento de Andalucía|Candidatura andaluza|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2022-06-01|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=165134#page=1060
+I v;Jaén;;;;;;;150000.00
+C Saldo total de cuentas bancarias=4000.00
+V ;Nissan Xtrail;26000.00
+P Hipoteca;;;150000.00
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=703
+I v;Jaén;;50;;;;;130000.00
+C Saldo total de cuentas bancarias=15000.00
+V ;Mercedes ELK;4500.00
+O ~Seguro de vida del Parlamento de Andalucía=80000.00
+P Préstamo hipotecario. Banco de Andalucía;;;60000.00
+@andalucia/carlos-arturo-bernal-bergua
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=861
+I v;Málaga;;33;;;;;119203.00
+I v;Málaga;;50;;;;;149845.00
+I l;Málaga;;16.6;;;;;38135.00
+I o;Málaga;;16.6;;;;;11490.00
+I o;Málaga;;16.6;;;;;11490.00
+C Saldo total de cuentas bancarias=4126.22
+A CaixaBank am=51000.39
+A Acc Telefónica=1380.00
+A Acc Mapfre=136.13
+A Acbk destino plan de pensiones=19130.71
+V ;BMW X3.0E Hybrid 2025;54100.00
+O ~Seviam=83000.00
+P Hipoteca vivienda;;;82926.00
+@andalucia/carolina-espana-reina
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=858
+I v;Málaga;;;;;;;112039.48
+I v;Málaga;;;;;;;192617.33
+C Saldo total de cuentas bancarias=13275.19
+A Diario sur=500.00
+A Unicaja=12293.07
+A Fondo inversion=15339.06
+A Fondo de inversion=15271.07
+V ;Mercedes C220D;8016.00
+P Hipoteca Unicaja;;;175546.34
+P Hipoteca -avalista;;;128234.35
+P Credito-Unicaja;;;6615.07
+@andalucia/catalina-montserrat-garcia-carrasco
+#2012-03-09|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=66616#page=144
+I v;Jaén;;;;;;;56043.62
+I v;Jaén;;;;;;;20897.67
+I v;Granada;;;;;;;20203.13
+C Saldo total de cuentas bancarias=9068.02
+A Plan de pensiones=2056.36
+P Préstamo hipotecario Caja Granada;;;92947.71
+P Préstamo hipotecario Unicaja;;;40837.59
+P Préstamo Unicaja;;;66654.19
+=Parlamento de Andalucía|Andalucía|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2012-04-10|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=69413#page=49
+I v;Jaén;;;;;;;56043.62
+I v;Jaén;;;;;;;20897.67
+I v;Granada;;;;;;;20203.13
+C Saldo total de cuentas bancarias=9068.02
+A Plan de pensiones Caja Granada=2056.36
+V ;Hyundai Elantra 2005;3000.00
+O ~Seguro de vida Caja Granada=54000.00
+P Préstamo hipotecario Caja Granada;;;92947.71
+P Préstamo hipotecario Unicaja;;;40837.59
+P Préstamo Unicaja;;;66654.19
+#2012-06-14|1|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=69413#page=50
+I v;Jaén;;;;;;;56043.62
+I v;Jaén;;;;;;;20897.67
+I v;Granada;;;;;;;20203.13
+C Saldo total de cuentas bancarias=9068.02
+A Plan de pensiones Caja Granada=2056.36
+V ;Hyundai Elantra 2005;3000.00
+O ~Seguro de vida Caja Granada=54000.00
+P Préstamo hipotecario Caja Granada;;;92947.71
+P Préstamo hipotecario Unicaja;;;40837.59
+P Préstamo Unicaja;;;66654.19
+#2012-06-27|1|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=69413#page=51
+I v;Jaén;;;;;;;56043.62
+I v;Jaén;;;;;;;20897.67
+I v;Granada;;;;;;;20203.13
+C Saldo total de cuentas bancarias=9068.02
+A Plan de pensiones Caja Granada=2056.36
+V ;Hyundai Elantra 2005;3000.00
+O ~Seguro de vida Caja Granada=54000.00
+P Préstamo hipotecario Caja Granada;;;92947.71
+P Préstamo hipotecario Unicaja;;;40837.59
+P Préstamo Unicaja;;;66654.19
+=Candidatos al Parlamento de Andalucía|Candidatura andaluza|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2015-03-06|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=102133#page=882
+I v;Jaén;;;;;;;56043.62
+I v;Jaén;;;;;;;20897.67
+I v;Granada;;;;;;;20203.13
+C Saldo total de cuentas bancarias=33603.12
+A Fondo de pensiones=3015.68
+O ~Seguros de vida=54000.00
+O ~Seguros de vida=75000.00
+P Préstamo hipotecario bmn;;;85957.54
+P Préstamo hipotecario bmn;;;33205.25
+P Préstamo hipotecario Unicaja;;;51421.94
+P Préstamo garantía personal TT02;;;1845.16
+=Parlamento de Andalucía|Andalucía|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2015-04-07|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=117415#page=66
+I v;Jaén;;;;;;;56043.62
+I v;Jaén;;;;;;;20897.67
+I v;Granada;;;;;;;20203.13
+C Saldo total de cuentas bancarias=29870.76
+A Fondo de Pensiones=3015.68
+O ~Seguro de vida=54000.00
+O ~Seguro de vida=75000.00
+P Préstamo Hipotecario BMN;;;85957.54
+P Préstamo Hipotecario BMN;;;33205.25
+P Préstamo Hipotecario Unicaja;;;51421.94
+P Préstamo de Garantía Personal TT o 2;;;1845.16
+#2015-07-02|1|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=117415#page=67
+I v;Jaén;;;;;;;56043.62
+I v;Jaén;;;;;;;20897.67
+I v;Granada;;;;;;;20203.13
+C Saldo total de cuentas bancarias=29870.76
+A Fondo de Pensiones=3015.68
+O ~Seguro de vida=54000.00
+O ~Seguro de vida=75000.00
+P Préstamo Hipotecario BMN;;;85957.54
+P Préstamo Hipotecario BMN;;;33205.25
+P Préstamo Hipotecario Unicaja;;;51421.94
+P Préstamo de Garantía Personal TT o 2;;;1845.16
+#2015-07-22|1|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=117415#page=68
+I v;Jaén;;;;;;;56043.62
+I v;Jaén;;;;;;;20897.67
+I v;Granada;;;;;;;20203.13
+C Saldo total de cuentas bancarias=29870.76
+A Fondo de Pensiones=3015.68
+O ~Seguro de vida=54000.00
+O ~Seguro de vida=75000.00
+P Préstamo Hipotecario BMN;;;85957.54
+P Préstamo Hipotecario BMN;;;33205.25
+P Préstamo Hipotecario Unicaja;;;51421.94
+P Préstamo de Garantía Personal TT o 2;;;1845.16
+=Candidatos al Parlamento de Andalucía|Candidatura andaluza|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2018-11-19|0|https://www.juntadeandalucia.es/boja/2018/223/BOJA18-223-00646.pdf#page=266
+I v;Jaén;;;;;;;20897.67
+I v;Jaén;;;;;;;56043.62
+I v;Granada;;;;;;;20203.13
+I o;Jaén;;;;;;;6100.00
+C Saldo total de cuentas bancarias=32277.69
+V ;Peugeot-508;17000.00
+O ~Bankia=54000.00
+O ~Bankia=75000.00
+P Bankia préstamo hipotecario;;;73254.61
+P Bankia préstamo hipotecario;;;22085.88
+P Unicaja préstamo hipotecario;;;19292.09
+#2022-06-01|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=165134#page=1024
+I v;Jaén;;;;;;;56043.62
+I v;Jaén;;;;;;;20897.13
+I v;Granada;;;;;;;20203.13
+C Saldo total de cuentas bancarias=53043.46
+P Préstamo hipotecario CaixaBank;;;59689.19
+P Préstamo hipotecario CaixaBank;;;10497.44
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=718
+I v;Jaén;;;;;;;10759.79
+I v;Jaén;;;;;;;27086.53
+C Saldo total de cuentas bancarias=34688.62
+A Fondo inversiones vinculadas=101389.87
+V ;Peugeot 508GT Line 2.0 Bluehd;11000.00
+O ~Seguro vida (tomador Parlamento de andalucia)=216364.36
+@andalucia/celia-santiago-buendia
+#2022-06-01|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=165134#page=630
+I v;Granada;;;;;;;69700.00
+C Saldo total de cuentas bancarias=3500.00
+P Hipoteca vivienda;;;19400.00
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=460
+I v;Granada;;50;;;;;25203.50
+I r;Granada;;50;;;;r;38.13
+C Saldo total de cuentas bancarias (50 %)=45380.00
+V ;Nissan Qashqai;9000.00
+V ;SEAT Leon Fr;19000.00
+O ~Seguro de accidentes=45000.00
+P Caixa bank payments consumer contrato préstamo compra vehículo;;;21816.00
+@andalucia/clotilde-salvador-sanchez
+#2022-06-01|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=165134#page=53
+I v;Almería;;50;;;;;145877.11
+I r;Almería;;;;;Tiene una parte y el valor es solo el de esa parte;r;17393.83
+C Saldo total de cuentas bancarias=18560.00
+A Cajamar=15000.00
+P Préstamo hipotecario;;;46758.00
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=20
+I v;Almería;;50;;;;;10610.19
+I v;Almería;;50;;;;;145877.11
+I v;Almería;;50;;;;;28623.19
+I o;Almería;;50;;;;;3031.10
+C Saldo total de cuentas bancarias (50 %)=70221.00
+A Cajamar (solo su parte)=7500.00
+V ;PORSCHE MACAN año 2020 (50 %);42000.00
+P Préstamo hipotecario Cajamar (50 %);;;71804.00
+P Préstamo hipotecario Cajamar (50 %);;;17325.00
+@andalucia/daniel-perez-morales
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=943
+I v;Málaga;;50;;;;;53000.00
+I v;Málaga;;;;;;;84000.00
+C Saldo total de cuentas bancarias=7471.00
+A Fondo pensión maphre=32000.00
+A Fondo pensión BBVA=9800.00
+V ;Volvo XC60;25000.00
+P Préstamo hipotecario;;;59500.00
+@andalucia/elena-patricia-gonzalez-gonzalez
+#2008-02-22|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=25075#page=159
+C Saldo total de cuentas bancarias=22770.00
+#2022-06-01|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=165134#page=1040
+C Saldo total de cuentas bancarias=29355.00
+V ;BMW Serie 1;8000.00
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=722
+I v;Jaén;;5.55;;nuda propiedad;;;83377.26
+I v;Jaén;;;;;;;82957.99
+I v;Jaén;;11.11;;;;;83377.26
+C Saldo total de cuentas bancarias=43500.00
+P Préstamo hipotecario Caja Rural;;;220000.00
+@andalucia/ernesto-alba-aragon
+#2015-03-06|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=102133#page=187
+C Saldo total de cuentas bancarias=5072.60
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=878
+I v;Málaga;;50;;;;;76217.00
+C Saldo total de cuentas bancarias=9947.70
+O ~Seguro de vida=96000.00
+P Préstamo hipotecario (50 %);;;177991.73
+@andalucia/esperanza-gomez-corona
+#2015-03-06|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=102133#page=1070
+I v;Sevilla;;50;;;;;53235.79
+I v;Badajoz;;50;;;;;11440.72
+I v;Sevilla;;50;;;;;67943.71
+C Saldo total de cuentas bancarias=20428.00
+O ~Seguro de vida=180000.00
+P Crédito hipotecario;;;224029.55
+=Parlamento de Andalucía|Andalucía|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2015-04-13|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=117415#page=79
+I v;Sevilla;;;;;Tiene una parte y el valor es solo el de esa parte;;26617.89
+I v;Badajoz;;;;;Tiene una parte y el valor es solo el de esa parte;;5720.36
+I v;Sevilla;;;;;Tiene una parte y el valor es solo el de esa parte;;33971.85
+C Saldo total de cuentas bancarias=10513.13
+O ~Seguro de vida=180000.00
+P Crédito hipotecario (Targo Bank);;;107605.81
+=Candidatos al Parlamento de Andalucía|Candidatura andaluza|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2022-06-01|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=165134#page=1589
+I v;Sevilla;;;;;;;55397.87
+C Saldo total de cuentas bancarias=10824.49
+V ;PEUGOT 107.1.01 Urban Move 2 5P (2ª Mano);3000.00
+P Préstamo hipotecario;;;150166.19
+P Préstamo hipotecario (cotitular);;;130055.19
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=293
+I v;Sevilla;;;;;;;55397.85
+C Saldo total de cuentas bancarias=10383.62
+P Préstamo hipotecario- Abanca;;;49445.77
+P Préstamo hipotecario-Abanca (50 %);;;43033.00
+@andalucia/esteban-morales-sanchez
+#2022-06-01|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=165134#page=392
+I v;Córdoba;;50;;;;;53382.44
+I v;Córdoba;;12.5;;nuda propiedad;;;37038.57
+A Mutualidad abogacía=4041.00
+V ;Ford Mondeo;17000.00
+V ;Volkswagen Golf;6000.00
+V ;Yamaha 125cc;800.00
+P Hipoteca;;;90000.00
+P Préstamo;;;17000.00
+P Préstamo;;;26180.00
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=393
+I v;Córdoba;;12.5;;;;;37038.00
+I v;Córdoba;;50;;;;;53382.00
+C Saldo total de cuentas bancarias=2670.00
+A Mututalidad de la abogacia=2450.00
+V ;Ford Mondeo;9000.00
+P Hipoteca Kutxabank SA (50 %);;;10741.00
+P Préstamo Kutxabank SA (50 %);;;12677.00
+P Préstamo BBVA coche (50 %);;;2590.00
+P Préstamo BBVA (50 %);;;16894.00
+@andalucia/fernando-carlos-lopez-gil
+#2022-06-01|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=165134#page=173
+I v;Cádiz;;;;;;;165718.58
+C Saldo total de cuentas bancarias=20449.30
+V ;AUDI A3;21000.00
+V ;SEAT 600;7000.00
+O ~Caixa=30000.00
+P Hipoteca;;;231000.00
+P Préstamo personal;;;23000.00
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=276
+I v;Cádiz;;;;;Tiene una parte y el valor es solo el de esa parte;;68385.35
+C Saldo total de cuentas bancarias=33081.01
+V ;Audi A3 (Valor Adquisición;22000.00
+O ~Seguro del Parlamento=216364.00
+P Cajasol ING (50 %);;;129926.96
+=Parlamento de Andalucía|Andalucía|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2026-06-15|2|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=207975#page=35
+I v;Cádiz;;;;;Tiene una parte y el valor es solo el de esa parte;;68385.35
+C Saldo total de cuentas bancarias=36000.00
+V ;A3 Sportback Tfsi E 150;40000.00
+V ;Fiat 500;4148.00
+P La Caixa;;;128983.02
+@andalucia/francisca-maria-rosa-crespo
+=Candidatos al Parlamento de Andalucía|Candidatura andaluza|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2018-11-19|0|https://www.juntadeandalucia.es/boja/2018/223/BOJA18-223-00646.pdf#page=237
+A Generali ahorro seguro=720.00
+#2022-06-01|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=165134#page=883
+C Saldo total de cuentas bancarias=5830.00
+V ;Wolkswagen Polo;3000.00
+=Parlamento de Andalucía|Andalucía|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2026-04-15|2|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=207975#page=61
+C Saldo total de cuentas bancarias=85413.73
+V ;Renault Kadjar;17000.00
+O ~Seguro individual de vida Generali ahorro III=4125.65
+P Préstamo personal;;;5028.64
+=Candidatos al Parlamento de Andalucía|Candidatura andaluza|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=572
+C Saldo total de cuentas bancarias=85413.73
+V ;Renault Kadjar;17000.00
+O ~Seguro individual de vida Generali ahorro III=4125.65
+P Préstamo personal;;;5028.64
+@andalucia/francisco-cuenca-rodriguez
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=485
+I v;Granada;;50;;nuda propiedad;;;80000.00
+I v;Granada;;50;;nuda propiedad;;;200000.00
+C Saldo total de cuentas bancarias=80000.00
+V ;Nissan;8000.00
+V ;Ford Fiesta;2000.00
+O ~Seguro en national netherland=60000.00
+P Préstamo hipotecario (50 %);;;40000.00
+@andalucia/francisco-jose-balufo-avila
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=601
+I v;Huelva;;;;;;;57352.82
+I o;Huelva;;50;;;;;25453.07
+C Saldo total de cuentas bancarias=3908.90
+P Hipoteca BBVA;;;56790.86
+P Pensión de alimentos;;;5040.00
+@andalucia/francisco-reyes-martinez
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=733
+I v;Jaén;;;;;;;63747.07
+I v;Jaén;;;;;;;73678.81
+I o;Jaén;;;;;;;8095.07
+C Saldo total de cuentas bancarias=96574.25
+A CaixaBank - fondo inversión=123253.19
+A CaixaBank - plan pensiones=79680.88
+V ;BMW X 1;20000.00
+O ~Allianz=132222.66
+@andalucia/inmaculada-manzano-romero
+#2022-06-01|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=165134#page=1110
+C Saldo total de cuentas bancarias=408.83
+P Préstamo personal para la financiación del importe de su compra con cargo a su tarjeta (débito o crédito);;;291.20
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=424
+I v;Málaga;;;;;Tiene una parte y el valor es solo el de esa parte;;175236.29
+I v;Jaén;;;;;Tiene una parte y el valor es solo el de esa parte;;18028.66
+I v;Jaén;;;;;Tiene una parte y el valor es solo el de esa parte;;80676.18
+C Saldo total de cuentas bancarias=2694.95
+P Préstamo (ING direct);;;4000.00
+@andalucia/javier-cortes-lucena
+#2015-03-06|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=102133#page=1220
+I v;Sevilla;;;;;;;0.00
+I v;Sevilla;;;;;Tiene una parte y el valor es solo el de esa parte;;0.00
+C Saldo total de cuentas bancarias=30000.00
+V ;Automóvil;7000.00
+P Préstamo hipotecario;;;110000.00
+P Préstamo hipotecario;;;300000.00
+#2022-06-01|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=165134#page=1612
+I v;Sevilla;;50;;;;;197175.00
+I v;Sevilla;;;;;;;52899.00
+I o;Sevilla;;;;;Tiene una parte y el valor es solo el de esa parte;;14578.00
+C Saldo total de cuentas bancarias=7004.00
+V ;BMW X3;20000.00
+O ~Axa: fallecimiento, invalidez (absoluta y permanente)=200000.00
+P Préstamo hipotecario Bankinter;;;73055.00
+P Préstamo personal Bankinter;;;7575.00
+P Préstamo hipotecario la Caixa;;;48762.00
+P Préstamo hipotecario Abanca;;;196144.00
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=1028
+I v;Sevilla;;;;;Tiene una parte y el valor es solo el de esa parte;;29027.50
+I v;Sevilla;;13.33;;;;;18544.71
+I v;Sevilla;;;;;;;27654.41
+I o;Sevilla;;13.33;;;;;496.90
+I o;Sevilla;;13.33;;;;;1446.37
+C Saldo total de cuentas bancarias=11900.00
+V ;BMW X3;9000.00
+O ~Seguro de vida Axa=200000.00
+P Hipoteca Banco Santander;;;169602.62
+P Hipoteca Bankinter;;;10898.99
+P Préstamo personal Bankinter;;;9712.12
+@andalucia/javier-montes-cejudo
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=963
+C Saldo total de cuentas bancarias=32382.90
+@andalucia/jessica-trujillo-perez
+#2022-06-01|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=165134#page=1197
+C Saldo total de cuentas bancarias=20215.83
+A Profomi, s.l=5.00
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=862
+C Saldo total de cuentas bancarias=102976.95
+A Empresa patrimonial profomi (tiene el 5 % y el importe es el de su parte)=16422.37
+@andalucia/jesus-manuel-estrella-martinez
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=721
+I v;Jaén;;;;;;;43127.50
+I o;Jaén;;;;;;;8194.35
+I r;Jaén;;;;;;r;33453.91
+C Saldo total de cuentas bancarias=40000.00
+V ;Nissan Qasqai;6000.00
+P Préstamo hipotecario;;;60000.00
+@andalucia/jorge-angel-paradela-gutierrez
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=985
+I v;Madrid;;50;;;;;54568.41
+I v;Cádiz;;50;;;;;75081.76
+I v;Sevilla;;50;;;;;128921.78
+I o;Sevilla;;50;;;;;11068.53
+I o;Cádiz;;50;;;;;10597.15
+I o;Sevilla;;50;;;;;6811.39
+I o;Sevilla;;50;;;;;13622.80
+C Saldo total de cuentas bancarias (50 %)=95966.41
+A BBVA. plan de pensiones=36194.98
+A Abantes, tressis (solo su parte)=176422.17
+A Opensalud SL (tiene el 50 % y el importe es el de su parte)=11000.00
+V ;Volkswagen T-ROC;12000.00
+V ;Porsche Macan;55000.00
+P Préstamo hipotecario Banco Santander (50 %);;;31876.86
+P Contrato préstamo finanaciación binees muebls Volkswagen bank (50 %);;;46502.67
+@andalucia/jose-antonio-nieto-ballesteros
+#2008-02-22|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=25074#page=2
+I v;Córdoba;;;;;;;34431.00
+I o;Córdoba;;;;;;;5919.00
+C Saldo total de cuentas bancarias=8732.00
+A Telefónica=2890.00
+V ;Honda;18000.00
+P Hipoteca CajaSur;;;11485.00
+P Hipoteca CajaSur;;;17394.00
+=Parlamento de Andalucía|Andalucía|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2008-06-12|1|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=28453#page=76
+I v;Córdoba;;;;;;;34431.00
+I o;Córdoba;;;;;;;5919.00
+C Saldo total de cuentas bancarias=4630.00
+A Telefónica=2890.00
+V ;Honda CRV;18000.00
+P Hipoteca CajaSur;;;11485.00
+P Hipoteca CajaSur;;;17394.00
+=Candidatos al Parlamento de Andalucía|Candidatura andaluza|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2012-03-09|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=66615#page=42
+I v;;;50;;;;;36181.10
+I o;;;50;;;;;6299.76
+I o;;;50;;;;;257000.00
+C Saldo total de cuentas bancarias=4240.21
+A Plan de pensiones=4000.00
+A Telefónica (solo su parte)=1493.30
+A CajaSur depasito (solo su parte)=9000.00
+P Hipoteca vivienda (50 %);;;240513.00
+=Parlamento de Andalucía|Andalucía|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2012-04-16|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=69413#page=101
+I v;Córdoba;;;;;;;34451.00
+I o;Córdoba;;;;;;;5919.00
+C Saldo total de cuentas bancarias=27470.00
+A Telefónica=4640.00
+V ;Honda CRV;9000.00
+P Hipoteca Caja BBK;;;227468.74
+#2013-07-17|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=82653#page=108
+I v;Córdoba;;;;;;;34451.00
+I v;Córdoba;;;;;;;92333.38
+I o;Córdoba;;;;;;;5919.00
+C Saldo total de cuentas bancarias=16113.93
+A Acciones Telefónica=1537.65
+A Fondo Inversión CajaSur=3271.59
+A Plan Pensiones CajaSur=5303.65
+V ;Honda CRV;6000.00
+P Hipoteca CajaSur BBK Bank;;;225547.14
+=Candidatos al Parlamento de Andalucía|Candidatura andaluza|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2015-03-06|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=102133#page=383
+I v;Córdoba;;;;;;;34451.00
+I v;Córdoba;;;;;;;92333.38
+I o;Córdoba;;;;;;;5919.00
+C Saldo total de cuentas bancarias=16113.93
+A Acciones Telefónica=1537.65
+A Fondo de inversión CajaSur=3271.59
+A Plan de pensiones CajaSur=5303.65
+V ;Honda Crv;6000.00
+P Hipoteca CajaSur BBK bank;;;225547.14
+#2018-11-19|0|https://www.juntadeandalucia.es/boja/2018/223/BOJA18-223-00646.pdf#page=134
+I v;Córdoba;;50;;;;;94349.27
+I o;Córdoba;;50;;;;;8775.19
+I v;Córdoba;;50;;;;;98064.33
+C Saldo total de cuentas bancarias=2217.06
+V ;Honda C-RY (2006);6100.00
+P Hipoteca CajaSur;;;189000.00
+P Hipoteca CajaSur;;;290000.00
+=Parlamento de Andalucía|Andalucía|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2018-12-14|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=146716#page=134
+I v;Córdoba;;50;;;;;94349.27
+I o;Córdoba;;50;;;;;8775.19
+I v;Córdoba;;50;;;;;98064.33
+C Saldo total de cuentas bancarias=5676.86
+V ;Honda;6100.00
+P Hipoteca CAJASUR;;;189000.00
+P Hipoteca CAJASUR;;;290000.00
+#2021-07-15|1|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=157454#page=71
+I o;Córdoba;;50;;;;;8775.19
+I v;Córdoba;;50;;;;;98064.33
+C Saldo total de cuentas bancarias=138.34
+V ;Honda;5000.00
+P Hipoteca CAJASUR;;;213781.03
+#2022-07-20|1|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=166074#page=16
+I o;Córdoba;;50;;;;;8775.19
+I v;Córdoba;;50;;;;;98064.33
+C Saldo total de cuentas bancarias=43265.26
+V ;Honda;3000.00
+P Hipoteca CAJASUR;;;201937.22
+=Candidatos al Parlamento de Andalucía|Candidatura andaluza|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=364
+I v;Córdoba;;50;;;;;152420.29
+C Saldo total de cuentas bancarias (50 %)=18016.00
+A Kutxabank (planes de pensiones)=33199.98
+V ;Mercedes Benz GLA (50 %);13000.00
+P Kutxabank (prestamo hipotecario) (50 %);;;54320.27
+@andalucia/jose-aurelio-aguilar-roman
+#2022-06-01|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=165134#page=1144
+I v;Málaga;;50;;;;;115372.72
+C Saldo total de cuentas bancarias=298543.68
+A Aguilar roman abogados SL=249744.74
+V ;BMW X2;29700.00
+V ;Opel Corsa;6000.00
+P BMW bank gmbh, sucursal en España;;;17669.15
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=941
+I v;Málaga;;80;;;;;104487.24
+I v;Málaga;;50;;;;;115372.72
+C Saldo total de cuentas bancarias=18822.12
+A Aguilar roman abogados slp=249744.74
+V ;BMW X2;29700.00
+P Unicaja Banco;;;104280.92
+@andalucia/jose-ignacio-garcia-sanchez
+#2015-03-06|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=102133#page=236
+C Saldo total de cuentas bancarias=1484.81
+V ;Renault Laguna 1.9 año 2005;4085.00
+#2018-11-19|0|https://www.juntadeandalucia.es/boja/2018/223/BOJA18-223-00646.pdf#page=60
+C Saldo total de cuentas bancarias=8917.63
+V ;Hyundai i30 1.4;15700.00
+P Crédito Consumer Santander (50 %);;;9580.88
+=Parlamento de Andalucía|Andalucía|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2018-12-19|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=146716#page=74
+C Saldo total de cuentas bancarias=8081.71
+V ;Hyundai I30 2016 1.4;15700.00
+P Préstamo Santander Consumer (50 %);;;9580.88
+#2021-09-07|1|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=158854#page=78
+C Saldo total de cuentas bancarias=13869.84
+V ;Hyundai I30 2016 1.4;15700.00
+=Candidatos al Parlamento de Andalucía|Candidatura andaluza|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2022-06-01|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=165134#page=267
+C Saldo total de cuentas bancarias=8964.00
+V ;Hyundai i30 año 2016;6123.00
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=160
+C Saldo total de cuentas bancarias=34460.51
+V ;Hyundai i30 CRDI BD KLASS año 2016;16200.00
+@andalucia/jose-ignacio-gonzalez-nieto
+#2022-06-01|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=165134#page=233
+I v;Cádiz;;;;;Tiene una parte y el valor es solo el de esa parte;;39956.43
+I v;Cádiz;;;;;Tiene una parte y el valor es solo el de esa parte;;53337.69
+C Saldo total de cuentas bancarias=20045.03
+V ;Peugeot 3008 Premium 1.6 Hdi;9450.00
+O ~Ibervida tranquilidad=54000.00
+O ~Vida amortizacion 3=44500.00
+P Préstamo hipotecario;;;53794.98
+P Préstamo hipotecario;;;39048.07
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=242
+I v;Cádiz;;50;;;;;73470.98
+I v;Cádiz;;50;;;;;106675.37
+I v;Cádiz;;25;;nuda propiedad;;;63246.45
+I o;Cádiz;;25;;nuda propiedad;;;9891.81
+C Saldo total de cuentas bancarias=61846.82
+A Plan de pensiones=15554.36
+A Plan y seguro de ahorro=9853.19
+V ;BMW X1 Sdrive 1.8D;25000.00
+V ;Vespa Pk 125 Xl;1200.00
+O ~Ibervida tranquilida=54000.00
+O ~Vida amortizacion 3=44500.00
+P Hipoteca Ibercaja;;;68669.13
+P Hipoteca Ibercaja;;;87959.18
+@andalucia/jose-ignacio-romani-cantera
+#2022-06-01|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=165134#page=228
+I v;Cádiz;;;;;;;64696.29
+C Saldo total de cuentas bancarias=6723.00
+V ;Volvo X90;10000.00
+O ~Axa vida de seguros=30000.00
+P Préstamo hipotecario;;;124237.80
+=Parlamento de Andalucía|Andalucía|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2022-07-04|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=166494#page=5
+I v;Cádiz;;;;;;;64696.29
+C Saldo total de cuentas bancarias=6400.00
+V ;Volvo X90;10000.00
+O ~Axa vida de seguros=30000.00
+P Préstamo hipotecario la Caixa;;;124257.80
+#2022-08-23|1|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=166494#page=6
+I v;Cádiz;;;;;;;64696.29
+C Saldo total de cuentas bancarias=4000.00
+V ;Volvo X90;10000.00
+O ~Axa vida de seguros=30000.00
+P Préstamo hipotecario la Caixa;;;122015.04
+=Candidatos al Parlamento de Andalucía|Candidatura andaluza|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=238
+I v;Cádiz;;;;;;;64696.29
+C Saldo total de cuentas bancarias=74041.05
+V ;Moto Kymko Superdink (2015);1000.00
+V ;Volvo XC90 (2008);5500.00
+P Préstamo hipotecario CaixaBank;;;94028.91
+@andalucia/jose-nicolas-ayala-amate
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=98
+I v;Almería;;16.6;;nuda propiedad;;;19455.79
+I r;Almería;;16.6;;nuda propiedad;;r;549.00
+C Saldo total de cuentas bancarias=1691.00
+V ;Mercedes-Benz CLA 180;7280.00
+P Préstamo Personal;;;13392.97
+@andalucia/jose-ramon-carmona-sanchez
+#2012-03-09|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=66616#page=342
+I v;Granada;;50;;;;;55056.00
+C Saldo total de cuentas bancarias=4600.00
+V ;Volkswagen Passat;10000.00
+P Hipoteca vivienda;;;218000.00
+=Parlamento de Andalucía|Andalucía|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2018-02-14|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=146716#page=19
+C Saldo total de cuentas bancarias=2836.00
+A Participación en Prorestaura S.L (tiene el 24 % y el importe es el de su parte)=24000.00
+P Préstamo hipotecario (50 %);;;251588.00
+=Candidatos al Parlamento de Andalucía|Candidatura andaluza|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2018-11-19|0|https://www.juntadeandalucia.es/boja/2018/223/BOJA18-223-00646.pdf#page=336
+I v;Granada;;;;;;;66158.23
+C Saldo total de cuentas bancarias=7527.00
+A Prorestaura, s.l=34978.62
+P Crédito hipotecario Bankia;;;66158.23
+=Parlamento de Andalucía|Andalucía|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2019-04-04|1|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=146716#page=20
+C Saldo total de cuentas bancarias=8750.00
+A Participación en Prorestaura S.L (tiene el 24 % y el importe es el de su parte)=24000.00
+A Participación en S.L (tiene el 25 % y el importe es el de su parte)=750.00
+P Préstamo hipotecario (50 %);;;251588.00
+#2021-11-04|1|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=160935#page=52
+C Saldo total de cuentas bancarias (50 %)=18309.00
+A Participación en Prorestaura S.L (tiene el 24 % y el importe es el de su parte)=24000.00
+A Participación en S.L (tiene el 33,3 % y el importe es el de su parte)=1000.00
+P BANKIA Préstamo hipotecario (error de cantidad en las anteriores declaraciones) (50 %);;;156118.22
+=Candidatos al Parlamento de Andalucía|Candidatura andaluza|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2022-06-01|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=165134#page=1186
+I v;Granada;;50;;;;;55000.00
+I o;Málaga:Antequera;;50;;;;;5000.00
+C Saldo total de cuentas bancarias=10300.00
+A Pharmamar (103 acciones)=7107.00
+A Prorestaura, s.l. participación) (tiene el 24 % y el importe es el de su parte)=24000.00
+A En s.l. (participacion (tiene el 33 % y el importe es el de su parte)=1000.00
+V ;Volkswagen T-rock;35000.00
+P Unicaja (50 %);;;145240.00
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=859
+I v;Granada;;;;;;;122612.13
+I o;Málaga;;50;;;;;5000.00
+C Saldo total de cuentas bancarias=7133.10
+A Participacion en s.l (tiene el 33 % y el importe es el de su parte)=1000.00
+A Prorestaura, s.l (tiene el 24 % y el importe es el de su parte)=24000.00
+A Pharmamar=8955.25
+V ;Volkswagen T-ROC;14000.00
+@andalucia/jose-ricardo-garcia-roman
+#2022-06-01|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=165134#page=1477
+I v;Sevilla;;;;;;;74000.00
+C Saldo total de cuentas bancarias=7500.00
+V ;Renault Arkana;28500.00
+P Préstamo hipotecario;;;54000.00
+=Parlamento de Andalucía|Andalucía|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2023-10-05|1|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=177774#page=59
+I v;;;;;;;;67500.00
+C Saldo total de cuentas bancarias=4760.86
+V ;Renault Arkana;32000.00
+P Hipoteca Unicaja;;;52000.00
+=Candidatos al Parlamento de Andalucía|Candidatura andaluza|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=991
+I v;Sevilla;;;;;;;25559.51
+C Saldo total de cuentas bancarias=47196.72
+V ;Renault Austral;38000.00
+V ;Suzuki Baleno 1.6 Wagon;800.00
+P Hipoteca joven;;;56320.00
+@andalucia/juan-antonio-marquez-lancha
+#2022-06-01|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=165134#page=884
+I v;Huelva;;;;;Tiene una parte y el valor es solo el de esa parte;;36476.75
+C Saldo total de cuentas bancarias=12458.00
+O ~Santander vida=55190.00
+P Hipoteca vivienda, Banco Santander;;;53952.83
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=573
+I v;Huelva;;;;;Tiene una parte y el valor es solo el de esa parte;;36476.75
+C Saldo total de cuentas bancarias=24000.00
+V ;Peugeot 308;10000.00
+P Préstamo con garantía hipotecaria Banco Santander;;;15353.51
+=Parlamento de Andalucía|Andalucía|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2026-05-18|2|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=207975#page=41
+I v;Huelva;;;;;Tiene una parte y el valor es solo el de esa parte;;36476.75
+C Saldo total de cuentas bancarias=25500.00
+V ;Peugot 308;10000.00
+P Préstamo con garantía hipotecaria. Banco Santander;;;15353.51
+@andalucia/juan-jose-bosquet-arias
+=Candidatos al Parlamento de Andalucía|Candidatura andaluza|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2022-06-01|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=165134#page=99
+I v;Almería;;;;;;;97000.00
+C Saldo total de cuentas bancarias=22177.42
+A Aportaciones a capital social Cajamar=1037.00
+A Trea Cajamar renta fija=132.54
+V ;Fiat Sedan Opening Edition;9000.00
+O ~Cajamar vida hipotecario=73000.00
+O ~Vida riesgo individual alianz=31000.00
+P Préstamo hipotecario Cajamar;;;71058.30
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=21
+I v;Almería;;;;;;;97000.00
+C Saldo total de cuentas bancarias=2890.53
+A Aportaciones a capital social CAJAMAR=1037.00
+V ;FIAT TIPO Sedan 5p Opening Edition año 2016;6000.00
+O ~CAJAMAR vida hipotecario=70000.00
+O ~CAJAMAR vida riesgo P.U=4395.32
+O ~VIDA riesgo individual ALLIANZ=31000.00
+P Hipoteca vivienda CAJAMAR;;;59466.00
+P Préstamo consumo CAJAMAR;;;4271.00
+@andalucia/juan-jose-salvador-gimenez
+#2022-06-01|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=165134#page=82
+I v;Almería:Roquetas de Mar;;;;;;;71811.00
+I v;Almería:Pechina;;;;nuda propiedad;;;11870.00
+I v;Almería:Pechina;;;;nuda propiedad;;;5010.00
+I v;Almería:Pechina;;;;nuda propiedad;;;6970.00
+I o;Almería:Pechina;;;;nuda propiedad;;;1460.00
+I o;Almería:Pechina;;;;nuda propiedad;;;595.00
+I o;Almería:Pechina;;;;nuda propiedad;;;2025.00
+I r;Almería:Pechina;;;;nuda propiedad;;r;150.00
+I r;Almería:Pechina;;;;nuda propiedad;;r;5390.00
+I r;Almería:Tabernas;;;;nuda propiedad;;r;33.00
+I r;Almería:Tabernas;;;;nuda propiedad;;r;33.00
+C Saldo total de cuentas bancarias=5223.00
+O ~Vida plus- compañia plus ultra=150000.00
+P Hipoteca vivienda CaixaBank;;;134620.00
+=Parlamento de Andalucía|Andalucía|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2026-04-15|2|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=207975#page=67
+I v;Almería:Roquetas de Mar;;;;;;;71900.00
+I v;Almería:Pechina;;;;nuda propiedad;;;11870.00
+I v;Almería:Pechina;;;;nuda propiedad;;;5010.00
+I v;Almería:Pechina;;;;nuda propiedad;;;6970.00
+I o;Almería:Pechina;;;;nuda propiedad;;;1460.00
+I o;Almería:Pechina;;;;nuda propiedad;;;595.00
+I o;Almería:Pechina;;;;nuda propiedad;;;2025.00
+I r;Almería:Tabernas;;;;nuda propiedad;;r;100.00
+I r;Almería:Tabernas;;;;nuda propiedad;;r;100.00
+C Saldo total de cuentas bancarias=15000.00
+A Nuda propiedad Acciones “Adolfo Domínguez” depositadas en Cajamar 20 titulos=98.80
+O ~MyBoxVida- Caixabank=150000.00
+P Hipoteca vivienda CaixaBank;;;118340.00
+=Candidatos al Parlamento de Andalucía|Candidatura andaluza|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=56
+I v;Almería;;;;nuda propiedad;;;6970.00
+I v;Almería;;;;nuda propiedad;;;5010.00
+I v;Almería;;;;nuda propiedad;;;11870.00
+I v;Almería;;;;;;;71811.00
+I o;Almería;;;;nuda propiedad;;;2025.00
+I o;Almería;;;;nuda propiedad;;;595.00
+I o;Almería;;;;nuda propiedad;;;1460.00
+I r;Almería;;;;nuda propiedad;;r;100.00
+I r;Almería;;;;nuda propiedad;;r;100.00
+C Saldo total de cuentas bancarias=15000.00
+A Acciones adolfo dominguez depositadas en Cajamar 20 títulos=98.80
+O ~Mybox vida .CaixaBank=150000.00
+P Hipoteca de vivienda CaixaBank;;;118340.00
+@andalucia/juan-manuel-moreno-bonilla
+#2015-03-06|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=102133#page=1003
+I v;Málaga;;;;;;;35628.00
+I o;Málaga;;;;;;;9300.00
+I v;Madrid;;50;;;;;27121.00
+I r;Málaga;;;;;;r;8250.00
+C Saldo total de cuentas bancarias=6034.00
+P Crédito hipotecario Banco Santander;;;21824.00
+P Crédito personal Banco Santander (50 %);;;35079.00
+=Parlamento de Andalucía|Andalucía|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2015-04-13|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=117415#page=133
+I v;Málaga;;;;;;;82874.00
+I o;Málaga;;;;;;;9300.00
+I v;Madrid;;50;;;;;48821.00
+I r;Málaga;;;;;;r;8250.00
+C Saldo total de cuentas bancarias=6703.00
+P Crédito hipotecario Banco Santander;;;20094.00
+P Crédito personal Banco Santander (50 %);;;33948.00
+#2015-07-06|1|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=117415#page=134
+I v;Málaga;;;;;;;82874.00
+I o;Málaga;;;;;;;9300.00
+I v;Madrid;;50;;;;;48821.00
+I r;Málaga;;;;;;r;8250.00
+I r;Málaga;;50;;nuda propiedad;;r;6323.00
+I o;Málaga;;50;;nuda propiedad;;;1152.00
+I l;Málaga;;50;;nuda propiedad;;;9806.00
+C Saldo total de cuentas bancarias=8931.00
+O ~Seguro accidentes Senado=78131.57
+P Crédito hipotecario Banco Santander (50 %);;;18360.00
+P Crédito personal Banco Santander (50 %);;;32241.00
+=Candidatos al Parlamento de Andalucía|Candidatura andaluza|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2018-11-19|0|https://www.juntadeandalucia.es/boja/2018/223/BOJA18-223-00646.pdf#page=334
+I v;Málaga;;;;;;;82874.00
+I o;Málaga;;;;;;;9300.00
+I v;Madrid;;50;;;;;48821.00
+I r;Málaga;;;;;;r;8250.00
+I r;Málaga;;50;;nuda propiedad;;r;6323.00
+I o;Málaga;;50;;nuda propiedad;;;1152.00
+I l;Málaga;;50;;nuda propiedad;;;9806.00
+C Saldo total de cuentas bancarias=9665.00
+O ~Seguro de vida y accidente Parlamento de Andalucía fallecimiento=216364.00
+O ~Seguro de vida y accidente Parlamento de Andalucía fallecimiento, accidente=432728.00
+O ~Plan de pensiones=17254.00
+P Crédito hipotecario Banco de Santander (50 %);;;8242.00
+=Parlamento de Andalucía|Andalucía|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2018-12-20|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=146716#page=127
+I v;Málaga;;;;;;;64641.00
+I o;Málaga;;;;;;;9300.00
+I v;Madrid;;50;;;;;48281.00
+I r;Málaga;;;;;;r;8250.00
+I r;Málaga;;50;;nuda propiedad;;r;6956.00
+I o;Málaga;;50;;nuda propiedad;;;1268.00
+I l;Málaga;;50;;nuda propiedad;;;7649.00
+C Saldo total de cuentas bancarias=8500.00
+A Plan de Pensiones Santander=17254.00
+P Crédito hipotecario Banco Santander (50 %);;;8242.00
+#2019-01-21|1|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=146716#page=128
+I v;Málaga;;;;;;;64641.00
+I o;Málaga;;;;;;;9300.00
+I v;Madrid;;50;;;;;48281.00
+I r;Málaga;;;;;;r;8250.00
+I r;Málaga;;50;;nuda propiedad;;r;6956.00
+I o;Málaga;;50;;nuda propiedad;;;1268.00
+I l;Málaga;;50;;nuda propiedad;;;7649.00
+C Saldo total de cuentas bancarias=8500.00
+A Plan de Pensiones Santander=17254.00
+P Crédito hipotecario Banco Santander (50 %);;;8242.00
+=Candidatos al Parlamento de Andalucía|Candidatura andaluza|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2022-06-01|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=165134#page=1175
+I v;Málaga;;;;;;;64641.87
+I v;Madrid;;50;;;;;48198.53
+I g;Málaga;;;;;;;9300.00
+I r;Málaga;;;;;;r;8250.00
+I r;Málaga;;50;;nuda propiedad;;r;7165.04
+I o;Málaga;;50;;nuda propiedad;;;1306.26
+I l;Málaga;;50;;nuda propiedad;;;7649.31
+I v;Sevilla;;50;;;;;61508.83
+C Saldo total de cuentas bancarias=6908.00
+A Cuenta de valores Banco Santander=1573.95
+A Plan de Pensiones ING=25908.34
+P Crédito Hipotecario, Banco Santander (50 %);;;337542.52
+=Parlamento de Andalucía|Andalucía|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2022-06-15|1|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=165514#page=4
+I v;Málaga;;;;;;;64641.87
+I v;Madrid;;50;;;;;48198.53
+I g;Málaga;;;;;;;9300.00
+I r;Málaga;;;;;;r;8250.00
+I r;Málaga;;50;;nuda propiedad;;r;7165.04
+I o;Málaga;;50;;nuda propiedad;;;1306.26
+I l;Málaga;;50;;nuda propiedad;;;7649.31
+I v;Sevilla;;50;;;;;61508.83
+C Saldo total de cuentas bancarias=6908.00
+A Cuenta de valores Banco Santander=1573.95
+A Plan de Pensiones ING=25908.34
+P Crédito hipotecario Banco Santander (50 %);;;337542.52
+=Candidatos al Parlamento de Andalucía|Candidatura andaluza|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=857
+I v;Madrid;;50;;;;;48198.00
+I v;Málaga;;;;;;;65264.00
+I v;Sevilla;;50;;;;;61508.00
+I l;Málaga;;50;;nuda propiedad;;;7649.00
+I o;Málaga;;50;;nuda propiedad;;;1239.00
+I g;Málaga;;;;;;;9300.00
+I r;Málaga;;50;;nuda propiedad;;r;14933.00
+I r;Málaga;;50;;;;r;4510.00
+C Saldo total de cuentas bancarias=20422.00
+A BANCO DE SANTANDER ( cuenta de valores )=5639.00
+A ING ( plan de pensiones )=46894.00
+@andalucia/juan-maria-cornejo-ramirez
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=274
+C Saldo total de cuentas bancarias=38239.18
+O Dinero que le deben: Derecho de crédito, préstamo personal, pendiente de cobrar=20000.00
+@andalucia/leticia-blanco-munoz
+#2022-06-01|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=165134#page=269
+C Saldo total de cuentas bancarias=3876.62
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=161
+I v;Cádiz;;;;;;;43863.61
+C Saldo total de cuentas bancarias=4864.17
+P Unicaja préstamo hipotecario;;;150940.91
+@andalucia/luis-rodrigo-serrano
+#2022-06-01|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=165134#page=1300
+C Saldo total de cuentas bancarias=1872.47
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=793
+C Saldo total de cuentas bancarias=10182.74
+V ;Honda Cr-v 2.2I Ctdi Luxury;2890.00
+P CaixaBank SA;;;2009.02
+@andalucia/manuel-andres-gonzalez-rivera
+#2012-03-09|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=66616#page=7
+I v;Huelva;;50;;;;;19589.00
+I v;Huelva;;50;;;;;45000.00
+I v;Huelva;;;;;;;2850.00
+I v;Huelva;;50;;;;;11000.00
+I v;Huelva;;25;;;;;11332.00
+C Saldo total de cuentas bancarias=4200.00
+P Préstamo hipotecario Caja Rural del sur;;;4607.00
+P Préstamo personal la Caixa;;;7867.41
+=Parlamento de Andalucía|Andalucía|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2012-04-11|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=69413#page=60
+I v;Huelva;;50;;;;;45000.00
+I v;Huelva;;50;;;;;20000.00
+I v;Huelva;;16.67;;;;;7000.00
+I v;Huelva;;50;;;;;7700.00
+I v;Huelva;;25;;;;;10000.00
+C Saldo total de cuentas bancarias=4200.00
+V ;Nissan Micra Audi A4;
+P Préstamo personal la Caixa;;;7867.00
+P Préstamo hipotecario Caja Rural;;;7607.00
+P Préstamo hipotecario Caixa Galicia;;;24789.50
+#2012-07-02|1|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=69413#page=62
+I v;Huelva;;50;;;;;45000.00
+I v;Huelva;;50;;;;;20000.00
+I v;Huelva;;16.67;;;;;7000.00
+I v;Huelva;;50;;;;;7700.00
+I v;Huelva;;25;;;;;10000.00
+C Saldo total de cuentas bancarias=4200.00
+V ;Nissan Micra Audi A4;
+P Préstamo personal la Caixa;;;7867.00
+P Préstamo hipotecario Caja Rural;;;7607.00
+P Préstamo hipotecario Caixa Galicia;;;24789.50
+#2014-10-08|1|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=98373#page=37
+I v;Huelva;;50;;;;;45000.00
+I v;Huelva;;50;;;;;20000.00
+I v;Huelva;;16;;;;;7000.00
+I v;Huelva;;50;;;;;7700.00
+I v;Huelva;;25;;;;;10000.00
+C Saldo total de cuentas bancarias=4200.00
+V ;Nissan Micra Audi A4;
+P Préstamo hipotecario Caixa Galicia;;;24000.00
+=Candidatos al Parlamento de Andalucía|Candidatura andaluza|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2015-03-06|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=102133#page=694
+I v;Huelva;;50;;;;;45000.00
+I v;Huelva;;50;;;;;20000.00
+I v;Huelva;;16;;;;;7000.00
+I v;Huelva;;50;;;;;7700.00
+I v;Huelva;;25;;;;;10000.00
+I o;Huelva;;50;;;;;5000.00
+C Saldo total de cuentas bancarias=20000.00
+V ;AUDI A4;6000.00
+P Hipoteca (Abanca);;;68000.00
+=Parlamento de Andalucía|Andalucía|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2015-04-08|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=117415#page=81
+I v;Huelva;;50;;;;;45000.00
+I v;Huelva;;50;;;;;20000.00
+I v;Huelva;;16;;;;;7000.00
+I v;Huelva;;50;;;;;7700.00
+I v;Huelva;;25;;;;;10000.00
+I o;Huelva;;50;;;;;5000.00
+C Saldo total de cuentas bancarias=22000.00
+V ;Audi A-4;6000.00
+P Hipoteca Abanca;;;68000.00
+#2015-07-15|1|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=117415#page=82
+I v;Huelva;;50;;;;;45000.00
+I v;Huelva;;50;;;;;20000.00
+I v;Huelva;;16;;;;;7000.00
+I v;Huelva;;50;;;;;7700.00
+I v;Huelva;;25;;;;;10000.00
+I o;Huelva;;50;;;;;5000.00
+C Saldo total de cuentas bancarias=22000.00
+V ;Audi A-4;6000.00
+P Hipoteca Abanca;;;68000.00
+=Candidatos al Parlamento de Andalucía|Candidatura andaluza|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2018-11-19|0|https://www.juntadeandalucia.es/boja/2018/223/BOJA18-223-00646.pdf#page=234
+I v;Huelva;;50;;;;;45000.00
+I v;Huelva;;;;;;;30000.00
+I v;Huelva;;16;;;;;7000.00
+I v;Huelva;;50;;;;;7700.00
+I v;Huelva;;;;;;;50000.00
+C Saldo total de cuentas bancarias=38000.00
+V ;Renault Kaptur;15000.00
+O ~Seguro de vida y accidentes colectivo diputados=216364.36
+O ~Mutualidad abogacia=97577.89
+P Préstamo rci banque, s.a;;;8500.00
+=Parlamento de Andalucía|Andalucía|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2018-12-12|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=146716#page=82
+I v;Huelva;;50;;;;;45000.00
+I v;Huelva;;50;;;;;20000.00
+I v;Huelva;;16;;;;;7000.00
+I v;Huelva;;50;;;;;7700.00
+I o;Huelva;;50;;;;;5000.00
+C Saldo total de cuentas bancarias=38000.00
+V ;Renault 15.000,00,;
+P Préstamo BCI Banque S.A;;;8500.00
+=Candidatos al Parlamento de Andalucía|Candidatura andaluza|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2022-06-01|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=165134#page=874
+I v;Huelva;;50;;;;;138864.98
+I v;Huelva;;50;;;;;68228.13
+I v;Huelva;;50;;;;;10745.30
+I v;Huelva;;50;;;;;126390.07
+C Saldo total de cuentas bancarias=38664.00
+V ;Renaul Captur;10000.00
+O ~Seguro de vida del Parlamento de Andalucía=216364.36
+O ~Mutualidad de la abogacía=109467.92
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=569
+I v;Huelva;;50;;;;;10745.30
+I v;Huelva;;50;;;;;138864.98
+I v;Huelva;;50;;;;;126390.07
+I v;Huelva;;50;;;;;62228.13
+C Saldo total de cuentas bancarias=84388.00
+V ;Renault Captur;8000.00
+O ~Seguro de vida Parlamento de Andalucía=216364.00
+O ~Seguro de vida mutualidad abogacía=109467.00
+@andalucia/manuel-francisco-garcia-delgado
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=459
+I v;Granada;;4.76;;;;;84640.83
+I o;Granada;;50;;;;;6033.03
+I o;Granada;;4.76;;;;;3940.66
+C Saldo total de cuentas bancarias (50 %)=52795.13
+A Asesoria gmg SL (tiene el 50 % y el importe es el de su parte)=20000.00
+A Caixa bank plan de pensiones y vida=512.88
+O ~Seguro de vida vinculado a póliza de crédito=50000.00
+O ~Seguro de vida jubilación=32038.00
+P Préstamo personal comtullar (50 %);;;6627.25
+@andalucia/manuel-gavira-florentino
+#2018-11-19|0|https://www.juntadeandalucia.es/boja/2018/223/BOJA18-223-00646.pdf#page=72
+C Saldo total de cuentas bancarias=15000.00
+=Parlamento de Andalucía|Andalucía|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2018-12-12|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=146716#page=75
+C Saldo total de cuentas bancarias=15000.00
+#2020-09-28|1|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=148814#page=224
+C Saldo total de cuentas bancarias=27000.00
+V ;Peugot 5008;28000.00
+P ING Direct (préstamo personal);;;12000.00
+=Candidatos al Parlamento de Andalucía|Candidatura andaluza|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2022-06-01|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=165134#page=285
+C Saldo total de cuentas bancarias=54000.00
+V ;Peugeot 5008;23900.00
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=255
+C Saldo total de cuentas bancarias=100000.00
+V ;Automóvil;10000.00
+@andalucia/manuel-guzman-de-la-roza
+#2022-06-01|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=165134#page=78
+I v;Almería;;;;;;;97638.15
+I o;Almería;;;;;;;11536.05
+I v;Almería;;50;;;;;230031.00
+I o;Almería;;50;;;;;6092.21
+I o;Almería;;50;;;;;6092.21
+C Saldo total de cuentas bancarias=56715.00
+A Plan de pendiones variable Cajamar=27005.02
+A Capital social Cajamar=2013.00
+V ;Mercedes Clase C (año 2011);11000.00
+O ~Seguro vida Cajamar=112000.00
+O ~Seguro vida hipotecario Cajamar=243000.00
+P Préstamo hipotecario Cajamar;;;235365.55
+P Préstamo hipotecario Caixa;;;82226.99
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=54
+I v;Almería;;50;;;;;230031.00
+I v;Almería;;;;;;;97638.15
+I o;Almería;;50;;;;;6092.21
+I o;Almería;;50;;;;;6092.21
+I o;Almería;;;;;;;11536.05
+C Saldo total de cuentas bancarias=7964.22
+A Capital social Cajamar=2013.00
+A Plan de pensiones variable Cajamar=38184.70
+V ;Mercedes Clase C;9000.00
+O ~Seguro vida hipotecario Cajamar=112000.00
+O ~Seguro vida hipotecario Cajamar=243000.00
+P Préstamo hipotecario Cajamar;;;202077.23
+P Préstamo hipotecario Caixa;;;67266.92
+@andalucia/manuel-miguel-cardena-gomez
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=863
+I v;Málaga;;;;nuda propiedad;;;76018.53
+I v;Málaga;;;;;;;49726.14
+I v;Málaga;;;;;;;220889.43
+I l;Málaga;;;;nuda propiedad;;;61228.50
+I l;Málaga;;;;nuda propiedad;;;56252.27
+C Saldo total de cuentas bancarias=10452.00
+A Fondo inversion Caja Rural de Granada=79243.87
+A Acción de guadalmina golf, s.a=8500.00
+A Plan de pensiones Caja Rural=10914.00
+O ~Seguro vida Caja Rural Granada=204631.00
+O ~Seguro vida accidentes=40000.00
+P Préstamo hipotecario vivienda (50 %);;;57809.19
+P Préstamo hipotecario;;;456979.66
+P Préstamo personal;;;13890.97
+@andalucia/manuel-santiago-bonilla-hidalgo
+#2022-06-01|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=165134#page=1032
+I v;Jaén;;50;;;;;86051.48
+I o;Jaén;;50;;;;;8354.11
+I o;Jaén;;50;;;;;1160.21
+I v;Jaén;;58;;;;;43615.58
+C Saldo total de cuentas bancarias=3141.50
+A Acciones CaixaBank s.a=669.70
+A Participacion asesoria fiscal rueda y cast. s.l=1242.07
+A Participacion "no hace falta papel s.a."=100.00
+O ~Vida riesgo Bankia=160000.00
+O ~Ibervida 3=90000.00
+P CaixaBank hipoteca (50 %);;;161785.29
+P Ibercaja hipoteca (50 %);;;36156.13
+P Préstamo particulares;;;30000.00
+=Parlamento de Andalucía|Andalucía|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2026-04-15|2|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=207975#page=12
+I v;Jaén;;50;;;;;86051.48
+I o;Jaén;;50;;;;;8354.11
+I o;Jaén;;50;;;;;1160.21
+I v;Jaén;;22.5;;nuda propiedad;;;56539.98
+I o;Jaén;;22.5;;nuda propiedad;;;6417.45
+I r;Jaén;;22.5;;nuda propiedad;;r;495.30
+I r;Jaén;;22.5;;nuda propiedad;;r;117.20
+I r;Jaén;;22.5;;nuda propiedad;;r;178.24
+C Saldo total de cuentas bancarias=133804.00
+A Acciones Caixabank=2363.01
+A Participación Asesoría Fiscal Rueda y Cast. S.L=1292.07
+A Participación “No hace falta papel S.A.” (actualmente denominada “EL LEÓN ESPAÑOL, PUBLICACIONES, S.A.)=100.00
+O ~Mapfre, seguro vida Parlamento Andaluz=216364.36
+P Caixabank Hipoteca (50 %);;;137117.22
+=Candidatos al Parlamento de Andalucía|Candidatura andaluza|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=723
+I v;Jaén;;22.5;;nuda propiedad;;;56539.98
+I v;Jaén;;50;;;;;86051.48
+I o;Jaén;;22.5;;nuda propiedad;;;6417.45
+I o;Jaén;;50;;;;;1160.21
+I o;Jaén;;50;;;;;8354.11
+I r;Jaén;;22.5;;nuda propiedad;;r;178.24
+I r;Jaén;;22.5;;nuda propiedad;;r;117.20
+I r;Jaén;;22.5;;nuda propiedad;;r;495.30
+C Saldo total de cuentas bancarias=133804.00
+A Acciones Caixa bank=2363.01
+A Participacion asesoria fiscal rueda y c.s.l=1292.07
+A Participacion el leon del español pub j.a=100.00
+O ~Seguro vida (Mapfre tomador Parlamento de andalucia)=216364.36
+P Hipoteca Caixa bank (50 %);;;137117.22
+@andalucia/maria-angeles-prieto-rodriguez
+#2022-06-01|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=165134#page=535
+I v;Granada;;;;;;;82929.40
+I v;Granada;;;;;;;54047.51
+C Saldo total de cuentas bancarias=134569.78
+V ;Passat 2.0 TDI;26000.00
+O ~Seguro Caixa=50000.00
+P Préstamo hipotecario;;;168284.00
+P Préstamo hipotecario (50 %);;;240000.00
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=486
+I v;Granada;;50;;;;;68901.81
+I v;Granada;;;;;;;82929.40
+C Saldo total de cuentas bancarias (50 %)=117150.00
+A La Caixa fondo de inversión (solo su parte)=300000.00
+O ~Seguro Parlamento Andalucía=216364.36
+P Préstamo hipotecario la Caixa;;;168284.00
+@andalucia/maria-auxiliadora-izquierdo-paredes
+#2012-03-09|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=66614#page=209
+I v;Cádiz;;50;;;;;200000.00
+I v;Cádiz;;50;;;;;150000.00
+I o;Cádiz;;;;;;;15000.00
+C Saldo total de cuentas bancarias=30000.00
+V ;Wolkswagen Polo;12000.00
+P Hipoteca vivienda;;;60000.00
+P Hipoteca vivienda (50 %);;;180000.00
+#2022-06-01|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=165134#page=226
+I v;Cádiz;;;;;Tiene una parte y el valor es solo el de esa parte;;40000.00
+I v;Cádiz;;50;;;;;42899.00
+I o;Cádiz;;;;;;;13200.00
+C Saldo total de cuentas bancarias=76900.00
+A Roxilia (tiene el 50 % y el importe es el de su parte)=87453.00
+V ;Countryman;10000.00
+P Préstamo hipotecario;;;10880.00
+P Préstamo hipotecario;;;93977.00
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=241
+I v;Cádiz;;;;;Tiene una parte y el valor es solo el de esa parte;;180000.00
+I v;Cádiz;;50;;;;;150000.00
+I o;Cádiz;;;;;;;15000.00
+C Saldo total de cuentas bancarias=150000.00
+A Roxilia (tiene el 50 % y el importe es el de su parte)=105274.00
+P Hipoteca Banco Santander;;;77000.00
+@andalucia/maria-beatriz-jurado-fernandez-de-cordoba
+#2008-02-22|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=25074#page=14
+C Saldo total de cuentas bancarias=3000.00
+V ;Wolskvagen;13000.00
+#2018-11-19|0|https://www.juntadeandalucia.es/boja/2018/223/BOJA18-223-00646.pdf#page=135
+I v;Córdoba;;50;;;;;133218.06
+C Saldo total de cuentas bancarias=12635.00
+P Préstamo hipotecario CajaSur;;;203773.83
+=Parlamento de Andalucía|Andalucía|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2018-12-14|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=146716#page=103
+I v;Córdoba;;50;;;;;133218.06
+C Saldo total de cuentas bancarias=12635.00
+P Préstamo hipotecario CAJASUR;;;203773.83
+#2019-01-02|1|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=146716#page=104
+I v;Córdoba;;50;;;;;133218.06
+C Saldo total de cuentas bancarias=12635.00
+P Préstamo hipotecario CAJASUR;;;203773.83
+#2022-05-11|1|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=165234#page=36
+I v;Córdoba;;50;;;;;133218.06
+C Saldo total de cuentas bancarias=5600.00
+P Préstamo hipotecario CAJASUR;;;203773.83
+=Candidatos al Parlamento de Andalucía|Candidatura andaluza|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2022-06-01|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=165134#page=433
+I v;Córdoba;;50;;;;;133218.06
+C Saldo total de cuentas bancarias=5600.00
+P Préstamo hipotecario;;;203773.83
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=363
+I v;Córdoba;;50;;;;;133218.06
+C Saldo total de cuentas bancarias=6750.00
+P Hipoteca (50 %);;;162241.50
+@andalucia/maria-cristina-pelaez-izquierdo
+#2015-03-06|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=102133#page=1217
+I v;Sevilla;;;;;;;120000.00
+C Saldo total de cuentas bancarias=6000.00
+#2018-11-19|0|https://www.juntadeandalucia.es/boja/2018/223/BOJA18-223-00646.pdf#page=425
+I v;Sevilla;;;;;;;44450.24
+I v;Sevilla;;25;;nuda propiedad;;;73124.19
+C Saldo total de cuentas bancarias=1684.00
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=1029
+I v;Sevilla;;25;;nuda propiedad;;;73124.19
+I v;Sevilla;;50;;;;;45783.74
+I v;Sevilla;;50;;;;;77313.09
+C Saldo total de cuentas bancarias=5714.95
+A Crisur gestión SL (sin actividad) (tiene el 54 % y el importe es el de su parte)=28886.40
+O ~Seguro de vida Banco de Santander=56275.44
+P Préstamo para adquisición de vivienda Banco de Santander (50 %);;;292016.19
+@andalucia/maria-de-los-angeles-ferriz-gomez
+#2015-03-06|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=102133#page=845
+I v;Jaén;;;;;;;26676.88
+I o;Jaén;;;;;;;5466.94
+I o;Jaén;;;;;;;0.00
+C Saldo total de cuentas bancarias=2601.51
+A Ac. Santander=3295.11
+A Depósito bancario Caja Rural libreta plazo=22500.00
+V ;Renault Megane;17500.00
+P Hipoteca vivienda habitual;;;32444.51
+#2018-11-19|0|https://www.juntadeandalucia.es/boja/2018/223/BOJA18-223-00646.pdf#page=275
+I v;Jaén;;;;;;;26676.88
+I o;Jaén;;;;;;;5466.94
+I o;Jaén;;;;;;;0.00
+C Saldo total de cuentas bancarias=42749.55
+A Plan pensiones BBVA=27558.74
+V ;Renault Kadjar;15792.00
+O ~Seguro vida (Parlamento de andalucia)=216364.36
+O ~Seguro accidente (Parlamento de andalucia)=432728.71
+P Préstamo hipotecario;;;1518.43
+#2022-06-01|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=165134#page=962
+I v;Jaén;;;;nuda propiedad;;;26676.88
+I o;Jaén;;;;nuda propiedad;;;5466.94
+C Saldo total de cuentas bancarias=67398.12
+A Acerinox=22.29
+A BBVA=83.95
+A Acciones iag=26496.80
+A Acciones Repsol=32816.14
+A BBVA telecomunicaciones=12289.50
+A BBVA bolsa desarrollo sostenible (plan de pensiones)=2237.39
+A BBVA plan mejores ideas (pland de pensiones)=11342.78
+A BBVA renta variable europa plan de pensiones=14362.40
+A BBVA renta fija intern. flexible (plan de pensiones)=11542.44
+V ;Renault Kadjar;13800.00
+O ~Seguro Parlamento de Andalucía=216364.36
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=734
+I v;Jaén;;;;;;;26676.88
+I o;Jaén;;;;;;;5466.94
+C Saldo total de cuentas bancarias=190915.06
+A Indra sistemas=45747.00
+A IAG=59499.00
+A Plazo fijo en Caja Rural de Jaén=100000.00
+A Capital social Caja Rural Jaén=12000.00
+A Planes de pensiones BBVA=75202.80
+A Producto de ahorro dependiente de seguro=9000.00
+V ;Renault Kadjar;13800.00
+O ~Seguro del Parlamento de Andalucía=216364.36
+P Préstamo personal;;;75000.00
+@andalucia/maria-del-carmen-garcia-bueno
+#2012-03-09|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=66617#page=285
+I v;Sevilla;;;;;Tiene una parte y el valor es solo el de esa parte;;18000.00
+C Saldo total de cuentas bancarias=3800.00
+V ;Peugeot 206;3500.00
+#2015-03-06|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=102133#page=1314
+I v;Sevilla;;;;;Tiene una parte y el valor es solo el de esa parte;;23310.00
+C Saldo total de cuentas bancarias=4450.00
+=Parlamento de Andalucía|Andalucía|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2015-04-14|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=117415#page=65
+I v;Sevilla;;;;;Tiene una parte y el valor es solo el de esa parte;;11655.00
+C Saldo total de cuentas bancarias=3100.00
+#2018-02-26|1|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=146716#page=68
+I v;Sevilla;;;;;Tiene una parte y el valor es solo el de esa parte;;11655.00
+C Saldo total de cuentas bancarias=7480.00
+V ;(pueden Declararse de Valor Inferior) Peugot 2008;15500.00
+#2018-12-13|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=146716#page=67
+I v;Sevilla;;;;;Tiene una parte y el valor es solo el de esa parte;;11655.00
+C Saldo total de cuentas bancarias=7480.00
+#2022-05-03|1|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=165234#page=24
+I v;Sevilla;;;;;Tiene una parte y el valor es solo el de esa parte;;11655.00
+C Saldo total de cuentas bancarias=7300.00
+V ;Peugot 2008;15500.00
+=Candidatos al Parlamento de Andalucía|Candidatura andaluza|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2022-06-01|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=165134#page=1568
+I v;Sevilla;;;;;Tiene una parte y el valor es solo el de esa parte;;14824.50
+C Saldo total de cuentas bancarias=5400.00
+V ;Peugeot 2008;15000.00
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=583
+I v;Sevilla;;;;;Tiene una parte y el valor es solo el de esa parte;;28810.00
+C Saldo total de cuentas bancarias=39000.00
+V ;Peugot 2008;8000.00
+V ;Volswagen Transfer;15000.00
+@andalucia/maria-dolores-lopez-gabarro
+=Parlamento de Andalucía|Andalucía|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2008-06-05|1|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=28453#page=56
+C Saldo total de cuentas bancarias=6400.00
+#2009-01-16|1|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=35393#page=11
+I v;Huelva;;;;;;;156889.21
+C Saldo total de cuentas bancarias=6400.00
+P Hipoteca vivienda;;;278934.66
+#2011-06-30|1|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=60753#page=24
+I v;Huelva;;;;;;;156889.21
+C Saldo total de cuentas bancarias=48000.00
+P Hipoteca vivienda;;;271633.49
+=Candidatos al Parlamento de Andalucía|Candidatura andaluza|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2012-03-09|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=66616#page=5
+I r;Huelva;;25;;;;r;65922.71
+I v;Huelva;;;;;;;132155.55
+C Saldo total de cuentas bancarias=57000.00
+P Hipoteca;;;269360.00
+=Parlamento de Andalucía|Andalucía|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2012-04-09|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=69413#page=73
+I v;Huelva;;;;;;;132155.55
+I r;Huelva;;25;;;;r;65922.71
+C Saldo total de cuentas bancarias=59418.52
+P Préstamo hipotecario Caja Rural;;;268783.14
+#2013-06-12|1|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=81873#page=29
+I v;Huelva;;;;;;;132155.55
+I o;Huelva;;33;;;;;23912.56
+I r;Huelva;;33;;;;r;2570.55
+I r;Huelva;;33;;;;r;39439.60
+C Saldo total de cuentas bancarias=61666.31
+P Préstamo hipotecario Caja Rural;;;280000.00
+P Pendiente de pago;;;264000.00
+#2014-03-04|1|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=91653#page=36
+I v;Huelva;;;;;;;132155.55
+I o;Huelva;;33;;;;;23912.56
+I r;Huelva;;33;;;;r;2570.55
+I r;Huelva;;33;;;;r;39439.60
+C Saldo total de cuentas bancarias=70351.28
+V ;Seat Exeo;11300.00
+P Préstamo hipotecario Caja Rural;;;280000.00
+=Candidatos al Parlamento de Andalucía|Candidatura andaluza|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2018-11-19|0|https://www.juntadeandalucia.es/boja/2018/223/BOJA18-223-00646.pdf#page=233
+I v;Huelva;;;;;;;152944.66
+C Saldo total de cuentas bancarias=267488.09
+V ;SEAT Exeo TDI1.9;6070.00
+P Crédito hipotecario Caja Rural del sur;;;242597.25
+=Parlamento de Andalucía|Andalucía|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2018-12-13|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=146716#page=107
+I v;Huelva;;;;;;;152944.66
+C Saldo total de cuentas bancarias=272811.07
+V ;Seat Exeo TDI 1.9;6070.00
+P Préstamo hipotecario Caja Rural del Sur;;;242597.25
+#2019-01-02|1|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=146716#page=108
+I v;Huelva;;;;;;;152944.66
+C Saldo total de cuentas bancarias=272811.07
+V ;Seat Exeo TDI 1.9;6070.00
+P Préstamo hipotecario Caja Rural del Sur;;;242597.25
+#2020-12-16|1|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=151134#page=77
+I v;Huelva;;;;;;;152944.66
+I v;Huelva;;;;nuda propiedad;;;63211.62
+I r;Huelva;;;;nuda propiedad;;r;628.20
+C Saldo total de cuentas bancarias=303000.00
+V ;Seat Exeo TDI 1.9;6070.00
+P Préstamo hipotecario Caja Rural del Sur;;;232000.00
+#2021-02-17|1|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=152696#page=97
+I v;Huelva;;;;;;;152944.66
+I v;Huelva;;;;nuda propiedad;;;63211.62
+I r;Huelva;;;;nuda propiedad;;r;628.20
+C Saldo total de cuentas bancarias=303000.00
+P Préstamo hipotecario Caja Rural del Sur;;;232000.00
+=Candidatos al Parlamento de Andalucía|Candidatura andaluza|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2022-06-01|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=165134#page=871
+I v;Huelva;;;;;;;152944.66
+I v;Huelva;;;;nuda propiedad;;;63211.62
+I r;Huelva;;;;nuda propiedad;;r;628.20
+C Saldo total de cuentas bancarias=285600.00
+A Santander=29683.91
+P Hipoteca vivienda;;;142328.43
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=568
+I v;Huelva;;;;;;;63211.62
+I v;Huelva;;;;;;;152944.66
+I r;Huelva;;;;;;r;628.20
+C Saldo total de cuentas bancarias=283627.16
+A Banco Santander=30583.26
+P Crédito hipotecario Banco Santander;;;112948.63
+@andalucia/maria-goretti-eiberle-sanchez-de-toca
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=554
+I v;Huelva;;50;;;;;79983.00
+C Saldo total de cuentas bancarias=9000.00
+A Montajes, Mantenimientos y Proyectos Plásticos, S.L=255328.00
+V ;Audi Q2 1.0 30 Tfsi 6 Vel. Advanced;21000.00
+P Préstamo hipotecario (50 %);;;41410.00
+P Volkswagen Bank;;;5620.00
+@andalucia/maria-isabel-lozano-moral
+#2012-03-09|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=66616#page=166
+I v;Jaén;;;;;;;39634.54
+C Saldo total de cuentas bancarias=4500.00
+V ;Peugot 207;10500.00
+P Préstamo hipotecario Ibercaja;;;164800.00
+P BPSA;;;10218.00
+#2018-11-19|0|https://www.juntadeandalucia.es/boja/2018/223/BOJA18-223-00646.pdf#page=263
+I v;Jaén;;50;;;;;49876.09
+I l;Jaén;;11.11;;;;;47702.67
+I l;Jaén;;5.55;;nuda propiedad;;;47702.67
+C Saldo total de cuentas bancarias=4606.28
+P Ibercaja (2 titulares-prestamo hipotecario) (50 %);;;121503.64
+P La Caixa (2 titulares-prestamo personal) (50 %);;;12414.48
+P Bankia (7 titulares-prestamo hipotecario) (14,2 %);;;55280.80
+=Parlamento de Andalucía|Andalucía|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2018-12-13|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=146716#page=191
+I v;Jaén;;50;;;;;49876.09
+I l;Jaén;;11.11;;;;;47702.67
+I l;Jaén;;5.55;;nuda propiedad;;;47702.67
+C Saldo total de cuentas bancarias=4000.00
+V ;Audi Q3;29000.00
+P IBERCAJA (2 titulares. Préstamo hipotecario) (50 %);;;121503.64
+P LA CAÍXA (2 titulares. Préstamo personal) (50 %);;;12414.48
+P BANKIA (7 titulares. Préstamo hipotecario) (14,2 %);;;55280.80
+P Préstamo personal;;;25000.00
+=Candidatos al Parlamento de Andalucía|Candidatura andaluza|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2022-06-01|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=165134#page=1030
+I l;Jaén;;25;;;;;5299.77
+I l;Jaén;;;;;Tiene una parte y el valor es solo el de esa parte;;2647.50
+I v;Jaén;;;;;Tiene una parte y el valor es solo el de esa parte;;12320.30
+C Saldo total de cuentas bancarias=32607.51
+V ;AUDI Q3;25000.00
+P La Caixa (2 titulares - préstamo personal);;;4697.91
+P Bankia (7 titulares - préstamo hipotecario) (14,2 %);;;55280.80
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=720
+I v;Jaén;;;;;;;49281.18
+I l;Jaén;;25;;nuda propiedad;;;5299.77
+C Saldo total de cuentas bancarias=7053.00
+V ;AUDI Q-3;15000.00
+O ~Seguro vida (Mapfre tomador Parlamento de andalucia)=216364.36
+P Préstamo hipotecario Bankia (7 titulares);;;10982.46
+P Préstamo hipotecario Caixa;;;61965.76
+=Parlamento de Andalucía|Andalucía|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2026-05-11|1|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=203274#page=3
+I l;Jaén;;25;;nuda propiedad;;;5299.77
+I v;Jaén;;;;;;;49281.18
+C Saldo total de cuentas bancarias=36150.00
+V ;AUDI Q3;15000.00
+O ~Maphre seguro de vida (parlameno de Andalucía)=216364.36
+P Préstamo hipotecario la Caixa;;;61965.76
+P Bankia (7 titulares-préstamo hipotecario);;;10982.46
+@andalucia/maria-jesus-montero-cuadrado
+=Candidatos al Parlamento de Andalucía|Candidatura andaluza|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2008-02-22|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=25076#page=316
+I v;Sevilla;;;;nuda propiedad;;;64833.71
+I l;Sevilla;;;;nuda propiedad;;;43969.61
+I v;Sevilla;;;;nuda propiedad;;;39970.27
+I v;Sevilla;;;;nuda propiedad;;;39970.27
+I o;Sevilla;;;;nuda propiedad;;;11135.19
+C Saldo total de cuentas bancarias=36610.00
+P Préstamo hipotecario;;;84116.52
+P Préstamo hipotecario vivienda;;;90508.57
+=Parlamento de Andalucía|Andalucía|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2008-03-28|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=28453#page=67
+I v;Sevilla;;;;;;;64833.71
+I l;Sevilla;;;;;;;43969.61
+I v;Sevilla;;;;;;;39970.27
+I v;Sevilla;;;;;;;39970.27
+I o;Sevilla;;;;;;;11135.19
+C Saldo total de cuentas bancarias=36610.00
+O Arrendamiento de local (importe anual)=5759.76
+P Préstamo hipotecario;;;84116.52
+P Préstamo hipotecario vivienda;;;90508.57
+=Candidatos al Parlamento de Andalucía|Candidatura andaluza|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2012-03-09|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=66617#page=125
+I v;Sevilla;;;;;;;64833.71
+I l;Sevilla;;;;;;;43969.61
+I v;Sevilla;;;;;;;39970.27
+I v;Sevilla;;;;;;;39970.27
+I o;Sevilla;;;;;;;11135.19
+C Saldo total de cuentas bancarias=10705.00
+O Arrendamiento local (importe anual)=5759.76
+P Préstamo hipotecario;;;80387.00
+P Préstamo hipotecario vivienda;;;87393.00
+=Parlamento de Andalucía|Andalucía|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2012-04-09|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=69413#page=93
+I v;Sevilla;;;;;;;64833.71
+I l;Sevilla;;;;;;;43969.61
+I v;Sevilla;;;;;;;39970.27
+I v;Sevilla;;;;;;;39970.27
+I o;Sevilla;;;;;;;11135.19
+C Saldo total de cuentas bancarias=10705.00
+O Arrendamiento local (importe anual)=5759.76
+P Préstamo hipotecario Banco Sabadell Atlántico;;;80387.00
+P Préstamo hipotecario Banco Sabadell Atlántico;;;87393.00
+#2012-10-26|1|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=73073#page=28
+I v;Sevilla;;;;;;;64833.71
+I l;Sevilla;;;;;;;43969.61
+I v;Sevilla;;;;;;;39970.27
+I v;Sevilla;;;;;;;39970.27
+I o;Sevilla;;;;;;;11135.19
+C Saldo total de cuentas bancarias=5700.00
+P Préstamo hipotecario Banco Sabadell Altántico;;;74394.11
+P Préstamo hipotecario Banco Sabadell Altántico;;;82291.00
+#2013-09-26|1|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=84314#page=36
+I v;Sevilla;;;;;;;64833.71
+I l;Sevilla;;;;;;;43969.61
+I v;Sevilla;;;;;;;39970.27
+I v;Sevilla;;;;;;;39970.27
+I o;Sevilla;;;;;;;11135.19
+C Saldo total de cuentas bancarias=5700.00
+P Préstamo hipotecario Banco Sabadell Atlántico;;;74394.11
+P Préstamo hipotecario Banco Sabadell Atlántico;;;82291.00
+=Candidatos al Parlamento de Andalucía|Candidatura andaluza|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2015-03-06|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=102133#page=1237
+I v;Sevilla;;;;;;;64833.71
+I v;Sevilla;;;;;;;39970.27
+I v;Sevilla;;;;;;;39970.27
+I l;Sevilla;;;;;;;43969.61
+I o;Sevilla;;;;;;;11135.29
+C Saldo total de cuentas bancarias=4000.00
+O Préstamo hipotecario Banco Sabadell atlantico=68186.80
+O Préstamo hipotecario Banco Sabadell atlantico=76970.78
+=Parlamento de Andalucía|Andalucía|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2015-04-14|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=117415#page=131
+I v;Sevilla;;;;;;;64833.71
+I v;Sevilla;;;;;;;39970.27
+I v;Sevilla;;;;;;;39970.27
+I l;Sevilla;;;;;;;43969.61
+I o;Sevilla;;;;;;;11135.29
+C Saldo total de cuentas bancarias=3800.00
+O ~Seguro colectivo Junta de Andalucía de vida y Accidente por fallecimiento=221364.00
+P Préstamo Hipotecario Banco Sabadell Atlántico;;;76433.00
+P Préstamo Hipotecario Banco Sabadell Atlántico;;;67935.50
+#2015-07-16|1|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=117415#page=132
+I v;Sevilla;;;;;;;64833.71
+I v;Sevilla;;;;;;;39970.27
+I v;Sevilla;;;;;;;39970.27
+I l;Sevilla;;;;;;;43969.61
+I o;Sevilla;;;;;;;11135.29
+C Saldo total de cuentas bancarias=3800.00
+O ~Seguro colectivo Junta de Andalucía de vida y Accidente por fallecimiento=221364.00
+P Préstamo Hipotecario Banco Sabadell Atlántico;;;76433.00
+P Préstamo Hipotecario Banco Sabadell Atlántico;;;67935.50
+=Candidatos al Parlamento de Andalucía|Candidatura andaluza|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=1006
+I v;Sevilla;;;;;;;22643.00
+I v;Sevilla;;;;;;;22643.00
+I v;Sevilla;;;;;;;24909.00
+I v;Sevilla;;;;;;;36728.50
+I o;Sevilla;;;;;;;6308.00
+C Saldo total de cuentas bancarias=93299.39
+P Hipoteca Banco Sabadell;;;31504.34
+P Hipoteca Banco Sabadell;;;40254.68
+@andalucia/maria-jose-carmona-moya
+#2022-06-01|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=165134#page=1029
+C Saldo total de cuentas bancarias=4177.63
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=724
+I v;Granada;;50;;;;;36897.12
+C Saldo total de cuentas bancarias=7461.07
+V ;Volvo XC-40;32900.00
+O ~Seguro vida BBVA=89193.49
+P Préstamo hipotecario BBVA;;;129172.30
+@andalucia/maria-marquez-romero
+#2015-03-06|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=102133#page=717
+C Saldo total de cuentas bancarias=10489.09
+=Parlamento de Andalucía|Andalucía|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2015-04-06|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=117415#page=111
+C Saldo total de cuentas bancarias=12378.00
+#2015-07-16|1|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=117415#page=112
+C Saldo total de cuentas bancarias=12378.00
+=Candidatos al Parlamento de Andalucía|Candidatura andaluza|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2018-11-19|0|https://www.juntadeandalucia.es/boja/2018/223/BOJA18-223-00646.pdf#page=216
+C Saldo total de cuentas bancarias=48203.00
+V ;Nissan Pulsar (2016);15490.00
+O ~National Netherlander (Seguro del Parlamento de Andalucía): Por fallecimiento por accidente, invalidez permanen te absoluta por accidente=432728.71
+O ~National Netherlander España (Seguro del Parlamento de Andalucía): Por fallecimiento por cualquier causa, invalidez pe rmanente absoluta por=216364.36
+P Nissan financiación (2016);;;7455.41
+=Parlamento de Andalucía|Andalucía|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2018-12-17|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=146716#page=116
+C Saldo total de cuentas bancarias=47200.00
+V ;Nissam Pulsar;15490.00
+P Nissan Financiación;;;1608.19
+=Candidatos al Parlamento de Andalucía|Candidatura andaluza|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2022-06-01|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=165134#page=792
+I v;Huelva;;;;;;;35339.02
+C Saldo total de cuentas bancarias=23007.00
+V ;Nissan Pulsar;13490.00
+P Hipoteca;;;65000.00
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=598
+I v;Huelva;;;;;;;35339.02
+C Saldo total de cuentas bancarias=33968.00
+V ;NISSAN PULSAR (Fecha Adquisición 21-07-2016);2800.00
+P Hipoteca en Caja Rural del sur . importe €;;;50025.47
+=Parlamento de Andalucía|Andalucía|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2026-06-11|2|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=207975#page=42
+I v;Huelva;;;;;;;35339.02
+V ;Tirismo Nissan Pulsar;2800.00
+P Hipoteca Caja Rural sur;;;49361.79
+@andalucia/maria-pilar-pintor-alonso
+=Candidatos al Parlamento de Andalucía|Candidatura andaluza|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2018-11-19|0|https://www.juntadeandalucia.es/boja/2018/223/BOJA18-223-00646.pdf#page=68
+I v;Cádiz;;;;;;;140000.00
+I v;Cádiz;;50;;;;;180000.00
+I v;Cádiz;;;;;;;0.00
+C Saldo total de cuentas bancarias=14000.00
+P Préstamo hipotecario Banco Santander;;;150000.00
+P Préstamo hipotecario ING;;;95000.00
+P Vehiculo Unicaja;;;6300.00
+P Consumo Cajamar;;;2800.00
+=Parlamento de Andalucía|Andalucía|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2018-12-19|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=146716#page=148
+I v;Cádiz;;50;;;;;180000.00
+I v;Cádiz;;50;;;;;104000.00
+C Saldo total de cuentas bancarias=8000.00
+V ;Vehículo;8000.00
+O ~Seguro hipotecario Santander=75000.00
+P Crédito hipotecario Santander (50 %);;;148000.00
+P Crédito hipotecario ING (50 %);;;90000.00
+P Crédito vehículo Financiera (50 %);;;5600.00
+#2022-05-24|1|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=165234#page=50
+I v;Cádiz;;50;;;;;180000.00
+I v;Cádiz;;50;;;;;104000.00
+C Saldo total de cuentas bancarias=5000.00
+V ;Kia Sportage Híbrido;8000.00
+O ~Seguro hipotecario Santander=75000.00
+P Crédito hipotecario Santander (50 %);;;148000.00
+P Crédito hipotecario ING (50 %);;;90000.00
+=Candidatos al Parlamento de Andalucía|Candidatura andaluza|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2022-06-01|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=165134#page=221
+I v;Cádiz;;;;;;;105000.00
+I v;Cádiz;;50;;;;;180000.00
+C Saldo total de cuentas bancarias=5000.00
+V ;KIA Sportage;24000.00
+P Préstamo hipotecario;;;180000.00
+P Préstamo vehiculo;;;16000.00
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=239
+I v;Cádiz;;50;;;;;104000.00
+I v;Cádiz;;50;;;;;180000.00
+C Saldo total de cuentas bancarias=43834.00
+V ;Vehiculo;18000.00
+O ~Seguro Parlamento=216000.00
+P Préstamo personal (50 %);;;29000.00
+P Hipoteca vivienda b (50 %);;;55292.00
+P Hipoteca vivienda a (50 %);;;111728.00
+P Préstamo personal (50 %);;;3000.00
+@andalucia/maria-rocio-diaz-jimenez
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=458
+I v;Málaga;;12.5;;;;;16114.93
+I v;Granada;;;;;;;66279.48
+I o;Málaga;;12.5;;;;;846.24
+I o;Málaga;;12.5;;;;;469.36
+C Saldo total de cuentas bancarias=24600.00
+A Capital social Caja Rural Granada=75.00
+A Plan de pensiones=10900.96
+O ~Seguro de vida rga=120000.00
+P Préstamo hipotecario con Caja Rural de Granada;;;141218.64
+@andalucia/maria-victoria-fernandez-dominguez
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=394
+C Saldo total de cuentas bancarias=54670.00
+V ;Toyota Chr;29000.00
+P Sabadell;;;21200.00
+@andalucia/maria-victoria-serrano-vida
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=312
+C Saldo total de cuentas bancarias=93277.70
+V ;AUDI 1.9 TDI;2080.00
+V ;Opel Vectra 1.8 16V;1260.00
+P Préstamo BBVA;;;5000.00
+@andalucia/mariano-garcia-castillo
+#2018-11-19|0|https://www.juntadeandalucia.es/boja/2018/223/BOJA18-223-00646.pdf#page=168
+I v;Granada;;;;;Tiene una parte y el valor es solo el de esa parte;;24413.77
+I v;Granada;;;;;Tiene una parte y el valor es solo el de esa parte;;69588.00
+C Saldo total de cuentas bancarias=38198.76
+P Préstamo hipotecario;;;32119.13
+#2022-06-01|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=165134#page=629
+I v;Granada;;;;;Tiene una parte y el valor es solo el de esa parte;;69588.00
+I v;Granada;;;;;Tiene una parte y el valor es solo el de esa parte;;24413.77
+I o;Granada;;;;;Tiene una parte y el valor es solo el de esa parte;;38308.89
+C Saldo total de cuentas bancarias=58765.28
+V ;Volkswagen Passat 2.0 TDI;2340.00
+V ;Fiat 500;1938.00
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=463
+I v;Granada;;;;;Tiene una parte y el valor es solo el de esa parte;;69588.00
+I v;Granada;;;;;Tiene una parte y el valor es solo el de esa parte;;24413.77
+I r;Granada;;;;;Tiene una parte y el valor es solo el de esa parte;r;38309.97
+C Saldo total de cuentas bancarias=126696.68
+A Caja Rural de Granada=20100.00
+V ;AUDI Q3 Sportback 35;22000.00
+@andalucia/mario-jesus-jimenez-diaz
+#2008-02-22|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=25075#page=25
+I v;Sevilla;;;;;;;59719.62
+C Saldo total de cuentas bancarias=22300.00
+V ;Volvo 560;22000.00
+V ;RENAULT LAGUNA;18000.00
+P Bancarias;;;101800.00
+=Parlamento de Andalucía|Andalucía|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2008-03-25|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=28453#page=52
+I v;Sevilla;;;;;;;59719.62
+C Saldo total de cuentas bancarias=15885.37
+V ;Volvo S60;18100.00
+V ;Renault Laguna;17000.00
+P Hipoteca Bankinter;;;70426.37
+P Hipoteca Bankinter;;;12506.87
+P Préstamo personal Cajasol;;;2216.57
+P Préstamo personal Cajasol;;;12777.97
+#2008-08-12|1|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=30693#page=4
+I v;Sevilla;;;;;;;59719.62
+C Saldo total de cuentas bancarias=15885.37
+V ;Volvo S60;18100.00
+V ;Renault Laguna;17000.00
+P Hipoteca Bankinter;;;70426.37
+P Hipoteca Bankinter;;;12506.87
+P Préstamo personal Cajasol;;;2216.57
+P Préstamo personal Cajasol;;;12777.97
+#2009-11-12|1|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=44893#page=15
+I v;Sevilla;;;;;;;59719.62
+C Saldo total de cuentas bancarias=15885.37
+V ;Volvo S60;18100.00
+V ;Renault Laguna;17000.00
+P Hipoteca Bankinter;;;70426.37
+P Hipoteca Bankinter;;;12506.87
+P Préstamo personal Cajasol;;;2216.57
+P Préstamo personal Cajasol;;;12777.97
+=Candidatos al Parlamento de Andalucía|Candidatura andaluza|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2012-03-09|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=66616#page=43
+V ;Volvo XC90;18000.00
+P Préstamo personal cajasol;;;18000.00
+=Parlamento de Andalucía|Andalucía|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2012-04-11|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=69413#page=71
+C Saldo total de cuentas bancarias=19000.00
+V ;Volvo XC90;18000.00
+P Préstamo personal Cajasol;;;18000.00
+#2013-09-17|1|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=84314#page=34
+C Saldo total de cuentas bancarias=19000.00
+V ;Volvo XC90;18000.00
+P Préstamo personal Cajasol;;;18000.00
+=Candidatos al Parlamento de Andalucía|Candidatura andaluza|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2015-03-06|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=102133#page=715
+C Saldo total de cuentas bancarias=18600.00
+O ~Generali España de seguros y reaseguros por fallecimiento o incapacidad permanente=216264.36
+O ~Por fallecimiento o incapacidad permanente por accidente=432728.71
+P Préstamo personal "La Caixa";;;3769.00
+=Parlamento de Andalucía|Andalucía|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2015-04-07|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=117415#page=91
+C Saldo total de cuentas bancarias=18600.00
+V ;Volvo XC90;17500.00
+O ~Generali España de Seguros y Reaseguros (Seguro Parlamento de Andalucía) (las coberturas son excluyentes entre sí) Por fallecimiento por cua=216364.36
+O ~Por fallecimiento por accidente, invalidez permanente absoluta por accidente=432728.71
+P Préstamo personal la Caixa;;;3769.00
+#2016-10-13|1|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=117415#page=92
+C Saldo total de cuentas bancarias=18600.00
+V ;Volvo XC90;17500.00
+V ;Toyota Prius (50 %);8000.00
+O ~Generali España de Seguros y Reaseguros (Seguro Parlamento de Andalucía) (las coberturas son excluyentes entre sí) Por fallecimiento por cua=216364.36
+O ~Por fallecimiento por accidente, invalidez permanente absoluta por accidente=432728.71
+P Préstamo personal la Caixa;;;3769.00
+=Candidatos al Parlamento de Andalucía|Candidatura andaluza|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2018-11-19|0|https://www.juntadeandalucia.es/boja/2018/223/BOJA18-223-00646.pdf#page=215
+C Saldo total de cuentas bancarias=47619.50
+V ;Volvo XC90 (2011);17500.00
+V ;Toyota Prius , 2015) (50 %);8000.00
+O ~National Netherlander España (Seguro del Parlamento de Andalucía): Por fallecimiento por cualquier causa, invalidez pe rmanente absoluta por=216364.36
+O ~National Netherlander (Seguro del Parlamento de Andalucía): Por fallecimiento por accidente, invalidez permanen te absoluta por accidente=432728.71
+=Parlamento de Andalucía|Andalucía|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2018-12-26|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=146716#page=99
+C Saldo total de cuentas bancarias=46000.00
+V ;Volvo XC90 Toyota Prius;
+#2019-06-27|1|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=146716#page=100
+C Saldo total de cuentas bancarias=37260.00
+V ;Volvo XC90 Toyota Prius;
+P Crédito personal CAIXABANK;;;3000.00
+#2021-06-09|1|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=156476#page=118
+I l;Jaén;;50;;;;;67355.20
+C Saldo total de cuentas bancarias=1460.04
+V ;Volvo XC90 Toyota Prius;
+O Oficina de farmacia (tiene el 50 % y el importe es el de su parte)=991000.00
+P Crédito Fondo de Comercio BANCOFAR (50 %);;;786000.00
+P Crédito hipotecario BANCOFAR (vivienda familiar) (50 %);;;200000.00
+P Crédito hipotecario BANCOFAR (50 %);;;47000.00
+#2021-10-13|1|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=159694#page=44
+I l;Jaén;;50;;;;;67355.20
+C Saldo total de cuentas bancarias=4207.00
+V ;BMW Serie 1 (50 %);11800.00
+V ;Toyota Prius;
+O Oficina de farmacia (tiene el 50 % y el importe es el de su parte)=991000.00
+P Crédito Fondo de Comercio BANCOFAR (50 %);;;786000.00
+P Crédito hipotecario BANCOFAR (vivienda familiar) (50 %);;;200000.00
+P Crédito hipotecario BANCOFAR (50 %);;;47000.00
+=Candidatos al Parlamento de Andalucía|Candidatura andaluza|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2022-06-01|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=165134#page=800
+I l;Jaén;;50;;;;;67355.20
+V ;BMW 1.6 (50 %);11800.00
+P Bancofar (50 %);;;756211.48
+P Bancofar (50 %);;;195277.75
+P Bancofar (50 %);;;46040.05
+=Parlamento de Andalucía|Andalucía|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2026-04-06|2|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=207975#page=32
+I l;Jaén;;50;;;;;67355.20
+C Saldo total de cuentas bancarias=15913.86
+V ;BMW 1.6 (50 %);11800.00
+P Caja Rural Jaén;;;878520.10
+=Candidatos al Parlamento de Andalucía|Candidatura andaluza|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=599
+I l;Jaén;;50;;;;;67355.20
+C Saldo total de cuentas bancarias=50439.37
+V ;BMW - 1.6B (50 %);11800.00
+P Caja Rural;;;878520.16
+@andalucia/marta-alonso-lappi
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=1008
+I v;Sevilla;;;;;;;86468.96
+C Saldo total de cuentas bancarias=57341.54
+V ;Hyundai Bayon;9000.00
+O ~Seguro de vida vinculado a préstamo hipotecario=144000.00
+P Crédito hipotecario;;;130920.00
+@andalucia/minerva-salas-lopez
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=988
+A Implica-T=3000.00
+@andalucia/miren-begone-iza-de-la-torre
+#2022-06-01|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=165134#page=1571
+I v;Sevilla;;;;;;;21564.92
+C Saldo total de cuentas bancarias=8013.14
+A Coop57 sccl=10210.48
+V ;Particular;6000.00
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=962
+I v;Sevilla;;;;;;;78581.55
+C Saldo total de cuentas bancarias=10000.00
+O ~Seguro de vida ocaso=50000.00
+P Hipoteca ING;;;50000.00
+@andalucia/monica-morales-sanchez
+#2015-03-06|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=102133#page=109
+V ;AUDI A3;21000.00
+#2022-06-01|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=165134#page=89
+C Saldo total de cuentas bancarias=500.00
+V ;Citroen DS7;40000.00
+P Préstamo coche Unicaja;;;40000.00
+=Parlamento de Andalucía|Andalucía|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2024-08-05|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=185036#page=95
+C Saldo total de cuentas bancarias=2300.00
+V ;Citroën DS 7;30000.00
+P Financiera Stellantis;;;25000.00
+=Candidatos al Parlamento de Andalucía|Candidatura andaluza|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=57
+C Saldo total de cuentas bancarias=9000.00
+V ;Volkswagen Tiguan;40000.00
+@andalucia/noelia-maria-campos-rodriguez
+#2018-11-19|0|https://www.juntadeandalucia.es/boja/2018/223/BOJA18-223-00646.pdf#page=75
+I v;Cádiz;;;;;Tiene una parte y el valor es solo el de esa parte;;54091.08
+I o;Cádiz;;;;;Tiene una parte y el valor es solo el de esa parte;;5409.10
+I o;Cádiz;;;;;Tiene una parte y el valor es solo el de esa parte;;5409.10
+I o;Cádiz;;;;;Tiene una parte y el valor es solo el de esa parte;;2103.54
+C Saldo total de cuentas bancarias=4552.95
+V ;Toyota Auris Hybrid;10500.00
+O ~Mapfre crecivida fallecimiento o invalidez absoluta=50000.00
+P Préstamo hipotecario Banco Popular;;;63403.51
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=256
+C Saldo total de cuentas bancarias=1173.64
+@andalucia/olga-manzano-perez
+#2015-03-06|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=102133#page=518
+I o;Granada;;50;;;;;158130.17
+C Saldo total de cuentas bancarias=15118.35
+V ;Citroen C4 1.6 Hdi (50 %);18300.00
+O ~Axa seguros=30060.73
+P Préstamo personal compartido;;;4640.76
+=Parlamento de Andalucía|Andalucía|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2015-04-08|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=117415#page=106
+I o;Granada;;50;;;;;158130.17
+C Saldo total de cuentas bancarias=16021.29
+V ;Citroen C4 .1.6e-HDI Collection 115 (50 %);18300.00
+O ~AXA seguros (tomador Excma. Diputación de Granada)=30060.73
+P Préstamo personal compartido (Caja Rural Granada) (50 %);;;4429.95
+#2015-07-16|1|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=117415#page=107
+I o;Granada;;50;;;;;158130.17
+C Saldo total de cuentas bancarias=16021.29
+V ;Citroen C4 .1.6e-HDI Collection 115 (50 %);18300.00
+P Préstamo personal compartido (Caja Rural Granada) (50 %);;;4429.95
+#2016-03-03|1|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=117415#page=108
+I v;Granada;;50;;;;;132093.76
+I v;Granada;;50;;;;;86353.80
+I o;Granada;;50;;;;;2389.93
+C Saldo total de cuentas bancarias (50 %)=10863.19
+A Banco Santander. 21 acciones (solo su parte)=40.23
+V ;Citroen C4 .1.6e-HDI Collection 115 (50 %);18300.00
+P Préstamo personal compartido (Caja Rural Granada) (50 %);;;2111.04
+P Préstamo hipotecario compartido (Banco Santander) (50 %);;;202483.07
+=Candidatos al Parlamento de Andalucía|Candidatura andaluza|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2018-11-19|0|https://www.juntadeandalucia.es/boja/2018/223/BOJA18-223-00646.pdf#page=177
+I v;Granada;;50;;;;;132093.76
+I v;Granada;;50;;;;;86353.80
+I o;Granada;;50;;;;;2389.93
+C Saldo total de cuentas bancarias=36838.00
+A 62 acciones Banco Santander=260.50
+V ;Citroen C4 1,6 eHDI (50 %);16000.00
+O ~Nationale Netherlanden - seguro de accidente Parlamento de Andalucía=432728.71
+O ~Nationale Netherlanden - seguro de vida Parlamento de Andalucía=216364.36
+P Hipoeca Banco Santander;;;204000.00
+#2022-06-01|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=165134#page=528
+I v;Granada;;50;;;;;182093.76
+I v;Granada;;50;;;;;239768.10
+I o;Granada;;50;;;;;9394.28
+C Saldo total de cuentas bancarias=93573.35
+A Banco Santander=182.18
+V ;Citroen C4 1.6 Ehdi (50 %);16000.00
+V ;Citroen C4 Cactus;18000.00
+O ~Seguro Banco Santander=53045.00
+O ~Seguro nationale nederlanden=120202.42
+P Hipoteca Banco de Santander;;;92806.05
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=484
+I v;Granada;;50;;;;;108997.17
+I v;Granada;;50;;;;;182093.76
+I o;Granada;;50;;;;;301659.00
+C Saldo total de cuentas bancarias (50 %)=196672.58
+A Acciones Banco Santander (solo su parte)=353.35
+V ;Citroen C4 (50 %);16000.00
+O ~MAPFRE (Suscrito por el Parlamento de Andalucía)=216364.36
+@andalucia/pablo-garcia-perez
+#2022-06-01|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=165134#page=626
+I v;Granada;;50;;;;;170750.01
+I o;Granada;;50;;;;;9404.15
+I o;Granada;;50;;;;;9330.05
+C Saldo total de cuentas bancarias=18327.35
+V ;Jeep Grand Cherokee;15000.00
+O ~Seguro de vida Cajamar=150000.00
+P Hipoteca vivienda;;;297103.48
+P Préstamo consumo;;;18671.71
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=461
+I v;Granada;;16.66;;nuda propiedad;;;30621.43
+I v;Granada;;50;;;;;170750.01
+I o;Granada;;50;;;;;9330.05
+I o;Granada;;50;;;;;9404.15
+C Saldo total de cuentas bancarias=41964.06
+A Cajamar=1525.00
+V ;Jeep Grand Cheerokee;10000.00
+O ~Seguro de vida Cajamar=150000.00
+P Hipoteca vivienda;;;326614.61
+P Préstamo personal;;;9711.45
+@andalucia/pablo-jose-venzal-contreras
+#2015-03-06|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=102133#page=110
+I v;Almería;;50;;;;;89300.48
+I o;Almería;;50;;;;;4781.15
+I o;Almería;;50;;;;;886.22
+I v;Almería;;50;;;;;43426.77
+C Saldo total de cuentas bancarias=4700.00
+A Apple computer inc=1250.00
+A Inditex=546.37
+V ;BMW X5 3.0;25200.00
+V ;Harley Davidson Fls Tf;6000.00
+=Parlamento de Andalucía|Andalucía|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2015-04-08|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=117415#page=217
+I v;Almería;;50;;;;;89300.48
+I o;Almería;;50;;;;;4781.15
+I o;Almería;;50;;;;;886.22
+I v;Almería;;50;;;;;43426.77
+C Saldo total de cuentas bancarias=6700.00
+A APPLE Computer INC=1250.00
+A Inditex=546.37
+V ;BMW X5 3.0;25200.00
+V ;Harley Davidson Flstf;6000.00
+#2015-07-15|1|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=117415#page=218
+I v;Almería;;50;;;;;89300.48
+I o;Almería;;50;;;;;4781.15
+I o;Almería;;50;;;;;886.22
+I v;Almería;;50;;;;;43426.77
+C Saldo total de cuentas bancarias=6700.00
+A APPLE Computer INC=1250.00
+A Inditex=546.37
+V ;BMW X5 3.0;25200.00
+V ;Harley Davidson Flstf;6000.00
+=Candidatos al Parlamento de Andalucía|Candidatura andaluza|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2018-11-19|0|https://www.juntadeandalucia.es/boja/2018/223/BOJA18-223-00646.pdf#page=25
+C Saldo total de cuentas bancarias=2100.00
+V ;BMW X5;19000.00
+V ;Motocicleta H.davison;7000.00
+=Parlamento de Andalucía|Andalucía|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2018-12-17|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=146716#page=188
+C Saldo total de cuentas bancarias=4072.00
+V ;BMW X5 3.0;21000.00
+V ;Harley Davidson Flstf;6000.00
+#2021-07-15|1|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=157454#page=72
+C Saldo total de cuentas bancarias=15125.00
+V ;BMW X5 3.0;21000.00
+V ;Harley Davidson Flstf;6000.00
+=Candidatos al Parlamento de Andalucía|Candidatura andaluza|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2022-06-01|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=165134#page=73
+C Saldo total de cuentas bancarias=25400.00
+V ;Harley Davidson;7000.00
+V ;BMW;10000.00
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=52
+I v;Almería;;;;nuda propiedad;;;2017.00
+I v;Almería;;;;nuda propiedad;;;10542.00
+I v;Almería;;;;nuda propiedad;;;32572.00
+I v;Almería;;;;nuda propiedad;;;12724.00
+I l;Almería;;;;nuda propiedad;;;7794.00
+I o;Almería;;;;nuda propiedad;;;672.00
+I o;Almería;;;;nuda propiedad;;;537.00
+I r;Almería;;;;nuda propiedad;;r;1351.00
+A BBVA renta fija=15602.00
+A BBVA 45 accciones=882.00
+A Repsol 33 acciones=664.00
+A Quality inver fondo=134.00
+A U.d. Almería s.a.d=275.00
+V ;BMW X4;55000.00
+V ;Moto - Harley Davidson Road Glide;23000.00
+P Préstamo auto bnaf;;;4939.00
+P Préstamo BBVA;;;48683.00
+P Préstamo BBVA;;;3091.00
+@andalucia/patricia-alba-luque
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=944
+I v;Málaga;;;;;;;107620.76
+I o;Málaga;;;;;;;16346.16
+C Saldo total de cuentas bancarias=45438.62
+P Préstamo hipotecario;;;188554.33
+@andalucia/patricia-del-pozo-fernandez
+#2008-02-22|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=25076#page=238
+I v;Sevilla;;;;;;;19828.00
+C Saldo total de cuentas bancarias=8308.00
+A Mutualidad de la Abogacía=4369.00
+A Plan de Previsión Socio Empresarial BBVA=4500.00
+P Hipoteca vivienda;;;104613.00
+=Parlamento de Andalucía|Andalucía|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2008-06-19|1|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=28453#page=92
+I v;Sevilla;;;;;;;19828.00
+C Saldo total de cuentas bancarias=8100.00
+A Mutualidad de la Abogacía=4500.00
+A Plan de previsión socio empresarial BBVA=5000.00
+O ~Mutualidad de la abogacía. Fallecimiento=90812.00
+P Hipoteca Caja Madrid;;;104613.00
+#2011-02-23|1|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=60753#page=31
+I v;Sevilla;;;;;;;112686.00
+I o;Sevilla;;;;;;;26373.00
+C Saldo total de cuentas bancarias=28550.00
+A Mutualidad de la Abogacía=4604.50
+A Plan de previsión socio empresarial BBVA=6160.86
+O ~Mutualidad de la abogacía. Fallecimiento=88339.14
+P Hipoteca Caja Madrid;;;325146.00
+=Candidatos al Parlamento de Andalucía|Candidatura andaluza|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2012-03-09|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=66617#page=62
+I v;Sevilla;;;;;;;112686.00
+C Saldo total de cuentas bancarias=32000.00
+A Mutualidad de la abogacia=4604.50
+A Plan de prevision socio empresarial BBVA=6160.86
+A Deposito cuenta suma (Bankia)=53000.00
+A Mutualidad de la abogacia fallecimiento=88339.14
+P Hipoteca Caja madrid;;;235687.00
+=Parlamento de Andalucía|Andalucía|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2012-04-03|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=69413#page=39
+I v;Sevilla;;;;;;;112686.00
+C Saldo total de cuentas bancarias=30000.00
+A Mutualidad de la Abogacía=4604.50
+A Plan de Previsión Socioempresarial BBVA=6160.00
+A Depósito Cuenta Suma=55000.00
+O ~Mutualidad de la Abogacía Fallecimiento=88339.14
+P Hipoteca Caja Madrid;;;234687.00
+#2014-04-10|1|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=92213#page=50
+I v;Sevilla;;;;;;;112686.00
+C Saldo total de cuentas bancarias=40000.00
+A Mutualidad de la Abogacía=4604.50
+A Plan de Previsión Socioempresarial BBVA=6160.00
+A Depósito BBVA=20000.00
+O ~Mutualidad de la Abogacía Fallecimiento=88339.14
+P Hipoteca Caja Madrid;;;234687.00
+=Candidatos al Parlamento de Andalucía|Candidatura andaluza|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2015-03-06|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=102133#page=1259
+I v;Sevilla;;;;;;;123955.00
+C Saldo total de cuentas bancarias=32650.00
+A Depósito BBVA=20000.00
+A Mutualidad abogacía=4314.00
+O ~Mutualidad de la abogacía. fallecimiento=84656.00
+O ~Ocaso. fallecimiento (sólo hasta septiembre 015)=34500.00
+O ~Seguro Parlamento Andalucía. fallecimiento=216364.00
+P Hipoteca Bankia;;;215696.00
+=Parlamento de Andalucía|Andalucía|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2015-04-14|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=117415#page=39
+I v;Sevilla;;;;;;;123955.00
+C Saldo total de cuentas bancarias=31900.00
+A Depósito BBVA=20000.00
+A Mutualidad Abogacía=4314.00
+O ~Mutualidad Abogacía. Fallecimiento=84656.00
+O ~Ocaso Fallecimiento (hasta septiembre 2015)=34500.00
+O ~Seguro Fallecimiento. Parlamento de Andalucía=216364.00
+P Hipoteca Bankia;;;215696.00
+#2016-09-15|1|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=117415#page=40
+I v;Sevilla;;;;;;;123955.00
+C Saldo total de cuentas bancarias=31900.00
+A Depósito BBVA=20000.00
+A Mutualidad Abogacía=4314.00
+O ~Mutualidad Abogacía. Fallecimiento=84656.00
+O ~Ocaso Fallecimiento (hasta septiembre 2015)=34500.00
+O ~Seguro Fallecimiento. Parlamento de Andalucía=216364.00
+P Hipoteca Bankia;;;215696.00
+=Candidatos al Parlamento de Andalucía|Candidatura andaluza|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2022-06-01|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=165134#page=1458
+I v;Sevilla;;;;;;;123955.00
+C Saldo total de cuentas bancarias=6390.50
+A Mutualidad abogacia=4314.00
+O ~Mutualidad abogacia fallecimiento=84656.00
+O ~Ocaso fallecimiento=34500.00
+P Hipoteca Bankia;;;153314.00
+P Préstamo personal Bankinter;;;4900.00
+=Parlamento de Andalucía|Andalucía|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2026-04-17|2|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=207975#page=57
+I v;Sevilla;;;;;;;123955.00
+I o;Sevilla;;33.33;;;;;293346.00
+I v;Sevilla;;33.33;;;;;79568.00
+I v;Huelva;;33.33;;;;;63853.00
+I l;Sevilla;;33.33;;;;;10418.00
+C Saldo total de cuentas bancarias=5500.00
+A 3 acciones del Santander=30.00
+P Hipoteca BANKIA;;;125300.00
+P Préstamo personal BANKINTER;;;224.00
+=Candidatos al Parlamento de Andalucía|Candidatura andaluza|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=984
+I v;Sevilla;;33.33;;;;;79568.00
+I v;Huelva;;33.33;;;;;63853.00
+I v;Sevilla;;;;;;;123955.00
+I l;Sevilla;;33.33;;;;;10418.00
+I o;Sevilla;;33.33;;;;;293346.00
+C Saldo total de cuentas bancarias=35500.00
+A Santander=30.00
+P Personal Bankinter;;;224.00
+P Hipotecario CaixaBank;;;125300.00
+@andalucia/paula-de-los-angeles-badanelli-berriozabal
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=328
+I v;Córdoba;;;;;;;84826.00
+C Saldo total de cuentas bancarias=26500.00
+V ;AUDI Q5;15000.00
+O ~Seguro de vida y accidentes=120000.00
+P Préstamo hipotecario;;;85000.00
+@andalucia/rafael-alfonso-recio-fernandez
+#2022-06-01|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=165134#page=1407
+I v;Sevilla;;;;;;;60584.00
+C Saldo total de cuentas bancarias=18000.00
+V ;Hyundai IX35;18000.00
+V ;Hyundai I-10;10000.00
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=1007
+I v;Sevilla;;;;;;;150000.00
+C Saldo total de cuentas bancarias=30000.00
+V ;Hyundai TX35;20000.00
+V ;Hyundai I10;12000.00
+P Préstamo hipotecario para vivienda;;;90000.00
+@andalucia/rafael-sanchez-rufo
+#2015-03-06|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=102133#page=806
+I v;Huelva;;;;nuda propiedad;;;61573.43
+C Saldo total de cuentas bancarias=44762.00
+V ;Toyota Corolla Verso;6000.00
+O ~Seguro de vida ocaso,sa=60000.00
+P Hipoteca la Caixa;;;60833.48
+#2018-11-19|0|https://www.juntadeandalucia.es/boja/2018/223/BOJA18-223-00646.pdf#page=226
+I v;Huelva;;;;;Tiene una parte y el valor es solo el de esa parte;;80583.34
+C Saldo total de cuentas bancarias=32547.00
+V ;Toyota Corolla Verso(año 2008);16600.00
+V ;KIA Rio (año 2007);13100.00
+O ~Seguros ocaso=60000.00
+P Hipoteca abierta la Caixa;;;42864.00
+#2022-06-01|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=165134#page=923
+I v;Huelva;;;;nuda propiedad;;;82783.00
+I v;Huelva;;25;;nuda propiedad;;;52996.00
+C Saldo total de cuentas bancarias=45185.53
+V ;Moto Honda Varadero;1000.00
+P Préstamo hipotecario;;;17763.00
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=475
+I v;Huelva;;;;;Tiene una parte y el valor es solo el de esa parte;;82783.00
+I v;Huelva;;25;;;;;52996.00
+I v;Huelva;;25;;;;;76567.00
+C Saldo total de cuentas bancarias=37750.00
+P Préstamo la Caixa;;;7700.00
+@andalucia/rafael-segovia-brome
+#2018-11-19|0|https://www.juntadeandalucia.es/boja/2018/223/BOJA18-223-00646.pdf#page=221
+I v;Huelva;;;;;;;84423.98
+I l;Huelva;;;;;;;58929.06
+A Previsión=50000.00
+A La Caixa=3000.00
+A Santander=26403.61
+O ~National=36000.00
+P Novobanco;;;107567.60
+=Parlamento de Andalucía|Andalucía|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2018-12-19|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=146716#page=181
+I v;Huelva;;;;;;;84423.98
+I l;Huelva;;;;;;;58929.06
+C Saldo total de cuentas bancarias=5000.00
+A Plan Pensión Previsión=50000.00
+A Plan Pensión la Caixa=3000.00
+A Plan Pensión Santander=26403.61
+O ~Seguro Nationale Nederlander=36000.00
+P Crédito hipotecario NOVOBANCO;;;107567.00
+#2019-03-06|1|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=146716#page=182
+I v;Huelva;;;;;;;84423.98
+I l;Huelva;;;;;;;58929.06
+C Saldo total de cuentas bancarias=5000.00
+A Plan Pensión Previsión=50000.00
+A Plan Pensión la Caixa=3000.00
+A Plan Pensión Santander=26403.61
+O ~Seguro Nationale Nederlander=36000.00
+P Crédito hipotecario NOVOBANCO;;;107567.00
+=Candidatos al Parlamento de Andalucía|Candidatura andaluza|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2022-06-01|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=165134#page=891
+I v;Huelva;;;;;;;84423.98
+I v;Huelva;;;;;;;58929.06
+C Saldo total de cuentas bancarias=37217.21
+A Plan Pensión Previsión=50000.00
+A Plan Pensión la Caixa=35525.30
+P Crédito hipotecario NOVOBANCO;;;25000.00
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=553
+I v;Huelva;;;;;;;80087.00
+I v;Huelva;;;;;;;65018.00
+C Saldo total de cuentas bancarias (50 %)=40000.00
+O ~RGA Mixto 20 II- Caja Rural=43564.00
+O ~PSN Previsión Sanitaria Médica=50000.00
+@andalucia/ramon-fernandez-pacheco-monterreal
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=50
+I v;Almería;;50;;;;;21978.92
+I v;Almería;;50;;;;;32283.12
+I v;Almería;;;;;;;108926.81
+I g;Almería;;;;;;;5080.26
+I l;Almería;;;;;;;7620.01
+C Saldo total de cuentas bancarias=8500.00
+A Capital social Cajamar=2074.00
+A Fondo de pensiones Cajamar=24086.17
+A Fondos de inversion Cajamar=9200.00
+V ;Toyota RAV 4;30500.00
+V ;Mini Country Man;19100.00
+V ;Moto - Harley Davidson Street;33000.00
+O ~Seguro vida vinculado a la hipoteca Cajamar=300931.59
+O ~Seguro de vida vinculado a la hipoteca Cajamar=75954.33
+P Préstamo hipotecario en Cajamar;;;300931.59
+P Préstamo hipotecario en Cajamar;;;75954.33
+@andalucia/ricardo-lopez-olea
+#2022-06-01|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=165134#page=648
+I v;Granada;;;;;;;26098.36
+C Saldo total de cuentas bancarias=6095.28
+V ;Citroen C4;6000.00
+V ;Moto Yamaha 125;1200.00
+O ~Seguro de vida=70000.00
+O ~Seguro vida Mutua=95255.00
+P Hipoteca;;;64102.18
+=Parlamento de Andalucía|Andalucía|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2026-04-22|2|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=207975#page=37
+I o;Granada;;;;;;;26098.36
+C Saldo total de cuentas bancarias=74933.00
+V ;Peugot 308;10000.00
+O ~RGA=54000.00
+P Hipotecario Rural;;;54000.00
+P Personal Santander;;;12000.00
+=Candidatos al Parlamento de Andalucía|Candidatura andaluza|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=442
+I v;Granada;;;;;;;26098.46
+C Saldo total de cuentas bancarias=74933.00
+V ;Peugeot 308;10000.00
+O ~Seguro rga=54000.00
+P Préstamo hipotecario;;;54000.00
+P Préstamo personal;;;12000.00
+@andalucia/rocio-arrabal-higuera
+#2012-03-09|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=66614#page=248
+I v;Cádiz;;;;;;;135349.51
+I o;Cádiz;;;;;;;37242.60
+C Saldo total de cuentas bancarias=12000.00
+P Hipotecaria;;;290000.00
+=Parlamento de Andalucía|Andalucía|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2012-04-02|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=69413#page=16
+I v;Cádiz;;;;;;;67674.75
+I v;Cádiz;;;;;;;18621.03
+C Saldo total de cuentas bancarias=5500.00
+O ~Cajamar=200000.00
+P Cajamar;;;114000.00
+P Cajamar;;;35000.00
+=Candidatos al Parlamento de Andalucía|Candidatura andaluza|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2015-03-06|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=102133#page=147
+I v;Cádiz;;;;;;;136703.00
+I v;Cádiz;;;;;;;81992.92
+V ;AUDI A6;25000.00
+V ;KIA Sportage;20563.00
+O ~Caja mar=200000.00
+P Caja mar;;;264000.00
+P Caja mar;;;90000.00
+=Parlamento de Andalucía|Andalucía|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2015-04-08|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=117415#page=14
+I v;Cádiz;;;;;;;136703.00
+I v;Cádiz;;;;;;;81992.92
+C Saldo total de cuentas bancarias=6000.00
+V ;Audi A6 (2005);25000.00
+V ;KIA Sportage (2012);20563.00
+O ~Cajamar=200000.00
+P Cajamar hipoteca 2007;;;209000.00
+P Cajamar hipoteca 2006;;;63366.10
+#2015-07-16|1|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=117415#page=15
+I v;Cádiz;;;;;;;136703.00
+I v;Cádiz;;;;;;;81992.92
+C Saldo total de cuentas bancarias=6000.00
+V ;Audi A6 (2005);25000.00
+V ;KIA Sportage (2012);20563.00
+O ~Cajamar=200000.00
+P Cajamar hipoteca 2007;;;209000.00
+P Cajamar hipoteca 2006;;;63366.10
+=Candidatos al Parlamento de Andalucía|Candidatura andaluza|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2018-11-19|0|https://www.juntadeandalucia.es/boja/2018/223/BOJA18-223-00646.pdf#page=80
+I v;Cádiz;;;;;;;136703.00
+I v;Cádiz;;;;;;;81992.92
+C Saldo total de cuentas bancarias=9000.00
+V ;Audi a6;25000.00
+V ;Kia Sportage;20563.00
+O ~Cajamar=200000.00
+O ~Generali España de Seguros y REaseguros (Seguro Parlamento de Andalucía). Fallecimiento=221364.36
+O ~Generali España de Seguros y REaseguros (Seguro Parlamento de Andalucía). Fallecimiento por accidente=432728.71
+P Cajamar hipoteca;;;209000.00
+P Cajamar hipoteca;;;63366.10
+#2022-06-01|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=165134#page=171
+I v;Cádiz;;50;;;;;85794.40
+C Saldo total de cuentas bancarias=10570.00
+V ;Peugeot 5008;31000.00
+O ~Seguro Cajamar=30000.00
+P Hipoteca;;;264000.00
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=275
+I v;Cádiz;;50;;;;;49244.94
+I v;Cádiz;;50;;;;;85794.00
+C Saldo total de cuentas bancarias=45357.00
+V ;Cupra Formentor (50 %);24000.00
+V ;Peugeot 5008 (50 %);12000.00
+P Hipoteca (50 %);;;24737.00
+P Hipoteca (50 %);;;101813.00
+@andalucia/rocio-marin-ortega
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=816
+C Saldo total de cuentas bancarias=2260.00
+@andalucia/rocio-pilar-blanco-eguren
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=860
+I v;Málaga;;50;;;;;39500.00
+I v;Málaga;;50;;;;;67825.00
+A Abanca fondo pensiones=42637.50
+A Abanca seguro ahorro=20728.10
+P Abanca crédito hipotecario;;;280021.54
+@andalucia/rodrigo-sanchez-haro
+#2015-03-06|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=102133#page=9
+I v;Almería;;;;;Tiene una parte y el valor es solo el de esa parte;;72183.11
+I v;Almería;;;;;Tiene una parte y el valor es solo el de esa parte;;53641.52
+I v;Almería;;;;;;;7433.51
+I v;Almería;;;;;Tiene una parte y el valor es solo el de esa parte;;20985.22
+C Saldo total de cuentas bancarias=35900.00
+A Sánchez haro consulting=2505.00
+A Arkiharea=3300.00
+A Depósito Mapfre vida=52000.00
+A Planes de pensiones=10000.00
+V ;Toyota Verso;21111.14
+V ;Volkswagen Polo;12895.14
+O ~Mapfre vida hipoteca=180000.00
+O ~Mapfre vida hipoteca=160000.00
+P Hipoteca Cajamar;;;150000.00
+P Hipoteca Cajamar;;;48000.00
+P Hipoteca Banco Popular;;;180000.00
+=Parlamento de Andalucía|Andalucía|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2015-04-08|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=117415#page=193
+I v;Almería;;50;;;;;79401.42
+I v;Almería;;50;;;;;38364.39
+I v;Almería;;50;;;;;8176.89
+I v;Almería;;25;;;;;5770.94
+C Saldo total de cuentas bancarias=12600.95
+A MAPFRE vida Pensiones=6667.99
+A Europopular vida=6610.86
+A MAPFRE inversión SV=16952.38
+A MAPFRE inversión SV=23382.91
+A MAPFRE inversión SV=10082.28
+A Sánchez Haro Consulting, S.L=2505.00
+A Arkharea S.L=3300.00
+A Gadisur 2005 S.L=1002.00
+V ;Toyota Verso;8034.00
+V ;Volkswagen Polo;1995.00
+O ~Mapfre vida s.a=200557.46
+O ~Mapfre vida s.a=110000.00
+O ~Mapfre vida s.a=120000.00
+O ~Mapfre vida s.a=58430.00
+P Cajamar Caja Rural;;;119074.33
+P Cajamar Caja Rural;;;31699.00
+P Banco Popular Español;;;156598.38
+#2015-07-15|1|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=117415#page=195
+I v;Almería;;50;;;;;79401.42
+I v;Almería;;50;;;;;38364.39
+I v;Almería;;50;;;;;8176.89
+I v;Almería;;25;;;;;5770.94
+C Saldo total de cuentas bancarias=12600.95
+A MAPFRE vida Pensiones=6667.99
+A Europopular vida=6610.86
+A MAPFRE inversión SV=16952.38
+A MAPFRE inversión SV=23382.91
+A MAPFRE inversión SV=10082.28
+A Sánchez Haro Consulting, S.L=2505.00
+A Arkharea S.L=3300.00
+A Gadisur 2005 S.L=1002.00
+V ;Toyota Verso;8034.00
+V ;Volkswagen Polo;1995.00
+O ~Mapfre vida s.a=200557.46
+O ~Mapfre vida s.a=110000.00
+O ~Mapfre vida s.a=120000.00
+O ~Mapfre vida s.a=58430.00
+P Cajamar Caja Rural;;;119074.33
+P Cajamar Caja Rural;;;31699.00
+P Banco Popular Español;;;156598.38
+=Candidatos al Parlamento de Andalucía|Candidatura andaluza|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2018-11-19|0|https://www.juntadeandalucia.es/boja/2018/223/BOJA18-223-00646.pdf#page=38
+I v;Almería;;50;;;;;128267.26
+I v;Almería;;50;;;;;38364.39
+I r;Almería;;50;;;;r;2644.44
+I v;Almería;;50;;;;;10701.25
+C Saldo total de cuentas bancarias=43765.21
+A MAPFRE vida Pensiones=16800.00
+A MAPFRE inversiones, SV=15700.00
+A Mapfre vida s.a=5285.47
+A Sanchez Haro Consulting S.L=2505.00
+A Arkiharea s.l=3300.00
+A Gadisur 2005 s.l=1002.00
+V ;Toyota Verso;3914.00
+V ;Volkswagen Polo;1210.00
+O ~Mapfre vida s.a=100000.00
+O ~Mapfre vida s.a=120000.00
+O ~Mapfre vida s.a=58430.00
+P Préstamo Hipotecario CAJAMAR;;;101683.62
+P Préstamo Hipotecario CAJAMAR;;;2538.60
+P Préstamo Hipotecario BANCO POPULAR;;;136576.50
+=Parlamento de Andalucía|Andalucía|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2018-12-12|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=146716#page=171
+I v;Almería;;50;;;;;118590.30
+I v;Almería;;50;;;;;38364.39
+I v;Almería;;;;;;;9893.91
+I r;Almería;;50;;;;r;2644.44
+C Saldo total de cuentas bancarias=44085.36
+A MAPFRE vida Pensiones=17090.22
+A MAPFRE inversión SV=15960.85
+A Mapfre vida s.a=4899.00
+A Sánchez Haro Consulting, S.L=2505.00
+A Arkharea S.L=3300.00
+A Gadisur 2005 S.L=1002.00
+V ;Toyota Verso;5768.00
+V ;Volkswagen Polo;1508.00
+O ~Mapfre vida s.a=100000.00
+O ~Mapfre vida s.a=120000.00
+O ~Mapfre vida s.a=58430.00
+P Cajamar Caja Rural (50 %);;;108976.57
+P Cajamar Caja Rural (50 %);;;26420.62
+P Banco Popular Español (50 %);;;144414.65
+#2019-01-21|1|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=146716#page=173
+I v;Almería;;50;;;;;118590.30
+I v;Almería;;50;;;;;38364.39
+I v;Almería;;;;;;;9893.91
+I r;Almería;;50;;;;r;2644.44
+C Saldo total de cuentas bancarias=44085.36
+A MAPFRE vida Pensiones=17090.22
+A MAPFRE inversión SV=15960.85
+A Mapfre vida s.a=4899.00
+A Sánchez Haro Consulting, S.L=2505.00
+A Arkharea S.L=3300.00
+A Gadisur 2005 S.L=1002.00
+V ;Toyota Verso;5768.00
+V ;Volkswagen Polo;1508.00
+O ~Mapfre vida s.a=100000.00
+O ~Mapfre vida s.a=120000.00
+O ~Mapfre vida s.a=58430.00
+P Cajamar Caja Rural (50 %);;;108976.57
+P Cajamar Caja Rural (50 %);;;26420.62
+P Banco Popular Español (50 %);;;144414.65
+#2022-05-03|1|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=165234#page=62
+I v;Almería;;50;;;;;136078.72
+I v;Almería;;50;;;;;38364.39
+I v;Almería;;;;;;;11352.94
+I r;Almería;;50;;;;r;2644.44
+C Saldo total de cuentas bancarias=41750.90
+A MAPFRE vida Pensiones=24614.29
+A Mapfre vida s.a=5285.47
+A Sánchez Haro Consulting, S.L=2505.00
+A Arkharea S.L=3300.00
+A Gadisur 2005 S.L=1002.00
+V ;Peugot 5008;16951.00
+O ~Mapfre vida s.a=100000.00
+O ~Mapfre vida s.a=120000.00
+P Cajamar Caja Rural (50 %);;;34448.99
+P Banco Santander (50 %);;;115225.35
+=Candidatos al Parlamento de Andalucía|Candidatura andaluza|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=100
+I v;Almería;;50;;;;;2644.44
+I v;Almería;;50;;;;;10701.25
+I v;Almería;;50;;;;;38364.39
+I v;Almería;;50;;;;;128267.26
+C Saldo total de cuentas bancarias=30204.91
+A Fondos de Inversión=89871.68
+A Plan de Pensiones=28745.90
+A Sánchez Haro Consulting S.L=2505.00
+A Gadisur s.l=1002.00
+A Arkiharea=3300.00
+V ;Peugeot 5008;31000.00
+O ~Seguro de vida MAPFRE=100000.00
+O ~Seguro de vida MAPFRE=120000.00
+P Hipoteca Vivienda Banco Santander;;;95277.03
+@andalucia/rosa-maria-fuentes-perez
+#2018-11-19|0|https://www.juntadeandalucia.es/boja/2018/223/BOJA18-223-00646.pdf#page=167
+C Saldo total de cuentas bancarias=19000.00
+A Libertad digital=1000.00
+A Plan pensiones rga=16180.00
+A Participaciones capital social Caja Rural=27000.00
+V ;BMW X1;27200.00
+#2022-06-01|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=165134#page=628
+C Saldo total de cuentas bancarias=8347.31
+A A. c. libertadigital (200 unidades)=2000.00
+A Caja Rural de Granada rga mixto 2011=21110.47
+A Caja Rural de Granada rga renta variable europea=4088.44
+A Nationale neederland plan creciente sialp=1800.00
+A Aportaciones capital social Caja Rural de Granada=21075.00
+V ;BMW X1 (50 %);9500.00
+V ;Land Rover Evoque (50 %);6000.00
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=462
+I v;Granada;;;;;Tiene una parte y el valor es solo el de esa parte;;39948.00
+C Saldo total de cuentas bancarias=14000.00
+A Ac libertad digital (200 unidades)=1000.00
+A Rga MIXTO20II=22520.00
+A Rgarenta variables europea=13410.00
+A Mybox jubilacion=7328.00
+A Nationale nederlanden plan creciente sialp=12734.00
+V ;Misubishi Galloper;1000.00
+V ;BMW XI (50 %);9000.00
+V ;Land Rover Evoque (50 %);5500.00
+=Parlamento de Andalucía|Andalucía|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2026-05-18|2|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=207975#page=22
+I v;Granada;;;;;Tiene una parte y el valor es solo el de esa parte;;39948.00
+C Saldo total de cuentas bancarias=37100.00
+A A.c. libertad digital (200 unidades)=1000.00
+A Caja Rural de Granada rga mixto 2011=22628.00
+A Caja Rural de Granada renta variable europea=14125.00
+A Nationale neederland plan creciente sialp=13439.00
+A My box jubilación la Caixa=7784.00
+V ;Misubixhi Galloper;1000.00
+V ;BMW X1 (50 %);9000.00
+V ;Land Rover Evoque (50 %);5500.00
+O ~Rga Rural vida s.a. de seguros y reaseguros=132000.00
+P Préstamo hipoecario vivienda Caja Rural Granada (solo su parte);;;129467.00
+@andalucia/rosa-maria-rodriguez-ruz
+=Candidatos al Parlamento de Andalucía|Candidatura andaluza|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2022-06-01|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=165134#page=485
+I v;Córdoba;;;;;;;27298.38
+I v;Córdoba;;;;;;;29936.59
+I r;Córdoba;;;;;;r;1937.66
+C Saldo total de cuentas bancarias=2761.04
+V ;Peugeot 3008 año 2011;9000.00
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=408
+I v;Córdoba;;;;;;;18889.69
+C Saldo total de cuentas bancarias=1790.66
+O ~Seguro de vida Allianz riesgo=50000.00
+P Préstamo hipotecario Banco Santander;;;56222.05
+P Préstamo consumo;;;1546.00
+@andalucia/sandra-gonzalez-garcia
+#2018-11-19|0|https://www.juntadeandalucia.es/boja/2018/223/BOJA18-223-00646.pdf#page=413
+I v;Sevilla;;50;;;;;82478.91
+C Saldo total de cuentas bancarias=2200.00
+P Hipoteca;;;93000.00
+P Préstamos personales;;;10000.00
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=990
+I v;Sevilla;;50;;;;;82468.91
+C Saldo total de cuentas bancarias=27465.72
+@andalucia/sandra-jesus-extremera-lopez
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=864
+I v;Málaga;;;;;Tiene una parte y el valor es solo el de esa parte;;38000.00
+I v;Málaga;;;;;;;46495.98
+I v;Málaga;;;;;;;68361.98
+I o;Málaga;;;;;;;5747.49
+I r;Málaga;;;;;Tiene una parte y el valor es solo el de esa parte;r;6921.25
+I r;Málaga;;;;;;r;3243.68
+I r;Málaga;;;;;;r;28794.68
+I r;Málaga;;;;;;r;5336.20
+C Saldo total de cuentas bancarias=4000.00
+A Fondo de inversion Renault bank=100000.00
+A Fondo de inversión raisin=47500.00
+A Loma de Jurcos, s.l (tiene el 62 % y el importe es el de su parte)=100000.00
+V ;AUDI Q3;25000.00
+@andalucia/silvia-mellado-ruiz
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=392
+I v;Córdoba;;;;;;;5697.55
+I v;Córdoba;;50;;;;;97151.90
+I v;Córdoba;;;;;;;82224.40
+C Saldo total de cuentas bancarias=13998.51
+V ;Volkswagen Golf Gasolina 116CV;24310.00
+V ;Volkswagen Tiguan Allspace Diesel 150CV;24630.00
+V ;Moto - BMW 1200;14000.00
+O ~Seguro vida general! silvia mellado invalidez absoluta y fallecimiento=100000.00
+O ~Seguro vida el corte inglés seguros invalidez y fallecimiento=219000.00
+P Hipoteca vivienda habitual (50 %);;;66367.65
+P Préstamo personal coche Volkswagen golf;;;9061.61
+@andalucia/susana-rocio-cayuelas-porras
+#2015-03-06|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=102133#page=1277
+I v;Málaga;;;;;Tiene una parte y el valor es solo el de esa parte;;29834.47
+I v;Málaga;;;;;Tiene una parte y el valor es solo el de esa parte;;42074.26
+I o;Málaga;;;;;Tiene una parte y el valor es solo el de esa parte;;1325.91
+I o;Córdoba;;;;;Tiene una parte y el valor es solo el de esa parte;;3072.74
+I o;Córdoba;;;;;Tiene una parte y el valor es solo el de esa parte;;3072.74
+I o;Sevilla;;;;;;;7958.41
+I v;Sevilla;;;;;;;42691.67
+I v;Córdoba;;;;nuda propiedad;;;32087.00
+C Saldo total de cuentas bancarias=1011.94
+A García de unzaga s.l=439408.50
+O ~Bankinter=95000.00
+P Hipoteca la Caixa;;;27968.88
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=986
+I v;Sevilla;;;;;;;83837.33
+I v;Málaga;;;;;;;109790.85
+I v;Sevilla;;;;;;;46960.83
+I o;Málaga;;;;;;;4879.34
+I o;Sevilla;;;;;;;8724.25
+C Saldo total de cuentas bancarias=19855.64
+A García de Únzaga S.L=301218.00
+V ;Automóvil;37900.00
+O ~Seviam Abierto=1939.62
+P Préstamo;;;25000.00
+P Hipoteca;;;1939.62
+@andalucia/veronica-martos-montilla
+#2022-06-01|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=165134#page=439
+I v;Córdoba;;50;;;;;67788.11
+I g;Córdoba;;50;;;;;14183.55
+I o;Córdoba;;50;;;;;1442.45
+C Saldo total de cuentas bancarias=8339.25
+A Habis salud Córdoba SL (tiene el 7 % y el importe es el de su parte)=210.00
+A Habis salud Málaga SL (tiene el 11 % y el importe es el de su parte)=330.00
+A Eme oposiciones SL (tiene el 10 % y el importe es el de su parte)=300.00
+V ;Volkswagen Golf año 2007;18500.00
+P Préstamo hipotecario vivienda (50 %);;;107763.97
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=365
+I v;Córdoba;;50;;;;;67708.11
+I o;Córdoba;;50;;;;;14183.55
+I o;Córdoba;;50;;;;;1442.45
+C Saldo total de cuentas bancarias (50 %)=26157.50
+V ;Volkswagen Golt;22000.00
+P Hipoteca (50 %);;;85144.44
+P Préstamo personal;;;4500.00
+@andalucia/veronica-perez-fernandez
+#2008-02-22|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=25076#page=328
+I v;Sevilla;;;;;;;34289.00
+C Saldo total de cuentas bancarias=9000.00
+P Hipoteca la Caixa;;;39489.00
+P Crédito Banque PSA Finance;;;3000.00
+=Parlamento de Andalucía|Andalucía|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2008-04-16|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=28453#page=86
+I v;Sevilla;;;;;;;34289.00
+C Saldo total de cuentas bancarias=10000.00
+O ~Segurcaixa=39489.00
+P Hipoteca la Caixa;;;39489.00
+P Crédito Banque PSA Finance;;;3000.00
+=Candidatos al Parlamento de Andalucía|Candidatura andaluza|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2012-03-09|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=66617#page=134
+I v;Sevilla;;;;;;;34289.00
+I v;Cádiz;;;;;;;0.00
+C Saldo total de cuentas bancarias=9000.00
+P Hipoteca vivienda la Caixa;;;68000.00
+=Parlamento de Andalucía|Andalucía|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2012-04-11|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=69413#page=108
+I v;Sevilla;;;;;;;34289.00
+C Saldo total de cuentas bancarias=9000.00
+V ;Citroën C3 <;6000.00
+P Préstamo hipotecario la Caixa;;;137000.00
+=Candidatos al Parlamento de Andalucía|Candidatura andaluza|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2015-03-06|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=102133#page=1231
+I v;Sevilla;;;;;;;34289.00
+I v;Cádiz;;;;;;;0.00
+C Saldo total de cuentas bancarias=5500.00
+V ;Citroen 3 (año 2004);2000.00
+P Préstamo hipotecario (La Caixa);;;121956.00
+=Parlamento de Andalucía|Andalucía|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2015-04-15|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=117415#page=154
+I v;Sevilla:Mairena del Aljarafe;;;;;;;34289.00
+I v;Cádiz:Rota;;;;;;;25774.45
+C Saldo total de cuentas bancarias=3000.00
+V ;Citroen C3 año 2004 >;3000.00
+P Préstamos hipotecario la Caixa;;;121286.38
+=Candidatos al Parlamento de Andalucía|Candidatura andaluza|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2018-11-19|0|https://www.juntadeandalucia.es/boja/2018/223/BOJA18-223-00646.pdf#page=395
+I v;Sevilla;;;;;;;44016.57
+I v;Cádiz;;;;;;;25774.45
+C Saldo total de cuentas bancarias=15000.00
+V ;Nissan Duke;11122.00
+P Préstamo hipotecario (La Caixa);;;151000.00
+P Préstamo vehículo (RCI Banque);;;10000.00
+=Parlamento de Andalucía|Andalucía|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2018-12-20|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=146716#page=144
+I v;Sevilla;;;;;;;44016.57
+I v;Cádiz;;;;;;;25774.45
+C Saldo total de cuentas bancarias=15000.00
+V ;Nissan Juke;11122.00
+P Préstamos hipotecario la Caixa;;;151000.00
+P Préstamo vehículo (RCI BANQUE);;;10000.00
+=Candidatos al Parlamento de Andalucía|Candidatura andaluza|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2022-06-01|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=165134#page=1414
+I v;Sevilla;;;;;;;44016.57
+I v;Cádiz;;;;;;;28774.45
+C Saldo total de cuentas bancarias=15000.00
+P Hipoteca Caixa;;;90377.16
+P Préstamo vehiculo cetelem;;;1200.00
+=Parlamento de Andalucía|Andalucía|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2022-07-13|1|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=166074#page=18
+I v;Sevilla;;;;;;;44016.57
+I v;Cádiz;;;;;;;25774.45
+C Saldo total de cuentas bancarias=20000.00
+V ;Nissan Juke;11122.00
+P Préstamos hipotecario la Caixa;;;151000.00
+P Préstamo vehículo (RCI BANQUE);;;10000.00
+=Candidatos al Parlamento de Andalucía|Candidatura andaluza|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=1010
+I v;Cádiz;;;;;;;31585.35
+I v;Sevilla;;;;;;;45337.06
+C Saldo total de cuentas bancarias=15000.00
+A Dichiara salud y belleza s.l=1600.00
+V ;Nissan Juke - 1.200;5000.00
+P Préstamo hipotecario (La Caixa);;;51826.91
+P Hipoteca abierta (La Caixa);;;75149.36
+@andalucia/victor-manuel-gonzalez-garcia
+#2012-03-09|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=66616#page=326
+I v;Málaga;;50;;;;;67943.63
+I v;Málaga;;50;;;;;81797.52
+C Saldo total de cuentas bancarias=9035.63
+V ;Mercedes Ml 320 Cai 4M 28056 (50 %);14028.00
+O ~Vida riesgo Cajamar hipoteca constante=70000.00
+P Hipotecario vivienda Cajamar (solo su parte);;;15596.53
+P Hipotecario vivienda Cajamar (solo su parte);;;84076.74
+=Parlamento de Andalucía|Andalucía|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2012-04-10|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=69413#page=59
+I v;Málaga;;50;;;;;67943.63
+I v;Málaga;;50;;;;;81797.52
+C Saldo total de cuentas bancarias=10000.68
+V ;Mercedes ML 320 (50 %);14028.00
+O ~Vida riesgo Cajamar hipoteca constante=70000.00
+P Hipotecario Cajamar (solo su parte);;;15462.26
+P Hipotecario Cajamar (solo su parte);;;83691.49
+#2012-10-30|1|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=73073#page=30
+I v;Málaga;;50;;;;;67943.63
+I v;Málaga;;50;;;;;81797.52
+C Saldo total de cuentas bancarias=10000.68
+V ;Mercedes ML 320 (50 %);14028.00
+O ~Vida riesgo Cajamar hipoteca constante=70000.00
+P Hipotecario Cajamar (solo su parte);;;15462.26
+P Hipotecario Cajamar (solo su parte);;;83691.49
+#2013-06-27|1|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=81873#page=38
+I v;Málaga;;50;;;;;67943.63
+I v;Málaga;;50;;;;;81797.52
+I v;Málaga;;;;;;;21254.76
+C Saldo total de cuentas bancarias=10000.68
+V ;Mercedes ML 320 (50 %);14028.00
+O ~Vida riesgo Cajamar hipoteca constante=70000.00
+P Hipotecario Cajamar (solo su parte);;;15462.26
+P Hipotecario Cajamar (solo su parte);;;83691.49
+#2013-07-17|1|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=82653#page=104
+I v;Málaga;;50;;;;;67943.63
+I v;Málaga;;50;;;;;81797.52
+I v;Málaga;;;;;Tiene una parte y el valor es solo el de esa parte;;10627.38
+C Saldo total de cuentas bancarias=10000.68
+V ;Mercedes ML 320 (50 %);14028.00
+O ~Vida riesgo Cajamar hipoteca constante=70000.00
+P Hipotecario Cajamar (solo su parte);;;15462.26
+P Hipotecario Cajamar (solo su parte);;;83691.49
+=Candidatos al Parlamento de Andalucía|Candidatura andaluza|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2015-03-06|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=102133#page=1020
+I v;Málaga;;50;;;;;67943.63
+I v;Málaga;;50;;;;;81797.52
+I v;Málaga;;;;;Tiene una parte y el valor es solo el de esa parte;;10627.38
+C Saldo total de cuentas bancarias=14500.00
+V ;Mercedes Ml 2008 (50 %);17034.00
+O ~Vr hipoteca Cajamar vida=60000.00
+P Hipotecario vivienda Cajamar (50 %);;;25883.21
+P Hipotecario vivienda Cajamar (50 %);;;135706.79
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=865
+I v;Málaga;;50;;;;;23753.12
+I v;Málaga;;50;;;;;29332.94
+I v;Málaga;;;;;;;16578.71
+I v;Málaga;;50;;;;;64658.72
+C Saldo total de cuentas bancarias=11000.00
+P Préstamo vivienda Cajamar (50 %);;;40698.74
+P Préstamo vivienda Cajamar (50 %);;;3632.08
+@andalucia/victor-manuel-torres-caballero
+#2022-06-01|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=165134#page=972
+I o;Jaén;;;;;;;5658.99
+I v;Jaén;;33;;;;;30908.20
+I o;Jaén;;33;;;;;5697.49
+I r;Jaén;;;;;;r;1064.43
+I r;Jaén;;;;;;r;267.42
+I r;Jaén;;;;nuda propiedad;;r;496.70
+I r;Jaén;;;;nuda propiedad;;r;532.23
+I r;Jaén;;;;nuda propiedad;;r;406.83
+I r;Jaén;;;;nuda propiedad;;r;496.70
+I r;Jaén;;;;nuda propiedad;;r;537.52
+I v;Jaén;;;;;;;212910.52
+C Saldo total de cuentas bancarias=98418.17
+V ;Nissan Qashqai;21200.00
+=Parlamento de Andalucía|Andalucía|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2026-04-16|2|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=207975#page=74
+I v;Jaén;;;;;;;161976.48
+I o;Jaén;;;;;;;5658.99
+I v;Jaén;;33;;nuda propiedad;;;30908.20
+I o;Jaén;;33;;nuda propiedad;;;5697.49
+I r;Jaén;;;;;;r;1064.43
+I r;Jaén;;;;;;r;267.42
+I r;Jaén;;;;;;r;496.70
+I r;Jaén;;;;;;r;532.23
+I r;Jaén;;;;;;r;537.52
+I r;Jaén;;;;;;r;406.83
+I r;Jaén;;;;;;r;496.70
+I r;Jaén;;;;;;r;291.67
+I r;Jaén;;50;;;;r;3027.01
+I o;Jaén;;;;;;;26097.16
+C Saldo total de cuentas bancarias (50 %)=32069.04
+V ;Nissan Qashqai, 2011;2020.00
+V ;BYD Seal U Dmi-i Comfort, 2025;32700.00
+O ~Parlamento Andalucía- Diputados=216364.36
+=Candidatos al Parlamento de Andalucía|Candidatura andaluza|https://www.parlamentodeandalucia.es/|https://www.parlamentodeandalucia.es/
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=735
+I v;Jaén;;33.33;;;;;30908.20
+I v;Jaén;;;;;;;161976.48
+I o;Jaén;;33.33;;;;;5697.49
+I o;Jaén;;;;;;;26097.16
+I o;Jaén;;;;;;;5658.99
+I r;Jaén;;50;;;;r;3027.01
+I r;Jaén;;;;;;r;496.70
+I r;Jaén;;;;;;r;406.83
+I r;Jaén;;;;;;r;537.52
+I r;Jaén;;;;;;r;532.23
+I r;Jaén;;;;;;r;496.70
+I r;Jaén;;;;;;r;267.42
+I r;Jaén;;;;;;r;1064.43
+I r;Jaén;;;;;;r;291.67
+C Saldo total de cuentas bancarias=28347.78
+A Amundi funds cash eur as eur (c) Cajamar=65506.31
+A Aportaciones socio Cajamar=10126.00
+V ;Nissan Qashqai, 2011;2020.00
+V ;BYD Seal U Dmi-i Comfort, 2025;32700.00
+@andalucia/victoria-cruz-sabiote
+#2022-06-01|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=165134#page=17
+C Saldo total de cuentas bancarias=500.00
+#2026-04-27|0|https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=bopa&id=202654#page=101
+C Saldo total de cuentas bancarias=700.00

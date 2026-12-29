@@ -1,0 +1,16 @@
+// Registro de Actividades, Bienes, Intereses y Retribuciones de la Junta de Andalucía (altos cargos). Los inmuebles, por su valor catastral.
+=Junta de Andalucía|Junta|https://www.juntadeandalucia.es/haciendayadministracionpublica/rdac-ptr/consultaPublica/detalleDeclaracionConsultaPublica/|https://www.juntadeandalucia.es/haciendayadministracionpublica/rdac-ptr/consultaPublica
+@congreso16/lourdes-fuster-martinez
+#2024-10-23|0|117311
+I o;Sevilla;;;;derecho de habitación;;;18500
+I r;Sevilla;;100;;nuda propiedad;;r;17961.85
+C Cuentas=65349.52
+A Inversiones El Postigo, S.L. (la mitad de la sociedad)=1500
+A GN Inversiones, S.L. (toda la sociedad)=35340
+A Mutualidad de la Abogacía=33422.68
+@senado/florentino-santos-porras
+#2025-01-09|0|116370
+I g;Córdoba:Córdoba;;;;;;;10396.22
+I v;Córdoba:Córdoba;;;;;;;59906.96
+C Cuentas=86404.94
+V ;Hyundai i30;7000
