@@ -72997,6 +72997,660 @@
 }
 }
 ],
+"congreso16/maria-carme-da-silva-mendez": [
+{
+"f": "2019-06-12",
+"t": 0,
+"u": "https://pontevedra.gal/Declaracions-interese/2019-2023/Carme-da-Silva---Declara-bens.pdf",
+"oi": "local",
+"o": "Ayuntamiento de Pontevedra",
+"oc": "Ayto. Pontevedra",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"otro": 1
+},
+"p": "Pontevedra",
+"y": 2004,
+"pc": 50.0,
+"d": "pleno dominio",
+"q": "Inmueble urbano",
+"vc": 30596.26
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Ford Focus",
+"y": 2011
+}
+],
+"pre": [],
+"dep": {
+"d": "Cuentas, acciones y fondos, todo junto",
+"v": 35000.0
+},
+"irpf": 13548.24
+},
+"m": {
+"dep": 35000.0,
+"inv": null,
+"deu": null,
+"inm": 1,
+"viv": 0,
+"veh": 1,
+"irpf": 13548.24
+}
+},
+{
+"f": "2022-08-22",
+"t": 1,
+"u": "https://pontevedra.gal/Declaracions-interese/2019-2023/Carme-da-Silva---Declara-bens-VARIACION-2022-08-22.pdf",
+"oi": "local",
+"o": "Ayuntamiento de Pontevedra",
+"oc": "Ayto. Pontevedra",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"otro": 1
+},
+"p": "Pontevedra",
+"y": 2004,
+"pc": 50.0,
+"d": "pleno dominio",
+"q": "Inmueble urbano",
+"vc": 30596.26
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Ford Focus",
+"y": 2011
+}
+],
+"pre": [],
+"dep": {
+"d": "Cuentas, acciones y fondos, todo junto (50 %)",
+"v": 78172.0
+},
+"irpf": 9147.61
+},
+"nt": "En este documento solo puso lo que cambiaba: el dinero, del que dice que le corresponde el 50 %. Lo demás es de la declaración anterior.",
+"m": {
+"dep": 78172.0,
+"inv": null,
+"deu": null,
+"inm": 1,
+"viv": 0,
+"veh": 1,
+"irpf": 9147.61
+}
+}
+],
+"congreso16/pepa-pardo-pumar": [
+{
+"f": "2019-06-12",
+"t": 0,
+"u": "https://pontevedra.gal/Declaracions-interese/2019-2023/Maria-Jose-Pardo---Declara-bens.pdf",
+"oi": "local",
+"o": "Ayuntamiento de Pontevedra",
+"oc": "Ayto. Pontevedra",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"otro": 1
+},
+"p": "Pontevedra",
+"y": 2017,
+"d": "pleno dominio",
+"q": "Inmueble urbano. Tiene la mitad y el valor es solo el de su parte",
+"vc": 71434.37
+},
+{
+"t": {
+"otro": 1
+},
+"p": "Pontevedra",
+"y": 2007,
+"d": "pleno dominio",
+"q": "Inmueble urbano",
+"vc": 33668.28
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Plan de pensiones",
+"v": 721.31
+},
+{
+"d": "Plan Universal de la Mutualidad de la Abogacía",
+"v": 11478.84
+}
+],
+"veh": [
+{
+"d": "Mini Cooper",
+"y": 2019,
+"v": 25000.0
+}
+],
+"pre": [
+{
+"d": "Hipoteca, solo su mitad",
+"p": 174538.9
+},
+{
+"d": "Préstamo",
+"p": 23280.0
+}
+],
+"dep": {
+"d": "Cuentas, acciones y fondos, todo junto",
+"v": 63773.51
+},
+"irpf": 4478.13
+},
+"m": {
+"dep": 63773.51,
+"inv": 12200.15,
+"deu": 197818.9,
+"inm": 2,
+"viv": 0,
+"veh": 1,
+"irpf": 4478.13
+}
+},
+{
+"f": "2020-08-20",
+"t": 1,
+"u": "https://pontevedra.gal/Declaracions-interese/2019-2023/M-Jose-%20Pardo-Pumar---Declaracion-bens-VARIACION-2020-08-20.pdf",
+"oi": "local",
+"o": "Ayuntamiento de Pontevedra",
+"oc": "Ayto. Pontevedra",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"otro": 1
+},
+"p": "Pontevedra",
+"y": 2017,
+"d": "pleno dominio",
+"q": "Inmueble urbano. Tiene la mitad y el valor es solo el de su parte",
+"vc": 71434.37
+},
+{
+"t": {
+"otro": 1
+},
+"p": "Pontevedra",
+"y": 2007,
+"d": "pleno dominio",
+"q": "Inmueble urbano",
+"vc": 33668.28
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Plan de pensiones",
+"v": 721.31
+},
+{
+"d": "Plan Universal de la Mutualidad de la Abogacía",
+"v": 11478.84
+}
+],
+"veh": [
+{
+"d": "Mini Cooper",
+"y": 2019,
+"v": 25000.0
+}
+],
+"pre": [
+{
+"d": "Hipoteca, solo su mitad",
+"p": 174538.9
+},
+{
+"d": "Préstamo",
+"p": 23280.0
+}
+],
+"dep": {
+"d": "Cuentas, acciones y fondos, todo junto",
+"v": 63773.51
+},
+"irpf": 3942.95
+},
+"nt": "Solo comunica lo que pagó de IRPF. Lo demás es de la declaración anterior.",
+"m": {
+"dep": 63773.51,
+"inv": 12200.15,
+"deu": 197818.9,
+"inm": 2,
+"viv": 0,
+"veh": 1,
+"irpf": 3942.95
+}
+},
+{
+"f": "2022-08-25",
+"t": 1,
+"u": "https://pontevedra.gal/Declaracions-interese/2019-2023/M-Jose-%20Pardo-Pumar---Declara-bens-VARIACION-2022-08-25.pdf",
+"oi": "local",
+"o": "Ayuntamiento de Pontevedra",
+"oc": "Ayto. Pontevedra",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"otro": 1
+},
+"p": "Pontevedra",
+"y": 2017,
+"d": "pleno dominio",
+"q": "Inmueble urbano. Tiene la mitad y el valor es solo el de su parte",
+"vc": 71434.37
+},
+{
+"t": {
+"otro": 1
+},
+"p": "Pontevedra",
+"y": 2007,
+"d": "pleno dominio",
+"q": "Inmueble urbano",
+"vc": 33668.28
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Plan de pensiones",
+"v": 721.31
+},
+{
+"d": "Plan Universal de la Mutualidad de la Abogacía",
+"v": 11478.84
+}
+],
+"veh": [
+{
+"d": "Mini Cooper",
+"y": 2019,
+"v": 25000.0
+}
+],
+"pre": [
+{
+"d": "Hipoteca, solo su mitad",
+"p": 153207.48
+}
+],
+"dep": {
+"d": "Cuentas, acciones y fondos, todo junto",
+"v": 63773.51
+},
+"irpf": 12793.89
+},
+"nt": "Solo pone la hipoteca y el IRPF. Lo demás es de la declaración anterior.",
+"m": {
+"dep": 63773.51,
+"inv": 12200.15,
+"deu": 153207.48,
+"inm": 2,
+"viv": 0,
+"veh": 1,
+"irpf": 12793.89
+}
+},
+{
+"f": "2023-06-09",
+"t": 0,
+"u": "https://pontevedra.gal/Declaracions-interese/2023-2027/Maria-Jose-Pardo---Declara-bens.pdf",
+"oi": "local",
+"o": "Ayuntamiento de Pontevedra",
+"oc": "Ayto. Pontevedra",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"otro": 1
+},
+"p": "Pontevedra",
+"y": 2017,
+"d": "pleno dominio",
+"q": "Inmueble urbano. Tiene la mitad y el valor es solo el de su parte",
+"vc": 71434.37
+},
+{
+"t": {
+"otro": 1
+},
+"p": "Pontevedra",
+"y": 2007,
+"d": "pleno dominio",
+"q": "Inmueble urbano",
+"vc": 33668.28
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Plan de pensiones de Abanca",
+"v": 2971.0
+},
+{
+"d": "Plan Universal de la Mutualidad de la Abogacía",
+"v": 5701.11
+}
+],
+"veh": [
+{
+"d": "Mini Cooper",
+"y": 2019,
+"v": 25000.0
+}
+],
+"pre": [
+{
+"d": "Hipoteca, solo su mitad",
+"p": 149892.47
+},
+{
+"d": "Préstamo",
+"p": 10475.11
+}
+],
+"dep": {
+"d": "Cuentas, acciones y fondos, todo junto",
+"v": 52100.0
+},
+"irpf": 10781.36
+},
+"m": {
+"dep": 52100.0,
+"inv": 8672.11,
+"deu": 160367.58,
+"inm": 2,
+"viv": 0,
+"veh": 1,
+"irpf": 10781.36
+}
+},
+{
+"f": "2024-08-12",
+"t": 1,
+"u": "https://pontevedra.gal/Declaracions-interese/2023-2027/Maria-Jose-Pardo---Declara-bens-VARIACION-2024.pdf",
+"oi": "local",
+"o": "Ayuntamiento de Pontevedra",
+"oc": "Ayto. Pontevedra",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"otro": 1
+},
+"p": "Pontevedra",
+"y": 2017,
+"d": "pleno dominio",
+"q": "Inmueble urbano. Tiene la mitad y el valor es solo el de su parte",
+"vc": 71434.37
+},
+{
+"t": {
+"otro": 1
+},
+"p": "Pontevedra",
+"y": 2007,
+"d": "pleno dominio",
+"q": "Inmueble urbano",
+"vc": 33668.28
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Plan de pensiones de Abanca",
+"v": 2971.0
+},
+{
+"d": "Plan Universal de la Mutualidad de la Abogacía",
+"v": 5701.11
+}
+],
+"veh": [
+{
+"d": "Mini Cooper",
+"y": 2019,
+"v": 25000.0
+}
+],
+"pre": [
+{
+"d": "Hipoteca, solo su mitad",
+"p": 146653.8
+}
+],
+"dep": {
+"d": "Cuentas, acciones y fondos, todo junto",
+"v": 52100.0
+},
+"irpf": 11804.32
+},
+"nt": "Solo pone la hipoteca y el IRPF, y para lo demás se remite a la declaración anterior.",
+"m": {
+"dep": 52100.0,
+"inv": 8672.11,
+"deu": 146653.8,
+"inm": 2,
+"viv": 0,
+"veh": 1,
+"irpf": 11804.32
+}
+},
+{
+"f": "2025-09-09",
+"t": 1,
+"u": "https://pontevedra.gal/Declaracions-interese/2023-2027/pepa-pardo-pumar-variacion-bens-2025.pdf",
+"oi": "local",
+"o": "Ayuntamiento de Pontevedra",
+"oc": "Ayto. Pontevedra",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"otro": 1
+},
+"p": "Pontevedra",
+"y": 2017,
+"d": "pleno dominio",
+"q": "Inmueble urbano. Tiene la mitad y el valor es solo el de su parte",
+"vc": 71434.37
+},
+{
+"t": {
+"otro": 1
+},
+"p": "Pontevedra",
+"y": 2007,
+"d": "pleno dominio",
+"q": "Inmueble urbano",
+"vc": 33668.28
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Plan de pensiones de Abanca",
+"v": 4740.0
+},
+{
+"d": "Plan Universal de la Mutualidad de la Abogacía",
+"v": 6178.59
+}
+],
+"veh": [
+{
+"d": "Mini Cooper",
+"y": 2019,
+"v": 25000.0
+}
+],
+"pre": [
+{
+"d": "Hipoteca, solo su mitad",
+"p": 143503.92
+}
+],
+"dep": {
+"d": "Cuentas, acciones y fondos, todo junto",
+"v": 29000.0
+},
+"irpf": 21015.5
+},
+"m": {
+"dep": 29000.0,
+"inv": 10918.59,
+"deu": 143503.92,
+"inm": 2,
+"viv": 0,
+"veh": 1,
+"irpf": 21015.5
+}
+}
+],
+"galicia/paloma-castro-rey": [
+{
+"f": "2019-06-12",
+"t": 0,
+"u": "https://pontevedra.gal/Declaracions-interese/2019-2023/Paloma-Castro---Declara-bens.pdf",
+"oi": "local",
+"o": "Ayuntamiento de Pontevedra",
+"oc": "Ayto. Pontevedra",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"otro": 1
+},
+"p": "Pontevedra",
+"y": 2012,
+"pc": 50.0,
+"d": "pleno dominio",
+"q": "Inmueble urbano",
+"vc": 128000.0
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Volkswagen Golf",
+"v": 22000.0
+}
+],
+"pre": [
+{
+"d": "Hipoteca",
+"p": 113053.47
+},
+{
+"d": "Préstamo personal",
+"p": 4716.48
+}
+],
+"dep": {
+"d": "Cuenta corriente",
+"v": 3436.26
+},
+"irpf": 1040.12
+},
+"nt": "Apunta además un seguro del hogar con 171.049,40 € de cobertura, que no es dinero suyo y no se cuenta.",
+"m": {
+"dep": 3436.26,
+"inv": null,
+"deu": 117769.95,
+"inm": 1,
+"viv": 0,
+"veh": 1,
+"irpf": 1040.12
+}
+},
+{
+"f": "2020-08-11",
+"t": 2,
+"u": "https://pontevedra.gal/Declaracions-interese/2019-2023/Paloma-Castro---Declara-bens-por-CESE.pdf",
+"oi": "local",
+"o": "Ayuntamiento de Pontevedra",
+"oc": "Ayto. Pontevedra",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"otro": 1
+},
+"p": "Pontevedra",
+"y": 2012,
+"pc": 50.0,
+"d": "pleno dominio",
+"q": "Inmueble urbano",
+"vc": 46561.14
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Volkswagen Golf"
+}
+],
+"pre": [
+{
+"d": "Hipoteca",
+"p": 109118.96
+},
+{
+"d": "Préstamo personal",
+"p": 3672.54
+}
+],
+"dep": {
+"d": "Cuentas, acciones y fondos, todo junto",
+"v": 6500.0
+},
+"irpf": 1599.11
+},
+"m": {
+"dep": 6500.0,
+"inv": null,
+"deu": 112791.5,
+"inm": 1,
+"viv": 0,
+"veh": 1,
+"irpf": 1599.11
+}
+}
+],
 "congreso/maria-carmen-sanchez-diaz": [
 {
 "f": "2019-06-15",

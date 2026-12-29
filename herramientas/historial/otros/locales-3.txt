@@ -1,0 +1,63 @@
+// Declaraciones de concejales y alcaldes encontradas después (portales de cada ayuntamiento).
+=Ayuntamiento de Pontevedra|Ayto. Pontevedra|https://pontevedra.gal/Declaracions-interese/|https://pontevedra.gal/concello/corporacion/declaracions-de-interese/
+@congreso16/maria-carme-da-silva-mendez
+#2019-06-12|0|2019-2023/Carme-da-Silva---Declara-bens.pdf|||13548.24
+I o;Pontevedra;2004;50;;pleno dominio;Inmueble urbano;;30596.26
+C Cuentas, acciones y fondos, todo junto=35000
+V 2011;Ford Focus
+#2022-08-22|1|2019-2023/Carme-da-Silva---Declara-bens-VARIACION-2022-08-22.pdf|||9147.61
+=
+C Cuentas, acciones y fondos, todo junto (50 %)=78172
+N En este documento solo puso lo que cambiaba: el dinero, del que dice que le corresponde el 50 %. Lo demás es de la declaración anterior.
+@congreso16/pepa-pardo-pumar
+#2019-06-12|0|2019-2023/Maria-Jose-Pardo---Declara-bens.pdf|||4478.13
+I o;Pontevedra;2017;;;pleno dominio;Inmueble urbano. Tiene la mitad y el valor es solo el de su parte;;71434.37
+I o;Pontevedra;2007;;;pleno dominio;Inmueble urbano;;33668.28
+C Cuentas, acciones y fondos, todo junto=63773.51
+O Plan de pensiones=721.31
+O Plan Universal de la Mutualidad de la Abogacía=11478.84
+V 2019;Mini Cooper;25000
+P Hipoteca, solo su mitad;;;174538.90
+P Préstamo;;;23280
+#2020-08-20|1|https://pontevedra.gal/Declaracions-interese/2019-2023/M-Jose-%20Pardo-Pumar---Declaracion-bens-VARIACION-2020-08-20.pdf|||3942.95
+=
+N Solo comunica lo que pagó de IRPF. Lo demás es de la declaración anterior.
+#2022-08-25|1|https://pontevedra.gal/Declaracions-interese/2019-2023/M-Jose-%20Pardo-Pumar---Declara-bens-VARIACION-2022-08-25.pdf|||12793.89
+=
+-P
+P Hipoteca, solo su mitad;;;153207.48
+N Solo pone la hipoteca y el IRPF. Lo demás es de la declaración anterior.
+#2023-06-09|0|2023-2027/Maria-Jose-Pardo---Declara-bens.pdf|||10781.36
+=
+-COP
+C Cuentas, acciones y fondos, todo junto=52100
+O Plan de pensiones de Abanca=2971
+O Plan Universal de la Mutualidad de la Abogacía=5701.11
+P Hipoteca, solo su mitad;;;149892.47
+P Préstamo;;;10475.11
+#2024-08-12|1|2023-2027/Maria-Jose-Pardo---Declara-bens-VARIACION-2024.pdf|||11804.32
+=
+-P
+P Hipoteca, solo su mitad;;;146653.80
+N Solo pone la hipoteca y el IRPF, y para lo demás se remite a la declaración anterior.
+#2025-09-09|1|2023-2027/pepa-pardo-pumar-variacion-bens-2025.pdf|||21015.50
+=
+-COP
+C Cuentas, acciones y fondos, todo junto=29000
+O Plan de pensiones de Abanca=4740
+O Plan Universal de la Mutualidad de la Abogacía=6178.59
+P Hipoteca, solo su mitad;;;143503.92
+@galicia/paloma-castro-rey
+#2019-06-12|0|2019-2023/Paloma-Castro---Declara-bens.pdf|||1040.12
+I o;Pontevedra;2012;50;;pleno dominio;Inmueble urbano;;128000
+C Cuenta corriente=3436.26
+N Apunta además un seguro del hogar con 171.049,40 € de cobertura, que no es dinero suyo y no se cuenta.
+V ;Volkswagen Golf;22000
+P Hipoteca;;;113053.47
+P Préstamo personal;;;4716.48
+#2020-08-11|2|2019-2023/Paloma-Castro---Declara-bens-por-CESE.pdf|||1599.11
+I o;Pontevedra;2012;50;;pleno dominio;Inmueble urbano;;46561.14
+C Cuentas, acciones y fondos, todo junto=6500
+V ;Volkswagen Golf
+P Hipoteca;;;109118.96
+P Préstamo personal;;;3672.54
