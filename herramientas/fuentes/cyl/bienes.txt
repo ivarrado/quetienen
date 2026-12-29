@@ -1,4 +1,4 @@
-// Cortes de Castilla y León, XII legislatura. Leídas a mano una a una de los PDF de cada ficha. Con «-» van a la ficha las que llevan el DNI en la firma o una matrícula.
+// Cortes de Castilla y León, XII legislatura. Leídas a mano una a una de los PDF de cada ficha. Cada una enlaza a su PDF.
 =Cortes de Castilla y León, XII legislatura|Castilla y León|https://www.ccyl.es/Content/documentos/transparencia/declaraciones12/|https://www.ccyl.es/Parlamento/Procuradores
 @david-beltran-martin
 #2026-05-25|0|PRC12P10084.pdf|||
@@ -135,7 +135,7 @@ A Parte de la empresa Hermanos Álvarez Casáis, es suyo el 20 %=
 V 2012;Mercedes Clase C
 V 2018;Moto Suzuki Burgman
 @elena-bollo-de-miguel
-#2026-05-20|0|https://www.ccyl.es/Organizacion/Procurador?Legislatura=12&CodigoPersona=P12011|||
+#2026-05-20|0|https://www.ccyl.es/Content/documentos/transparencia/declaraciones12/PRC12P12011.pdf|||
 I v;León:León;;100
 I o;Cuenca:Priego;;100
 I o;Cuenca:Priego;;100
@@ -156,7 +156,7 @@ V 2016;Kia Sportage
 C Dinero en cuentas=31327.85
 V 2019;Hyundai Kona
 @maria-isabel-fernandez-rodriguez
-#2026-04-25|0|https://www.ccyl.es/Organizacion/Procurador?Legislatura=12&CodigoPersona=P12029|||
+#2026-04-25|0|https://www.ccyl.es/Content/documentos/transparencia/declaraciones12/PRC12P12029.pdf|||
 I v;León:Ponferrada;;100;;nuda propiedad
 I v;León:Ponferrada;;100;;nuda propiedad
 I v;León:Ponferrada;;100;;nuda propiedad
@@ -350,7 +350,7 @@ V 2025;Mini John Cooper Works
 P Préstamos hipotecarios;;;163531.19
 P Préstamos personales;;;17971.72
 @noelia-merino-hernandez
-#2026-05-11|0|https://www.ccyl.es/Organizacion/Procurador?Legislatura=12&CodigoPersona=P12035|||
+#2026-05-11|0|https://www.ccyl.es/Content/documentos/transparencia/declaraciones12/PRC12P12035.pdf|||
 I v;Salamanca:Carrascal de Barregas;;;;;Es de varios dueños y no dice qué parte tiene. No pone el valor
 I v;Salamanca:Ciudad Rodrigo;;;;;Es de varios dueños y no dice qué parte tiene. No pone el valor
 I o;Salamanca:Carrascal de Barregas;;;;;Es de varios dueños y no dice qué parte tiene. No pone el valor
@@ -385,7 +385,7 @@ I v;Segovia:Segovia;;100
 C Dinero en cuentas=59000
 V 2019;Toyota Corolla
 @paloma-ramirez-calle
-#2026-05-04|0|https://www.ccyl.es/Organizacion/Procurador?Legislatura=12&CodigoPersona=P12036|||
+#2026-05-04|0|https://www.ccyl.es/Content/documentos/transparencia/declaraciones12/PRC12P12036.pdf|||
 I v;Madrid:Majadahonda;;50;;;Está en venta
 V 2009;Vehículo
 !cuentas
@@ -423,7 +423,7 @@ C Dinero en cuentas=200000
 O Plan de pensiones=50000
 V 2022;Mercedes
 @jose-angel-cena-tutor
-#2026-04-22|0|https://www.ccyl.es/Organizacion/Procurador?Legislatura=12&CodigoPersona=P11014|||
+#2026-04-22|0|https://www.ccyl.es/Content/documentos/transparencia/declaraciones12/PRC12P11014.pdf|||
 I v;Soria:Soria;;100
 I v;Valencia:Oliva;;100
 C Dinero en cuentas=172329.65
@@ -548,7 +548,7 @@ I l;Zamora:Zamora;;100
 C Dinero en cuentas=188514
 V 2009;Mercedes C 180
 @javier-garcia-martin
-#2026-04-29|0|https://www.ccyl.es/Organizacion/Procurador?Legislatura=12&CodigoPersona=P12042|||
+#2026-04-29|0|https://www.ccyl.es/Content/documentos/transparencia/declaraciones12/PRC12P12042.pdf|||
 I v;Zamora:Zamora;;100
 C Dinero en cuentas=4345.99
 A Participación en Caja Rural de Zamora=60.11

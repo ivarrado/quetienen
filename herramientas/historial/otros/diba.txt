@@ -4,7 +4,7 @@
 !
 I v;Barcelona:Badia del Vallès;;50;;;;;37997.95
 C Cuentas y depósitos=1756.35
-#2023-07-13|2|https://transparencia.diba.cat/ca/print/2025
+#2023-07-13|2|https://transparencia.diba.cat/sites/transparencia.diba.cat/files/public/node/field_fitxers/electes_19-23_patrimoni_fi_mandat.xlsx
 I v;Barcelona:Badia del Vallès;2001;50;compra;;;;37997.95
 C Cuentas y depósitos=3512.69
 !

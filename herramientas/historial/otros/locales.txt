@@ -11,7 +11,7 @@
 + 110655.22|84853.03|58680.82
 =Ayuntamiento de Sevilla|Ayto. Sevilla|https://www.sevilla.org/transparencia/informacion-sobre-la-corporacion-municipal/declaracion-de-bienes-y-actividades/alcalde-y-concejales/grupo-vox/cristina-pelaez/|https://www.sevilla.org/transparencia/informacion-sobre-la-corporacion-municipal/declaracion-de-bienes-y-actividades/alcalde-y-concejales/grupo-vox/cristina-pelaez
 @andalucia/maria-cristina-pelaez-izquierdo
-#2023-06-14|0|-
+#2023-06-14|0|https://www.sevilla.org/transparencia/informacion-sobre-la-corporacion-municipal/declaracion-de-bienes-y-actividades/alcalde-y-concejales/grupo-vox/cristina-pelaez/declaracion-inicial/bienes
 !cuentas
 I v;Sevilla;2004;50;;Pleno dominio;;;45783.74
 I v;Sevilla;2010;25;;Nuda propiedad;;;73124.19
@@ -38,7 +38,7 @@ O ~Seguro de vida de Banco Santander=56275.44
 P Banco Santander;;;290425.35
 =Ayuntamiento de Antequera|Ayto. Antequera|https://www.antequera.es/export/sites/ayto-antequera/ayuntamiento/.galleries/DOCUMENTOS-Transparencia/RegistroDeclaracActivi-Bienes/|https://www.antequera.es/ayuntamiento/transparencia/registro-de-declaraciones-de-actividades-y-bienes/Bienes-2015-2019/
 @andalucia/jose-ramon-carmona-sanchez
-#2015-06-04|0|-
+#2015-06-04|0|https://www.antequera.es/export/sites/ayto-antequera/ayuntamiento/.galleries/DOCUMENTOS-Transparencia/RegistroDeclaracActivi-Bienes/Bienes-2015/02-Bienes_08_2015_Josx_Ramon_Carmona_Sanchez.pdf
 I v+g;;;50;;;;;55053.46
 I g;;;50;;;;;2944.12
 C Cuentas en Caja Granada y Unicaja=5762
@@ -191,7 +191,7 @@ V 2003;Toyota Corolla 1.4 VVT-i;10500
 -RC
 R s Alcaldesa de Toledo=65943.22
 C Cuentas en BBVA y Unicaja=147250.75
-#2023-06-12|0|-||Gananciales|18490.74
+#2023-06-12|0|https://www.toledo.es/?p=37572#:~:text=Actividades.%20Milagros%20Tol%C3%B3n%20Jaime||Gananciales|18490.74
 =
 -RC
 R s Alcaldesa de Toledo=68251.15
@@ -264,7 +264,7 @@ P CaixaBank;2020;166000;154682.79
 C Cuentas en Bankia y Evo Banco=17997.46
 V 2017;Kia Sportage;20000
 @andalucia/rafael-alfonso-recio-fernandez
-#2015-06-29|0|-
+#2015-06-29|0|https://transparencia.dipusevilla.es/export/sites/diputacion/es/publicidad-activa/.galleries/DOC-PA-I-A-12-/mandato-2015-2019/2015/26-1.pdf#page=28
 I v;Sevilla:Umbrete;2003;;;;Urbano, con hipoteca;;60584.04
 C Cuenta en BBVA=1200
 V 2002;Citroën C3 diésel;12000
@@ -488,7 +488,7 @@ V 2006;Toyota Avensis 2.2 D
 P Préstamo de Unicaja (50 %);2008;87500;75000
 =Ayuntamiento de San Cristóbal de La Laguna|Ayto. La Laguna|https://www.aytolalaguna.es/CDN/files/ayuntamiento/.galleries/DESCARGAS-Registro-de-Intereses/|https://www.aytolalaguna.es/ayuntamiento/corporacion-municipal-y-grupos-politicos/page/
 @canarias/yaiza-lopez-landi
-#2019-06-15~mandato 2019-2023|0|-
+#2019-06-15~mandato 2019-2023|0|https://www.aytolalaguna.es/CDN/files/ayuntamiento/.galleries/DESCARGAS-Registro-de-Intereses/2019-2023/Partido-Socialista-Obrero-Espanol/DECLARACION_DE_INTERESES_Y_ACTIVIDADES_YAIZA_LOPEZ_LANDI_PSOE.pdf
 C Cuenta de ahorro=1925
 O ~Seguro de vida=4500
 V ;Opel Corsa 1.2

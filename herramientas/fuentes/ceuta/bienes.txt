@@ -25,7 +25,7 @@ V 2019;Moto Honda PCX
 P Hipoteca de la vivienda habitual;2014;211029.58;150382.7
 P Préstamo para el garaje y el trastero;2022;22000;21080.54
 @kissy-chandiramani-ramesh
-#2023-06-09|0|-|||
+#2023-06-09|0|https://www.ceuta.es/ceuta/institucional/registro-de-intereses#:~:text=KISSY%20CHANDIRAMANI%20RAMESH|||
 R s Sueldo, en neto=54730.17
 I v;Ceuta:Ceuta;2005;100;;pleno dominio;Piso
 C Dinero en cuentas=85000
@@ -100,7 +100,7 @@ C Dinero en cuentas=118258
 A Plan de pensiones=26245
 V 2006;Ciclomotor Vespa
 @hanan-ahmed-ouahid
-#2023-06-09|0|-|||
+#2023-06-09|0|https://www.ceuta.es/ceuta/institucional/registro-de-intereses#:~:text=HANAN%20AHMED%20OUAHID|||
 R s Sueldo de un mes=4800
 I v;Ceuta:Ceuta;2023;100;;pleno dominio;Casa
 O ~Seguro de vida=6000
@@ -137,7 +137,7 @@ P Hipoteca (50 %);2009;;30000
 P Hipoteca (25 %);2007;;70000
 P Hipoteca (50 %);2003;;40000
 @ana-belen-cifuentes-canovas
-#2023-06-09|0|-|||
+#2023-06-09|0|https://www.ceuta.es/ceuta/institucional/registro-de-intereses#:~:text=ANA%20BEL%C3%89N%20CIFUENTES%20C%C3%81NOVAS|||
 R s Indemnización por asistencias, al mes=1360.99
 I v;Ceuta:Ceuta;2014;100;;derecho de uso
 C Dinero en cuentas=40000

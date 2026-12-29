@@ -260,7 +260,7 @@ R s Retribuciones=3529
 C Cuenta corriente y plan de pensiones=19220.22
 N Declara también un Seat Arona de renting, que es un coche alquilado y no cuenta como suyo.
 @daniel-portero-de-la-torre
-#2023-06-26|0|https://www.asambleamadrid.es/composicion/diputados/ficha-del-diputado?diputado=2059&legislatura=13|Casado|Separación de bienes|11317.28
+#2023-06-26|0|https://www.asambleamadrid.es/static/docs/registro-ep/RGEP5096-23.pdf|Casado|Separación de bienes|11317.28
 R s Rendimientos de 2021=46287.98
 R s Rendimientos de 2022=49043.96
 I g;Granada:;2000;12.5;herencia;nuda propiedad;;;
@@ -567,7 +567,7 @@ C Depósito=5964
 V 2019;Ford C-Max
 P Hipoteca;2021;210000;197528
 @isabel-sofia-cadorniga-varela
-#2023-06-13|0|https://www.asambleamadrid.es/composicion/diputados/ficha-del-diputado?diputado=2326&legislatura=13|Casada|Separación de bienes|14250.6
+#2023-06-13|0|https://www.asambleamadrid.es/static/docs/registro-ep/RGEP4693-23.pdf|Casada|Separación de bienes|14250.6
 R s Federación Española de Municipios y Provincias=52404.16
 I v;Madrid:;2007;100;;;;;
 I v;Pontevedra:;2006;100;;;;;
@@ -610,7 +610,7 @@ C Cuentas corriente y de ahorro=9298
 V 2024;Mercedes-Benz A 250 e
 P Préstamo del vehículo;2024;34080;26270
 @jesus-moreno-garcia
-#2023-06-15|0|https://www.asambleamadrid.es/composicion/diputados/ficha-del-diputado?diputado=2489&legislatura=13|Casado|Separación de bienes|875.42
+#2023-06-15|0|https://www.asambleamadrid.es/static/docs/registro-ep/RGEP4837-23.pdf|Casado|Separación de bienes|875.42
 R s Rendimiento del trabajo=54604.94
 R d Dividendos y fondos=133.35
 R i Capital mobiliario=102.85
@@ -629,7 +629,7 @@ V 2004;Toyota Corolla Verso
 V 2000;Seat Ibiza
 P Préstamo;2007;130000;66833.02
 P Préstamo;2019;20000;12987.42
-#2023-09-11|1|https://www.asambleamadrid.es/composicion/diputados/ficha-del-diputado?diputado=2489&legislatura=13|Casado|Separación de bienes|875.42
+#2023-09-11|1|https://www.asambleamadrid.es/static/docs/registro-ep/RGEP7716-23.pdf|Casado|Separación de bienes|875.42
 =
 R s Rendimiento neto anual del trabajo desde agosto de 2023=69757.69
 @jimena-gonzalez-gomez
@@ -684,7 +684,7 @@ V 2020;Moto Honda PCX 125
 V 2005;Moto X8
 P Hipoteca de Kutxabank;2003;201000;99834.79
 @jose-antonio-sanchez-rodriguez
-#2023-07-24|0|https://www.asambleamadrid.es/composicion/diputados/ficha-del-diputado?diputado=2574&legislatura=13|Casado|Gananciales|13381.17
+#2023-07-24|0|https://www.asambleamadrid.es/static/docs/registro-ep/RGEP6180-23.pdf|Casado|Gananciales|13381.17
 R s Sueldo=42775.58
 R i Intereses=30.46
 R o Otras rentas=14230.59
@@ -1171,7 +1171,7 @@ I v;Madrid:;2001;100;;;;;
 I v;Valencia:;2019;100;herencia;;Apartamento;;
 C Cuentas=295000
 @nora-san-martin-fabro
-#2025-10-27|0|https://www.asambleamadrid.es/composicion/diputados/ficha-del-diputado?diputado=2694&legislatura=13|Divorciada||0
+#2025-10-27|0|https://www.asambleamadrid.es/static/docs/registro-ep/RGEP23767-25.pdf|Divorciada||0
 R s Rendimientos=8480.05
 I v;Madrid:;2000;;compra;gananciales;;;
 I l;Madrid:;2008;;compra;gananciales;;;

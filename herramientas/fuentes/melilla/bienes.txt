@@ -1,7 +1,7 @@
-// Asamblea de Melilla, 2023-2027. Solo hay cinco declaraciones publicadas (una, de alguien que ya se fue). Van a la página oficial del registro y no al PDF: llevan DNI, domicilio o números de cuenta.
+// Asamblea de Melilla, 2023-2027. Solo hay cinco declaraciones publicadas (una, de alguien que ya se fue). Van a la página de cada uno en el registro oficial y no al PDF cuando el PDF enseña su domicilio o sus números de cuenta.
 =Asamblea de Melilla, 2023-2027|Asamblea de Melilla||https://sede.melilla.es/sta/CarpetaPublic/doEvent?APP_CODE=STA&PAGE_CODE=PTS2_REGDIRECTIVO&EVENT_SCREEN_ID=PTS2_REGDIRECTIVO&EVENT_OBJECT=LISTATABLON&EVENT_ACTION=LISTATABLON&KEY=3223501107029349507187
 @daniel-ventura-rizo
-#2022-11-22|0|-|Casado|Gananciales|
+#2022-11-22|0|https://sede.melilla.es/sta/CarpetaPublic/doEvent?APP_CODE=STA&PAGE_CODE=PTS2_REGDIRECTIVO&DETALLE=3223601164016273007187|Casado|Gananciales|
 I v;Melilla:Melilla;2002;50;;;Primera vivienda;;103241.23
 I v;Málaga:Fuente de Piedra;2020;50;;;Segunda vivienda, pareada;;76106.67
 C Dinero en cuentas=69000
@@ -9,7 +9,7 @@ O Dinero prestado sin intereses a un familiar para comprar una vivienda=53000
 V 2016;Toyota RAV4 híbrido (50 %)
 V 2012;Peugeot 208 (50 %)
 @pedro-maria-fernandez-anton
-#2026-07-20|0|-|Casado|Gananciales|
+#2026-07-20|0|https://sede.melilla.es/sta/CarpetaPublic/doEvent?APP_CODE=STA&PAGE_CODE=PTS2_REGDIRECTIVO&DETALLE=3223601308401311607187|Casado|Gananciales|
 I g+t;Melilla:Melilla;;100;;privativo;Plaza de aparcamiento con trastero. Valor provisional;;20000
 C Dinero en cuentas=16100
 A Fondos de inversión=36169.68
@@ -17,12 +17,12 @@ A Plan de ahorro=6964.36
 V 2021;Mitsubishi Outlander híbrido enchufable (50 %)
 V 2023;Nissan Juke (50 %)
 @nora-hamed-abdelkader
-#2026-12-15|0|-|||
+#2026-12-15|0|https://sede.melilla.es/sta/docs/GetDocumentServlet?CUD=16350156040577600452&HASH_CUD=5113dd5fdd0ca4c8fcf7be6780cfa03d95b79ce9&APP_CODE=STA|||
 C Dinero en cuentas=387
 A Cuenta de ahorro=5000
 V 2017;Mitsubishi
 @diego-francisco-munoz-jaen
-#2026-09-10|0|-|||
+#2026-09-10|0|https://sede.melilla.es/sta/CarpetaPublic/doEvent?APP_CODE=STA&PAGE_CODE=PTS2_REGDIRECTIVO&DETALLE=3223601316265968707187|||
 I v;Melilla:Melilla;;100;;;;;62171.89
 C Dinero en cuentas=4793.24
 A Plan de pensiones=12897.68
