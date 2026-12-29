@@ -1,7 +1,7 @@
-// Cortes de Castilla-La Mancha, XI legislatura. Declaraciones anuales de 2026, leídas a mano una a una. Todas enlazan a la ficha oficial porque el PDF lleva el nombre del cónyuge.
+// Cortes de Castilla-La Mancha, XI legislatura. Declaraciones anuales de 2026, leídas a mano una a una. Cada una enlaza a su PDF.
 =Cortes de Castilla-La Mancha, XI legislatura|Castilla-La Mancha||https://www.cortesclm.es/web2/paginas/resul_diputados.php?legislatura=11
 @ana-isabel-abengozar-castillo
-#2026-07-21|0|https://www.cortesclm.es/web2/paginas/detalle_diputado.php?id=578&legislatura=11|||13373.66
+#2026-07-21|0|https://www.cortesclm.es/web2/paginas/transparencia/2026/2026_AbengozarCastillo.pdf|||13373.66
 R s Cortes de Castilla-La Mancha=62211.24
 R s Indemnización de diputada=18757
 I l;Ciudad Real:Alcázar de San Juan;2007;50;compra;;Local industrial de 52 m²
@@ -10,7 +10,7 @@ O ~Seguro de vida=50000
 V 2017;Mercedes GLA
 P Préstamo de BBVA;;;37236.77
 @tania-maria-andicoberry-esparcia
-#2026-07-15|0|https://www.cortesclm.es/web2/paginas/detalle_diputado.php?id=587&legislatura=11|Casada|Separación de bienes|15448.16
+#2026-07-15|0|https://www.cortesclm.es/web2/paginas/transparencia/2026/2026_AndicoberryEsparcia.pdf|Casada|Separación de bienes|15448.16
 R s Cortes de Castilla-La Mancha=62211.24
 R s Indemnización de diputada=18757
 R i Intereses=312.43
@@ -25,7 +25,7 @@ V 2016;Peugeot 208;3000
 V 2019;Moto BMW
 V 2024;Audi Q3;40000
 @francisco-jose-barato-perona
-#2026-07-22|0|https://www.cortesclm.es/web2/paginas/detalle_diputado.php?id=607&legislatura=11|Casado|Gananciales|7514.22
+#2026-07-22|0|https://www.cortesclm.es/web2/paginas/transparencia/2026/2026_BaratoPerona_Censurado.pdf|Casado|Gananciales|7514.22
 R s Cortes de Castilla-La Mancha=45621.66
 R s Indemnización de diputado=18757
 I v;Ciudad Real:Tomelloso;2022;50;compra;;Casa
@@ -36,7 +36,7 @@ V 2026;Ebro s700
 P Hipoteca de Unicaja (50 %);;;60657.72
 P Préstamo familiar para reformar la vivienda;;;7500
 @pablo-bellido-acevedo
-#2026-07-10|0|https://www.cortesclm.es/web2/paginas/detalle_diputado.php?id=608&legislatura=11|||23155.92
+#2026-07-10|0|https://www.cortesclm.es/web2/paginas/transparencia/2026/2026_BellidoAcevedo.pdf|||23155.92
 R s Cortes de Castilla-La Mancha=82948.32
 R s Indemnización de diputado=18757
 R i Intereses=6.05
@@ -47,7 +47,7 @@ V 2018;Peugeot 208
 P Hipoteca de Banco Santander;;;59388.39
 N En marzo de 2026 vendió la mitad que tenía de otra vivienda y compró esta.
 @luis-juan-blazquez-garcia-valenzuela
-#2026-07-14|0|https://www.cortesclm.es/web2/paginas/detalle_diputado.php?id=597&legislatura=11|Casado|Separación de bienes|3181.02
+#2026-07-14|0|https://www.cortesclm.es/web2/paginas/transparencia/2026/2026_BlazquezGarciaValenzuela_Censurado.pdf|Casado|Separación de bienes|3181.02
 R s Cortes de Castilla-La Mancha=37326.66
 R s Indemnización de diputado=18757
 R i Intereses=371.93
@@ -72,7 +72,7 @@ V 2025;Moto VMoto CUx
 P Hipoteca de Unicaja;;;212592.41
 P Hipoteca de CaixaBank;;;42117.53
 @jose-manuel-caballero-serrano
-#2026-07-19|0|https://www.cortesclm.es/web2/paginas/detalle_diputado.php?id=577&legislatura=11|||30287.36
+#2026-07-19|0|https://www.cortesclm.es/web2/paginas/transparencia/2026/2026_CaballeroSerrano.pdf|||30287.36
 R s Junta de Comunidades de Castilla-La Mancha=87556.7
 R s Indemnización de diputado=18757
 R i Intereses=1773.1
@@ -86,7 +86,7 @@ I v;Ciudad Real:Ciudad Real;2017;100;compra;;Piso de 114 m²
 I v+g+t;Ciudad Real:Ciudad Real;2023;100;compra;;Apartamento de 61 m² con garaje y trastero
 C Cuentas en tres bancos=113000
 @pablo-camacho-fernandez-medina
-#2026-07-23|0|https://www.cortesclm.es/web2/paginas/detalle_diputado.php?id=612&legislatura=11|||8283.56
+#2026-07-23|0|https://www.cortesclm.es/web2/paginas/transparencia/2026/2026_CamachoFernandezMedina.pdf|||8283.56
 R s Cortes de Castilla-La Mancha=45621.66
 R s Indemnización de diputado=18757
 I v;Ciudad Real:Manzanares;2016;100;compra;;Vivienda de 109 m²
@@ -97,7 +97,7 @@ A Depósito a plazo fijo de CaixaBank=120000
 V 2024;Ford Kuga
 P Préstamo para la vivienda, de CaixaBank;;;43620.5
 @ana-maria-cantarero-fresneda
-#2026-02-02|0|https://www.cortesclm.es/web2/paginas/detalle_diputado.php?id=618&legislatura=11|||6879.74
+#2026-02-02|0|https://www.cortesclm.es/web2/paginas/transparencia/2026/2026_CantareroFresneda_tp.pdf|||6879.74
 R s Alcaldesa de El Pedernoso=39000
 R o Dietas de otras entidades públicas=2220
 I v;Cuenca:Cuenca;2012;100;compra;;Vivienda de 107 m²
@@ -112,7 +112,7 @@ V 2020;Peugeot 3008
 V ;Seat 600
 P Préstamo hipotecario;;;55986
 @francisco-jose-cobo-navarro
-#2026-07-27|0|https://www.cortesclm.es/web2/paginas/detalle_diputado.php?id=596&legislatura=11|Casado|Separación de bienes|6669.7
+#2026-07-27|0|https://www.cortesclm.es/web2/paginas/transparencia/2026/2026_CoboNavarro_Censurado.pdf|Casado|Separación de bienes|6669.7
 R s Cortes de Castilla-La Mancha=37326.66
 R s Indemnización de diputado=18757
 C Dinero en cuentas=64479.7
@@ -123,7 +123,7 @@ V 2006;Moto Harley-Davidson
 V 2006;Mercedes C 220
 P Préstamo hipotecario (50 %);;;38290.61
 @jose-antonio-contreras-nieves
-#2026-07-21|0|https://www.cortesclm.es/web2/paginas/detalle_diputado.php?id=579&legislatura=11|Casado|Separación de bienes|8456.6
+#2026-07-21|0|https://www.cortesclm.es/web2/paginas/transparencia/2026/2026_ContrerasNieves.pdf|Casado|Separación de bienes|8456.6
 R s Cortes de Castilla-La Mancha=45621.66
 R s Indemnización de diputado=18757
 R d Banco Santander y CaixaBank=381.76
@@ -139,7 +139,7 @@ A Fondo de inversión, posterior=7718.05
 O Plan de pensiones=6061.98
 V 2006;Audi A4
 @silvia-fernandez-garcia
-#2026-07-28|0|https://www.cortesclm.es/web2/paginas/detalle_diputado.php?id=616&legislatura=11|Casada|Gananciales|10457.62
+#2026-07-28|0|https://www.cortesclm.es/web2/paginas/transparencia/2026/2026_FernandezGarcia_Censurado.pdf|Casada|Gananciales|10457.62
 R s Cortes de Castilla-La Mancha=36613.31
 R s Indemnización de diputada=15211.4
 R s Delegada provincial de Hacienda=13053.28
@@ -151,7 +151,7 @@ C Dinero en cuentas=8763
 V 2006;Citroën C4 Grand Picasso
 P Hipoteca (50 %);;;37161.23
 @maria-del-rosario-garcia-saco
-#2026-07-22|0|https://www.cortesclm.es/web2/paginas/detalle_diputado.php?id=580&legislatura=11|Casada|Gananciales|12523.54
+#2026-07-22|0|https://www.cortesclm.es/web2/paginas/transparencia/2026/2026_GarciaSaco.pdf|Casada|Gananciales|12523.54
 I v;Toledo:Camarena;2011;100;compra;;Piso de 72 m²
 I r;Toledo:Camarena;2020;50;compra;;Suelo urbano, edificado para uso deportivo
 C Cuenta en La Caixa=53817.22
@@ -161,7 +161,7 @@ V 2010;Caravana Knaus
 P Hipoteca de La Caixa;2011;;15643.76
 N Al documento de 2026 le falta la primera página. Los inmuebles y la hipoteca son los que declaró en 2025.
 @emiliano-garcia-page-sanchez
-#2026-07-24|0|https://www.cortesclm.es/web2/paginas/detalle_diputado.php?id=600&legislatura=11|Casado|Gananciales|28349.96
+#2026-07-24|0|https://www.cortesclm.es/web2/paginas/transparencia/2026/2026_GarciaPageSanchez.pdf|Casado|Gananciales|28349.96
 R s Junta de Comunidades de Castilla-La Mancha=92165.22
 R s Indemnización de diputado=18757
 R i Intereses de ING, Globalcaja y Deutsche Bank=1541.35
@@ -176,7 +176,7 @@ V 2002;Volkswagen Polo;400
 V 2020;Mercedes C 220;40000
 P Hipoteca de Globalcaja;;;58020.92
 @maria-jose-gil-martinez
-#2026-07-13|0|https://www.cortesclm.es/web2/paginas/detalle_diputado.php?id=589&legislatura=11|Casada|Gananciales|9082.94
+#2026-07-13|0|https://www.cortesclm.es/web2/paginas/transparencia/2026/2026_GilMartinez.pdf|Casada|Gananciales|9082.94
 R s Cortes de Castilla-La Mancha=45185.14
 R s Indemnización de diputada=18757
 R i Intereses=117.28
@@ -190,7 +190,7 @@ C Cuentas bancarias=52477.64
 O Plan de pensiones=4500
 V 2011;Mercedes GLK (50 %)
 @angel-tomas-godoy-martinez
-#2026-07-23|0|https://www.cortesclm.es/web2/paginas/detalle_diputado.php?id=605&legislatura=11|Casado|Separación de bienes|17610.36
+#2026-07-23|0|https://www.cortesclm.es/web2/paginas/transparencia/2026/2026_GodoyMartinez.pdf|Casado|Separación de bienes|17610.36
 R s Cortes de Castilla-La Mancha=68181.94
 R s Indemnización de diputado=18757
 R s Consejo Social de la Universidad=407.94
@@ -215,7 +215,7 @@ O Plan de pensiones=33000
 V 2021;Mercedes C 200
 V 2025;Mercedes A 200
 @paloma-jimenez-gomez
-#2026-07-29|0|https://www.cortesclm.es/web2/paginas/detalle_diputado.php?id=606&legislatura=11|||7143.06
+#2026-07-29|0|https://www.cortesclm.es/web2/paginas/transparencia/2026/2026_JimenezGomez_Censurado.pdf|||7143.06
 R s Cortes de Castilla-La Mancha=45621.66
 R s Indemnización de diputada=18757
 I v;Cuenca:Saelices;2024;100;compra;;Vivienda de 160 m²
@@ -226,7 +226,7 @@ V 2024;Volvo XC40
 P Préstamo hipotecario de Globalcaja;;;72653.9
 P Préstamo personal de BBVA;;;9485.52
 @santiago-lucas-torres-lopez-casero
-#2026-07-01|0|https://www.cortesclm.es/web2/paginas/detalle_diputado.php?id=590&legislatura=11|Casado|Gananciales|20518.28
+#2026-07-01|0|https://www.cortesclm.es/web2/paginas/transparencia/2026/2026_LucasTorresLopezCasero.pdf|Casado|Gananciales|20518.28
 R s Cortes de Castilla-La Mancha=60737.21
 R s Indemnización de diputado=18757
 R o Alquileres de dos pisos y un local=4050
@@ -251,7 +251,7 @@ V 2000;Semirremolque
 V 1981;Tractor David Brown
 N Declara también un piso y un garaje en Campo de Criptana que ya ha vendido. Aquí no cuentan.
 @jose-antonio-martin-buro-manas
-#2026-07-02|0|https://www.cortesclm.es/web2/paginas/detalle_diputado.php?id=591&legislatura=11|Casado|Gananciales|5692.5
+#2026-07-02|0|https://www.cortesclm.es/web2/paginas/transparencia/2026/2026_MartinBuroMa%C3%B1as.pdf|Casado|Gananciales|5692.5
 R s Cortes de Castilla-La Mancha=45006.36
 R s Indemnización de diputado=18757
 R d Acciones=200.13
@@ -267,7 +267,7 @@ O Plan de pensiones=11161.04
 V 2010;Peugeot 308
 P Hipoteca de la vivienda familiar;;;118343
 @jose-luis-martinez-guijarro
-#2026-07-08|0|https://www.cortesclm.es/web2/paginas/detalle_diputado.php?id=576&legislatura=11|Casado|Gananciales|18824.51
+#2026-07-08|0|https://www.cortesclm.es/web2/paginas/transparencia/2026/2026_Mart%C3%ADnezGuijarro.pdf|Casado|Gananciales|18824.51
 R s Junta de Comunidades de Castilla-La Mancha=87556.7
 R s Indemnización de diputado=18757
 R d Acciones=817.6
@@ -289,7 +289,7 @@ V 2023;Seat Arona;8930
 V 2026;Moto Bultaco Lobito;900
 P Préstamo hipotecario de Bankinter;;;114668.62
 @maria-dolores-merino-chacon
-#2026-07-07|0|https://www.cortesclm.es/web2/paginas/detalle_diputado.php?id=592&legislatura=11|Casada|Gananciales|8426.04
+#2026-07-07|0|https://www.cortesclm.es/web2/paginas/transparencia/2026/2026_MerinoChacon.pdf|Casada|Gananciales|8426.04
 R s Cortes de Castilla-La Mancha=12877.44
 R s Indemnización de diputada=18757
 R o Prestaciones de la Seguridad Social y de una mutua=27947.77
@@ -311,7 +311,7 @@ A Sociedad agraria Los Pocillos=500
 O Plan de pensiones de Unicaja=43.23
 V 2008;Mercedes C 200 CDI
 @juan-antonio-moreno-moya
-#2026-07-02|0|https://www.cortesclm.es/web2/paginas/detalle_diputado.php?id=593&legislatura=11|Casado|Gananciales|13764.26
+#2026-07-02|0|https://www.cortesclm.es/web2/paginas/transparencia/2026/2026_MorenoMoya.pdf|Casado|Gananciales|13764.26
 R s Cortes de Castilla-La Mancha=52678.66
 R s Indemnización de diputado=18757
 R o Alquiler=675
@@ -319,7 +319,7 @@ I v;Albacete:Hellín;2013;50;compra;;Vivienda de 149 m²
 I g;Albacete:Hellín;2013;50;compra
 C Saldo en cuenta=58075
 @david-moreno-ramos
-#2026-07-30|0|https://www.cortesclm.es/web2/paginas/detalle_diputado.php?id=598&legislatura=11|Casado|Separación de bienes|16041.52
+#2026-07-30|0|https://www.cortesclm.es/web2/paginas/transparencia/2026/2026_MorenoRamos_Censurado.pdf|Casado|Separación de bienes|16041.52
 R s Cortes de Castilla-La Mancha=62211.24
 R s Indemnización de diputado=18757
 I v;;1995;16.66;donación;;Casa de 180 m²
@@ -334,7 +334,7 @@ A Mittos Contract, S.L.=5869.48
 V 1979;Citroën 2 CV;5000
 V 1999;BMW Z3;13000
 @josefa-navarrete-perez
-#2026-07-14|0|https://www.cortesclm.es/web2/paginas/detalle_diputado.php?id=603&legislatura=11|||11807.24
+#2026-07-14|0|https://www.cortesclm.es/web2/paginas/transparencia/2026/2026_NavarretePerez.pdf|||11807.24
 R s Cortes de Castilla-La Mancha=62211.24
 R s Indemnización de diputada=18757
 I v;Albacete:Barrax;2010;100;compra;;Vivienda de 149 m², ampliada en 2021
@@ -343,7 +343,7 @@ O Plan de pensiones de Unicaja=6526.01
 V 2014;Toyota Auris
 P Hipoteca de Unicaja;;;80512.79
 @francisco-javier-nunez-nunez
-#2026-07-14|0|https://www.cortesclm.es/web2/paginas/detalle_diputado.php?id=585&legislatura=11|||15029.74
+#2026-07-14|0|https://www.cortesclm.es/web2/paginas/transparencia/2026/2026_Nu%C3%B1ezNu%C3%B1ez.pdf|||15029.74
 R s Cortes de Castilla-La Mancha=62211.24
 R s Indemnización de diputado=18757
 I v;Guadalajara:Guadalajara;2025;100;compra;;Vivienda de 110 m²
@@ -353,7 +353,7 @@ O La mitad de varios cuadros=8000
 O Plan de ahorro de AXA=701.19
 P Préstamo hipotecario;;;158532
 @ignacio-manuel-redondo-alba
-#2026-07-10|0|https://www.cortesclm.es/web2/paginas/detalle_diputado.php?id=594&legislatura=11|Casado|Gananciales|7436.3
+#2026-07-10|0|https://www.cortesclm.es/web2/paginas/transparencia/2026/2026_RedondoAlba.pdf|Casado|Gananciales|7436.3
 R s Cortes de Castilla-La Mancha=41474.16
 R s Indemnización de diputado=18757
 I v;Guadalajara:Cabanillas del Campo;2006;50;;;Vivienda de 265 m²
@@ -366,7 +366,7 @@ V 2019;Mini
 P Préstamo hipotecario;;;145316.45
 P Otro préstamo;;;7143.75
 @maria-isabel-sanchez-cerro
-#2026-07-29|0|https://www.cortesclm.es/web2/paginas/detalle_diputado.php?id=583&legislatura=11|Casada|Gananciales|8400.92
+#2026-07-29|0|https://www.cortesclm.es/web2/paginas/transparencia/2026/2026_SanchezCerro_Censurado.pdf|Casada|Gananciales|8400.92
 R s Cortes de Castilla-La Mancha=45621.66
 R s Indemnización de diputada=18757
 R d Acciones=191.99
@@ -380,7 +380,7 @@ A Acciones de BBVA=1375
 O Plan de Nationale-Nederlanden=7100
 V ;Citroën C5;32000
 @antonio-sanchez-requena
-#2026-07-28|0|https://www.cortesclm.es/web2/paginas/detalle_diputado.php?id=614&legislatura=11|Casado|Gananciales|5620.7
+#2026-07-28|0|https://www.cortesclm.es/web2/paginas/transparencia/2026/2026_SanchezRequena.pdf|Casado|Gananciales|5620.7
 R s Cortes de Castilla-La Mancha=45621.66
 R s Indemnización de diputado=18757
 R i Intereses de ING=476.74
@@ -390,7 +390,7 @@ A Fondo de ING=8350.79
 V 2017;Seat León
 V 2023;Citroën C5 Aircross
 @ivan-sanchez-serrano
-#2026-07-10|0|https://www.cortesclm.es/web2/paginas/detalle_diputado.php?id=599&legislatura=11|Casado|Gananciales|15615.09
+#2026-07-10|0|https://www.cortesclm.es/web2/paginas/transparencia/2026/2026_SanchezSerrano.pdf|Casado|Gananciales|15615.09
 R s Cortes de Castilla-La Mancha=62211.24
 R s Indemnización de diputado=18757
 I v;Guadalajara:Alovera;2006;50;compra;;Vivienda unifamiliar de 280 m²
@@ -402,7 +402,7 @@ V 2014;Moto Suzuki GSX-R 600
 V 2025;Volkswagen Polo
 P Préstamo hipotecario;;;85000
 @santiago-serrano-godoy
-#2026-07-27|0|https://www.cortesclm.es/web2/paginas/detalle_diputado.php?id=595&legislatura=11|||
+#2026-07-27|0|https://www.cortesclm.es/web2/paginas/transparencia/2026/2026_SerranoGodoy.pdf|||
 R s Cortes de Castilla-La Mancha=42698.34
 R s Indemnización de diputado=18757
 R i Intereses de ING y BiG=1451.79
@@ -416,7 +416,7 @@ A Fondos cotizados=8160.62
 O Guitarra Paul Reed Smith=6098.8
 V 2013;Volkswagen Golf
 @alvaro-toconar-calleja
-#2026-07-28|0|https://www.cortesclm.es/web2/paginas/detalle_diputado.php?id=617&legislatura=11|||10506.86
+#2026-07-28|0|https://www.cortesclm.es/web2/paginas/transparencia/2026/2026_ToconarCalleja.pdf|||10506.86
 R s Junta de Comunidades de Castilla-La Mancha=17980.72
 R s Cortes de Castilla-La Mancha=32718.59
 R s Indemnización de diputado=13604.8

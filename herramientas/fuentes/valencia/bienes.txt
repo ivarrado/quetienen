@@ -1,4 +1,4 @@
-// Cortes Valencianas, XI legislatura. Leídas una a una las declaraciones del Boletín Oficial (2023-2026) y la declaración anual de rentas de cada diputado. Llevan al boletín sin número de página las que ponen referencias catastrales, matrículas, número de préstamo o datos de una escritura.
+// Cortes Valencianas, XI legislatura. Leídas una a una las declaraciones del Boletín Oficial (2023-2026) y la declaración anual de rentas de cada diputado. Cada una enlaza a su página del boletín.
 =Cortes Valencianas, XI legislatura|Comunidad Valenciana|https://www.cortsvalencianes.es|https://www.cortsvalencianes.es/es/composicion/diputados
 @ramon-abad-soler
 #2023-07-06|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00003000&idioma=es_ES#page=7|Casado|Gananciales|
@@ -68,7 +68,7 @@ N Es la declaración anual de rentas: solo da los ingresos y el IRPF. Los bienes
 #2026-09-06|0|https://www.cortsvalencianes.es/es/external-data/pdf/XI/a12fe3e998f2faeb61a08887c626c538|||22776.73
 * Las Cortes solo publican su declaración de rentas, que no dice lo que tiene. En 2025 ganó: 52.916,35 € de las Cortes Valencianas; 8.125,00 € de Ayuntamiento de Moncofa; 854,00 € de Consorcio Fem; 450,00 € de Consorcio de Aguas de Castellón; 190,38 € de dividendos; 14.799,16 € de alquileres; 10.859,37 € de venta de parte de unos naranjos en Xilxes.
 @monica-alvaro-cerezo
-#2023-07-04|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00003000&idioma=es_ES|Divorciada||
+#2023-07-04|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00003000&idioma=es_ES#page=31|Divorciada||
 I l;Castellón;;;;pleno dominio;;;81065.79
 I v;Castellón;;;;pleno dominio;;;84711.36
 I v;Castellón;;;;pleno dominio;;;77996.78
@@ -78,11 +78,11 @@ I g;Castellón;;;;pleno dominio;;;4960.17
 R i Rendimientos de valores=104.34
 P Préstamo familiar;;;73600
 P Financiación de un vehículo;;;8208.96
-#2025-09-09|1|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00197000&idioma=es_ES|Divorciada||
+#2025-09-09|1|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00197000&idioma=es_ES#page=72|Divorciada||
 =
 -P
 N Ya no pone ninguna deuda.
-#2026-01-21|1|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00197000&idioma=es_ES|Divorciada||
+#2026-01-21|1|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00197000&idioma=es_ES#page=77|Divorciada||
 =
 #2026-07-21|1|https://www.cortsvalencianes.es/es/external-data/pdf/XI/01d9f858b9b54660098060e7d6a90cb7|Divorciada||25082.6
 =
@@ -103,7 +103,7 @@ V ;Ford Kuga;18000
 A Fondo de ahorro para la jubilación=55978.15
 P Hipoteca de Cajamar;;;132361.79
 P Su mitad de una hipoteca de CaixaBank;;;14647
-#2023-07-26|1|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00040000&idioma=es_ES|||
+#2023-07-26|1|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00040000&idioma=es_ES#page=205|||
 =
 #2026-07-29|1|https://www.cortsvalencianes.es/es/external-data/pdf/XI/d163bb44951c4276030339689575058b|||31225.13
 =
@@ -469,7 +469,7 @@ R s Cortes Valencianas=61085.27
 R i Intereses=9.73
 N Es la declaración anual de rentas: solo da los ingresos y el IRPF. Los bienes son los de la última declaración.
 @eduardo-jorge-dolon-sanchez
-#2023-06-15|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00003000&idioma=es_ES|Casado|Gananciales|
+#2023-06-15|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00003000&idioma=es_ES#page=139|Casado|Gananciales|
 I o;Alicante;;50;;propiedad compartida;;;14118.61
 I o;Alicante;;50;;propiedad compartida;;;4706.20
 C Cuentas bancarias=40130.42
@@ -483,7 +483,7 @@ R s Cortes Valencianas y Ayuntamiento de Torrevieja=98104.31
 R i Intereses=51.88
 N Es la declaración anual de rentas: solo da los ingresos y el IRPF. Los bienes son los de la última declaración.
 @paula-virginia-espinosa-gimenez
-#2023-06-22|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00003000&idioma=es_ES|Soltera||
+#2023-06-22|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00003000&idioma=es_ES#page=153|Soltera||
 I v;Valencia;;50;donación;nuda propiedad;Declara solo el valor de su parte;;45106.80
 I v;Valencia;;100;donación;nuda propiedad;Declara solo el valor de su parte;;27780.10
 I o;Valencia;;50;donación;nuda propiedad;Declara solo el valor de su parte;;11096.62
@@ -1049,7 +1049,7 @@ R s Cortes Valencianas=55992.74
 R o Inmuebles=57.64
 N También declara 2.967,65 € de pérdidas en actividades económicas. Es la declaración anual de rentas: solo da los ingresos y el IRPF. Los bienes son los de la última declaración.
 @michel-montaner-berbel
-#2023-10-05|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00019000&idioma=es_ES|Divorciado||
+#2023-10-05|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00019000&idioma=es_ES#page=188|Divorciado||
 I v;Valencia;;100;;pleno dominio;;;62862
 I o;Valencia;;100;;pleno dominio;;;1182
 I o;Valencia;;100;;pleno dominio;;;675
@@ -1058,7 +1058,7 @@ V 2006;Vehículo, sin decir cuál;2400
 C Cuentas en Openbank e Ibercaja=453
 P Préstamo;;;49555
 P Préstamo;;;15391
-#2025-12-27|1|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00197000&idioma=es_ES|Divorciado||
+#2025-12-27|1|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00197000&idioma=es_ES#page=143|Divorciado||
 I v;Valencia:Xirivella;;100;;pleno dominio;;;62862
 I o;Valencia:Xirivella;;100;;pleno dominio;;;1182
 V 2025;Vehículo, sin decir cuál;35000
@@ -1150,7 +1150,7 @@ V 2017;Moto Suzuki V-Strom 650;6000
 P Hipoteca de CaixaBank;;;28380.40
 P Hipoteca de Bankinter;;;82494.61
 P Hipoteca de Bankinter, vivienda habitual;;;49781.63
-#2025-01-07|1|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00120000&idioma=es_ES|Casada|Gananciales|
+#2025-01-07|1|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00120000&idioma=es_ES#page=229|Casada|Gananciales|
 I v;Alicante;;50;;pleno dominio;;;80184.64
 I v;Alicante;;50;;pleno dominio;;;33702.01
 I v;Alicante;;50;;pleno dominio;;;24813.75

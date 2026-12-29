@@ -1,18 +1,18 @@
-// Asamblea de Ceuta, 2023-2027. Datos de los formularios (casi todos con campos de texto; siete, a mano). Van a la página oficial del registro y no al PDF: algunos llevan direcciones, referencias catastrales o números de cuenta.
+// Asamblea de Ceuta, 2023-2027. Datos de los formularios (casi todos con campos de texto; siete, a mano). Cada una enlaza a su PDF, salvo las que enseñan un domicilio o una cuenta bancaria, que van a la página oficial del registro.
 =Asamblea de Ceuta, 2023-2027|Asamblea de Ceuta||https://www.ceuta.es/ceuta/institucional/registro-de-intereses
 @juan-jesus-vivas-lara
-#2023-06-09|0|-|||
+#2023-06-09|0|https://www.ceuta.es/ceuta/images/documentos/Institucional/LeyTransparencia/2023-2027/ENTRADA-JUAN-JESUS-VIVAS-LARA.PDF|||
 R s Sueldo como presidente de Ceuta, en neto=85481.82
 I v+g;Ceuta:Ceuta;1987;42.5;;pleno dominio;Vivienda y plaza de garaje
 I v;Málaga:Fuengirola;2016;100
 C Dinero en cuentas=57835.9
 V 2005;Audi A3
-#2026-08-10|1|-|||
+#2026-08-10|1|https://www.ceuta.es/ceuta/images/documentos/Institucional/LeyTransparencia/2023-2027/MODIFICACION-JUAN-VIVAS-LARA.pdf|||
 =
 R o Venta de la tercera parte de una vivienda heredada en Ceuta=40000
 N Solo cambia esto. Lo demás sigue como en la declaración de 2023
 @alejandro-ramirez-hurtado
-#2023-06-09|0|-|||
+#2023-06-09|0|https://www.ceuta.es/ceuta/images/documentos/Institucional/LeyTransparencia/2023-2027/ENTRADA-ALEJANDRO-RAMIREZ-HURTADO.PDF|||
 R s Sueldo, en neto=51416.82
 R d Dividendos y fondos de inversión=74.31
 R d Ganancias por venta de acciones=5.8
@@ -29,12 +29,12 @@ P Préstamo para el garaje y el trastero;2022;22000;21080.54
 R s Sueldo, en neto=54730.17
 I v;Ceuta:Ceuta;2005;100;;pleno dominio;Piso
 C Dinero en cuentas=85000
-#2026-09-14|1|-|||
+#2026-09-14|1|https://www.ceuta.es/ceuta/images/documentos/Institucional/LeyTransparencia/2023-2027/MODIFICACION-KISSY-CHANDIRAMANI-RAMESH.pdf|||
 =
 I v;Ceuta:Ceuta;2026;65;;pleno dominio
 N Solo añade esta vivienda. Lo demás sigue como en la declaración de 2023
 @alberto-ramon-gaitan-rodriguez
-#2023-06-09|0|-|||
+#2023-06-09|0|https://www.ceuta.es/ceuta/images/documentos/Institucional/LeyTransparencia/2023-2027/ENTRADA-ALBERTO-RAMON-GAITAN-RODRIGUEZ.PDF|||
 R s Sueldo como consejero de Ceuta, en neto=49416.82
 I v;Ceuta:Ceuta;;25;;pleno dominio;Piso
 I v;Ceuta:Ceuta;2020;100;;pleno dominio;Piso
@@ -45,11 +45,11 @@ O Seguro de jubilación, que cobrará a los 65 años=
 V 2004;Mercedes Clase E
 P Hipoteca de la vivienda;2020;;181478.21
 @pilar-orozco-valverde
-#2023-06-09|0|-|||
+#2023-06-09|0|https://www.ceuta.es/ceuta/images/documentos/Institucional/LeyTransparencia/2023-2027/ENTRADA-PILAR-OROZCO-VALVERDE.PDF|||
 R s Rendimiento neto=24664.06
 C Dinero en cuentas=1118.75
 @rafael-martinez-penalver-mateos
-#2023-06-09|0|-|||
+#2023-06-09|0|https://www.ceuta.es/ceuta/images/documentos/Institucional/LeyTransparencia/2023-2027/ENTRADA-RAFAEL-MARTINEZ_PENALVER-MATEOS.PDF|||
 R s Sueldo=42000
 I v+g+t;Ceuta:Ceuta;2021;100;;pleno dominio
 C Dinero en cuentas=40000
@@ -58,13 +58,13 @@ A Fondos de inversión=9000
 V 2018;Moto Vespa 125
 P Préstamo hipotecario;2021;250000;234000
 @nabila-benzina-pavon
-#2023-06-09|0|-|||
+#2023-06-09|0|https://www.ceuta.es/ceuta/images/documentos/Institucional/LeyTransparencia/2023-2027/ENTRADA-NABILA-BENZINA-PAVON.PDF|||
 R s Sueldo=1504
 I v;Ceuta;2019;50;;pleno dominio;Solo pone la referencia del catastro
 C Dinero en cuentas=1500
 V 2021;Volkswagen Sharan
 @nicola-cecchi-bisoni
-#2023-06-09|0|-|||
+#2023-06-09|0|https://www.ceuta.es/ceuta/images/documentos/Institucional/LeyTransparencia/2023-2027/ENTRADA-NICOLA-CECCHI-BISSONI.PDF|||
 R s Sueldo=49022.16
 R i Capital mobiliario=11.3
 C Dinero en cuentas=30502.22
@@ -75,7 +75,7 @@ V 2021;Moto Honda Integra
 P Préstamo hipotecario;2016;155000;126919.4
 P Préstamo;2016;40000;6083.2
 @mina-mohamed-laarbi
-#2023-06-09|0|-|||
+#2023-06-09|0|https://www.ceuta.es/ceuta/images/documentos/Institucional/LeyTransparencia/2023-2027/ENTRADA-MINA-MOHAMED-LAARBI.PDF|||
 R s Sueldo como asesora del Gobierno de Ceuta=45430.44
 R o Alquiler de un local=7200
 I v;Ceuta;;100
@@ -86,14 +86,14 @@ P Préstamo;2020;8000;4687.29
 P Préstamo;2022;10000;9057.8
 P Préstamo;2021;26800;5212.41
 @melchor-leon-encomienda
-#2023-06-09|0|-|||
+#2023-06-09|0|https://www.ceuta.es/ceuta/images/documentos/Institucional/LeyTransparencia/2023-2027/ENTRADA-MELCHOR-LEON-ENCOMIENDA.PDF|||
 R s Rendimiento salarial=30166
 I v;Ceuta:Ceuta;2021;50
 C Dinero en cuentas=1000
 V 2019;Moto Peugeot Tweet
 P Préstamo para comprar la vivienda;2021;83702;78012
 @sebastian-guerrero-martin
-#2023-06-02|0|-|||
+#2023-06-02|0|https://www.ceuta.es/ceuta/images/documentos/Institucional/LeyTransparencia/2023-2027/ENTRADA-SEBASTIAN-GUERRERO-MARTIN.PDF|||
 R s Rendimiento salarial=25367
 I v;Ceuta:Ceuta;2021;50;;pleno dominio
 C Dinero en cuentas=118258
@@ -109,7 +109,7 @@ O Reloj Chopard=
 V 2018;Mercedes GLA 220
 P Hipoteca;2023;400000;394000
 @juan-sergio-redondo-pacheco
-#2023-06-14|0|-|||
+#2023-06-14|0|https://www.ceuta.es/ceuta/images/documentos/Institucional/LeyTransparencia/2023-2027/ENTRADA-JUAN-SERGIO-REDONDO-PACHECO.PDF|||
 R s Sueldo de un mes en el Ministerio de Justicia=3200
 R s Asistencia a los plenos, al mes=1360
 I v+g;Málaga:Estepona;2012;50;;pleno dominio
@@ -119,7 +119,7 @@ V 2016;Mercedes C220
 V 2006;Škoda Octavia
 P Hipoteca (50 %);2017;100000;70000
 @francisco-jose-ruiz-enriquez
-#2023-06-02|0|-|||
+#2023-06-02|0|https://www.ceuta.es/ceuta/images/documentos/Institucional/LeyTransparencia/2023-2027/ENTRADA-FRANCISCO-JOSE-RUIZ-ENRIQUEZ.PDF|||
 R s Dieta de diputado, al mes=1340
 R s Trienios de la Policía Nacional, al mes=300
 I v+g;Ceuta:Ceuta;2009;50;;pleno dominio;Piso y garaje
@@ -142,7 +142,7 @@ R s Indemnización por asistencias, al mes=1360.99
 I v;Ceuta:Ceuta;2014;100;;derecho de uso
 C Dinero en cuentas=40000
 @yolanda-merelo-palomares
-#2026-05-12|0|-|||
+#2026-05-12|0|https://www.ceuta.es/ceuta/images/documentos/Institucional/LeyTransparencia/2023-2027/ENTRADA-YOLANDA-MERELO-PALOMARES.pdf|||
 R o Pensión, al mes=2948.47
 I v;Ceuta;1996;100;;pleno dominio;Vivienda habitual
 I g;Ceuta;2003;100;;pleno dominio
@@ -152,36 +152,36 @@ A Seguros de ahorro ligados a fondos=36000
 V 2011;Mini Cooper Cabrio
 P Hipoteca de la vivienda habitual, que acaba en 2027;;;7520
 @carlos-francisco-verdejo-ferrer
-#2023-06-12|0|-|||
+#2023-06-12|0|https://www.ceuta.es/ceuta/images/documentos/Institucional/LeyTransparencia/2023-2027/ENTRADA-CARLOS-FRANCISCO-VERDEJO-FERRER.PDF|||
 R s Ministerio de Educación, al mes=2324
 R s Asistencia a sesiones de la Asamblea, al mes=1272
 I v;Ceuta:Ceuta;2021;100;;pleno dominio
 C Dinero en cuentas=3191.82
 V 2022;Seat Toledo
 @fatima-hamed-hossain
-#2023-06-08|0|-|||
+#2023-06-08|0|https://www.ceuta.es/ceuta/images/documentos/Institucional/LeyTransparencia/2023-2027/ENTRADA-FATIMA-HAMED-HOSSAIN.PDF|||
 R o Trabajo como abogada=10000
 R s Indemnización de la Ciudad Autónoma=21480
 I v;Ceuta:Ceuta;2001;50;;pleno dominio;Vivienda unifamiliar
 C Dinero en cuentas=25000
 A Plan de pensiones de la Mutualidad de la Abogacía=10000
 V 2006;Nissan Micra
-#2023-12-22|1|-|||
+#2023-12-22|1|https://www.ceuta.es/ceuta/images/documentos/Institucional/LeyTransparencia/2023-2027/MODIFICACION-FATIMA-HAMED-HOSSAIN.PDF|||
 =
 V 2023;Audi A1
 N Solo añade el Audi. Lo demás sigue igual
 @nadia-mohamed-abdel-lah
-#2023-06-08|0|-|||
+#2023-06-08|0|https://www.ceuta.es/ceuta/images/documentos/Institucional/LeyTransparencia/2023-2027/ENTRADA-NADIA-MOHAMED-ABDEL-LAH.PDF|||
 R s Sueldo de 2022=30660
 C Dinero en cuentas=2000
 @mohamed-mohamed-ali-duas
-#2023-06-09|0|-|||
+#2023-06-09|0|https://www.ceuta.es/ceuta/images/documentos/Institucional/LeyTransparencia/2023-2027/ENTRADA-MOHAMED-MOHAMED-ALI-DUAS.PDF|||
 I v;Ceuta:Ceuta;2021;50;;pleno dominio
 I v;Ceuta:Ceuta;2011;50;;pleno dominio
 V 2015;BMW 520d
 V 2020;Moto KTM 790 Adventure R
 @mohamed-mustafa-ahmed
-#2023-06-08|0|-|||
+#2023-06-08|0|https://www.ceuta.es/ceuta/images/documentos/Institucional/LeyTransparencia/2023-2027/ENTRADA-MOHAMED-MUSTAFA-AHMED.PDF|||
 R s Retribución como diputado=21589.44
 I v;Ceuta:Ceuta;2007;50;;pleno dominio;Vivienda familiar
 C Dinero en cuentas=9000
@@ -189,7 +189,7 @@ V 2016;Mitsubishi ASX
 V 2015;Moto Suzuki RV125
 P Préstamo hipotecario;2007;199900;82455.16
 @julia-alejandra-ferreras-guerra
-#2023-06-08|0|-|||
+#2023-06-08|0|https://www.ceuta.es/ceuta/images/documentos/Institucional/LeyTransparencia/2023-2027/ENTRADA-JULIA-ALEJANDRA-FERRERAS-GUERRA.PDF|||
 R s Psicóloga=12665.12
 R o Árbitro=862.58
 R d Fondo de inversión=293.73
@@ -201,7 +201,7 @@ A Plan de pensiones=246.86
 V 2005;Mercedes C220
 P Préstamo personal;2022;1500;1093
 @mohamed-navil-rahal-abdelkrim
-#2023-06-09|0|-|||
+#2023-06-09|0|https://www.ceuta.es/ceuta/images/documentos/Institucional/LeyTransparencia/2023-2027/ENTRADA-MOHAMED-NAVIL-RAHAL-ABDELKRIM.PDF|||
 R s Rendimiento del trabajo=21473.74
 I v;Ceuta:Ceuta;2021;100;;pleno dominio
 C Dinero en cuentas=4622.42
@@ -213,11 +213,11 @@ V 2007;Moto Honda Dylan
 V 2018;Moto Honda SH 125
 V 2014;Piaggio Porter
 @fidda-mustafa-hossain
-#2024-03-19|0|-|||
+#2024-03-19|0|https://www.ceuta.es/ceuta/images/documentos/Institucional/LeyTransparencia/2023-2027/ENTRADA-FIDDA-MUSTAFA-HOSSAIN.PDF|||
 R s Sueldo de un mes=1500
 V 2021;Citroën C4 Picasso
 @hikma-mohamed-mohamed
-#2023-06-09|0|-|||
+#2023-06-09|0|https://www.ceuta.es/ceuta/images/documentos/Institucional/LeyTransparencia/2023-2027/ENTRADA-HIKMA-MOHAMED-MOHAMED.PDF|||
 R s Sueldo de un mes=2083.96
 I v;Ceuta:Ceuta;2021;47.5;;derecho de uso
 O ~Seguro de vida=260000
