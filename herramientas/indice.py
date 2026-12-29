@@ -7,7 +7,7 @@ NUEVO={r['n'] for r in json.load(open(R+'/data/congreso-16.json'))} # del Congre
 for k,f in INST:
     for r in json.load(open(f'{R}/{f}')):
         if k=='congreso':
-            if r['n'] in NUEVO: continue
+            if r['n'] in NUEVO or r['id'] in('carmen-navarro-lacoba','rosa-quintana-carballo'): continue # estas dos repiten con el nombre completo
             r['fin']=0
         m=r.get('m') or {}; su=r.get('su') or {}
         if r.get('falta') and k not in SB: m={} # sin declaración: solo el sueldo

@@ -8,7 +8,7 @@ nz=lambda s:re.sub(r'\s+',' ',re.sub('[^a-z ]+',' ',unicodedata.normalize('NFD',
 F={i:(a,w,n) for i,a,w,n,_ in INST}
 J={k:json.load(open(f'{R}/data/{v[0]}.json')) for k,v in F.items()}; H={}; HT=f'{R}/herramientas/historial/'
 def pon(k,r,d): H.setdefault(f"{k}/{r['id']}",{'n':r['n'],'docs':[]})['docs'].append(d)
-IGUAL={'pere lluis huguet tous':'pedro luis huguet tous'} # la misma persona, con el nombre en catalán y en castellano
+IGUAL={'pere lluis huguet tous':'pedro luis huguet tous','maria carmen navarro lacoba':'carmen navarro lacoba','rosa maria quintana carballo':'rosa quintana carballo','maria mar blanco garrido':'maria del mar blanco garrido','maria mercedes cantalapiedra alvarez':'maria de las mercedes cantalapiedra alvarez','carlos fernando garcia adanero':'carlos garcia adanero','isabel belen iniesta egido':'isabel iniesta egido','ana maria martinez labella':'ana martinez labella'} # la misma persona, con el nombre escrito de otra forma
 P={}
 for k,L in J.items():
     for r in L: P.setdefault(IGUAL.get(nz(r['n']),nz(r['n'])),[]).append((k,r))

@@ -16337,6 +16337,3424 @@
 }
 }
 ],
+"congreso16/carlos-velazquez-romo": [
+{
+"f": "2023-06-14",
+"t": 0,
+"u": "https://www.toledo.es/wp-content/uploads/declarabienes/2023-junio/Corporaci%C3%B3n%20entrante/PP.%20Rgtro.%20Intereses.%20Bienes%20Patrimoniales.%20Carlos%20Vel%C3%A1zquez%20Romo.pdf",
+"oi": "local",
+"o": "Ayuntamiento de Toledo",
+"oc": "Ayto. Toledo",
+"ren": [],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Toledo",
+"y": 2007,
+"pc": 100.0,
+"h": "compra"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Toledo",
+"y": 2016,
+"pc": 50.0,
+"h": "compra"
+},
+{
+"t": {
+"local": 1
+},
+"p": "Toledo",
+"y": 2020,
+"pc": 25.0,
+"h": "compra"
+}
+],
+"val": [
+{
+"d": "Acciones en el mercado secundario",
+"v": 14000.0
+}
+],
+"otros": [
+{
+"d": "Plan de empleo (BBVA)",
+"v": 14600.0
+}
+],
+"veh": [],
+"pre": [
+{
+"d": "Préstamo hipotecario",
+"p": 69000.0
+}
+],
+"dep": {
+"d": "Varias cuentas",
+"v": 35000.0
+},
+"irpf": 6856.58
+},
+"m": {
+"dep": 35000.0,
+"inv": 28600.0,
+"deu": 69000.0,
+"inm": 3,
+"viv": 2,
+"veh": 0,
+"irpf": 6856.58
+}
+}
+],
+"congreso16/itziar-asenjo-dominguez": [
+{
+"f": "2023-06-14",
+"t": 2,
+"u": "https://www.guadalajara.es/recursos/doc/portal/2019/06/14/declaracion-de-bienes-itziar-asenjo-dominguez-2023-06.pdf",
+"oi": "local",
+"o": "Ayuntamiento de Guadalajara",
+"oc": "Ayto. Guadalajara",
+"ren": [
+{
+"k": "salario",
+"d": "Retribuciones de trabajo",
+"v": 41459.87
+},
+{
+"k": "otras",
+"d": "Pensiones, becas, subvenciones e indemnizaciones",
+"v": 1170.0
+},
+{
+"k": "otras",
+"d": "Actividad profesional",
+"v": 2110.58
+}
+],
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Guadalajara",
+"y": 2022,
+"pc": 50.0,
+"h": "compra"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Peugeot 5008",
+"y": 2016,
+"v": 20840.0
+},
+{
+"d": "Fiat 500",
+"y": 2019,
+"v": 9000.0
+}
+],
+"pre": [
+{
+"d": "Préstamo del Banco Santander",
+"p": 30000.0
+},
+{
+"d": "Hipoteca de CaixaBank",
+"p": 290000.0
+}
+],
+"dep": {
+"d": "Banco Santander",
+"v": 33000.0
+},
+"irpf": 3642.77
+},
+"m": {
+"dep": 33000.0,
+"inv": null,
+"deu": 320000.0,
+"inm": 1,
+"viv": 1,
+"veh": 2,
+"irpf": 3642.77
+}
+}
+],
+"congreso16/mariola-aranda-garcia": [
+{
+"f": "2023-06-12",
+"t": 0,
+"u": "https://www.ciudaddelinares.es/transparencia",
+"oi": "local",
+"o": "Ayuntamiento de Linares",
+"oc": "Ayto. Linares",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Jaén",
+"l": "Linares",
+"y": 2003,
+"pc": 33.33,
+"q": "Valor de compra en escritura",
+"vc": 13219.48
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Renault Clio",
+"y": 2006
+}
+],
+"pre": [],
+"dep": {
+"d": "Cuenta corriente",
+"v": 49788.12
+},
+"irpf": null
+},
+"m": {
+"dep": 49788.12,
+"inv": null,
+"deu": null,
+"inm": 1,
+"viv": 1,
+"veh": 1,
+"irpf": null
+}
+}
+],
+"senado/leopoldo-jeronimo-sierra-gallardo": [
+{
+"f": "2022-08-31",
+"t": 1,
+"u": "https://www.daimiel.es/sites/default/files/2025-12/Declaraci%C3%B3n%20de%20Bienes%20LEOPOLDO%20JERONIMO%20SIERRA%20GALLARDO_0.pdf",
+"oi": "local",
+"o": "Ayuntamiento de Daimiel",
+"oc": "Ayto. Daimiel",
+"ren": [
+{
+"k": "salario",
+"d": "Ayuntamiento de Daimiel y Diputación de Ciudad Real",
+"v": 68323.69
+},
+{
+"k": "dividendos",
+"d": "Fondos de inversión",
+"v": 10000.0
+}
+],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Ciudad Real",
+"y": 1994,
+"pc": 50.0
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Ciudad Real",
+"y": 2010,
+"pc": 50.0
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Ciudad Real",
+"y": 2019,
+"pc": 100.0
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Ciudad Real",
+"y": 1997,
+"pc": 50.0
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Ciudad Real",
+"y": 2019,
+"pc": 100.0
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Motocicleta",
+"y": 2000
+},
+{
+"d": "Peugeot 607",
+"y": 2007
+},
+{
+"d": "Peugeot 2008",
+"y": 2013
+}
+],
+"pre": [
+{
+"d": "Hipoteca del Banco Santander (tiene el 50 %)",
+"y": 2010,
+"c": 152483.0,
+"p": 79869.85
+}
+],
+"dep": {
+"d": "Libreta de ahorro, cuenta corriente y fondo de inversión",
+"v": 28500.0
+},
+"irpf": null
+},
+"m": {
+"dep": 28500.0,
+"inv": null,
+"deu": 79869.85,
+"inm": 5,
+"viv": 3,
+"veh": 3,
+"irpf": null
+}
+},
+{
+"f": "2023-06-14",
+"t": 0,
+"u": "https://www.daimiel.es/es/transparencia-declaraciones-de-bienes-anuales",
+"oi": "local",
+"o": "Ayuntamiento de Daimiel",
+"oc": "Ayto. Daimiel",
+"ren": [
+{
+"k": "salario",
+"d": "Diputación de Ciudad Real y Ayuntamiento de Daimiel",
+"v": 76626.0
+}
+],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Ciudad Real",
+"l": "Daimiel",
+"y": 1994,
+"pc": 50.0,
+"vc": 38762.76
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Ciudad Real",
+"l": "Daimiel",
+"y": 2010,
+"pc": 50.0,
+"vc": 78012.3
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Ciudad Real",
+"l": "Daimiel",
+"y": 2019,
+"pc": 100.0,
+"vc": 26940.66
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Ciudad Real",
+"l": "Daimiel",
+"y": 1997,
+"pc": 50.0,
+"vc": 10472.9
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Ciudad Real",
+"l": "Daimiel",
+"y": 2019,
+"pc": 100.0,
+"vc": 1905.06
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Motocicleta",
+"y": 2000
+},
+{
+"d": "Peugeot 607",
+"y": 2007
+},
+{
+"d": "Peugeot 208",
+"y": 2013
+}
+],
+"pre": [],
+"dep": {
+"d": "Libreta de ahorro, cuenta corriente y fondo de inversión",
+"v": 48700.0
+},
+"irpf": null
+},
+"nt": "Dejó en blanco el apartado de deudas. En agosto de 2022 declaraba una hipoteca con 79.869,85 € por pagar.",
+"m": {
+"dep": 48700.0,
+"inv": null,
+"deu": null,
+"inm": 5,
+"viv": 3,
+"veh": 3,
+"irpf": null
+}
+}
+],
+"senado/maria-hernandez-benitez": [
+{
+"f": "2024-02-02",
+"t": 1,
+"u": "https://transparencia.lorca.es/Declaracion-de-bienes-de-la-Corporacion-Municipal/2023/22.-%20maria%20hernandez%20benitez.pdf",
+"oi": "local",
+"o": "Ayuntamiento de Lorca",
+"oc": "Ayto. Lorca",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1,
+"garaje": 1
+},
+"p": "Murcia",
+"l": "Lorca",
+"pc": 50.0
+},
+{
+"t": {
+"vivienda": 1,
+"garaje": 1
+},
+"p": "Murcia",
+"pc": 100.0,
+"h": "herencia",
+"d": "nuda propiedad"
+},
+{
+"t": {
+"terreno": 1
+},
+"p": "Murcia",
+"l": "Lorca",
+"pc": 100.0,
+"h": "herencia",
+"q": "Terreno rústico",
+"s": "r"
+},
+{
+"t": {
+"terreno": 1
+},
+"p": "Murcia",
+"l": "Lorca",
+"pc": 100.0,
+"h": "herencia",
+"q": "Terreno rústico",
+"s": "r"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "BMW"
+},
+{
+"d": "Moto BMW"
+},
+{
+"d": "Tractor histórico John Deere 1030",
+"y": 1975
+},
+{
+"d": "Moto histórica Montesa Impala Comando",
+"y": 1964
+}
+],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"nt": "Declara una cuenta corriente, pero no pone cuánto dinero tiene.",
+"m": {
+"dep": null,
+"inv": null,
+"deu": null,
+"inm": 6,
+"viv": 2,
+"veh": 4,
+"irpf": null
+}
+},
+{
+"f": "2025-02-03",
+"t": 1,
+"u": "https://transparencia.lorca.es/Declaracion-de-bienes-de-la-Corporacion-Municipal/2025/attachments/31.%20MARIA%20HERNANDEZ%20BENITEZ.%203.2.2025.pdf",
+"oi": "local",
+"o": "Ayuntamiento de Lorca",
+"oc": "Ayto. Lorca",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1,
+"garaje": 1
+},
+"p": "Murcia",
+"l": "Lorca",
+"pc": 50.0
+},
+{
+"t": {
+"vivienda": 1,
+"garaje": 1
+},
+"p": "Murcia",
+"pc": 100.0,
+"h": "herencia",
+"d": "nuda propiedad"
+},
+{
+"t": {
+"terreno": 1
+},
+"p": "Murcia",
+"l": "Lorca",
+"pc": 100.0,
+"h": "herencia",
+"q": "Terreno rústico",
+"s": "r"
+},
+{
+"t": {
+"terreno": 1
+},
+"p": "Murcia",
+"l": "Lorca",
+"pc": 100.0,
+"h": "herencia",
+"q": "Terreno rústico",
+"s": "r"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "BMW"
+},
+{
+"d": "Moto BMW"
+},
+{
+"d": "Tractor histórico John Deere 1030",
+"y": 1975
+},
+{
+"d": "Moto histórica Montesa Impala Comando",
+"y": 1964
+}
+],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"nt": "Declara una cuenta corriente, pero no pone cuánto dinero tiene.",
+"m": {
+"dep": null,
+"inv": null,
+"deu": null,
+"inm": 6,
+"viv": 2,
+"veh": 4,
+"irpf": null
+}
+}
+],
+"senado/marta-labrador-gutierrez": [
+{
+"f": "2020-07-22",
+"t": 1,
+"u": "https://santamartadetormes.sedelectronica.es/preview-document/b3336195-357b-454b-ad82-eb7edd123f30",
+"oi": "local",
+"o": "Ayuntamiento de Santa Marta de Tormes",
+"oc": "Ayto. Santa Marta",
+"ren": [],
+"no": "Dice que nada ha cambiado desde la de junio de 2019, que no está publicada"
+},
+{
+"f": "2021-07-08",
+"t": 1,
+"u": "https://santamartadetormes.sedelectronica.es/preview-document/b0c5ae97-8827-4de5-bf06-6dd0597bd891",
+"oi": "local",
+"o": "Ayuntamiento de Santa Marta de Tormes",
+"oc": "Ayto. Santa Marta",
+"ren": [],
+"no": "Dice que nada ha cambiado desde la anterior"
+},
+{
+"f": "2022-06-27",
+"t": 1,
+"u": "https://santamartadetormes.sedelectronica.es/preview-document/82ac360e-8b9d-484f-a093-4c10144aa97f",
+"oi": "local",
+"o": "Ayuntamiento de Santa Marta de Tormes",
+"oc": "Ayto. Santa Marta",
+"ren": [],
+"no": "Dice que nada ha cambiado desde la anterior"
+},
+{
+"f": "2023-05-29",
+"t": 2,
+"u": "https://santamartadetormes.sedelectronica.es/preview-document/f581886f-6c8b-4e5b-af1f-39667e702245",
+"oi": "local",
+"o": "Ayuntamiento de Santa Marta de Tormes",
+"oc": "Ayto. Santa Marta",
+"ren": [],
+"no": "Dice que nada ha cambiado desde la anterior"
+},
+{
+"f": "2023-06-12",
+"t": 0,
+"u": "https://santamartadetormes.sedelectronica.es/preview-document/f8141ae6-bba7-4a3a-bb05-8ab729acb619",
+"oi": "local",
+"o": "Ayuntamiento de Santa Marta de Tormes",
+"oc": "Ayto. Santa Marta",
+"ren": [],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "BMW Serie 1",
+"y": 2010
+}
+],
+"pre": [],
+"dep": {
+"d": "Cuenta corriente",
+"v": 1246.0
+},
+"irpf": null
+},
+"m": {
+"dep": 1246.0,
+"inv": null,
+"deu": null,
+"inm": 0,
+"viv": 0,
+"veh": 1,
+"irpf": null
+}
+},
+{
+"f": "2024-11-04",
+"t": 1,
+"u": "https://santamartadetormes.sedelectronica.es/preview-document/03047b49-90a8-4c69-b8e8-8710b4abba6d",
+"oi": "local",
+"o": "Ayuntamiento de Santa Marta de Tormes",
+"oc": "Ayto. Santa Marta",
+"ren": [],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "BMW Serie 1",
+"y": 2010
+}
+],
+"pre": [],
+"dep": {
+"d": "Cuenta corriente",
+"v": 1246.0
+},
+"irpf": null
+},
+"m": {
+"dep": 1246.0,
+"inv": null,
+"deu": null,
+"inm": 0,
+"viv": 0,
+"veh": 1,
+"irpf": null
+}
+},
+{
+"f": "2025-06-26",
+"t": 1,
+"u": "https://santamartadetormes.sedelectronica.es/preview-document/55eda4c8-2157-4415-84f7-63a86121637c",
+"oi": "local",
+"o": "Ayuntamiento de Santa Marta de Tormes",
+"oc": "Ayto. Santa Marta",
+"ren": [],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "BMW Serie 1",
+"y": 2010
+}
+],
+"pre": [],
+"dep": {
+"d": "Cuenta corriente",
+"v": 1246.0
+},
+"irpf": null
+},
+"m": {
+"dep": 1246.0,
+"inv": null,
+"deu": null,
+"inm": 0,
+"viv": 0,
+"veh": 1,
+"irpf": null
+}
+}
+],
+"congreso16/pepe-bernal-gutierrez": [
+{
+"f": "2023-06-15",
+"t": 0,
+"u": "https://marbella.sedelectronica.es/preview-document/14c52620-8939-416d-908f-76665d417017",
+"oi": "local",
+"o": "Ayuntamiento de Marbella",
+"oc": "Ayto. Marbella",
+"ren": [],
+"s": {
+"inm": [],
+"val": [],
+"otros": [
+{
+"d": "Seguro del Banco Santander",
+"v": 10510.0,
+"n": "seguro"
+},
+{
+"d": "Planes de pensiones en Santander (6.665 €) e ING (1.888 €)",
+"v": 8553.0
+}
+],
+"veh": [
+{
+"d": "Fiat 500C",
+"y": 2011
+}
+],
+"pre": [],
+"dep": {
+"d": "Cuentas corrientes en Santander (159.184 €) e ING (18.482 €)",
+"v": 177666.0
+},
+"irpf": null
+},
+"m": {
+"dep": 177666.0,
+"inv": 8553.0,
+"deu": null,
+"inm": 0,
+"viv": 0,
+"veh": 1,
+"irpf": null
+}
+},
+{
+"f": "2019-06-17",
+"t": 0,
+"u": "https://marbella.sedelectronica.es/preview-document/d8d39343-6bb9-41dc-ad87-50fc941f6ffc",
+"oi": "local",
+"o": "Ayuntamiento de Marbella",
+"oc": "Ayto. Marbella",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Málaga",
+"l": "Marbella",
+"y": 2016
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Planes de pensiones en Santander e ING"
+}
+],
+"veh": [
+{
+"d": "Fiat 500C",
+"y": 2011
+}
+],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"nt": "Declara cuentas en Santander e ING, pero el Ayuntamiento tapó las cifras.",
+"m": {
+"dep": null,
+"inv": null,
+"deu": null,
+"inm": 1,
+"viv": 1,
+"veh": 1,
+"irpf": null
+}
+},
+{
+"f": "2023-06-17",
+"t": 2,
+"u": "https://marbella.sedelectronica.es/preview-document/621cd23d-aad2-4ae9-842b-1bd77a70441d",
+"oi": "local",
+"o": "Ayuntamiento de Marbella",
+"oc": "Ayto. Marbella",
+"ren": [],
+"no": "Es la de cese del mandato anterior. Declara lo mismo, con las cifras tapadas"
+}
+],
+"congreso16/teodoro-claret-sosa-monzon": [
+{
+"f": "2020-04-16",
+"ft": "Mandato 2019-2023, publicada en 2020",
+"t": 0,
+"u": "https://galdar.sedelectronica.es/preview-document/17e63bd1-99d1-4524-8a7e-2fcd3f08784a",
+"oi": "local",
+"o": "Ayuntamiento de Gáldar",
+"oc": "Ayto. Gáldar",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Las Palmas",
+"l": "Gáldar",
+"y": 2006,
+"pc": 100.0
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Las Palmas",
+"l": "San Bartolomé de Tirajana",
+"y": 2016,
+"pc": 100.0
+},
+{
+"t": {
+"terreno": 1
+},
+"p": "Las Palmas",
+"l": "Gáldar",
+"y": 1999,
+"pc": 12.5,
+"h": "herencia",
+"q": "Solar urbano"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Las Palmas",
+"l": "Gáldar",
+"y": 2017,
+"pc": 12.5,
+"h": "herencia"
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Plan de pensiones",
+"v": 1500.0
+}
+],
+"veh": [
+{
+"d": "Daihatsu Terios",
+"y": 2000
+},
+{
+"d": "BMW 320i Cabrio",
+"y": 2007
+}
+],
+"pre": [],
+"dep": {
+"d": "Cuentas de ahorro",
+"v": 20000.0
+},
+"irpf": null
+},
+"m": {
+"dep": 20000.0,
+"inv": 1500.0,
+"deu": null,
+"inm": 4,
+"viv": 3,
+"veh": 2,
+"irpf": null
+}
+}
+],
+"senado/jose-lopez-carrizo": [
+{
+"f": "2023-06-09",
+"t": 0,
+"u": "https://tarancon.sedelectronica.es/preview-document/200e7c13-7490-4a81-836a-c7dd5763f7e9",
+"oi": "local",
+"o": "Ayuntamiento de Tarancón",
+"oc": "Ayto. Tarancón",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"otro": 1
+},
+"p": "Cuenca",
+"l": "Tarancón",
+"y": 1989,
+"pc": 50.0,
+"h": "compra",
+"q": "Pone «urbana», sin decir qué es",
+"vc": 67256.94
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Ford Focus",
+"y": 2013
+},
+{
+"d": "Mercedes A 180",
+"y": 2019
+}
+],
+"pre": [
+{
+"d": "Préstamo de Globalcaja",
+"y": 2019,
+"c": 20000.0,
+"p": 6400.0
+}
+],
+"dep": {
+"d": "Cuenta corriente",
+"v": 2000.0
+},
+"irpf": null
+},
+"m": {
+"dep": 2000.0,
+"inv": null,
+"deu": 6400.0,
+"inm": 1,
+"viv": 0,
+"veh": 2,
+"irpf": null
+}
+}
+],
+"congreso16/ainoa-caravaca-collados": [
+{
+"f": "2023-06-16",
+"t": 0,
+"u": "https://cazorla.sedelectronica.es/transparency",
+"oi": "local",
+"o": "Ayuntamiento de Cazorla",
+"oc": "Ayto. Cazorla",
+"ren": [],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Peugeot 208",
+"y": 2021
+}
+],
+"pre": [
+{
+"d": "Préstamo de Caja Rural de Jaén",
+"y": 2021,
+"c": 12500.0,
+"p": 9101.09
+}
+],
+"dep": {
+"d": "Cuenta de ahorro",
+"v": 5000.0
+},
+"irpf": null
+},
+"m": {
+"dep": 5000.0,
+"inv": null,
+"deu": 9101.09,
+"inm": 0,
+"viv": 0,
+"veh": 1,
+"irpf": null
+}
+}
+],
+"congreso16/maria-francisca-caracuel-garcia": [
+{
+"f": "2019-06-12",
+"t": 0,
+"u": "https://marbella.sedelectronica.es/preview-document/a918666a-102b-4cb2-900b-f5c6ad81697e",
+"oi": "local",
+"o": "Ayuntamiento de Marbella",
+"oc": "Ayto. Marbella",
+"ren": [
+{
+"k": "salario",
+"d": "Diputación de Málaga",
+"v": 58758.0
+},
+{
+"k": "salario",
+"d": "Ayuntamiento de Marbella",
+"v": 14400.0
+},
+{
+"k": "salario",
+"d": "Fundación Cueva de Nerja",
+"v": 504.1
+}
+],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Málaga",
+"l": "Marbella",
+"y": 1999
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Málaga",
+"l": "Marbella",
+"y": 2002
+},
+{
+"t": {
+"terreno": 1
+},
+"p": "Málaga",
+"l": "Mollina",
+"y": 2008,
+"q": "Parcela rústica",
+"s": "r"
+}
+],
+"val": [
+{
+"d": "100 % de Escobar de Gestiones 1997 SL"
+}
+],
+"otros": [
+{
+"d": "Plan de pensiones del Banco Sabadell"
+},
+{
+"d": "Plan de pensiones de la Mutualidad de la Abogacía"
+}
+],
+"veh": [
+{
+"d": "Mercedes Clase A"
+}
+],
+"pre": [
+{
+"d": "Hipoteca del Banco Sabadell",
+"y": 2011,
+"p": null
+}
+],
+"dep": null,
+"irpf": null
+},
+"nt": "No pone cuánto tiene en cuentas ni cuánto valen sus planes de pensiones y su sociedad. Lo que falta por pagar de la hipoteca está tapado.",
+"m": {
+"dep": null,
+"inv": null,
+"deu": null,
+"inm": 3,
+"viv": 1,
+"veh": 1,
+"irpf": null
+}
+}
+],
+"congreso16/maria-jesus-merino-poyo": [
+{
+"f": "2019-06-11",
+"t": 0,
+"u": "https://siguenza.sedelectronica.es/preview-document/a6b7491e-2e0b-4ee9-b214-9e4d4674c615",
+"oi": "local",
+"o": "Ayuntamiento de Sigüenza",
+"oc": "Ayto. Sigüenza",
+"ren": [],
+"s": {
+"inm": [],
+"val": [],
+"otros": [
+{
+"d": "Seguros y planes de pensiones en Ibercaja",
+"v": 30000.0
+}
+],
+"veh": [
+{
+"d": "Audi A3",
+"y": 2008
+}
+],
+"pre": [
+{
+"d": "Préstamo de CaixaBank",
+"y": 2018,
+"c": 18000.0,
+"p": 15000.0
+}
+],
+"dep": {
+"d": "Ahorro en el Banco Santander",
+"v": 25000.0
+},
+"irpf": null
+},
+"m": {
+"dep": 25000.0,
+"inv": 30000.0,
+"deu": 15000.0,
+"inm": 0,
+"viv": 0,
+"veh": 1,
+"irpf": null
+}
+},
+{
+"f": "2023-06-14",
+"t": 0,
+"u": "https://siguenza.sedelectronica.es/preview-document/e6788bca-8600-4d30-bf50-8a6a6f923567",
+"oi": "local",
+"o": "Ayuntamiento de Sigüenza",
+"oc": "Ayto. Sigüenza",
+"ren": [
+{
+"k": "salario",
+"d": "Diputada en las Cortes de Castilla-La Mancha",
+"v": 39598.65
+},
+{
+"k": "dividendos",
+"d": "Banco Santander",
+"v": 0.15
+},
+{
+"k": "intereses",
+"d": "Ibercaja Vida y Santander Seguros",
+"v": 1418.09
+}
+],
+"civ": "Casado",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"local": 1
+},
+"p": "Guadalajara",
+"l": "Sigüenza",
+"y": 2021,
+"pc": 100.0,
+"h": "compra"
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Fondos de inversión en Ibercaja",
+"v": 77612.85
+}
+],
+"veh": [
+{
+"d": "Audi A3",
+"y": 2018,
+"v": 2500.0
+}
+],
+"pre": [],
+"dep": {
+"d": "Banco Santander e Ibercaja",
+"v": 44831.2
+},
+"irpf": 8038.32
+},
+"m": {
+"dep": 44831.2,
+"inv": 77612.85,
+"deu": null,
+"inm": 1,
+"viv": 0,
+"veh": 1,
+"irpf": 8038.32
+}
+},
+{
+"f": "2023-06-14",
+"t": 2,
+"u": "https://siguenza.sedelectronica.es/preview-document/8f5d0eb4-dca6-4fc0-ae14-c754b7f096f7",
+"oi": "local",
+"o": "Ayuntamiento de Sigüenza",
+"oc": "Ayto. Sigüenza",
+"ren": [
+{
+"k": "salario",
+"d": "Diputada en las Cortes de Castilla-La Mancha",
+"v": 39598.65
+},
+{
+"k": "dividendos",
+"d": "Banco Santander",
+"v": 0.15
+},
+{
+"k": "intereses",
+"d": "Ibercaja Vida y Santander Seguros",
+"v": 1418.09
+}
+],
+"civ": "Casado",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"local": 1
+},
+"p": "Guadalajara",
+"l": "Sigüenza",
+"y": 2021,
+"pc": 100.0,
+"h": "compra"
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Fondos de inversión en Ibercaja",
+"v": 77612.85
+}
+],
+"veh": [
+{
+"d": "Audi A3",
+"y": 2018,
+"v": 2500.0
+}
+],
+"pre": [],
+"dep": {
+"d": "Banco Santander e Ibercaja",
+"v": 44831.2
+},
+"irpf": 8038.32
+},
+"m": {
+"dep": 44831.2,
+"inv": 77612.85,
+"deu": null,
+"inm": 1,
+"viv": 0,
+"veh": 1,
+"irpf": 8038.32
+}
+}
+],
+"congreso16/pilar-gay-bodalo": [
+{
+"f": "2023-06-16",
+"ft": "Al acabar el mandato 2019-2023",
+"t": 2,
+"u": "https://guardamardelsegura.sedelectronica.es/preview-document/60d2b748-7d64-490f-954d-98233fc44ef1",
+"oi": "local",
+"o": "Ayuntamiento de Guardamar del Segura",
+"oc": "Ayto. Guardamar",
+"ren": [],
+"sum": [
+17927.0,
+27700.0,
+0.0
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 0.0,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
+},
+{
+"f": "2023-06-17",
+"ft": "Al empezar el mandato 2023-2027",
+"t": 0,
+"u": "https://guardamardelsegura.sedelectronica.es/preview-document/4f749ad6-bca7-45fc-97d0-2bd89d1fd7bc",
+"oi": "local",
+"o": "Ayuntamiento de Guardamar del Segura",
+"oc": "Ayto. Guardamar",
+"ren": [],
+"sum": [
+17927.0,
+27700.0,
+0.0
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 0.0,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
+},
+{
+"f": "2024-06-15",
+"ft": "Anual de 2024, dice que nada ha cambiado",
+"t": 1,
+"u": "https://guardamardelsegura.sedelectronica.es/preview-document/aab8a2c5-4ec5-488b-8289-11db99dfd7f6",
+"oi": "local",
+"o": "Ayuntamiento de Guardamar del Segura",
+"oc": "Ayto. Guardamar",
+"ren": [],
+"sum": [
+17927.0,
+27700.0,
+0.0
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 0.0,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
+},
+{
+"f": "2025-06-15",
+"ft": "Anual de 2025, dice que nada ha cambiado",
+"t": 1,
+"u": "https://guardamardelsegura.sedelectronica.es/preview-document/86556e08-ba1c-42a2-8817-35a9b8f2875a",
+"oi": "local",
+"o": "Ayuntamiento de Guardamar del Segura",
+"oc": "Ayto. Guardamar",
+"ren": [],
+"sum": [
+17927.0,
+27700.0,
+0.0
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 0.0,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
+},
+{
+"f": "2026-06-15",
+"ft": "Anual de 2026, dice que nada ha cambiado",
+"t": 1,
+"u": "https://guardamardelsegura.sedelectronica.es/preview-document/d785b9a9-7305-487d-b41c-e7027ad74236",
+"oi": "local",
+"o": "Ayuntamiento de Guardamar del Segura",
+"oc": "Ayto. Guardamar",
+"ren": [],
+"sum": [
+17927.0,
+27700.0,
+0.0
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 0.0,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
+}
+],
+"valencia/wenceslao-alos-valls": [
+{
+"f": "2015-09-07",
+"t": 0,
+"u": "https://moncofa.sedelectronica.es/preview-document/e5e3d4a4-68d0-4948-8f50-5c21e1fafe8e",
+"oi": "local",
+"o": "Ayuntamiento de Moncofa",
+"oc": "Ayto. Moncofa",
+"ren": [],
+"sum": [
+748854.0,
+40000.0,
+240000.0
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 240000.0,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
+},
+{
+"f": "2018-04-05",
+"t": 1,
+"u": "https://moncofa.sedelectronica.es/preview-document/b25ee362-6bfe-4e89-bd41-76db9e350982",
+"oi": "local",
+"o": "Ayuntamiento de Moncofa",
+"oc": "Ayto. Moncofa",
+"ren": [],
+"sum": [
+729962.0,
+50000.0,
+230000.0
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 230000.0,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
+},
+{
+"f": "2019-07-04",
+"t": 0,
+"u": "https://moncofa.sedelectronica.es/preview-document/dbd79238-7cdf-435e-bccc-9c0f7a683b39",
+"oi": "local",
+"o": "Ayuntamiento de Moncofa",
+"oc": "Ayto. Moncofa",
+"ren": [],
+"sum": [
+709962.0,
+39000.0,
+220000.0
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 220000.0,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
+},
+{
+"f": "2020-05-11",
+"t": 1,
+"u": "https://moncofa.sedelectronica.es/preview-document/f2059521-af8d-447b-b7be-3081e7095d17",
+"oi": "local",
+"o": "Ayuntamiento de Moncofa",
+"oc": "Ayto. Moncofa",
+"ren": [],
+"sum": [
+579604.44,
+61300.0,
+175000.0
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 175000.0,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
+},
+{
+"f": "2021-03-10",
+"t": 1,
+"u": "https://moncofa.sedelectronica.es/preview-document/a7709e25-9880-44c5-8eda-14ea71c257a7",
+"oi": "local",
+"o": "Ayuntamiento de Moncofa",
+"oc": "Ayto. Moncofa",
+"ren": [],
+"sum": [
+579604.44,
+41300.0,
+167000.0
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 167000.0,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
+},
+{
+"f": "2023-07-15",
+"ft": "Al empezar el mandato 2023-2027",
+"t": 0,
+"u": "https://moncofa.sedelectronica.es/preview-document/ea196b02-b621-4aff-96fd-423077930cf4",
+"oi": "local",
+"o": "Ayuntamiento de Moncofa",
+"oc": "Ayto. Moncofa",
+"ren": [],
+"sum": [
+743334.72,
+52500.0,
+153000.0
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 153000.0,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
+},
+{
+"f": "2024-07-15",
+"ft": "Anual de 2024",
+"t": 1,
+"u": "https://moncofa.sedelectronica.es/preview-document/87e5bbf3-8929-4f6d-9fa4-80a6be901b22",
+"oi": "local",
+"o": "Ayuntamiento de Moncofa",
+"oc": "Ayto. Moncofa",
+"ren": [],
+"sum": [
+845872.36,
+34000.0,
+148921.05
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 148921.05,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
+}
+],
+"congreso16/maria-gomez-garcia": [
+{
+"f": "2019-06-15",
+"ft": "Junio de 2019",
+"t": 0,
+"u": "https://almoradi.sedelectronica.es/preview-document/b96aaa20-3741-4740-ba1e-2ec763468ce5",
+"oi": "local",
+"o": "Ayuntamiento de Almoradí",
+"oc": "Ayto. Almoradí",
+"ren": [],
+"sum": [
+270909.0,
+46173.08,
+57137.94
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 57137.94,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
+}
+],
+"senado/encarnacion-bienvenida-castro-cano": [
+{
+"f": "2023-06-16",
+"t": 0,
+"u": "https://frailes.sedelectronica.es/transparency",
+"oi": "local",
+"o": "Ayuntamiento de Frailes",
+"oc": "Ayto. Frailes",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"otro": 1
+},
+"p": "Granada",
+"l": "Atarfe",
+"y": 2010,
+"q": "Bien urbano, sin decir qué es"
+}
+],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"nt": "Declara dos cuentas, una corriente y otra de ahorro, pero el formulario no pide cuánto dinero tiene en ellas.",
+"m": {
+"dep": null,
+"inv": null,
+"deu": null,
+"inm": 1,
+"viv": 0,
+"veh": 0,
+"irpf": null
+}
+}
+],
+"cantabria/rosa-carmen-diaz-fernandez": [
+{
+"f": "2023-06-17",
+"ft": "Al empezar el mandato 2023-2027",
+"t": 0,
+"u": "https://polanco.sedelectronica.es/preview-document/1dc6cb26-218f-4d71-aaca-d02cb710a8f7",
+"oi": "local",
+"o": "Ayuntamiento de Polanco",
+"oc": "Ayto. Polanco",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"otro": 1
+},
+"p": "Cantabria",
+"l": "Polanco",
+"y": 2006,
+"pc": 50.0,
+"q": "Finca urbana"
+},
+{
+"t": {
+"otro": 1
+},
+"p": "Asturias",
+"l": "El Franco",
+"q": "Finca urbana"
+},
+{
+"t": {
+"terreno": 1
+},
+"p": "Asturias",
+"l": "El Franco",
+"q": "Finca rústica",
+"s": "r"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Volvo XC40 (de renting)",
+"y": 2021
+}
+],
+"pre": [
+{
+"d": "Hipoteca de Unicaja",
+"p": 8926.06
+},
+{
+"d": "Otra hipoteca de Unicaja",
+"p": 8762.03
+},
+{
+"d": "Préstamo naranja de ING",
+"p": 20129.05
+}
+],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 37817.14,
+"inm": 3,
+"viv": 0,
+"veh": 1,
+"irpf": null
+}
+}
+],
+"congreso16/cristina-moron-molina": [
+{
+"f": "2023-06-09",
+"t": 0,
+"u": "https://seu-e.cat/documents/1960587/16288253/Taula+resum+dec.Bens_juliol+23.pdf/3844f9af-1f14-433f-b742-985585d23613",
+"oi": "local",
+"o": "Ayuntamiento de Lleida",
+"oc": "Ayto. Lleida",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Lleida",
+"y": 2006,
+"pc": 100.0,
+"q": "Con hipoteca",
+"vc": 84038.46
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Lleida",
+"y": 2006,
+"pc": 100.0,
+"q": "Con hipoteca",
+"vc": 17283.37
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Seat Ibiza 1.9 TDI",
+"y": 2004
+}
+],
+"pre": [],
+"dep": {
+"d": "Cuentas",
+"v": 19958.13
+},
+"irpf": null
+},
+"nt": "No dice cuánto le falta por pagar de las dos hipotecas.",
+"m": {
+"dep": 19958.13,
+"inv": null,
+"deu": null,
+"inm": 2,
+"viv": 1,
+"veh": 1,
+"irpf": null
+}
+},
+{
+"f": "2025-04-03",
+"ft": "Anual de 2025",
+"t": 1,
+"u": "https://seu-e.cat/documents/1960587/16288253/Taula+resum+dec.Bens_Anual_25.pdf/490c59ca-1682-4a3c-8626-b149a57eb1d6",
+"oi": "local",
+"o": "Ayuntamiento de Lleida",
+"oc": "Ayto. Lleida",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Lleida",
+"y": 2006,
+"pc": 100.0,
+"q": "Con hipoteca",
+"vc": 84038.46
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Lleida",
+"y": 2006,
+"pc": 100.0,
+"q": "Con hipoteca",
+"vc": 17283.37
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Seat Ibiza 1.9 TDI",
+"y": 2004
+}
+],
+"pre": [],
+"dep": {
+"d": "Cuentas",
+"v": 19958.13
+},
+"irpf": null
+},
+"nt": "No dice cuánto le falta por pagar de las dos hipotecas.",
+"m": {
+"dep": 19958.13,
+"inv": null,
+"deu": null,
+"inm": 2,
+"viv": 1,
+"veh": 1,
+"irpf": null
+}
+},
+{
+"f": "2026-03-26",
+"ft": "Anual de 2026",
+"t": 1,
+"u": "https://seu-e.cat/documents/1960587/13952014/Taula+resum+dec.Bens_Anual_26_C%C3%A0rrecs+electes_2026_03_26.pdf/c532aeda-c42a-48d8-8031-54409f5b1a2d",
+"oi": "local",
+"o": "Ayuntamiento de Lleida",
+"oc": "Ayto. Lleida",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Lleida",
+"y": 2006,
+"pc": 100.0,
+"q": "Con hipoteca",
+"vc": 84038.46
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Lleida",
+"y": 2006,
+"pc": 100.0,
+"q": "Con hipoteca",
+"vc": 17283.37
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Seat Ibiza 1.9 TDI",
+"y": 2004
+}
+],
+"pre": [],
+"dep": {
+"d": "Cuentas",
+"v": 19958.13
+},
+"irpf": null
+},
+"nt": "No dice cuánto le falta por pagar de las dos hipotecas.",
+"m": {
+"dep": 19958.13,
+"inv": null,
+"deu": null,
+"inm": 2,
+"viv": 1,
+"veh": 1,
+"irpf": null
+}
+}
+],
+"congreso16/roger-melero-serra": [
+{
+"f": "2023-06-13",
+"t": 0,
+"u": "https://seu-e.cat/documents/1960587/16288253/Taula+resum+dec.Bens_juliol+23.pdf/3844f9af-1f14-433f-b742-985585d23613",
+"oi": "local",
+"o": "Ayuntamiento de Lleida",
+"oc": "Ayto. Lleida",
+"ren": [],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": {
+"d": "Cuentas",
+"v": 2550.0
+},
+"irpf": null
+},
+"m": {
+"dep": 2550.0,
+"inv": null,
+"deu": null,
+"inm": 0,
+"viv": 0,
+"veh": 0,
+"irpf": null
+}
+},
+{
+"f": "2025-04-03",
+"ft": "Anual de 2025",
+"t": 1,
+"u": "https://seu-e.cat/documents/1960587/16288253/Taula+resum+dec.Bens_Anual_25.pdf/490c59ca-1682-4a3c-8626-b149a57eb1d6",
+"oi": "local",
+"o": "Ayuntamiento de Lleida",
+"oc": "Ayto. Lleida",
+"ren": [],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": {
+"d": "Cuentas",
+"v": 2550.0
+},
+"irpf": null
+},
+"m": {
+"dep": 2550.0,
+"inv": null,
+"deu": null,
+"inm": 0,
+"viv": 0,
+"veh": 0,
+"irpf": null
+}
+},
+{
+"f": "2026-03-26",
+"ft": "Anual de 2026",
+"t": 1,
+"u": "https://seu-e.cat/documents/1960587/13952014/Taula+resum+dec.Bens_Anual_26_C%C3%A0rrecs+electes_2026_03_26.pdf/c532aeda-c42a-48d8-8031-54409f5b1a2d",
+"oi": "local",
+"o": "Ayuntamiento de Lleida",
+"oc": "Ayto. Lleida",
+"ren": [],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": {
+"d": "Cuentas",
+"v": 2550.0
+},
+"irpf": null
+},
+"m": {
+"dep": 2550.0,
+"inv": null,
+"deu": null,
+"inm": 0,
+"viv": 0,
+"veh": 0,
+"irpf": null
+}
+}
+],
+"senado/gael-rodriguez-garrido": [
+{
+"f": "2023-06-13",
+"t": 0,
+"u": "https://portbou.cat/media/sites/70/GAEL_RODRIGUEZ_BENS_redacted_compressed.pdf",
+"oi": "local",
+"o": "Ayuntamiento de Portbou",
+"oc": "Ayto. Portbou",
+"ren": [],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"nt": "Declara cuentas en Santander e Imagin, pero el formulario no pide cuánto dinero tiene en ellas.",
+"m": {
+"dep": null,
+"inv": null,
+"deu": null,
+"inm": 0,
+"viv": 0,
+"veh": 0,
+"irpf": null
+}
+}
+],
+"senado/moises-tomas-alcobe": [
+{
+"f": "2023-06-13",
+"t": 0,
+"u": "https://seu-e.cat/documents/28465/17912288/Moises+Tomas+23-27+declaracio_2_Censurado.pdf/c9916b0c-e548-4f79-9bd4-d9c273c26710",
+"oi": "local",
+"o": "Ayuntamiento de Salt",
+"oc": "Ayto. Salt",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1,
+"trastero": 1,
+"garaje": 1
+},
+"p": "Girona",
+"y": 2008,
+"pc": 50.0,
+"h": "compra",
+"q": "Con hipoteca",
+"vc": 55206.82
+},
+{
+"t": {
+"trastero": 1
+},
+"p": "Girona",
+"y": 2010,
+"pc": 50.0,
+"h": "compra",
+"vc": 915.47
+},
+{
+"t": {
+"trastero": 1
+},
+"p": "Girona",
+"y": 2010,
+"pc": 50.0,
+"h": "compra",
+"vc": 6801.61
+},
+{
+"t": {
+"terreno": 1
+},
+"p": "Girona",
+"y": 2003,
+"pc": 100.0,
+"h": "compra",
+"d": "usufructo",
+"q": "Terreno rústico",
+"s": "r",
+"vc": 45075.91
+}
+],
+"val": [
+{
+"d": "Tramits i Gestions Pineda SL, 1.800 participaciones",
+"v": 1800.0
+},
+{
+"d": "Acciones de Abengoa",
+"v": 1274.54
+},
+{
+"d": "Acciones de Española del Zinc",
+"v": 340.2
+}
+],
+"otros": [],
+"veh": [
+{
+"d": "Renault Mégane Scénic",
+"y": 2009
+},
+{
+"d": "Moto Honda Seven Fifty",
+"y": 2006
+}
+],
+"pre": [],
+"dep": {
+"d": "Cuentas en Banco Sabadell y CaixaBank (50 %)",
+"v": 30000.0
+},
+"irpf": null
+},
+"nt": "No dice cuánto le falta por pagar de la hipoteca.",
+"m": {
+"dep": 30000.0,
+"inv": 3414.74,
+"deu": null,
+"inm": 6,
+"viv": 1,
+"veh": 2,
+"irpf": null
+}
+}
+],
+"senado/javier-lorenzo-torres": [
+{
+"f": "2023-06-07",
+"t": 0,
+"u": "https://www.cunit.cat/regidor/xavier-lorenzo-torres/",
+"oi": "local",
+"o": "Ayuntamiento de Cunit",
+"oc": "Ayto. Cunit",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"terreno": 1
+},
+"p": "Tarragona",
+"l": "Cunit",
+"pc": 100.0
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Peugeot 2008",
+"y": 2017
+}
+],
+"pre": [
+{
+"d": "Hipoteca",
+"p": 82715.0
+}
+],
+"dep": {
+"d": "BBVA, solo su mitad",
+"v": 33800.0
+},
+"irpf": null
+},
+"m": {
+"dep": 33800.0,
+"inv": null,
+"deu": 82715.0,
+"inm": 1,
+"viv": 0,
+"veh": 1,
+"irpf": null
+}
+}
+],
+"paisvasco/garikoitz-mendizabal-etxeberria": [
+{
+"f": "2019-07-15",
+"ft": "Mandato 2019-2023",
+"t": 0,
+"u": "https://www.zestoa.eus/garikoitz-mendizabal",
+"oi": "local",
+"o": "Ayuntamiento de Zestoa",
+"oc": "Ayto. Zestoa",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Guipúzcoa",
+"l": "Zestoa",
+"y": 2003,
+"pc": 50.0,
+"vc": 290000.0
+},
+{
+"t": {
+"local": 1
+},
+"p": "Guipúzcoa",
+"l": "Zestoa",
+"y": 2006,
+"pc": 50.0,
+"vc": 125000.0
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Plan de pensiones de Elkarkidetza"
+}
+],
+"veh": [
+{
+"d": "Audi Q5",
+"y": 2017,
+"v": 44000.0
+}
+],
+"pre": [
+{
+"d": "Préstamo personal",
+"y": 2014,
+"p": 6411.0
+},
+{
+"d": "Préstamo del coche",
+"y": 2017,
+"p": 27383.0
+}
+],
+"dep": {
+"d": "Cuentas corrientes (50 %)",
+"v": 3000.0
+},
+"irpf": null
+},
+"nt": "Declara también derechos de autor por sus discos y canciones.",
+"m": {
+"dep": 3000.0,
+"inv": null,
+"deu": 33794.0,
+"inm": 2,
+"viv": 1,
+"veh": 1,
+"irpf": null
+}
+},
+{
+"f": "2023-07-15",
+"ft": "Mandato 2023-2027",
+"t": 0,
+"u": "https://www.zestoa.eus/garikoitz-mendizabal",
+"oi": "local",
+"o": "Ayuntamiento de Zestoa",
+"oc": "Ayto. Zestoa",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Guipúzcoa",
+"l": "Zestoa",
+"y": 2003,
+"pc": 100.0,
+"vc": 310000.0
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Audi Q5",
+"y": 2017,
+"v": 42000.0
+}
+],
+"pre": [
+{
+"d": "Hipoteca de la vivienda habitual",
+"y": 2020,
+"p": 80859.0
+}
+],
+"dep": {
+"d": "Cuentas corrientes",
+"v": 30000.0
+},
+"irpf": null
+},
+"nt": "Declara también derechos de autor.",
+"m": {
+"dep": 30000.0,
+"inv": null,
+"deu": 80859.0,
+"inm": 1,
+"viv": 1,
+"veh": 1,
+"irpf": null
+}
+}
+],
+"congreso16/aizpea-otaegi-mitxelena": [
+{
+"f": "2019-06-06",
+"t": 0,
+"u": "https://errenteria.eus/es/ayuntamiento/estructura-municipal/registro-de-intereses-de-actividades-y-de-bienes-de-los-altos-cargos-del-ayuntamiento/",
+"oi": "local",
+"o": "Ayuntamiento de Errenteria",
+"oc": "Ayto. Errenteria",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Guipúzcoa",
+"y": 1999,
+"pc": 100.0
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Berlingo",
+"y": 2005
+}
+],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": null,
+"inm": 1,
+"viv": 1,
+"veh": 1,
+"irpf": null
+}
+},
+{
+"f": "2023-06-13",
+"t": 0,
+"u": "https://gardentasuna.errenteria.eus/app/uploads/sites/8/2024/01/ONDARE_PATRIMONIO-2024ko-urtarrila_argitalpena.pdf",
+"oi": "local",
+"o": "Ayuntamiento de Errenteria",
+"oc": "Ayto. Errenteria",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Guipúzcoa",
+"y": 1999,
+"pc": 100.0,
+"vc": 146210.79
+}
+],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [
+{
+"d": "Deuda de la vivienda",
+"y": 1999,
+"p": 23795.56
+}
+],
+"dep": {
+"d": "Cuentas corrientes",
+"v": 19953.39
+},
+"irpf": null
+},
+"m": {
+"dep": 19953.39,
+"inv": null,
+"deu": 23795.56,
+"inm": 1,
+"viv": 1,
+"veh": 0,
+"irpf": null
+}
+}
+],
+"senado/gema-igual-ortiz": [
+{
+"f": "2023-06-17",
+"ft": "Al empezar el mandato 2023-2027",
+"t": 0,
+"u": "https://www.santander.es/system/files/declaracion_de_bienes_gema_igual_toma_de_posesion.pdf",
+"oi": "local",
+"o": "Ayuntamiento de Santander",
+"oc": "Ayto. Santander",
+"ren": [],
+"sum": [
+84846.73,
+185412.12,
+149876.63
+],
+"nt": "Los otros bienes son 78.620,36 € en cuentas, 26.701,41 € en acciones y 80.090,35 € en vehículos.",
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 149876.63,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
+},
+{
+"f": "2023-10-10",
+"t": 1,
+"u": "https://www.santander.es/system/files/declaracion_de_bienes_gema_igual_modificacion_2023-10-10.pdf",
+"oi": "local",
+"o": "Ayuntamiento de Santander",
+"oc": "Ayto. Santander",
+"ren": [],
+"sum": [
+84846.73,
+142335.18,
+149876.63
+],
+"nt": "Solo cambia el valor de sus vehículos, que baja a 37.013,41 €. El resto es lo que declaró en junio.",
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 149876.63,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
+}
+],
+"senado/paz-mercedes-de-la-cuesta-aguado": [
+{
+"f": "2023-06-17",
+"ft": "Al empezar el mandato 2023-2027",
+"t": 0,
+"u": "https://www.santander.es/system/files/declaracion_de_bienes_paz_de_la_cuesta.pdf",
+"oi": "local",
+"o": "Ayuntamiento de Santander",
+"oc": "Ayto. Santander",
+"ren": [],
+"sum": [
+189263.0,
+80563.73,
+0.0
+],
+"nt": "Los otros bienes son 39.077,91 € en cuentas, 19.024,20 € en acciones y 22.461,62 € en vehículos.",
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 0.0,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
+}
+],
+"senado/jose-francisco-salado-escano": [
+{
+"f": "2023-06-16",
+"t": 0,
+"u": "https://www.rincondelavictoria.es/sites/default/files/2025-06/jsalado_biens_2023_Censurado_3.pdf",
+"oi": "local",
+"o": "Ayuntamiento de Rincón de la Victoria",
+"oc": "Ayto. Rincón",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Málaga",
+"y": 2009
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Málaga",
+"y": 2000
+}
+],
+"val": [
+{
+"d": "4.915 acciones",
+"v": 15993.41
+}
+],
+"otros": [],
+"veh": [
+{
+"d": "Honda CR-V",
+"y": 2016
+},
+{
+"d": "Moto Yamaha TP 125",
+"y": 2009
+}
+],
+"pre": [
+{
+"d": "Hipoteca de una vivienda",
+"c": 148000.0,
+"p": 71828.03
+},
+{
+"d": "Hipoteca de la otra vivienda",
+"c": 309293.76,
+"p": 171915.74
+}
+],
+"dep": {
+"d": "Cuentas corrientes",
+"v": 7665.79
+},
+"irpf": null
+},
+"nt": "El Ayuntamiento tapó dónde están las dos viviendas. Las hemos contado como de Málaga.",
+"m": {
+"dep": 7665.79,
+"inv": 15993.41,
+"deu": 243743.77,
+"inm": 2,
+"viv": 2,
+"veh": 2,
+"irpf": null
+}
+}
+],
+"congreso16/carmen-seguin-kattan": [
+{
+"f": "2023-06-06",
+"t": 0,
+"u": "https://www.aytosalamanca.es/documents/20119/217956/M.Carmen_Seguxn_DECLARACIONES_DE_CAUSAS_DE_POSIBLE_INCOMPATIBILIDAD_Y_ACTIVIDADES.pdf/edeb24b9-2ba1-6811-c71a-2083848546b7",
+"oi": "local",
+"o": "Ayuntamiento de Salamanca",
+"oc": "Ayto. Salamanca",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Badajoz",
+"l": "Mérida",
+"y": 2009,
+"pc": 33.33,
+"h": "herencia",
+"q": "90 m²",
+"vc": 31611.85
+},
+{
+"t": {
+"otro": 1
+},
+"p": "Badajoz",
+"l": "Mérida",
+"y": 2009,
+"pc": 33.33,
+"h": "herencia",
+"q": "12 m²",
+"vc": 2855.44
+}
+],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": null,
+"inm": 2,
+"viv": 1,
+"veh": 0,
+"irpf": null
+}
+},
+{
+"f": "2025-01-24",
+"ft": "Anual de 2024",
+"t": 1,
+"u": "https://www.aytosalamanca.es/documents/20119/1375646/Seguin_Kattan__Maria_del_Carmen._Declaracion_anual_2024.pdf/d6114f3b-e91c-ccee-5a2b-8accbbd0b717",
+"oi": "local",
+"o": "Ayuntamiento de Salamanca",
+"oc": "Ayto. Salamanca",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Badajoz",
+"l": "Mérida",
+"y": 2009,
+"h": "herencia",
+"q": "90 m². Tiene un tercio y la cifra es la que pone por su parte",
+"vc": 7902.96
+},
+{
+"t": {
+"otro": 1
+},
+"p": "Badajoz",
+"l": "Mérida",
+"y": 2009,
+"h": "herencia",
+"q": "12 m². Tiene un tercio y la cifra es la que pone por su parte",
+"vc": 713.86
+}
+],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": null,
+"inm": 2,
+"viv": 1,
+"veh": 0,
+"irpf": null
+}
+},
+{
+"f": "2026-02-19",
+"ft": "Anual de 2025",
+"t": 1,
+"u": "https://www.aytosalamanca.es/documents/20119/2878577/seguin_kattan__maria_del_carmen._declaracion_anual_2025.pdf/213f190d-6545-8a75-85e2-d6b11bf88d16",
+"oi": "local",
+"o": "Ayuntamiento de Salamanca",
+"oc": "Ayto. Salamanca",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Badajoz",
+"l": "Mérida",
+"y": 2009,
+"h": "herencia",
+"q": "90 m². Tiene un tercio y la cifra es la que pone por su parte",
+"vc": 7902.96
+},
+{
+"t": {
+"otro": 1
+},
+"p": "Badajoz",
+"l": "Mérida",
+"y": 2009,
+"h": "herencia",
+"q": "12 m². Tiene un tercio y la cifra es la que pone por su parte",
+"vc": 713.86
+}
+],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": null,
+"inm": 2,
+"viv": 1,
+"veh": 0,
+"irpf": null
+}
+}
+],
+"paisvasco/ainhoa-domaica-goni": [
+{
+"f": "2023-06-17",
+"t": 0,
+"u": "https://www.vitoria-gasteiz.org/wb021/was/we001Action.do?idioma=es&accionWe001=adjunto&nombre=84766.pdf",
+"oi": "local",
+"o": "Ayuntamiento de Vitoria-Gasteiz",
+"oc": "Ayto. Vitoria",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Álava",
+"l": "Vitoria-Gasteiz",
+"y": 2008,
+"pc": 100.0,
+"vc": 84197.75
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Álava",
+"l": "Vitoria-Gasteiz",
+"y": 2008,
+"pc": 100.0,
+"vc": 5702.25
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Álava",
+"l": "Vitoria-Gasteiz",
+"y": 2022,
+"pc": 9.9,
+"h": "herencia",
+"vc": 27866.72
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Álava",
+"l": "Vitoria-Gasteiz",
+"y": 2022,
+"pc": 22.5,
+"h": "herencia",
+"vc": 973.59
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Mutualidad de la Abogacía"
+},
+{
+"d": "Plan de previsión social de CaixaBank",
+"v": 10674.94
+}
+],
+"veh": [
+{
+"d": "Daewoo Lanos 1.5 SE",
+"y": 2000
+}
+],
+"pre": [
+{
+"d": "Hipoteca",
+"p": 121995.3
+}
+],
+"dep": {
+"d": "Cuenta en CaixaBank",
+"v": 70739.56
+},
+"irpf": null
+},
+"m": {
+"dep": 70739.56,
+"inv": 10674.94,
+"deu": 121995.3,
+"inm": 4,
+"viv": 2,
+"veh": 1,
+"irpf": null
+}
+},
+{
+"f": "2024-05-28",
+"t": 2,
+"u": "https://www.vitoria-gasteiz.org/wb021/was/we001Action.do?idioma=es&accionWe001=adjunto&nombre=84766.pdf",
+"oi": "local",
+"o": "Ayuntamiento de Vitoria-Gasteiz",
+"oc": "Ayto. Vitoria",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Álava",
+"l": "Vitoria-Gasteiz",
+"y": 2008,
+"pc": 100.0,
+"vc": 84197.75
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Álava",
+"l": "Vitoria-Gasteiz",
+"y": 2008,
+"pc": 100.0,
+"vc": 5702.25
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Álava",
+"l": "Vitoria-Gasteiz",
+"y": 2022,
+"pc": 9.9,
+"h": "herencia",
+"vc": 27866.72
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Álava",
+"l": "Vitoria-Gasteiz",
+"y": 2022,
+"pc": 22.5,
+"h": "herencia",
+"vc": 973.59
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Mutualidad de la Abogacía",
+"v": 751.47
+},
+{
+"d": "Plan de previsión social de CaixaBank",
+"v": 12307.79
+}
+],
+"veh": [
+{
+"d": "Daewoo Lanos 1.5 SE",
+"y": 2000
+}
+],
+"pre": [
+{
+"d": "Hipoteca",
+"p": 102966.54
+}
+],
+"dep": {
+"d": "Tres cuentas en CaixaBank, solo su parte",
+"v": 47748.13
+},
+"irpf": null
+},
+"m": {
+"dep": 47748.13,
+"inv": 13059.26,
+"deu": 102966.54,
+"inm": 4,
+"viv": 2,
+"veh": 1,
+"irpf": null
+}
+}
+],
+"paisvasco/amancay-amets-villalba-eguiluz": [
+{
+"f": "2023-06-17",
+"t": 0,
+"u": "https://www.vitoria-gasteiz.org/wb021/was/we001Action.do?idioma=es&accionWe001=adjunto&nombre=84766.pdf",
+"oi": "local",
+"o": "Ayuntamiento de Vitoria-Gasteiz",
+"oc": "Ayto. Vitoria",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Álava",
+"l": "Vitoria-Gasteiz",
+"y": 2020,
+"pc": 50.0,
+"vc": 57057.0
+}
+],
+"val": [],
+"otros": [
+{
+"d": "EPSV de Laboral Kutxa",
+"v": 1944.09
+},
+{
+"d": "Seguro de vida de Lagun Aro",
+"n": "seguro"
+}
+],
+"veh": [
+{
+"d": "Citroën Jumpy (50 %)",
+"y": 2014
+}
+],
+"pre": [
+{
+"d": "Hipoteca (50 %)",
+"p": 135113.0
+}
+],
+"dep": {
+"d": "Dos cuentas en Laboral Kutxa, solo su parte",
+"v": 7433.83
+},
+"irpf": null
+},
+"m": {
+"dep": 7433.83,
+"inv": 1944.09,
+"deu": 135113.0,
+"inm": 1,
+"viv": 1,
+"veh": 1,
+"irpf": null
+}
+},
+{
+"f": "2024-06-21",
+"t": 2,
+"u": "https://www.vitoria-gasteiz.org/wb021/was/we001Action.do?idioma=es&accionWe001=adjunto&nombre=84766.pdf",
+"oi": "local",
+"o": "Ayuntamiento de Vitoria-Gasteiz",
+"oc": "Ayto. Vitoria",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Álava",
+"l": "Vitoria-Gasteiz",
+"y": 2020,
+"pc": 50.0,
+"vc": 57057.0
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Plan de pensiones",
+"v": 3002.23
+}
+],
+"veh": [
+{
+"d": "Citroën Jumpy (50 %)",
+"y": 2014
+}
+],
+"pre": [
+{
+"d": "Hipoteca (50 %)",
+"p": 128235.69
+}
+],
+"dep": {
+"d": "Dos cuentas corrientes, solo su parte",
+"v": 18959.41
+},
+"irpf": null
+},
+"m": {
+"dep": 18959.41,
+"inv": 3002.23,
+"deu": 128235.69,
+"inm": 1,
+"viv": 1,
+"veh": 1,
+"irpf": null
+}
+}
+],
+"senado/maria-aitana-hernando-ruiz": [
+{
+"f": "2023-06-14",
+"t": 0,
+"u": "https://www.mirandadeebro.es/wp-content/uploads/FMS/00/B3/Inicio%20mandato%20Aitana.pdf",
+"oi": "local",
+"o": "Ayuntamiento de Miranda de Ebro",
+"oc": "Ayto. Miranda",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Burgos",
+"l": "Miranda de Ebro",
+"y": 2005,
+"pc": 50.0,
+"vc": 93399.03
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Burgos",
+"l": "Miranda de Ebro",
+"y": 2005,
+"pc": 50.0,
+"vc": 4796.68
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Plan de pensiones de CaixaBank",
+"v": 3713.62
+},
+{
+"d": "Mutualidad de la Abogacía, para la jubilación",
+"v": 14259.0
+},
+{
+"d": "Seguro de la Mutualidad de la Abogacía",
+"v": 15549.0,
+"n": "seguro"
+}
+],
+"veh": [
+{
+"d": "Toyota Avensis",
+"y": 2009
+}
+],
+"pre": [
+{
+"d": "Hipoteca en CaixaBank",
+"p": 148991.95
+}
+],
+"dep": {
+"d": "Cuatro cuentas, solo su parte",
+"v": 5650.0
+},
+"irpf": 10003.47
+},
+"m": {
+"dep": 5650.0,
+"inv": 17972.62,
+"deu": 148991.95,
+"inm": 2,
+"viv": 1,
+"veh": 1,
+"irpf": 10003.47
+}
+},
+{
+"f": "2026-06-02",
+"t": 1,
+"u": "https://www.mirandadeebro.es/wp-content/uploads/2024/02/AITANA-.pdf",
+"oi": "local",
+"o": "Ayuntamiento de Miranda de Ebro",
+"oc": "Ayto. Miranda",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Burgos",
+"l": "Miranda de Ebro",
+"y": 2005,
+"pc": 50.0,
+"vc": 93399.03
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Burgos",
+"l": "Miranda de Ebro",
+"y": 2005,
+"pc": 50.0,
+"vc": 4796.68
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Plan de pensiones de CaixaBank",
+"v": 5212.25
+},
+{
+"d": "Mutualidad de la Abogacía, para la jubilación",
+"v": 19463.0
+}
+],
+"veh": [
+{
+"d": "Toyota Avensis (50 %)",
+"y": 2009
+},
+{
+"d": "Moto Zontes G1 (50 %)",
+"y": 2023
+}
+],
+"pre": [
+{
+"d": "Hipoteca en CaixaBank",
+"p": 134239.44
+}
+],
+"dep": {
+"d": "CaixaBank",
+"v": 2900.0
+},
+"irpf": 11741.03
+},
+"m": {
+"dep": 2900.0,
+"inv": 24675.25,
+"deu": 134239.44,
+"inm": 2,
+"viv": 1,
+"veh": 2,
+"irpf": 11741.03
+}
+}
+],
+"senado/ana-maria-martinez-labella": [
+{
+"f": "2023-06-14",
+"t": 0,
+"u": "https://www.almeriaciudad.es/uploads/registro-bienes/corp23-27/PP_AMMLabella_junio_2023.pdf",
+"oi": "local",
+"o": "Ayuntamiento de Almería",
+"oc": "Ayto. Almería",
+"ren": [],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Almería",
+"q": "Tiene una parte y el valor es solo el de esa parte",
+"vc": 127581.73
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Almería",
+"d": "nuda propiedad",
+"vc": 82894.96
+},
+{
+"t": {
+"local": 1
+},
+"p": "Almería",
+"q": "Tiene una parte y el valor es solo el de esa parte",
+"vc": 3957.47
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Mercedes GLC",
+"v": 28000.0
+}
+],
+"pre": [
+{
+"d": "Hipoteca",
+"p": 65540.0
+}
+],
+"dep": {
+"d": "Cuentas",
+"v": 1800.0
+},
+"irpf": null
+},
+"m": {
+"dep": 1800.0,
+"inv": null,
+"deu": 65540.0,
+"inm": 3,
+"viv": 2,
+"veh": 1,
+"irpf": null
+}
+}
+],
+"congreso16/lorena-valle-alba": [
+{
+"f": "2019-06-15",
+"t": 0,
+"u": "https://www.ponferrada.org/es/organizacion-administrativa/pleno/composicion-pleno/registro-intereses-ayuntamiento-ponferrada.ficheros/147937-20190615_RegistroIntereses_2019.pdf",
+"oi": "local",
+"o": "Ayuntamiento de Ponferrada",
+"oc": "Ayto. Ponferrada",
+"ren": [],
+"sum": [
+0.0,
+0.0,
+4792.5
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 4792.5,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
+}
+],
 "andalucia/daniel-perez-morales": [
 {
 "f": "2022-11-23",

@@ -1,0 +1,382 @@
+// Ayuntamientos y diputaciones de quien no tenía ninguna otra declaración (diciembre de 2026). Mismas reglas que locales.txt.
+=Ayuntamiento de Toledo|Ayto. Toledo|https://www.toledo.es/wp-content/uploads/declarabienes/|https://www.toledo.es/?p=37572
+@congreso16/carlos-velazquez-romo
+#2023-06-14|0|2023-junio/Corporación entrante/PP. Rgtro. Intereses. Bienes Patrimoniales. Carlos Velázquez Romo.pdf|Casado|Gananciales|6856.58
+I v;Toledo;2007;100;compra
+I v;Toledo;2016;50;compra
+I l;Toledo;2020;25;compra
+C Varias cuentas=35000
+A Acciones en el mercado secundario=14000
+O Plan de empleo (BBVA)=14600
+P Préstamo hipotecario;;;69000
+=Ayuntamiento de Guadalajara|Ayto. Guadalajara|https://www.guadalajara.es/recursos/doc/portal/|https://www.guadalajara.es/es/ayuntamiento/gobierno/pleno-composicion-del-ayuntamiento-2019
+@congreso16/itziar-asenjo-dominguez
+#2023-06-14|2|2019/06/14/declaracion-de-bienes-itziar-asenjo-dominguez-2023-06.pdf||Separación de bienes|3642.77
+R s Retribuciones de trabajo=41459.87
+R o Pensiones, becas, subvenciones e indemnizaciones=1170
+R o Actividad profesional=2110.58
+I v;Guadalajara;2022;50;compra
+C Banco Santander=33000
+V 2016;Peugeot 5008;20840
+V 2019;Fiat 500;9000
+P Préstamo del Banco Santander;;;30000
+P Hipoteca de CaixaBank;;;290000
+=Ayuntamiento de Linares|Ayto. Linares|https://www.ciudaddelinares.es/sites/default/files/equipo-de-gobierno/|https://www.ciudaddelinares.es/transparencia
+@congreso16/mariola-aranda-garcia
+#2023-06-12|0|-
+I v;Jaén:Linares;2003;33.33;;;Valor de compra en escritura;;13219.48
+C Cuenta corriente=49788.12
+V 2006;Renault Clio
+=Ayuntamiento de Daimiel|Ayto. Daimiel|https://www.daimiel.es/sites/default/files/2025-12/|https://www.daimiel.es/es/transparencia-declaraciones-de-bienes-anuales
+@senado/leopoldo-jeronimo-sierra-gallardo
+#2022-08-31|1|Declaración de Bienes LEOPOLDO JERONIMO SIERRA GALLARDO_0.pdf|Casado|Gananciales
+R s Ayuntamiento de Daimiel y Diputación de Ciudad Real=68323.69
+R d Fondos de inversión=10000
+I v;Ciudad Real;1994;50
+I v;Ciudad Real;2010;50
+I v;Ciudad Real;2019;100
+I g;Ciudad Real;1997;50
+I g;Ciudad Real;2019;100
+C Libreta de ahorro, cuenta corriente y fondo de inversión=28500
+V 2000;Motocicleta
+V 2007;Peugeot 607
+V 2013;Peugeot 2008
+P Hipoteca del Banco Santander (tiene el 50 %);2010;152483;79869.85
+#2023-06-14|0|-|Casado|Gananciales
+R s Diputación de Ciudad Real y Ayuntamiento de Daimiel=76626
+I v;Ciudad Real:Daimiel;1994;50;;;;;38762.76
+I v;Ciudad Real:Daimiel;2010;50;;;;;78012.30
+I v;Ciudad Real:Daimiel;2019;100;;;;;26940.66
+I g;Ciudad Real:Daimiel;1997;50;;;;;10472.90
+I g;Ciudad Real:Daimiel;2019;100;;;;;1905.06
+C Libreta de ahorro, cuenta corriente y fondo de inversión=48700
+V 2000;Motocicleta
+V 2007;Peugeot 607
+V 2013;Peugeot 208
+N Dejó en blanco el apartado de deudas. En agosto de 2022 declaraba una hipoteca con 79.869,85 € por pagar.
+=Ayuntamiento de Lorca|Ayto. Lorca|https://transparencia.lorca.es/Declaracion-de-bienes-de-la-Corporacion-Municipal/|https://transparencia.lorca.es/Declaracion-de-bienes-de-la-Corporacion-Municipal/
+@senado/maria-hernandez-benitez
+#2024-02-02|1|2023/22.- maria hernandez benitez.pdf
+I v+g;Murcia:Lorca;;50
+I v+g;Murcia;;100;herencia;nuda propiedad
+I r;Murcia:Lorca;;100;herencia;;Terreno rústico;r
+I r;Murcia:Lorca;;100;herencia;;Terreno rústico;r
+V ;BMW
+V ;Moto BMW
+V 1975;Tractor histórico John Deere 1030
+V 1964;Moto histórica Montesa Impala Comando
+N Declara una cuenta corriente, pero no pone cuánto dinero tiene.
+#2025-02-03|1|2025/attachments/31. MARIA HERNANDEZ BENITEZ. 3.2.2025.pdf
+=
+N Declara una cuenta corriente, pero no pone cuánto dinero tiene.
+=Ayuntamiento de Santa Marta de Tormes|Ayto. Santa Marta|https://santamartadetormes.sedelectronica.es/preview-document/|https://santamartadetormes.sedelectronica.es/transparency
+@senado/marta-labrador-gutierrez
+#2020-07-22|1|b3336195-357b-454b-ad82-eb7edd123f30
+* Dice que nada ha cambiado desde la de junio de 2019, que no está publicada
+#2021-07-08|1|b0c5ae97-8827-4de5-bf06-6dd0597bd891
+* Dice que nada ha cambiado desde la anterior
+#2022-06-27|1|82ac360e-8b9d-484f-a093-4c10144aa97f
+* Dice que nada ha cambiado desde la anterior
+#2023-05-29|2|f581886f-6c8b-4e5b-af1f-39667e702245
+* Dice que nada ha cambiado desde la anterior
+#2023-06-12|0|f8141ae6-bba7-4a3a-bb05-8ab729acb619
+C Cuenta corriente=1246
+V 2010;BMW Serie 1
+#2024-11-04|1|03047b49-90a8-4c69-b8e8-8710b4abba6d
+=
+#2025-06-26|1|55eda4c8-2157-4415-84f7-63a86121637c
+=
+=Ayuntamiento de Marbella|Ayto. Marbella|https://marbella.sedelectronica.es/preview-document/|https://marbella.sedelectronica.es/transparency
+@congreso16/pepe-bernal-gutierrez
+#2023-06-15|0|14c52620-8939-416d-908f-76665d417017
+C Cuentas corrientes en Santander (159.184 €) e ING (18.482 €)=177666
+O ~Seguro del Banco Santander=10510
+O Planes de pensiones en Santander (6.665 €) e ING (1.888 €)=8553
+V 2011;Fiat 500C
+=Ayuntamiento de Gáldar|Ayto. Gáldar|https://galdar.sedelectronica.es/preview-document/|https://galdar.sedelectronica.es/transparency
+@congreso16/teodoro-claret-sosa-monzon
+#2020-04-16~Mandato 2019-2023, publicada en 2020|0|17e63bd1-99d1-4524-8a7e-2fcd3f08784a
+I v;Las Palmas:Gáldar;2006;100
+I v;Las Palmas:San Bartolomé de Tirajana;2016;100
+I r;Las Palmas:Gáldar;1999;12.5;herencia;;Solar urbano
+I v;Las Palmas:Gáldar;2017;12.5;herencia
+C Cuentas de ahorro=20000
+O Plan de pensiones=1500
+V 2000;Daihatsu Terios
+V 2007;BMW 320i Cabrio
+=Ayuntamiento de Tarancón|Ayto. Tarancón|https://tarancon.sedelectronica.es/preview-document/|https://tarancon.sedelectronica.es/transparency
+@senado/jose-lopez-carrizo
+#2023-06-09|0|200e7c13-7490-4a81-836a-c7dd5763f7e9
+I o;Cuenca:Tarancón;1989;50;compra;;Pone «urbana», sin decir qué es;;67256.94
+C Cuenta corriente=2000
+V 2013;Ford Focus
+V 2019;Mercedes A 180
+P Préstamo de Globalcaja;2019;20000;6400
+=Ayuntamiento de Cazorla|Ayto. Cazorla|https://cazorla.sedelectronica.es/preview-document/|https://cazorla.sedelectronica.es/transparency
+@congreso16/ainoa-caravaca-collados
+#2023-06-16|0|-
+C Cuenta de ahorro=5000
+V 2021;Peugeot 208
+P Préstamo de Caja Rural de Jaén;2021;12500;9101.09
+=Ayuntamiento de Marbella|Ayto. Marbella|https://marbella.sedelectronica.es/preview-document/|https://marbella.sedelectronica.es/transparency
+@congreso16/pepe-bernal-gutierrez
+#2019-06-17|0|d8d39343-6bb9-41dc-ad87-50fc941f6ffc
+I v;Málaga:Marbella;2016
+O Planes de pensiones en Santander e ING=
+V 2011;Fiat 500C
+N Declara cuentas en Santander e ING, pero el Ayuntamiento tapó las cifras.
+#2023-06-17|2|621cd23d-aad2-4ae9-842b-1bd77a70441d
+* Es la de cese del mandato anterior. Declara lo mismo, con las cifras tapadas
+@congreso16/maria-francisca-caracuel-garcia
+#2019-06-12|0|a918666a-102b-4cb2-900b-f5c6ad81697e
+R s Diputación de Málaga=58758
+R s Ayuntamiento de Marbella=14400
+R s Fundación Cueva de Nerja=504.1
+I v;Málaga:Marbella;1999
+I g;Málaga:Marbella;2002
+I r;Málaga:Mollina;2008;;;;Parcela rústica;r
+A 100 % de Escobar de Gestiones 1997 SL=
+O Plan de pensiones del Banco Sabadell=
+O Plan de pensiones de la Mutualidad de la Abogacía=
+V ;Mercedes Clase A
+P Hipoteca del Banco Sabadell;2011;;
+N No pone cuánto tiene en cuentas ni cuánto valen sus planes de pensiones y su sociedad. Lo que falta por pagar de la hipoteca está tapado.
+=Ayuntamiento de Sigüenza|Ayto. Sigüenza|https://siguenza.sedelectronica.es/preview-document/|https://siguenza.sedelectronica.es/transparency
+@congreso16/maria-jesus-merino-poyo
+#2019-06-11|0|a6b7491e-2e0b-4ee9-b214-9e4d4674c615
+C Ahorro en el Banco Santander=25000
+O Seguros y planes de pensiones en Ibercaja=30000
+V 2008;Audi A3
+P Préstamo de CaixaBank;2018;18000;15000
+#2023-06-14|0|e6788bca-8600-4d30-bf50-8a6a6f923567|Casado|Separación de bienes|8038.32
+R s Diputada en las Cortes de Castilla-La Mancha=39598.65
+R d Banco Santander=0.15
+R i Ibercaja Vida y Santander Seguros=1418.09
+I l;Guadalajara:Sigüenza;2021;100;compra
+C Banco Santander e Ibercaja=44831.2
+O Fondos de inversión en Ibercaja=77612.85
+V 2018;Audi A3;2500
+#2023-06-14|2|8f5d0eb4-dca6-4fc0-ae14-c754b7f096f7|Casado|Separación de bienes|8038.32
+=
+=Ayuntamiento de Guardamar del Segura|Ayto. Guardamar|https://guardamardelsegura.sedelectronica.es/preview-document/|https://guardamardelsegura.sedelectronica.es/transparency
+@congreso16/pilar-gay-bodalo
+#2023-06-16~Al acabar el mandato 2019-2023|2|60d2b748-7d64-490f-954d-98233fc44ef1
++ 17927|27700|0
+#2023-06-17~Al empezar el mandato 2023-2027|0|4f749ad6-bca7-45fc-97d0-2bd89d1fd7bc
++ 17927|27700|0
+#2024-06-15~Anual de 2024, dice que nada ha cambiado|1|aab8a2c5-4ec5-488b-8289-11db99dfd7f6
++ 17927|27700|0
+#2025-06-15~Anual de 2025, dice que nada ha cambiado|1|86556e08-ba1c-42a2-8817-35a9b8f2875a
++ 17927|27700|0
+#2026-06-15~Anual de 2026, dice que nada ha cambiado|1|d785b9a9-7305-487d-b41c-e7027ad74236
++ 17927|27700|0
+=Ayuntamiento de Moncofa|Ayto. Moncofa|https://moncofa.sedelectronica.es/preview-document/|https://moncofa.sedelectronica.es/transparency
+@valencia/wenceslao-alos-valls
+#2015-09-07|0|e5e3d4a4-68d0-4948-8f50-5c21e1fafe8e
++ 748854|40000|240000
+#2018-04-05|1|b25ee362-6bfe-4e89-bd41-76db9e350982
++ 729962|50000|230000
+#2019-07-04|0|dbd79238-7cdf-435e-bccc-9c0f7a683b39
++ 709962|39000|220000
+#2020-05-11|1|f2059521-af8d-447b-b7be-3081e7095d17
++ 579604.44|61300|175000
+#2021-03-10|1|a7709e25-9880-44c5-8eda-14ea71c257a7
++ 579604.44|41300|167000
+#2023-07-15~Al empezar el mandato 2023-2027|0|ea196b02-b621-4aff-96fd-423077930cf4
++ 743334.72|52500|153000
+#2024-07-15~Anual de 2024|1|87e5bbf3-8929-4f6d-9fa4-80a6be901b22
++ 845872.36|34000|148921.05
+=Ayuntamiento de Almoradí|Ayto. Almoradí|https://almoradi.sedelectronica.es/preview-document/|https://almoradi.sedelectronica.es/transparency
+@congreso16/maria-gomez-garcia
+#2019-06-15~Junio de 2019|0|b96aaa20-3741-4740-ba1e-2ec763468ce5
++ 270909|46173.08|57137.94
+=Ayuntamiento de Frailes|Ayto. Frailes|https://frailes.sedelectronica.es/preview-document/|https://frailes.sedelectronica.es/transparency
+@senado/encarnacion-bienvenida-castro-cano
+#2023-06-16|0|-
+I o;Granada:Atarfe;2010;;;;Bien urbano, sin decir qué es
+N Declara dos cuentas, una corriente y otra de ahorro, pero el formulario no pide cuánto dinero tiene en ellas.
+=Ayuntamiento de Polanco|Ayto. Polanco|https://polanco.sedelectronica.es/preview-document/|https://polanco.sedelectronica.es/transparency
+@cantabria/rosa-carmen-diaz-fernandez
+#2023-06-17~Al empezar el mandato 2023-2027|0|1dc6cb26-218f-4d71-aaca-d02cb710a8f7
+I o;Cantabria:Polanco;2006;50;;;Finca urbana
+I o;Asturias:El Franco;;;;;Finca urbana
+I r;Asturias:El Franco;;;;;Finca rústica;r
+V 2021;Volvo XC40 (de renting)
+P Hipoteca de Unicaja;;;8926.06
+P Otra hipoteca de Unicaja;;;8762.03
+P Préstamo naranja de ING;;;20129.05
+=Ayuntamiento de Lleida|Ayto. Lleida|https://seu-e.cat/documents/1960587/|https://seu-e.cat/ca/web/lleida/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu
+@congreso16/cristina-moron-molina
+#2023-06-09|0|https://seu-e.cat/documents/1960587/16288253/Taula+resum+dec.Bens_juliol+23.pdf/3844f9af-1f14-433f-b742-985585d23613
+I v;Lleida;2006;100;;;Con hipoteca;;84038.46
+I g;Lleida;2006;100;;;Con hipoteca;;17283.37
+C Cuentas=19958.13
+V 2004;Seat Ibiza 1.9 TDI
+N No dice cuánto le falta por pagar de las dos hipotecas.
+#2025-04-03~Anual de 2025|1|https://seu-e.cat/documents/1960587/16288253/Taula+resum+dec.Bens_Anual_25.pdf/490c59ca-1682-4a3c-8626-b149a57eb1d6
+=
+N No dice cuánto le falta por pagar de las dos hipotecas.
+#2026-03-26~Anual de 2026|1|https://seu-e.cat/documents/1960587/13952014/Taula+resum+dec.Bens_Anual_26_C%C3%A0rrecs+electes_2026_03_26.pdf/c532aeda-c42a-48d8-8031-54409f5b1a2d
+=
+N No dice cuánto le falta por pagar de las dos hipotecas.
+@congreso16/roger-melero-serra
+#2023-06-13|0|https://seu-e.cat/documents/1960587/16288253/Taula+resum+dec.Bens_juliol+23.pdf/3844f9af-1f14-433f-b742-985585d23613
+C Cuentas=2550
+#2025-04-03~Anual de 2025|1|https://seu-e.cat/documents/1960587/16288253/Taula+resum+dec.Bens_Anual_25.pdf/490c59ca-1682-4a3c-8626-b149a57eb1d6
+=
+#2026-03-26~Anual de 2026|1|https://seu-e.cat/documents/1960587/13952014/Taula+resum+dec.Bens_Anual_26_C%C3%A0rrecs+electes_2026_03_26.pdf/c532aeda-c42a-48d8-8031-54409f5b1a2d
+=
+=Ayuntamiento de Portbou|Ayto. Portbou|https://portbou.cat/media/sites/70/|https://portbou.cat/lajuntament/carrecs-electes/equip-de-govern/
+@senado/gael-rodriguez-garrido
+#2023-06-13|0|https://portbou.cat/media/sites/70/GAEL_RODRIGUEZ_BENS_redacted_compressed.pdf
+N Declara cuentas en Santander e Imagin, pero el formulario no pide cuánto dinero tiene en ellas.
+=Ayuntamiento de Salt|Ayto. Salt|https://seu-e.cat/documents/28465/|https://seu-e.cat/ca/web/salt/govern-obert-i-transparencia
+@senado/moises-tomas-alcobe
+#2023-06-13|0|https://seu-e.cat/documents/28465/17912288/Moises+Tomas+23-27+declaracio_2_Censurado.pdf/c9916b0c-e548-4f79-9bd4-d9c273c26710
+I v+t+g;Girona;2008;50;compra;;Con hipoteca;;55206.82
+I t;Girona;2010;50;compra;;;;915.47
+I t;Girona;2010;50;compra;;;;6801.61
+I r;Girona;2003;100;compra;usufructo;Terreno rústico;r;45075.91
+C Cuentas en Banco Sabadell y CaixaBank (50 %)=30000
+A Tramits i Gestions Pineda SL, 1.800 participaciones=1800
+A Acciones de Abengoa=1274.54
+A Acciones de Española del Zinc=340.2
+V 2009;Renault Mégane Scénic
+V 2006;Moto Honda Seven Fifty
+N No dice cuánto le falta por pagar de la hipoteca.
+=Ayuntamiento de Cunit|Ayto. Cunit|https://www.cunit.cat/regidor/xavier-lorenzo-torres/|https://www.cunit.cat/regidor/xavier-lorenzo-torres/
+@senado/javier-lorenzo-torres
+#2023-06-07|0|-
+I r;Tarragona:Cunit;;100
+C BBVA, solo su mitad=33800
+V 2017;Peugeot 2008
+P Hipoteca;;;82715
+=Ayuntamiento de Zestoa|Ayto. Zestoa|https://www.zestoa.eus/garikoitz-mendizabal|https://www.zestoa.eus/garikoitz-mendizabal
+@paisvasco/garikoitz-mendizabal-etxeberria
+#2019-07-15~Mandato 2019-2023|0|-
+I v;Guipúzcoa:Zestoa;2003;50;;;;;290000
+I l;Guipúzcoa:Zestoa;2006;50;;;;;125000
+C Cuentas corrientes (50 %)=3000
+O Plan de pensiones de Elkarkidetza=
+V 2017;Audi Q5;44000
+P Préstamo personal;2014;;6411
+P Préstamo del coche;2017;;27383
+N Declara también derechos de autor por sus discos y canciones.
+#2023-07-15~Mandato 2023-2027|0|-
+I v;Guipúzcoa:Zestoa;2003;100;;;;;310000
+C Cuentas corrientes=30000
+V 2017;Audi Q5;42000
+P Hipoteca de la vivienda habitual;2020;;80859
+N Declara también derechos de autor.
+=Ayuntamiento de Errenteria|Ayto. Errenteria|https://gardentasuna.errenteria.eus/app/uploads/sites/8/|https://errenteria.eus/es/ayuntamiento/estructura-municipal/registro-de-intereses-de-actividades-y-de-bienes-de-los-altos-cargos-del-ayuntamiento/
+@congreso16/aizpea-otaegi-mitxelena
+#2019-06-06|0|-
+I v;Guipúzcoa;1999;100
+V 2005;Berlingo
+#2023-06-13|0|2024/01/ONDARE_PATRIMONIO-2024ko-urtarrila_argitalpena.pdf
+I v;Guipúzcoa;1999;100;;;;;146210.79
+C Cuentas corrientes=19953.39
+P Deuda de la vivienda;1999;;23795.56
+=Ayuntamiento de Santander|Ayto. Santander|https://www.santander.es/system/files/|https://www.santander.es/ayuntamiento/gobierno-municipal/corporacion-municipal
+@senado/gema-igual-ortiz
+#2023-06-17~Al empezar el mandato 2023-2027|0|declaracion_de_bienes_gema_igual_toma_de_posesion.pdf
++ 84846.73|185412.12|149876.63
+N Los otros bienes son 78.620,36 € en cuentas, 26.701,41 € en acciones y 80.090,35 € en vehículos.
+#2023-10-10|1|declaracion_de_bienes_gema_igual_modificacion_2023-10-10.pdf
++ 84846.73|142335.18|149876.63
+N Solo cambia el valor de sus vehículos, que baja a 37.013,41 €. El resto es lo que declaró en junio.
+@senado/paz-mercedes-de-la-cuesta-aguado
+#2023-06-17~Al empezar el mandato 2023-2027|0|declaracion_de_bienes_paz_de_la_cuesta.pdf
++ 189263|80563.73|0
+N Los otros bienes son 39.077,91 € en cuentas, 19.024,20 € en acciones y 22.461,62 € en vehículos.
+=Ayuntamiento de Rincón de la Victoria|Ayto. Rincón|https://www.rincondelavictoria.es/sites/default/files/|https://www.rincondelavictoria.es/ayuntamiento/gobierno-municipal/ayuntamiento-pleno
+@senado/jose-francisco-salado-escano
+#2023-06-16|0|2025-06/jsalado_biens_2023_Censurado_3.pdf
+I v;Málaga;2009
+I v;Málaga;2000
+C Cuentas corrientes=7665.79
+A 4.915 acciones=15993.41
+V 2016;Honda CR-V
+V 2009;Moto Yamaha TP 125
+P Hipoteca de una vivienda;;148000;71828.03
+P Hipoteca de la otra vivienda;;309293.76;171915.74
+N El Ayuntamiento tapó dónde están las dos viviendas. Las hemos contado como de Málaga.
+=Ayuntamiento de Salamanca|Ayto. Salamanca|https://www.aytosalamanca.es/documents/20119/|https://www.aytosalamanca.es/web/guest/corporacion-municipal
+@congreso16/carmen-seguin-kattan
+#2023-06-06|0|https://www.aytosalamanca.es/documents/20119/217956/M.Carmen_Seguxn_DECLARACIONES_DE_CAUSAS_DE_POSIBLE_INCOMPATIBILIDAD_Y_ACTIVIDADES.pdf/edeb24b9-2ba1-6811-c71a-2083848546b7
+I v;Badajoz:Mérida;2009;33.33;herencia;;90 m²;;31611.85
+I o;Badajoz:Mérida;2009;33.33;herencia;;12 m²;;2855.44
+#2025-01-24~Anual de 2024|1|https://www.aytosalamanca.es/documents/20119/1375646/Seguin_Kattan__Maria_del_Carmen._Declaracion_anual_2024.pdf/d6114f3b-e91c-ccee-5a2b-8accbbd0b717
+I v;Badajoz:Mérida;2009;;herencia;;90 m². Tiene un tercio y la cifra es la que pone por su parte;;7902.96
+I o;Badajoz:Mérida;2009;;herencia;;12 m². Tiene un tercio y la cifra es la que pone por su parte;;713.86
+#2026-02-19~Anual de 2025|1|https://www.aytosalamanca.es/documents/20119/2878577/seguin_kattan__maria_del_carmen._declaracion_anual_2025.pdf/213f190d-6545-8a75-85e2-d6b11bf88d16
+=
+=Ayuntamiento de Vitoria-Gasteiz|Ayto. Vitoria|https://www.vitoria-gasteiz.org/|https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&uid=u8d5a2c5_13f83da3e15__7fd7
+@paisvasco/ainhoa-domaica-goni
+#2023-06-17|0|https://www.vitoria-gasteiz.org/wb021/was/we001Action.do?idioma=es&accionWe001=adjunto&nombre=84766.pdf
+I v;Álava:Vitoria-Gasteiz;2008;100;;;;;84197.75
+I g;Álava:Vitoria-Gasteiz;2008;100;;;;;5702.25
+I v;Álava:Vitoria-Gasteiz;2022;9.9;herencia;;;;27866.72
+I g;Álava:Vitoria-Gasteiz;2022;22.5;herencia;;;;973.59
+C Cuenta en CaixaBank=70739.56
+O Mutualidad de la Abogacía=
+O Plan de previsión social de CaixaBank=10674.94
+V 2000;Daewoo Lanos 1.5 SE
+P Hipoteca;;;121995.3
+#2024-05-28|2|https://www.vitoria-gasteiz.org/wb021/was/we001Action.do?idioma=es&accionWe001=adjunto&nombre=84766.pdf
+I v;Álava:Vitoria-Gasteiz;2008;100;;;;;84197.75
+I g;Álava:Vitoria-Gasteiz;2008;100;;;;;5702.25
+I v;Álava:Vitoria-Gasteiz;2022;9.9;herencia;;;;27866.72
+I g;Álava:Vitoria-Gasteiz;2022;22.5;herencia;;;;973.59
+C Tres cuentas en CaixaBank, solo su parte=47748.13
+O Mutualidad de la Abogacía=751.47
+O Plan de previsión social de CaixaBank=12307.79
+V 2000;Daewoo Lanos 1.5 SE
+P Hipoteca;;;102966.54
+@paisvasco/amancay-amets-villalba-eguiluz
+#2023-06-17|0|https://www.vitoria-gasteiz.org/wb021/was/we001Action.do?idioma=es&accionWe001=adjunto&nombre=84766.pdf
+I v;Álava:Vitoria-Gasteiz;2020;50;;;;;57057
+C Dos cuentas en Laboral Kutxa, solo su parte=7433.83
+O EPSV de Laboral Kutxa=1944.09
+O ~Seguro de vida de Lagun Aro=
+V 2014;Citroën Jumpy (50 %)
+P Hipoteca (50 %);;;135113
+#2024-06-21|2|https://www.vitoria-gasteiz.org/wb021/was/we001Action.do?idioma=es&accionWe001=adjunto&nombre=84766.pdf
+I v;Álava:Vitoria-Gasteiz;2020;50;;;;;57057
+C Dos cuentas corrientes, solo su parte=18959.41
+O Plan de pensiones=3002.23
+V 2014;Citroën Jumpy (50 %)
+P Hipoteca (50 %);;;128235.69
+=Ayuntamiento de Miranda de Ebro|Ayto. Miranda|https://www.mirandadeebro.es/wp-content/uploads/|https://www.mirandadeebro.es/documentacion/hernando-ruiz-aitana-2/
+@senado/maria-aitana-hernando-ruiz
+#2023-06-14|0|FMS/00/B3/Inicio mandato Aitana.pdf|||10003.47
+I v;Burgos:Miranda de Ebro;2005;50;;;;;93399.03
+I g;Burgos:Miranda de Ebro;2005;50;;;;;4796.68
+C Cuatro cuentas, solo su parte=5650
+O Plan de pensiones de CaixaBank=3713.62
+O Mutualidad de la Abogacía, para la jubilación=14259
+O ~Seguro de la Mutualidad de la Abogacía=15549
+V 2009;Toyota Avensis
+P Hipoteca en CaixaBank;;;148991.95
+#2026-06-02|1|2024/02/AITANA-.pdf|||11741.03
+I v;Burgos:Miranda de Ebro;2005;50;;;;;93399.03
+I g;Burgos:Miranda de Ebro;2005;50;;;;;4796.68
+C CaixaBank=2900
+O Plan de pensiones de CaixaBank=5212.25
+O Mutualidad de la Abogacía, para la jubilación=19463
+V 2009;Toyota Avensis (50 %)
+V 2023;Moto Zontes G1 (50 %)
+P Hipoteca en CaixaBank;;;134239.44
+=Ayuntamiento de Almería|Ayto. Almería|https://www.almeriaciudad.es/uploads/registro-bienes/|https://www.almeriaciudad.es/regulacion-juridica-del-registro-de-bienes-e-intereses
+@senado/ana-maria-martinez-labella
+#2023-06-14|0|corp23-27/PP_AMMLabella_junio_2023.pdf
+I v;Almería;;;;;Tiene una parte y el valor es solo el de esa parte;;127581.73
+I v;Almería;;;;nuda propiedad;;;82894.96
+I l;Almería;;;;;Tiene una parte y el valor es solo el de esa parte;;3957.47
+C Cuentas=1800
+V ;Mercedes GLC;28000
+P Hipoteca;;;65540
+=Ayuntamiento de Ponferrada|Ayto. Ponferrada|https://www.ponferrada.org/es/organizacion-administrativa/pleno/composicion-pleno/registro-intereses-ayuntamiento-ponferrada.ficheros/|https://www.ponferrada.org/es/organizacion-administrativa/pleno/composicion-pleno/registro-intereses-ayuntamiento-ponferrada
+@congreso16/lorena-valle-alba
+#2019-06-15|0|147937-20190615_RegistroIntereses_2019.pdf
++ 0|0|4792.5

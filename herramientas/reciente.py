@@ -7,6 +7,7 @@ for i,a,_,_,_ in INST:
     for r in J:
         r.pop('mr',None); T=[d for d in r['docs'] if d.get('m')]
         O=sorted((d for d in H.get(f"{i}/{r['id']}",{}).get('docs',[]) if d.get('m') and not d.get('nd') and d['f']>(T[-1]['f'] if T else '')),key=lambda d:d['f'])
+        if T or O: r.pop('falta',None)
         if not O:
             if T: r['m'].update({k:T[-1]['m'].get(k) for k in N})
             else: r['falta']=1
