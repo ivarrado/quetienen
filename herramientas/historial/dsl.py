@@ -43,5 +43,6 @@ def lee(F,O,org=None):
         except Exception as e: raise SystemExit(f'{F}: {l}: {e}')
     for L in O.values():
         for d in L:
-            if 's' in d: d['m']=med(d['s'])
+            if d.get('sum'): d['s']={'inm':[],'val':[],'otros':[],'veh':[],'pre':[],'dep':None,'irpf':None}; d['m']={'dep':None,'inv':None,'deu':d['sum'][2],'inm':None,'viv':None,'veh':None,'irpf':None}
+            elif 's' in d: d['m']=med(d['s'])
     return O

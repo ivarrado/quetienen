@@ -123,7 +123,25 @@
 130704.0,
 22606.0,
 98131.0
-]
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 98131.0,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
 },
 {
 "f": "2023-11-21",
@@ -138,7 +156,25 @@
 104727.49,
 23241.4,
 65394.33
-]
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 65394.33,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
 }
 ],
 "congreso/maria-guijarro-ceballos": [
@@ -155,7 +191,25 @@
 235690.81,
 39569.8,
 142287.5
-]
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 142287.5,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
 }
 ],
 "congreso/alfonso-rodriguez-gomez-de-celis": [
@@ -172,7 +226,25 @@
 46923.45,
 61593.31,
 39703.0
-]
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 39703.0,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
 },
 {
 "f": "2019-03-31",
@@ -187,7 +259,25 @@
 46923.45,
 64069.95,
 34364.0
-]
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 34364.0,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
 }
 ],
 "congreso/adriana-lastra-fernandez": [
@@ -204,7 +294,25 @@
 135103.12,
 87872.0,
 36000.0
-]
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 36000.0,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
 }
 ],
 "congreso/milagros-tolon-jaime": [
@@ -221,7 +329,25 @@
 113925.1,
 220393.42,
 0.0
-]
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 0.0,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
 },
 {
 "f": "2025-12-22",
@@ -236,7 +362,25 @@
 113925.1,
 233976.03,
 0.0
-]
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 0.0,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
 },
 {
 "f": "2015-06-02",
@@ -519,7 +663,25 @@
 202263.0,
 24630.0,
 120939.0
-]
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 120939.0,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
 },
 {
 "f": "2019-09-30",
@@ -534,7 +696,25 @@
 202263.41,
 24630.0,
 120939.0
-]
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 120939.0,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
 }
 ],
 "congreso/rafael-simancas-simancas": [
@@ -551,7 +731,25 @@
 179147.67,
 541243.12,
 0.0
-]
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 0.0,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
 }
 ],
 "congreso/caridad-rives-arcayna": [
@@ -568,7 +766,25 @@
 60024.29,
 185790.85,
 81205.83
-]
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 81205.83,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
 },
 {
 "f": "2023-10-31",
@@ -583,7 +799,25 @@
 60024.29,
 171461.22,
 79915.83
-]
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 79915.83,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
 }
 ],
 "congreso/margarita-robles-fernandez": [
@@ -600,7 +834,25 @@
 267162.87,
 488400.0,
 0.0
-]
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 0.0,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
 },
 {
 "f": "2020-01-13",
@@ -615,7 +867,25 @@
 267162.87,
 505647.0,
 0.0
-]
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 0.0,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
 },
 {
 "f": "2023-11-21",
@@ -630,7 +900,25 @@
 267162.87,
 503656.0,
 0.0
-]
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 0.0,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
 }
 ],
 "congreso/felix-bolanos-garcia": [
@@ -647,7 +935,25 @@
 146802.96,
 253858.16,
 215048.55
-]
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 215048.55,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
 },
 {
 "f": "2021-07-12",
@@ -662,7 +968,25 @@
 192689.12,
 220003.01,
 184709.2
-]
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 184709.2,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
 },
 {
 "f": "2023-11-21",
@@ -677,7 +1001,25 @@
 192689.12,
 241268.54,
 119050.91
-]
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 119050.91,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
 }
 ],
 "congreso/jose-manuel-albares-bueno": [
@@ -694,7 +1036,25 @@
 574450.0,
 15240.0,
 1024949.0
-]
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 1024949.0,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
 },
 {
 "f": "2020-06-30",
@@ -709,7 +1069,25 @@
 440500.0,
 2036.19,
 874608.0
-]
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 874608.0,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
 },
 {
 "f": "2021-07-12",
@@ -724,7 +1102,25 @@
 0.0,
 109116.67,
 0.0
-]
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 0.0,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
 },
 {
 "f": "2023-11-21",
@@ -739,7 +1135,25 @@
 0.0,
 80573.46,
 0.0
-]
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 0.0,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
 }
 ],
 "congreso/veronica-martinez-barbero": [
@@ -756,7 +1170,25 @@
 500000.0,
 830.0,
 0.0
-]
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 0.0,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
 },
 {
 "f": "2023-08-15",
@@ -771,7 +1203,25 @@
 147178.0,
 6311.0,
 213481.61
-]
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 213481.61,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
 }
 ],
 "andalucia/maria-jesus-montero-cuadrado": [
@@ -788,7 +1238,25 @@
 109933.45,
 3847.0,
 122742.0
-]
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 122742.0,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
 },
 {
 "f": "2020-01-13",
@@ -803,7 +1271,25 @@
 113231.5,
 18624.0,
 112778.0
-]
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 112778.0,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
 },
 {
 "f": "2021-07-12",
@@ -818,7 +1304,25 @@
 113231.5,
 25607.08,
 100251.92
-]
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 100251.92,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
 },
 {
 "f": "2023-11-20",
@@ -833,7 +1337,25 @@
 113231.5,
 56803.0,
 84544.0
-]
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 84544.0,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
 },
 {
 "f": "2023-12-29",
@@ -848,7 +1370,25 @@
 113231.5,
 53803.0,
 84544.0
-]
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 84544.0,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
 },
 {
 "f": "2026-07-27",
@@ -972,7 +1512,25 @@
 80299.0,
 57359.0,
 52896.0
-]
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 52896.0,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
 },
 {
 "f": "2014-03-31",
@@ -987,7 +1545,25 @@
 80299.0,
 22813.5,
 49611.0
-]
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 49611.0,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
 },
 {
 "f": "2014-06-03",
@@ -1608,7 +2184,25 @@
 200166.33,
 95187.19,
 203056.57
-]
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 203056.57,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
 },
 {
 "f": "2018-06-30",
@@ -1623,7 +2217,25 @@
 201188.89,
 27810.38,
 480433.32
-]
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 480433.32,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
 }
 ],
 "andalucia/antonio-sanz-cabello": [
@@ -1640,7 +2252,25 @@
 71423.49,
 50000.0,
 60376.96
-]
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 60376.96,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
 },
 {
 "f": "2018-06-30",
@@ -1655,7 +2285,25 @@
 116450.0,
 79000.0,
 95500.0
-]
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 95500.0,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
 },
 {
 "f": "2012-05-28",
@@ -1902,7 +2550,25 @@
 114629.47,
 51997.97,
 18053.57
-]
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 18053.57,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
 },
 {
 "f": "2021-01-26",
@@ -1917,7 +2583,25 @@
 114629.47,
 63568.14,
 7387.38
-]
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 7387.38,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
 }
 ],
 "canarias/elena-manez-rodriguez": [
@@ -1934,7 +2618,25 @@
 150000.0,
 97728.37,
 105000.0
-]
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 105000.0,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
 },
 {
 "f": "2019-06-30",
@@ -1949,7 +2651,2308 @@
 150000.0,
 87107.38,
 105000.0
-]
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 105000.0,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
+}
+],
+"congreso16/fernando-beltran-blazquez": [
+{
+"f": "2023-12-15",
+"ft": "Al ser delegado del Gobierno en Aragón, 2023",
+"t": 0,
+"u": "https://www.boe.es/boe/dias/2024/03/30/pdfs/BOE-A-2024-6410.pdf#page=137",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+79380.0,
+211770.0,
+75206.0
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 75206.0,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
+}
+],
+"congreso16/pilar-bernabe-garcia": [
+{
+"f": "2022-03-31",
+"ft": "Al ser delegada del Gobierno en la Comunidad Valenciana, 2022",
+"t": 0,
+"u": "https://www.boe.es/boe/dias/2023/03/31/pdfs/BOE-A-2023-8164.pdf#page=96",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+58688.6,
+8500.0,
+150000.0
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 150000.0,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
+}
+],
+"congreso16/borja-cabezon-royo": [
+{
+"f": "2018-06-30",
+"ft": "Al ser director de Asuntos Nacionales de la Presidencia del Gobierno, 2018",
+"t": 0,
+"u": "https://www.boe.es/boe/dias/2018/09/29/pdfs/BOE-A-2018-13218.pdf#page=427",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+137960.15,
+228105.77,
+186640.81
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 186640.81,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
+},
+{
+"f": "2019-06-30",
+"ft": "Al dejar la Dirección de Asuntos Nacionales de la Presidencia, 2019",
+"t": 2,
+"u": "https://www.boe.es/boe/dias/2020/03/30/pdfs/BOE-A-2020-4191.pdf#page=6",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+184960.15,
+221742.1,
+183379.0
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 183379.0,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
+},
+{
+"f": "2024-06-30",
+"ft": "Al ser consejero delegado de Enisa, empresa pública, 2024",
+"t": 0,
+"u": "https://www.boe.es/boe/dias/2025/03/22/pdfs/BOE-A-2025-5822.pdf#page=149",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+579272.0,
+53584.54,
+295840.97
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 295840.97,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
+},
+{
+"f": "2025-06-30",
+"ft": "Al dejar Enisa, 2025",
+"t": 2,
+"u": "https://www.boe.es/boe/dias/2026/03/31/pdfs/BOE-A-2026-7339.pdf#page=16",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+472389.1,
+282104.52,
+130590.57
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 130590.57,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
+}
+],
+"congreso16/ildefonso-castro-lopez": [
+{
+"f": "2014-01-31",
+"ft": "Al ser director de Asuntos Internacionales de la Presidencia del Gobierno",
+"t": 0,
+"u": "https://www.boe.es/boe/dias/2014/09/24/pdfs/BOE-A-2014-9682.pdf#page=29",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+18423.07,
+163692.66,
+0.0
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 0.0,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
+},
+{
+"f": "2016-11-30",
+"ft": "Al pasar a secretario de Estado de Asuntos Exteriores",
+"t": 1,
+"u": "https://www.boe.es/boe/dias/2018/09/29/pdfs/BOE-A-2018-13218.pdf#page=441",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+18423.07,
+279155.49,
+0.0
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 0.0,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
+},
+{
+"f": "2018-06-20",
+"ft": "Al dejar la Secretaría de Estado de Asuntos Exteriores, 2018",
+"t": 2,
+"u": "https://www.boe.es/boe/dias/2018/09/29/pdfs/BOE-A-2018-13218.pdf#page=126",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+18423.07,
+269855.17,
+0.0
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 0.0,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
+},
+{
+"f": "2018-10-31",
+"ft": "Al ser embajador en Irlanda, 2018",
+"t": 0,
+"u": "https://www.boe.es/boe/dias/2019/03/21/pdfs/BOE-A-2019-4130.pdf#page=80",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+18423.07,
+255187.45,
+0.0
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 0.0,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
+},
+{
+"f": "2022-06-30",
+"ft": "Al dejar la embajada en Irlanda, 2022",
+"t": 2,
+"u": "https://www.boe.es/boe/dias/2023/03/31/pdfs/BOE-A-2023-8164.pdf#page=17",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+19875.16,
+500268.76,
+0.0
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 0.0,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
+}
+],
+"congreso16/juan-cruz-cigudosa-garcia": [
+{
+"f": "2023-12-15",
+"ft": "Al ser secretario de Estado de Ciencia, 2023",
+"t": 0,
+"u": "https://www.boe.es/boe/dias/2024/03/30/pdfs/BOE-A-2024-6410.pdf#page=148",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+0.0,
+597156.32,
+0.0
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 0.0,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
+}
+],
+"congreso16/maria-carmen-crespo-diaz": [
+{
+"f": "2015-03-31",
+"ft": "Al dejar la Delegación del Gobierno en Andalucía, 2015",
+"t": 2,
+"u": "https://www.boe.es/boe/dias/2018/09/29/pdfs/BOE-A-2018-13218.pdf#page=137",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+33694.58,
+21420.85,
+21614.0
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 21614.0,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
+}
+],
+"congreso16/arcadi-espana-garcia": [
+{
+"f": "2023-12-15",
+"ft": "Al ser secretario de Estado de Política Territorial, 2023",
+"t": 0,
+"u": "https://www.boe.es/boe/dias/2024/03/30/pdfs/BOE-A-2024-6410.pdf#page=158",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+76852.59,
+173371.93,
+0.0
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 0.0,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
+}
+],
+"congreso16/yolanda-garcia-seco": [
+{
+"f": "2018-06-30",
+"ft": "Al ser delegada del Gobierno en Extremadura, 2018",
+"t": 0,
+"u": "https://www.boe.es/boe/dias/2018/09/29/pdfs/BOE-A-2018-13218.pdf#page=490",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+97419.11,
+86468.09,
+67552.08
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 67552.08,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
+},
+{
+"f": "2022-12-31",
+"ft": "Al dejar la Delegación del Gobierno en Extremadura",
+"t": 2,
+"u": "https://www.boe.es/boe/dias/2023/03/31/pdfs/BOE-A-2023-8164.pdf#page=35",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+177754.69,
+63567.73,
+236794.89
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 236794.89,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
+}
+],
+"congreso16/maria-gonzalez-veracruz": [
+{
+"f": "2022-12-31",
+"ft": "Al ser secretaria de Estado de Telecomunicaciones, 2022",
+"t": 0,
+"u": "https://www.boe.es/boe/dias/2023/03/31/pdfs/BOE-A-2023-8164.pdf#page=123",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+93887.0,
+88905.9,
+34598.8
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 34598.8,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
+},
+{
+"f": "2024-06-30",
+"ft": "Al pasar a secretaria de Estado de Digitalización, 2024",
+"t": 1,
+"u": "https://www.boe.es/boe/dias/2025/03/22/pdfs/BOE-A-2025-5822.pdf#page=183",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+93887.0,
+155317.4,
+27041.91
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 27041.91,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
+}
+],
+"congreso16/eva-granados-galiano": [
+{
+"f": "2023-12-15",
+"ft": "Al ser secretaria de Estado de Cooperación Internacional, 2023",
+"t": 0,
+"u": "https://www.boe.es/boe/dias/2024/03/30/pdfs/BOE-A-2024-6410.pdf#page=172",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+137985.0,
+383096.48,
+10216.78
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 10216.78,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
+}
+],
+"congreso16/jordi-hereu-boher": [
+{
+"f": "2023-11-21",
+"ft": "Al ser ministro de Industria y Turismo, 2023",
+"t": 0,
+"u": "https://www.boe.es/boe/dias/2024/03/30/pdfs/BOE-A-2024-6410.pdf#page=174",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+73853.17,
+158531.5,
+0.0
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 0.0,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
+}
+],
+"congreso16/maria-del-pilar-miranda-plata": [
+{
+"f": "2019-06-30",
+"ft": "Al ser presidenta de la Autoridad Portuaria de Huelva, 2019",
+"t": 0,
+"u": "https://www.boe.es/boe/dias/2020/03/30/pdfs/BOE-A-2020-4191.pdf#page=75",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+142406.99,
+191003.72,
+0.0
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 0.0,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
+},
+{
+"f": "2023-06-30",
+"ft": "Al dejar la Autoridad Portuaria de Huelva, 2023",
+"t": 2,
+"u": "https://www.boe.es/boe/dias/2024/03/30/pdfs/BOE-A-2024-6410.pdf#page=79",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+209835.62,
+174968.1,
+0.0
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 0.0,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
+}
+],
+"congreso16/alberto-nadal-belda": [
+{
+"f": "2012-12-31",
+"ft": "Al ser secretario de Estado de Energía, 2012",
+"t": 0,
+"u": "https://www.boe.es/boe/dias/2013/09/09/pdfs/BOE-A-2013-9449.pdf#page=2",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+454922.57,
+259344.0,
+105000.0
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 105000.0,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
+},
+{
+"f": "2016-11-30",
+"ft": "Al pasar a secretario de Estado de Presupuestos, 2016",
+"t": 1,
+"u": "https://www.boe.es/boe/dias/2018/09/29/pdfs/BOE-A-2018-13218.pdf#page=593",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+390899.43,
+246179.0,
+78000.0
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 78000.0,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
+},
+{
+"f": "2018-06-20",
+"ft": "Al dejar la Secretaría de Estado de Presupuestos, 2018",
+"t": 2,
+"u": "https://www.boe.es/boe/dias/2018/09/29/pdfs/BOE-A-2018-13218.pdf#page=270",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+380889.43,
+234267.35,
+67580.0
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 67580.0,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
+}
+],
+"congreso16/maria-teresa-perez-diaz": [
+{
+"f": "2020-06-30",
+"ft": "Al ser directora general del Injuve, 2020",
+"t": 0,
+"u": "https://www.boe.es/boe/dias/2021/03/26/pdfs/BOE-A-2021-4751.pdf#page=268",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+0.0,
+39211.0,
+0.0
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 0.0,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
+},
+{
+"f": "2023-12-15",
+"ft": "Al dejar la Dirección General del Injuve, 2023",
+"t": 2,
+"u": "https://www.boe.es/boe/dias/2024/03/30/pdfs/BOE-A-2024-6410.pdf#page=91",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+53234.58,
+34330.0,
+180000.0
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 180000.0,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
+}
+],
+"congreso16/marc-pons-pons": [
+{
+"f": "2021-01-31",
+"ft": "Al ser director del Gabinete de la vicepresidenta cuarta, 2021",
+"t": 0,
+"u": "https://www.boe.es/boe/dias/2022/03/30/pdfs/BOE-A-2022-5049.pdf#page=214",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+129482.47,
+30883.5,
+126149.0
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 126149.0,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
+},
+{
+"f": "2021-07-31",
+"ft": "Al pasar al Gabinete de la vicepresidenta tercera, 2021",
+"t": 1,
+"u": "https://www.boe.es/boe/dias/2022/03/30/pdfs/BOE-A-2022-5049.pdf#page=215",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+129482.47,
+35123.0,
+123812.94
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 123812.94,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
+},
+{
+"f": "2022-06-29",
+"ft": "Al dejar el Gabinete de la vicepresidenta tercera, 2022",
+"t": 1,
+"u": "https://www.boe.es/boe/dias/2023/03/31/pdfs/BOE-A-2023-8164.pdf#page=65",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+129472.47,
+36885.12,
+227685.21
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 227685.21,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
+},
+{
+"f": "2022-06-30",
+"ft": "Al ser comisionado de Energías Sostenibles en las islas, 2022",
+"t": 1,
+"u": "https://www.boe.es/boe/dias/2023/03/31/pdfs/BOE-A-2023-8164.pdf#page=150",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+129472.47,
+30845.19,
+229811.33
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 229811.33,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
+},
+{
+"f": "2023-06-30",
+"ft": "Al dejar el cargo de comisionado, 2023",
+"t": 2,
+"u": "https://www.boe.es/boe/dias/2024/03/30/pdfs/BOE-A-2024-6410.pdf#page=95",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+129472.47,
+14650.68,
+219278.83
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 219278.83,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
+}
+],
+"congreso16/carlos-prieto-gomez": [
+{
+"f": "2023-06-30",
+"ft": "Al ser delegado del Gobierno en Cataluña, 2023",
+"t": 0,
+"u": "https://www.boe.es/boe/dias/2024/03/30/pdfs/BOE-A-2024-6410.pdf#page=214",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+30960.41,
+12223.47,
+4601.31
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 4601.31,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
+}
+],
+"congreso16/ana-redondo-garcia": [
+{
+"f": "2023-11-21",
+"ft": "Al ser ministra de Igualdad, 2023",
+"t": 0,
+"u": "https://www.boe.es/boe/dias/2024/03/30/pdfs/BOE-A-2024-6410.pdf#page=217",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+231745.0,
+195800.0,
+20000.0
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 20000.0,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
+}
+],
+"congreso16/elma-saiz-delgado": [
+{
+"f": "2023-11-21",
+"ft": "Al ser ministra de Inclusión y Seguridad Social, 2023",
+"t": 0,
+"u": "https://www.boe.es/boe/dias/2024/03/30/pdfs/BOE-A-2024-6410.pdf#page=228",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+225000.0,
+67000.0,
+101483.09
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 101483.09,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
+}
+],
+"congreso16/rebeca-torro-soler": [
+{
+"f": "2023-12-15",
+"ft": "Al ser secretaria de Estado de Industria, 2023",
+"t": 0,
+"u": "https://www.boe.es/boe/dias/2024/03/30/pdfs/BOE-A-2024-6410.pdf#page=243",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+17241.26,
+55000.0,
+109000.0
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 109000.0,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
+},
+{
+"f": "2025-09-30",
+"ft": "Al dejar la Secretaría de Estado de Industria, 2025",
+"t": 2,
+"u": "https://www.boe.es/boe/dias/2026/03/31/pdfs/BOE-A-2026-7339.pdf#page=75",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+17241.26,
+63134.83,
+52000.0
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 52000.0,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
+}
+],
+"congreso16/manuela-villa-acosta": [
+{
+"f": "2024-06-30",
+"ft": "Al ser directora general de Asuntos Culturales, 2024",
+"t": 0,
+"u": "https://www.boe.es/boe/dias/2025/03/22/pdfs/BOE-A-2025-5822.pdf#page=276",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+143812.6,
+314000.0,
+0.0
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 0.0,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
+}
+],
+"senado/francisco-martin-bernabe-perez": [
+{
+"f": "2017-06-30",
+"ft": "Al ser delegado del Gobierno en Murcia",
+"t": 0,
+"u": "https://www.boe.es/boe/dias/2018/09/29/pdfs/BOE-A-2018-13218.pdf#page=417",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+176478.16,
+72800.0,
+72500.0
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 72500.0,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
+},
+{
+"f": "2018-06-20",
+"ft": "Al dejar la Delegación del Gobierno en Murcia",
+"t": 2,
+"u": "https://www.boe.es/boe/dias/2018/09/29/pdfs/BOE-A-2018-13218.pdf#page=101",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+176478.16,
+76000.0,
+60500.0
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 60500.0,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
+}
+],
+"senado/susana-camarero-benitez": [
+{
+"f": "2014-04-30",
+"ft": "Al ser secretaria de Estado de Servicios Sociales, 2014",
+"t": 0,
+"u": "https://www.boe.es/boe/dias/2014/09/24/pdfs/BOE-A-2014-9682.pdf#page=28",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+220709.0,
+58288.58,
+157500.0
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 157500.0,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
+},
+{
+"f": "2015-12-31",
+"ft": "Al dejar la Secretaría de Estado de Servicios Sociales",
+"t": 2,
+"u": "https://www.boe.es/boe/dias/2018/09/29/pdfs/BOE-A-2018-13218.pdf#page=114",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+167059.0,
+82171.0,
+124699.0
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 124699.0,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
+}
+],
+"senado/pedro-fernandez-penalver": [
+{
+"f": "2021-06-30",
+"ft": "Al ser delegado del Gobierno en Andalucía, 2021",
+"t": 0,
+"u": "https://www.boe.es/boe/dias/2022/03/30/pdfs/BOE-A-2022-5049.pdf#page=154",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+56375.0,
+66142.0,
+48402.0
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 48402.0,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
+}
+],
+"senado/cesar-alejandro-mogo-zaro": [
+{
+"f": "2018-06-30",
+"ft": "Al ser director de Asuntos Institucionales de la Presidencia del Gobierno, 2018",
+"t": 0,
+"u": "https://www.boe.es/boe/dias/2018/09/29/pdfs/BOE-A-2018-13218.pdf#page=579",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+13878.38,
+294731.36,
+0.0
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 0.0,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
+},
+{
+"f": "2019-06-30",
+"ft": "Al dejar la Dirección de Asuntos Institucionales de la Presidencia, 2019",
+"t": 2,
+"u": "https://www.boe.es/boe/dias/2020/03/30/pdfs/BOE-A-2020-4191.pdf#page=30",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+13878.38,
+295510.72,
+0.0
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 0.0,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
+}
+],
+"senado/jose-luis-quintana-alvarez": [
+{
+"f": "2023-01-31",
+"ft": "Al ser delegado del Gobierno en Extremadura, 2023",
+"t": 0,
+"u": "https://www.boe.es/boe/dias/2024/03/30/pdfs/BOE-A-2024-6410.pdf#page=216",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+156953.74,
+206242.53,
+0.0
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 0.0,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
+}
+],
+"senado/angel-victor-torres-perez": [
+{
+"f": "2023-11-21",
+"ft": "Al ser ministro de Política Territorial, 2023",
+"t": 0,
+"u": "https://www.boe.es/boe/dias/2024/03/30/pdfs/BOE-A-2024-6410.pdf#page=242",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+108612.48,
+69279.8,
+0.0
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 0.0,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
+}
+],
+"europa/juan-ignacio-zoido-alvarez": [
+{
+"f": "2016-11-04",
+"ft": "Al ser ministro del Interior, 2016",
+"t": 0,
+"u": "https://www.boe.es/boe/dias/2018/09/29/pdfs/BOE-A-2018-13218.pdf#page=714",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+127902.08,
+40107.0,
+0.0
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 0.0,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
+},
+{
+"f": "2018-06-07",
+"ft": "Al dejar el Ministerio del Interior, 2018",
+"t": 2,
+"u": "https://www.boe.es/boe/dias/2018/09/29/pdfs/BOE-A-2018-13218.pdf#page=378",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+92562.0,
+13664.92,
+0.0
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 0.0,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
+}
+],
+"europa/dolors-montserrat": [
+{
+"f": "2016-11-04",
+"ft": "Al ser ministra de Sanidad, 2016",
+"t": 0,
+"u": "https://www.boe.es/boe/dias/2018/09/29/pdfs/BOE-A-2018-13218.pdf#page=585",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+77205.83,
+97162.72,
+183191.36
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 183191.36,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
+},
+{
+"f": "2018-06-07",
+"ft": "Al dejar el Ministerio de Sanidad, 2018",
+"t": 2,
+"u": "https://www.boe.es/boe/dias/2018/09/29/pdfs/BOE-A-2018-13218.pdf#page=262",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+77205.82,
+601353.9,
+172668.36
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 172668.36,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
+}
+],
+"europa/irene-montero": [
+{
+"f": "2020-01-13",
+"ft": "Al ser ministra de Igualdad, 2020",
+"t": 0,
+"u": "https://www.boe.es/boe/dias/2021/03/26/pdfs/BOE-A-2021-4751.pdf#page=256",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+335049.49,
+294920.33,
+231156.5
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 231156.5,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
+},
+{
+"f": "2023-11-21",
+"ft": "Al dejar el Ministerio de Igualdad, 2023",
+"t": 2,
+"u": "https://www.boe.es/boe/dias/2024/03/30/pdfs/BOE-A-2024-6410.pdf#page=80",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+315486.85,
+98129.21,
+270000.0
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 270000.0,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
+}
+],
+"europa/leire-pajin": [
+{
+"f": "2010-10-21",
+"ft": "Al ser ministra de Sanidad, 2010",
+"t": 0,
+"u": "https://www.boe.es/boe/dias/2011/09/29/pdfs/BOE-A-2011-15351.pdf#page=7",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+54663.59,
+213329.31,
+78017.41
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 78017.41,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
+},
+{
+"f": "2011-12-22",
+"ft": "Al dejar el Ministerio de Sanidad, 2011",
+"t": 2,
+"u": "https://www.boe.es/boe/dias/2012/09/13/pdfs/BOE-A-2012-11543.pdf#page=9",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+54663.59,
+214405.39,
+71270.32
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 71270.32,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
+}
+],
+"europa/rosa-serrano-sierra": [
+{
+"f": "2021-06-30",
+"ft": "Al ser delegada del Gobierno en Aragón, 2021",
+"t": 0,
+"u": "https://www.boe.es/boe/dias/2022/03/30/pdfs/BOE-A-2022-5049.pdf#page=234",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+59817.48,
+154770.3,
+0.0
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 0.0,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
+},
+{
+"f": "2023-12-15",
+"ft": "Al dejar la Delegación del Gobierno en Aragón, 2023",
+"t": 2,
+"u": "https://www.boe.es/boe/dias/2024/03/30/pdfs/BOE-A-2024-6410.pdf#page=116",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+59817.48,
+151386.75,
+0.0
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 0.0,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
+}
+],
+"europa/fernando-navarrete-rojas": [
+{
+"f": "2017-06-30",
+"ft": "Al ser secretario general del Tesoro",
+"t": 0,
+"u": "https://www.boe.es/boe/dias/2018/09/29/pdfs/BOE-A-2018-13218.pdf#page=594",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+174685.74,
+369993.42,
+180602.93
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 180602.93,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
+},
+{
+"f": "2018-06-20",
+"ft": "Al dejar la Secretaría General del Tesoro",
+"t": 2,
+"u": "https://www.boe.es/boe/dias/2018/09/29/pdfs/BOE-A-2018-13218.pdf#page=273",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+174685.74,
+356518.76,
+179921.78
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 179921.78,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
+}
+],
+"europa/nicolas-pascual-de-la-parte": [
+{
+"f": "2017-06-30",
+"ft": "Al ser embajador en la OTAN",
+"t": 0,
+"u": "https://www.boe.es/boe/dias/2018/09/29/pdfs/BOE-A-2018-13218.pdf#page=615",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+7213.0,
+425052.0,
+0.0
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 0.0,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
+},
+{
+"f": "2018-10-31",
+"ft": "Al dejar la embajada en la OTAN, 2018",
+"t": 2,
+"u": "https://www.boe.es/boe/dias/2019/03/21/pdfs/BOE-A-2019-4130.pdf#page=49",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+7213.0,
+399052.0,
+0.0
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 0.0,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
+}
+],
+"cantabria/pablo-zuloaga-martinez": [
+{
+"f": "2018-06-30",
+"ft": "Al ser delegado del Gobierno en Cantabria, 2018",
+"t": 0,
+"u": "https://www.boe.es/boe/dias/2018/09/29/pdfs/BOE-A-2018-13218.pdf#page=714",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+145357.66,
+91110.05,
+104019.36
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 104019.36,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
+},
+{
+"f": "2019-06-30",
+"ft": "Al dejar la Delegación del Gobierno en Cantabria, 2019",
+"t": 2,
+"u": "https://www.boe.es/boe/dias/2020/03/30/pdfs/BOE-A-2020-4191.pdf#page=51",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+145357.66,
+90358.93,
+97540.1
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 97540.1,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
+}
+],
+"valencia/juan-carlos-fulgencio-tejedor": [
+{
+"f": "2018-06-30",
+"ft": "Al ser delegado del Gobierno en la Comunidad Valenciana, 2018",
+"t": 0,
+"u": "https://www.boe.es/boe/dias/2018/09/29/pdfs/BOE-A-2018-13218.pdf#page=480",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+36775.35,
+93095.67,
+15709.98
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 15709.98,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
+},
+{
+"f": "2020-06-30",
+"ft": "Al dejar la Delegación del Gobierno en la Comunidad Valenciana, 2020",
+"t": 2,
+"u": "https://www.boe.es/boe/dias/2021/03/26/pdfs/BOE-A-2021-4751.pdf#page=49",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+36775.35,
+56107.87,
+0.0
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 0.0,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
+}
+],
+"melilla/miguel-marin-cobos": [
+{
+"f": "2017-06-30",
+"ft": "Al ser presidente de la Autoridad Portuaria de Melilla",
+"t": 0,
+"u": "https://www.boe.es/boe/dias/2018/09/29/pdfs/BOE-A-2018-13218.pdf#page=558",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+140768.0,
+139091.0,
+123210.0
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 123210.0,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
+},
+{
+"f": "2019-06-30",
+"ft": "Al dejar la Autoridad Portuaria de Melilla, 2019",
+"t": 2,
+"u": "https://www.boe.es/boe/dias/2020/03/30/pdfs/BOE-A-2020-4191.pdf#page=28",
+"oi": "local",
+"o": "Gobierno de España",
+"oc": "Gobierno",
+"ren": [],
+"sum": [
+48607.19,
+797440.24,
+464650.58
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 464650.58,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
 }
 ],
 "canarias/casimiro-curbelo-curbelo": [
@@ -13347,7 +16350,25 @@
 84081.19,
 107329.85,
 106222.22
-]
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 106222.22,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
 },
 {
 "f": "2023-05-26",
@@ -13361,7 +16382,25 @@
 84081.19,
 101615.46,
 100832.89
-]
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 100832.89,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
 },
 {
 "f": "2023-06-13",
@@ -13375,7 +16414,25 @@
 84081.19,
 102483.13,
 97956.61
-]
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 97956.61,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
 },
 {
 "f": "2026-06-01",
@@ -13389,7 +16446,25 @@
 110655.22,
 84853.03,
 58680.82
-]
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 58680.82,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
 }
 ],
 "andalucia/maria-cristina-pelaez-izquierdo": [
@@ -14963,7 +18038,25 @@
 112974.79,
 37000.0,
 18205.49
-]
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 18205.49,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
 }
 ],
 "andalucia/jose-ignacio-gonzalez-nieto": [
@@ -17888,7 +20981,25 @@
 151223.39,
 426157.85,
 76727.0
-]
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 76727.0,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
 },
 {
 "f": "2017-03-31",
@@ -17902,7 +21013,25 @@
 231620.85,
 330720.44,
 31905.77
-]
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 31905.77,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
 },
 {
 "f": "2021-05-14",
@@ -17916,7 +21045,25 @@
 232092.25,
 319841.7,
 238000.0
-]
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 238000.0,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
 }
 ],
 "congreso/maria-mercedes-fernandez-gonzalez": [
@@ -23916,7 +27063,25 @@
 72746.41,
 28066.16,
 3250.0
-]
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 3250.0,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
 },
 {
 "f": "2016-02-12",
@@ -23930,7 +27095,25 @@
 83886.2,
 26130.85,
 126935.0
-]
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 126935.0,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
 },
 {
 "f": "2017-03-31",
@@ -23944,7 +27127,25 @@
 83886.2,
 24552.99,
 123805.12
-]
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 123805.12,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
 },
 {
 "f": "2021-05-14",
@@ -23958,7 +27159,25 @@
 83886.2,
 23625.54,
 109977.41
-]
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 109977.41,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
 }
 ],
 "congreso/rosa-quintana-carballo": [
@@ -23974,7 +27193,25 @@
 37484.54,
 17255.25,
 66089.31
-]
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 66089.31,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
 },
 {
 "f": "2017-03-31",
@@ -23988,7 +27225,25 @@
 37484.54,
 47859.0,
 63021.07
-]
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 63021.07,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
 },
 {
 "f": "2021-05-14",
@@ -24002,7 +27257,25 @@
 51977.79,
 26172.28,
 50865.96
-]
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 50865.96,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
 }
 ],
 "congreso/alvaro-perez-lopez": [
@@ -24018,7 +27291,25 @@
 25827.12,
 17481.86,
 35606.67
-]
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 35606.67,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
 },
 {
 "f": "2016-12-23",
@@ -24032,7 +27323,25 @@
 25827.12,
 14829.97,
 35193.51
-]
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 35193.51,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
 },
 {
 "f": "2020-08-21",
@@ -24046,7 +27355,25 @@
 25827.12,
 19207.65,
 28954.34
-]
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 28954.34,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
 },
 {
 "f": "2021-01-29",
@@ -24060,7 +27387,25 @@
 25827.12,
 18007.7,
 28666.1
-]
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 28666.1,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
 },
 {
 "f": "2024-10-31",
@@ -24074,7 +27419,25 @@
 26534.02,
 23080.87,
 20244.03
-]
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 20244.03,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
 }
 ],
 "congreso/marta-varela-pazos": [
@@ -24090,7 +27453,25 @@
 130952.0,
 41866.5,
 132500.0
-]
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 132500.0,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
 },
 {
 "f": "2020-07-31",
@@ -24104,7 +27485,25 @@
 157097.8,
 92924.91,
 86064.96
-]
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 86064.96,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
 },
 {
 "f": "2024-10-31",
@@ -24118,7 +27517,25 @@
 158819.14,
 27192.07,
 196804.43
-]
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 196804.43,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
 }
 ],
 "congreso/maria-del-mar-sanchez-sierra": [
@@ -24134,7 +27551,25 @@
 458650.02,
 1288500.0,
 18186.36
-]
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": null,
+"deu": 18186.36,
+"inm": null,
+"viv": null,
+"veh": null,
+"irpf": null
+}
 }
 ]
 }

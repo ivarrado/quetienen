@@ -98,3 +98,174 @@
 + 150000.0|97728.37|105000.0
 #2019-06-30~Al dejar la Delegación del Gobierno en Canarias, 2019|2|https://www.boe.es/boe/dias/2020/03/30/pdfs/BOE-A-2020-4191.pdf#page=27
 + 150000.0|87107.38|105000.0
+// Añadidos el 29-12-2026
+@congreso16/fernando-beltran-blazquez
+#2023-12-15~Al ser delegado del Gobierno en Aragón, 2023|0|https://www.boe.es/boe/dias/2024/03/30/pdfs/BOE-A-2024-6410.pdf#page=137
++ 79380.0|211770.0|75206.0
+@congreso16/pilar-bernabe-garcia
+#2022-03-31~Al ser delegada del Gobierno en la Comunidad Valenciana, 2022|0|https://www.boe.es/boe/dias/2023/03/31/pdfs/BOE-A-2023-8164.pdf#page=96
++ 58688.6|8500.0|150000.0
+@congreso16/borja-cabezon-royo
+#2018-06-30~Al ser director de Asuntos Nacionales de la Presidencia del Gobierno, 2018|0|https://www.boe.es/boe/dias/2018/09/29/pdfs/BOE-A-2018-13218.pdf#page=427
++ 137960.15|228105.77|186640.81
+#2019-06-30~Al dejar la Dirección de Asuntos Nacionales de la Presidencia, 2019|2|https://www.boe.es/boe/dias/2020/03/30/pdfs/BOE-A-2020-4191.pdf#page=6
++ 184960.15|221742.1|183379.0
+#2024-06-30~Al ser consejero delegado de Enisa, empresa pública, 2024|0|https://www.boe.es/boe/dias/2025/03/22/pdfs/BOE-A-2025-5822.pdf#page=149
++ 579272.0|53584.54|295840.97
+#2025-06-30~Al dejar Enisa, 2025|2|https://www.boe.es/boe/dias/2026/03/31/pdfs/BOE-A-2026-7339.pdf#page=16
++ 472389.1|282104.52|130590.57
+@congreso16/ildefonso-castro-lopez
+#2014-01-31~Al ser director de Asuntos Internacionales de la Presidencia del Gobierno|0|https://www.boe.es/boe/dias/2014/09/24/pdfs/BOE-A-2014-9682.pdf#page=29
++ 18423.07|163692.66|0
+#2016-11-30~Al pasar a secretario de Estado de Asuntos Exteriores|1|https://www.boe.es/boe/dias/2018/09/29/pdfs/BOE-A-2018-13218.pdf#page=441
++ 18423.07|279155.49|0
+#2018-06-20~Al dejar la Secretaría de Estado de Asuntos Exteriores, 2018|2|https://www.boe.es/boe/dias/2018/09/29/pdfs/BOE-A-2018-13218.pdf#page=126
++ 18423.07|269855.17|0
+#2018-10-31~Al ser embajador en Irlanda, 2018|0|https://www.boe.es/boe/dias/2019/03/21/pdfs/BOE-A-2019-4130.pdf#page=80
++ 18423.07|255187.45|0
+#2022-06-30~Al dejar la embajada en Irlanda, 2022|2|https://www.boe.es/boe/dias/2023/03/31/pdfs/BOE-A-2023-8164.pdf#page=17
++ 19875.16|500268.76|0
+@congreso16/juan-cruz-cigudosa-garcia
+#2023-12-15~Al ser secretario de Estado de Ciencia, 2023|0|https://www.boe.es/boe/dias/2024/03/30/pdfs/BOE-A-2024-6410.pdf#page=148
++ 0|597156.32|0
+@congreso16/maria-carmen-crespo-diaz
+#2015-03-31~Al dejar la Delegación del Gobierno en Andalucía, 2015|2|https://www.boe.es/boe/dias/2018/09/29/pdfs/BOE-A-2018-13218.pdf#page=137
++ 33694.58|21420.85|21614.0
+@congreso16/arcadi-espana-garcia
+#2023-12-15~Al ser secretario de Estado de Política Territorial, 2023|0|https://www.boe.es/boe/dias/2024/03/30/pdfs/BOE-A-2024-6410.pdf#page=158
++ 76852.59|173371.93|0
+@congreso16/yolanda-garcia-seco
+#2018-06-30~Al ser delegada del Gobierno en Extremadura, 2018|0|https://www.boe.es/boe/dias/2018/09/29/pdfs/BOE-A-2018-13218.pdf#page=490
++ 97419.11|86468.09|67552.08
+#2022-12-31~Al dejar la Delegación del Gobierno en Extremadura|2|https://www.boe.es/boe/dias/2023/03/31/pdfs/BOE-A-2023-8164.pdf#page=35
++ 177754.69|63567.73|236794.89
+@congreso16/maria-gonzalez-veracruz
+#2022-12-31~Al ser secretaria de Estado de Telecomunicaciones, 2022|0|https://www.boe.es/boe/dias/2023/03/31/pdfs/BOE-A-2023-8164.pdf#page=123
++ 93887.0|88905.9|34598.8
+#2024-06-30~Al pasar a secretaria de Estado de Digitalización, 2024|1|https://www.boe.es/boe/dias/2025/03/22/pdfs/BOE-A-2025-5822.pdf#page=183
++ 93887.0|155317.4|27041.91
+@congreso16/eva-granados-galiano
+#2023-12-15~Al ser secretaria de Estado de Cooperación Internacional, 2023|0|https://www.boe.es/boe/dias/2024/03/30/pdfs/BOE-A-2024-6410.pdf#page=172
++ 137985.0|383096.48|10216.78
+@congreso16/jordi-hereu-boher
+#2023-11-21~Al ser ministro de Industria y Turismo, 2023|0|https://www.boe.es/boe/dias/2024/03/30/pdfs/BOE-A-2024-6410.pdf#page=174
++ 73853.17|158531.5|0
+@congreso16/maria-del-pilar-miranda-plata
+#2019-06-30~Al ser presidenta de la Autoridad Portuaria de Huelva, 2019|0|https://www.boe.es/boe/dias/2020/03/30/pdfs/BOE-A-2020-4191.pdf#page=75
++ 142406.99|191003.72|0
+#2023-06-30~Al dejar la Autoridad Portuaria de Huelva, 2023|2|https://www.boe.es/boe/dias/2024/03/30/pdfs/BOE-A-2024-6410.pdf#page=79
++ 209835.62|174968.1|0
+@congreso16/alberto-nadal-belda
+#2012-12-31~Al ser secretario de Estado de Energía, 2012|0|https://www.boe.es/boe/dias/2013/09/09/pdfs/BOE-A-2013-9449.pdf#page=2
++ 454922.57|259344.0|105000.0
+#2016-11-30~Al pasar a secretario de Estado de Presupuestos, 2016|1|https://www.boe.es/boe/dias/2018/09/29/pdfs/BOE-A-2018-13218.pdf#page=593
++ 390899.43|246179.0|78000.0
+#2018-06-20~Al dejar la Secretaría de Estado de Presupuestos, 2018|2|https://www.boe.es/boe/dias/2018/09/29/pdfs/BOE-A-2018-13218.pdf#page=270
++ 380889.43|234267.35|67580.0
+@congreso16/maria-teresa-perez-diaz
+#2020-06-30~Al ser directora general del Injuve, 2020|0|https://www.boe.es/boe/dias/2021/03/26/pdfs/BOE-A-2021-4751.pdf#page=268
++ 0|39211.0|0
+#2023-12-15~Al dejar la Dirección General del Injuve, 2023|2|https://www.boe.es/boe/dias/2024/03/30/pdfs/BOE-A-2024-6410.pdf#page=91
++ 53234.58|34330.0|180000.0
+@congreso16/marc-pons-pons
+#2021-01-31~Al ser director del Gabinete de la vicepresidenta cuarta, 2021|0|https://www.boe.es/boe/dias/2022/03/30/pdfs/BOE-A-2022-5049.pdf#page=214
++ 129482.47|30883.5|126149.0
+#2021-07-31~Al pasar al Gabinete de la vicepresidenta tercera, 2021|1|https://www.boe.es/boe/dias/2022/03/30/pdfs/BOE-A-2022-5049.pdf#page=215
++ 129482.47|35123.0|123812.94
+#2022-06-29~Al dejar el Gabinete de la vicepresidenta tercera, 2022|1|https://www.boe.es/boe/dias/2023/03/31/pdfs/BOE-A-2023-8164.pdf#page=65
++ 129472.47|36885.12|227685.21
+#2022-06-30~Al ser comisionado de Energías Sostenibles en las islas, 2022|1|https://www.boe.es/boe/dias/2023/03/31/pdfs/BOE-A-2023-8164.pdf#page=150
++ 129472.47|30845.19|229811.33
+#2023-06-30~Al dejar el cargo de comisionado, 2023|2|https://www.boe.es/boe/dias/2024/03/30/pdfs/BOE-A-2024-6410.pdf#page=95
++ 129472.47|14650.68|219278.83
+@congreso16/carlos-prieto-gomez
+#2023-06-30~Al ser delegado del Gobierno en Cataluña, 2023|0|https://www.boe.es/boe/dias/2024/03/30/pdfs/BOE-A-2024-6410.pdf#page=214
++ 30960.41|12223.47|4601.31
+@congreso16/ana-redondo-garcia
+#2023-11-21~Al ser ministra de Igualdad, 2023|0|https://www.boe.es/boe/dias/2024/03/30/pdfs/BOE-A-2024-6410.pdf#page=217
++ 231745.0|195800.0|20000.0
+@congreso16/elma-saiz-delgado
+#2023-11-21~Al ser ministra de Inclusión y Seguridad Social, 2023|0|https://www.boe.es/boe/dias/2024/03/30/pdfs/BOE-A-2024-6410.pdf#page=228
++ 225000.0|67000.0|101483.09
+@congreso16/rebeca-torro-soler
+#2023-12-15~Al ser secretaria de Estado de Industria, 2023|0|https://www.boe.es/boe/dias/2024/03/30/pdfs/BOE-A-2024-6410.pdf#page=243
++ 17241.26|55000.0|109000.0
+#2025-09-30~Al dejar la Secretaría de Estado de Industria, 2025|2|https://www.boe.es/boe/dias/2026/03/31/pdfs/BOE-A-2026-7339.pdf#page=75
++ 17241.26|63134.83|52000.0
+@congreso16/manuela-villa-acosta
+#2024-06-30~Al ser directora general de Asuntos Culturales, 2024|0|https://www.boe.es/boe/dias/2025/03/22/pdfs/BOE-A-2025-5822.pdf#page=276
++ 143812.6|314000.0|0
+@senado/francisco-martin-bernabe-perez
+#2017-06-30~Al ser delegado del Gobierno en Murcia|0|https://www.boe.es/boe/dias/2018/09/29/pdfs/BOE-A-2018-13218.pdf#page=417
++ 176478.16|72800.0|72500.0
+#2018-06-20~Al dejar la Delegación del Gobierno en Murcia|2|https://www.boe.es/boe/dias/2018/09/29/pdfs/BOE-A-2018-13218.pdf#page=101
++ 176478.16|76000.0|60500.0
+@senado/susana-camarero-benitez
+#2014-04-30~Al ser secretaria de Estado de Servicios Sociales, 2014|0|https://www.boe.es/boe/dias/2014/09/24/pdfs/BOE-A-2014-9682.pdf#page=28
++ 220709.0|58288.58|157500.0
+#2015-12-31~Al dejar la Secretaría de Estado de Servicios Sociales|2|https://www.boe.es/boe/dias/2018/09/29/pdfs/BOE-A-2018-13218.pdf#page=114
++ 167059.0|82171.0|124699.0
+@senado/pedro-fernandez-penalver
+#2021-06-30~Al ser delegado del Gobierno en Andalucía, 2021|0|https://www.boe.es/boe/dias/2022/03/30/pdfs/BOE-A-2022-5049.pdf#page=154
++ 56375.0|66142.0|48402.0
+@senado/cesar-alejandro-mogo-zaro
+#2018-06-30~Al ser director de Asuntos Institucionales de la Presidencia del Gobierno, 2018|0|https://www.boe.es/boe/dias/2018/09/29/pdfs/BOE-A-2018-13218.pdf#page=579
++ 13878.38|294731.36|0
+#2019-06-30~Al dejar la Dirección de Asuntos Institucionales de la Presidencia, 2019|2|https://www.boe.es/boe/dias/2020/03/30/pdfs/BOE-A-2020-4191.pdf#page=30
++ 13878.38|295510.72|0
+@senado/jose-luis-quintana-alvarez
+#2023-01-31~Al ser delegado del Gobierno en Extremadura, 2023|0|https://www.boe.es/boe/dias/2024/03/30/pdfs/BOE-A-2024-6410.pdf#page=216
++ 156953.74|206242.53|0
+@senado/angel-victor-torres-perez
+#2023-11-21~Al ser ministro de Política Territorial, 2023|0|https://www.boe.es/boe/dias/2024/03/30/pdfs/BOE-A-2024-6410.pdf#page=242
++ 108612.48|69279.8|0
+@europa/juan-ignacio-zoido-alvarez
+#2016-11-04~Al ser ministro del Interior, 2016|0|https://www.boe.es/boe/dias/2018/09/29/pdfs/BOE-A-2018-13218.pdf#page=714
++ 127902.08|40107.0|0
+#2018-06-07~Al dejar el Ministerio del Interior, 2018|2|https://www.boe.es/boe/dias/2018/09/29/pdfs/BOE-A-2018-13218.pdf#page=378
++ 92562.0|13664.92|0
+@europa/dolors-montserrat
+#2016-11-04~Al ser ministra de Sanidad, 2016|0|https://www.boe.es/boe/dias/2018/09/29/pdfs/BOE-A-2018-13218.pdf#page=585
++ 77205.83|97162.72|183191.36
+#2018-06-07~Al dejar el Ministerio de Sanidad, 2018|2|https://www.boe.es/boe/dias/2018/09/29/pdfs/BOE-A-2018-13218.pdf#page=262
++ 77205.82|601353.9|172668.36
+@europa/irene-montero
+#2020-01-13~Al ser ministra de Igualdad, 2020|0|https://www.boe.es/boe/dias/2021/03/26/pdfs/BOE-A-2021-4751.pdf#page=256
++ 335049.49|294920.33|231156.5
+#2023-11-21~Al dejar el Ministerio de Igualdad, 2023|2|https://www.boe.es/boe/dias/2024/03/30/pdfs/BOE-A-2024-6410.pdf#page=80
++ 315486.85|98129.21|270000.0
+@europa/leire-pajin
+#2010-10-21~Al ser ministra de Sanidad, 2010|0|https://www.boe.es/boe/dias/2011/09/29/pdfs/BOE-A-2011-15351.pdf#page=7
++ 54663.59|213329.31|78017.41
+#2011-12-22~Al dejar el Ministerio de Sanidad, 2011|2|https://www.boe.es/boe/dias/2012/09/13/pdfs/BOE-A-2012-11543.pdf#page=9
++ 54663.59|214405.39|71270.32
+@europa/rosa-serrano-sierra
+#2021-06-30~Al ser delegada del Gobierno en Aragón, 2021|0|https://www.boe.es/boe/dias/2022/03/30/pdfs/BOE-A-2022-5049.pdf#page=234
++ 59817.48|154770.3|0
+#2023-12-15~Al dejar la Delegación del Gobierno en Aragón, 2023|2|https://www.boe.es/boe/dias/2024/03/30/pdfs/BOE-A-2024-6410.pdf#page=116
++ 59817.48|151386.75|0
+@europa/fernando-navarrete-rojas
+#2017-06-30~Al ser secretario general del Tesoro|0|https://www.boe.es/boe/dias/2018/09/29/pdfs/BOE-A-2018-13218.pdf#page=594
++ 174685.74|369993.42|180602.93
+#2018-06-20~Al dejar la Secretaría General del Tesoro|2|https://www.boe.es/boe/dias/2018/09/29/pdfs/BOE-A-2018-13218.pdf#page=273
++ 174685.74|356518.76|179921.78
+@europa/nicolas-pascual-de-la-parte
+#2017-06-30~Al ser embajador en la OTAN|0|https://www.boe.es/boe/dias/2018/09/29/pdfs/BOE-A-2018-13218.pdf#page=615
++ 7213.0|425052.0|0
+#2018-10-31~Al dejar la embajada en la OTAN, 2018|2|https://www.boe.es/boe/dias/2019/03/21/pdfs/BOE-A-2019-4130.pdf#page=49
++ 7213.0|399052.0|0
+@cantabria/pablo-zuloaga-martinez
+#2018-06-30~Al ser delegado del Gobierno en Cantabria, 2018|0|https://www.boe.es/boe/dias/2018/09/29/pdfs/BOE-A-2018-13218.pdf#page=714
++ 145357.66|91110.05|104019.36
+#2019-06-30~Al dejar la Delegación del Gobierno en Cantabria, 2019|2|https://www.boe.es/boe/dias/2020/03/30/pdfs/BOE-A-2020-4191.pdf#page=51
++ 145357.66|90358.93|97540.1
+@valencia/juan-carlos-fulgencio-tejedor
+#2018-06-30~Al ser delegado del Gobierno en la Comunidad Valenciana, 2018|0|https://www.boe.es/boe/dias/2018/09/29/pdfs/BOE-A-2018-13218.pdf#page=480
++ 36775.35|93095.67|15709.98
+#2020-06-30~Al dejar la Delegación del Gobierno en la Comunidad Valenciana, 2020|2|https://www.boe.es/boe/dias/2021/03/26/pdfs/BOE-A-2021-4751.pdf#page=49
++ 36775.35|56107.87|0
+@melilla/miguel-marin-cobos
+#2017-06-30~Al ser presidente de la Autoridad Portuaria de Melilla|0|https://www.boe.es/boe/dias/2018/09/29/pdfs/BOE-A-2018-13218.pdf#page=558
++ 140768.0|139091.0|123210.0
+#2019-06-30~Al dejar la Autoridad Portuaria de Melilla, 2019|2|https://www.boe.es/boe/dias/2020/03/30/pdfs/BOE-A-2020-4191.pdf#page=28
++ 48607.19|797440.24|464650.58
