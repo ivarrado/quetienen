@@ -1,1289 +1,3179 @@
 [
- {
-  "id": "ramon-abad-soler",
-  "co": "14e506aa72d70d597b755db69897d454",
-  "n": "Ramón Abad Soler",
-  "ap": "Abad Soler",
-  "pt": "PSOE",
-  "g": "Socialista",
-  "pr": "Alicante",
-  "url": "/es/composicion/diputados/xi/abad_soler_ramon/14e506aa72d70d597b755db69897d454",
-  "bio": [
-   "Escaño 31 de la XI legislatura."
-  ]
- },
- {
-  "id": "salvador-aguilella-ramos",
-  "co": "7a90000d9960e85f6a30cc5266c78c84",
-  "n": "Salvador Aguilella Ramos",
-  "ap": "Aguilella Ramos",
-  "pt": "PP",
-  "g": "Popular",
-  "pr": "Castellón",
-  "url": "/es/composicion/diputados/xi/aguilella_ramos_salvador/7a90000d9960e85f6a30cc5266c78c84",
-  "bio": [
-   "Escaño 28 de la XI legislatura."
-  ]
- },
- {
-  "id": "jesus-albiol-talaya",
-  "co": "630c05f386273f073d04d47bc68d6a57",
-  "n": "Jesús Albiol Talaya",
-  "ap": "Albiol Talaya",
-  "pt": "VOX",
-  "g": "Vox",
-  "pr": "Castellón",
-  "url": "/es/composicion/diputados/xi/albiol_talaya_jesus/630c05f386273f073d04d47bc68d6a57",
-  "bio": [
-   "Escaño 67 de la XI legislatura."
-  ]
- },
- {
-  "id": "ignacio-jose-aleixandre-aleixandre",
-  "co": "7422f819592729e31e0a9a5e05434111",
-  "n": "Ignacio José Aleixandre Aleixandre",
-  "ap": "Aleixandre Aleixandre",
-  "pt": "PP",
-  "g": "Popular",
-  "pr": "Valencia",
-  "url": "/es/composicion/diputados/xi/aleixandre_aleixandre_ignacio_jose/7422f819592729e31e0a9a5e05434111",
-  "bio": [
-   "Escaño 68 de la XI legislatura."
-  ]
- },
- {
-  "id": "joaquin-maria-ales-estrella",
-  "co": "8d7c19fdea18bc3d312884b041e59123",
-  "n": "Joaquín María Alés Estrella",
-  "ap": "Alés Estrella",
-  "pt": "VOX",
-  "g": "Vox",
-  "pr": "Valencia",
-  "url": "/es/composicion/diputados/xi/ales_estrella_joaquin_maria/8d7c19fdea18bc3d312884b041e59123",
-  "bio": [
-   "Escaño 43 de la XI legislatura."
-  ]
- },
- {
-  "id": "wenceslao-alos-valls",
-  "co": "a12fe3e998f2faeb61a08887c626c538",
-  "n": "Wenceslao Alós Valls",
-  "ap": "Alós Valls",
-  "pt": "PP",
-  "g": "Popular",
-  "pr": "Castellón",
-  "url": "/es/composicion/diputados/xi/alos_valls_wenceslao/a12fe3e998f2faeb61a08887c626c538",
-  "bio": [
-   "Escaño 77 de la XI legislatura."
-  ]
- },
- {
-  "id": "monica-alvaro-cerezo",
-  "co": "01d9f858b9b54660098060e7d6a90cb7",
-  "n": "Mónica Álvaro Cerezo",
-  "ap": "Álvaro Cerezo",
-  "pt": "Compromís",
-  "g": "Compromís",
-  "pr": "Castellón",
-  "url": "/es/composicion/diputados/xi/alvaro_cerezo_monica/01d9f858b9b54660098060e7d6a90cb7",
-  "bio": [
-   "Escaño 91 de la XI legislatura."
-  ]
- },
- {
-  "id": "maria-jose-amigo-laguarda",
-  "co": "d163bb44951c4276030339689575058b",
-  "n": "María José Amigó Laguarda",
-  "ap": "Amigó Laguarda",
-  "pt": "Compromís",
-  "g": "Compromís",
-  "pr": "Valencia",
-  "url": "/es/composicion/diputados/xi/amigo_laguarda_maria_jose/d163bb44951c4276030339689575058b",
-  "bio": [
-   "Escaño 113 de la XI legislatura."
-  ]
- },
- {
-  "id": "alicia-andujar-dura",
-  "co": "d9786f9873097c344577c4272117be04",
-  "n": "Alicia Andújar Durá",
-  "ap": "Andújar Durá",
-  "pt": "PSOE",
-  "g": "Socialista",
-  "pr": "Valencia",
-  "url": "/es/composicion/diputados/xi/andujar_dura_alicia/d9786f9873097c344577c4272117be04",
-  "bio": [
-   "Escaño 54 de la XI legislatura."
-  ]
- },
- {
-  "id": "candela-angles-querol",
-  "co": "5f519c2d76455f5d0caab5eceb06bf3c",
-  "n": "Candela Anglés Querol",
-  "ap": "Anglés Querol",
-  "pt": "PP",
-  "g": "Popular",
-  "pr": "Castellón",
-  "url": "/es/composicion/diputados/xi/angles_querol_candela/5f519c2d76455f5d0caab5eceb06bf3c",
-  "bio": [
-   "Escaño 107 de la XI legislatura."
-  ]
- },
- {
-  "id": "maria-consuelo-angulo-luna",
-  "co": "46bdc180ff02e95c0bdff74910919e8a",
-  "n": "María Consuelo Angulo Luna",
-  "ap": "Angulo Luna",
-  "pt": "PSOE",
-  "g": "Socialista",
-  "pr": "Valencia",
-  "url": "/es/composicion/diputados/xi/angulo_luna_maria_consuelo/46bdc180ff02e95c0bdff74910919e8a",
-  "bio": [
-   "Escaño 35 de la XI legislatura."
-  ]
- },
- {
-  "id": "joan-josep-baldovi-roda",
-  "co": "a49a07f8c0a306f0be940f9473579b74",
-  "n": "Joan Josep Baldoví Roda",
-  "ap": "Baldoví Roda",
-  "pt": "Compromís",
-  "g": "Compromís",
-  "pr": "Valencia",
-  "url": "/es/composicion/diputados/xi/baldovi_roda_joan_josep/a49a07f8c0a306f0be940f9473579b74",
-  "bio": [
-   "Escaño 22 de la XI legislatura."
-  ]
- },
- {
-  "id": "francisca-bartual-bermell",
-  "co": "a915da294d6be24f6278e9a7cd17925a",
-  "n": "Francisca Bartual Bermell",
-  "ap": "Bartual Bermell",
-  "pt": "PP",
-  "g": "Popular",
-  "pr": "Valencia",
-  "url": "/es/composicion/diputados/xi/bartual_bermell_francisca/a915da294d6be24f6278e9a7cd17925a",
-  "bio": [
-   "Escaño 50 de la XI legislatura."
-  ]
- },
- {
-  "id": "elena-maria-bastidas-bono",
-  "co": "a556a967528c40a208523cf700d1a73f",
-  "n": "Elena María Bastidas Bono",
-  "ap": "Bastidas Bono",
-  "pt": "PP",
-  "g": "Popular",
-  "pr": "Valencia",
-  "url": "/es/composicion/diputados/xi/bastidas_bono_elena_maria/a556a967528c40a208523cf700d1a73f",
-  "bio": [
-   "Escaño 26 de la XI legislatura."
-  ]
- },
- {
-  "id": "ana-besalduch-besalduch",
-  "co": "e56249b5beaebd961c6e21213f7ef04d",
-  "n": "Ana Besalduch Besalduch",
-  "ap": "Besalduch Besalduch",
-  "pt": "PSOE",
-  "g": "Socialista",
-  "pr": "Castellón",
-  "url": "/es/composicion/diputados/xi/besalduch_besalduch_ana/e56249b5beaebd961c6e21213f7ef04d",
-  "bio": [
-   "Escaño 34 de la XI legislatura."
-  ]
- },
- {
-  "id": "vicente-betoret-coll",
-  "co": "802349dec6176f815e96ab76ac5c68c5",
-  "n": "Vicente Betoret Coll",
-  "ap": "Betoret Coll",
-  "pt": "PP",
-  "g": "Popular",
-  "pr": "Valencia",
-  "url": "/es/composicion/diputados/xi/betoret_coll_vicente/802349dec6176f815e96ab76ac5c68c5",
-  "bio": [
-   "Escaño 75 de la XI legislatura."
-  ]
- },
- {
-  "id": "ernesto-blanch-marin",
-  "co": "644e683b12f8f892f11ee5e60ec73b57",
-  "n": "Ernesto Blanch Marín",
-  "ap": "Blanch Marín",
-  "pt": "PSOE",
-  "g": "Socialista",
-  "pr": "Castellón",
-  "url": "/es/composicion/diputados/xi/blanch_marin_ernesto/644e683b12f8f892f11ee5e60ec73b57",
-  "bio": [
-   "Escaño 60 de la XI legislatura."
-  ]
- },
- {
-  "id": "juan-bordera-roma",
-  "co": "acb86fe099f83c904ca8fdd4fde14b9e",
-  "n": "Juan Bordera Romá",
-  "ap": "Bordera Romá",
-  "pt": "Compromís",
-  "g": "Compromís",
-  "pr": "Alicante",
-  "url": "/es/composicion/diputados/xi/bordera_roma_juan/acb86fe099f83c904ca8fdd4fde14b9e",
-  "bio": [
-   "Escaño 63 de la XI legislatura."
-  ]
- },
- {
-  "id": "mercedes-caballero-hueso",
-  "co": "0f8051d8f31f74db98792b7b28b9ec43",
-  "n": "Mercedes Caballero Hueso",
-  "ap": "Caballero Hueso",
-  "pt": "PSOE",
-  "g": "Socialista",
-  "pr": "Valencia",
-  "url": "/es/composicion/diputados/xi/caballero_hueso_mercedes/0f8051d8f31f74db98792b7b28b9ec43",
-  "bio": [
-   "Escaño 32 de la XI legislatura."
-  ]
- },
- {
-  "id": "maria-jose-calabuig-vanyo",
-  "co": "a8697d170151b9854a47cd0057cdb5e5",
-  "n": "María José Calabuig Vanyó",
-  "ap": "Calabuig Vanyó",
-  "pt": "Compromís",
-  "g": "Compromís",
-  "pr": "Alicante",
-  "url": "/es/composicion/diputados/xi/calabuig_vanyo_maria_jose/a8697d170151b9854a47cd0057cdb5e5",
-  "bio": [
-   "Escaño 64 de la XI legislatura."
-  ]
- },
- {
-  "id": "raquel-camara-landete",
-  "co": "cb0af9470474050df2a7168ad9c9e904",
-  "n": "Raquel Cámara Landete",
-  "ap": "Cámara Landete",
-  "pt": "PSOE",
-  "g": "Socialista",
-  "pr": "Valencia",
-  "url": "/es/composicion/diputados/xi/camara_landete_raquel/cb0af9470474050df2a7168ad9c9e904",
-  "bio": [
-   "Escaño 89 de la XI legislatura."
-  ]
- },
- {
-  "id": "alfredo-cesareo-castello-saez",
-  "co": "b30f7aacc1ac2a2c82272b0d145ee2c9",
-  "n": "Alfredo Cesáreo Castelló Sáez",
-  "ap": "Castelló Sáez",
-  "pt": "PP",
-  "g": "Popular",
-  "pr": "Valencia",
-  "url": "/es/composicion/diputados/xi/castello_saez_alfredo_cesareo/b30f7aacc1ac2a2c82272b0d145ee2c9",
-  "bio": [
-   "Escaño 110 de la XI legislatura."
-  ]
- },
- {
-  "id": "laura-chulia-serra",
-  "co": "e0a762dabd3a90f9bd301b316e730340",
-  "n": "Laura Chuliá Serra",
-  "ap": "Chuliá Serra",
-  "pt": "PP",
-  "g": "Popular",
-  "pr": "Valencia",
-  "url": "/es/composicion/diputados/xi/chulia_serra_laura/e0a762dabd3a90f9bd301b316e730340",
-  "bio": [
-   "Escaño 29 de la XI legislatura."
-  ]
- },
- {
-  "id": "jose-chulvi-espanol",
-  "co": "f5a747543aab0bb013aa7fd3ba85a50b",
-  "n": "José Chulvi Español",
-  "ap": "Chulvi Español",
-  "pt": "PSOE",
-  "g": "Socialista",
-  "pr": "Alicante",
-  "url": "/es/composicion/diputados/xi/chulvi_espanol_jose/f5a747543aab0bb013aa7fd3ba85a50b",
-  "bio": [
-   "Escaño 17 de la XI legislatura."
-  ]
- },
- {
-  "id": "noelia-ciscar-martinez",
-  "co": "ae8c5f31bd01d2b4fe5cf4d8dc62545c",
-  "n": "Noelia Císcar Martínez",
-  "ap": "Císcar Martínez",
-  "pt": "PP",
-  "g": "Popular",
-  "pr": "Alicante",
-  "url": "/es/composicion/diputados/xi/ciscar_martinez_noelia/ae8c5f31bd01d2b4fe5cf4d8dc62545c",
-  "bio": [
-   "Escaño 69 de la XI legislatura."
-  ]
- },
- {
-  "id": "maria-carmen-contelles-llopis",
-  "co": "0ac8666d2dcad5c62a1c1a46afff4879",
-  "n": "María Carmen Contelles Llopis",
-  "ap": "Contelles Llopis",
-  "pt": "PP",
-  "g": "Popular",
-  "pr": "Valencia",
-  "url": "/es/composicion/diputados/xi/contelles_llopis_maria_carmen/0ac8666d2dcad5c62a1c1a46afff4879",
-  "bio": [
-   "Escaño 70 de la XI legislatura."
-  ]
- },
- {
-  "id": "maria-de-los-angeles-criado-gonzalbez",
-  "co": "1a4ed74b0988ef8a88b6bac7896db5e0",
-  "n": "María de los Ángeles Criado Gonzálbez",
-  "ap": "Criado Gonzálbez",
-  "pt": "VOX",
-  "g": "Vox",
-  "pr": "Valencia",
-  "url": "/es/composicion/diputados/xi/criado_gonzalbez_maria_de_los_angeles/1a4ed74b0988ef8a88b6bac7896db5e0",
-  "bio": [
-   "Escaño 44 de la XI legislatura."
-  ]
- },
- {
-  "id": "jose-antonio-diaz-fernandez",
-  "co": "6a26a976a98fb83de940bcc927c75bc0",
-  "n": "José Antonio Díaz Fernández",
-  "ap": "Díaz Fernández",
-  "pt": "PSOE",
-  "g": "Socialista",
-  "pr": "Alicante",
-  "url": "/es/composicion/diputados/xi/diaz_fernandez_jose_antonio/6a26a976a98fb83de940bcc927c75bc0",
-  "bio": [
-   "Escaño 53 de la XI legislatura."
-  ]
- },
- {
-  "id": "eduardo-jorge-dolon-sanchez",
-  "co": "f3b3871b1265f2813c0455e6c12df7b1",
-  "n": "Eduardo Jorge Dolón Sánchez",
-  "ap": "Dolón Sánchez",
-  "pt": "PP",
-  "g": "Popular",
-  "pr": "Alicante",
-  "url": "/es/composicion/diputados/xi/dolon_sanchez_eduardo_jorge/f3b3871b1265f2813c0455e6c12df7b1",
-  "bio": [
-   "Escaño 47 de la XI legislatura."
-  ]
- },
- {
-  "id": "paula-virginia-espinosa-gimenez",
-  "co": "84f1bdf9e5261705ddb4f0c11ae95d8b",
-  "n": "Paula Virgínia Espinosa Giménez",
-  "ap": "Espinosa Giménez",
-  "pt": "Compromís",
-  "g": "Compromís",
-  "pr": "Valencia",
-  "url": "/es/composicion/diputados/xi/espinosa_gimenez_paula_virginia/84f1bdf9e5261705ddb4f0c11ae95d8b",
-  "bio": [
-   "Escaño 40 de la XI legislatura."
-  ]
- },
- {
-  "id": "carlos-esteve-aparicio",
-  "co": "0e3833abae65cabc1e04efda872089d7",
-  "n": "Carlos Esteve Aparicio",
-  "ap": "Esteve Aparicio",
-  "pt": "Compromís",
-  "g": "Compromís",
-  "pr": "Valencia",
-  "url": "/es/composicion/diputados/xi/esteve_aparicio_carlos/0e3833abae65cabc1e04efda872089d7",
-  "bio": [
-   "Escaño 37 de la XI legislatura."
-  ]
- },
- {
-  "id": "sofia-fernandez-aparicio",
-  "co": "71bcfcb525537ab1a3e771ef1404f14f",
-  "n": "Sofía Fernández Aparicio",
-  "ap": "Fernández Aparicio",
-  "pt": "PSOE",
-  "g": "Socialista",
-  "pr": "Castellón",
-  "url": "/es/composicion/diputados/xi/fernandez_aparicio_sofia/71bcfcb525537ab1a3e771ef1404f14f",
-  "bio": [
-   "Escaño 86 de la XI legislatura."
-  ]
- },
- {
-  "id": "alejo-font-de-mora-rullan",
-  "co": "d23d8198c129f4f38c9efa014095fe53",
-  "n": "Alejo Font de Mora Rullán",
-  "ap": "Font de Mora Rullán",
-  "pt": "PP",
-  "g": "Popular",
-  "pr": "Castellón",
-  "url": "/es/composicion/diputados/xi/font_de_mora_rullan_alejo/d23d8198c129f4f38c9efa014095fe53",
-  "bio": [
-   "Escaño 74 de la XI legislatura."
-  ]
- },
- {
-  "id": "jose-fores-sanz",
-  "co": "363cb0d1d018035be2ce0d3dd94dd08f",
-  "n": "José Forés Sanz",
-  "ap": "Forés Sanz",
-  "pt": "PP",
-  "g": "Popular",
-  "pr": "Valencia",
-  "url": "/es/composicion/diputados/xi/fores_sanz_jose/363cb0d1d018035be2ce0d3dd94dd08f",
-  "bio": [
-   "Escaño 103 de la XI legislatura."
-  ]
- },
- {
-  "id": "juan-carlos-fulgencio-tejedor",
-  "co": "65edb47a41b4bc896c2b4ef0a8ac4766",
-  "n": "Juan Carlos Fulgencio Tejedor",
-  "ap": "Fulgencio Tejedor",
-  "pt": "PSOE",
-  "g": "Socialista",
-  "pr": "Valencia",
-  "url": "/es/composicion/diputados/xi/fulgencio_tejedor_juan_carlos/65edb47a41b4bc896c2b4ef0a8ac4766",
-  "bio": [
-   "Escaño 88 de la XI legislatura."
-  ]
- },
- {
-  "id": "gerard-fullana-martinez",
-  "co": "d31a8c149d0919e093db4e37b21651aa",
-  "n": "Gerard Fullana Martínez",
-  "ap": "Fullana Martínez",
-  "pt": "Compromís",
-  "g": "Compromís",
-  "pr": "Alicante",
-  "url": "/es/composicion/diputados/xi/fullana_martinez_gerard/d31a8c149d0919e093db4e37b21651aa",
-  "bio": [
-   "Escaño 39 de la XI legislatura."
-  ]
- },
- {
-  "id": "maria-del-mar-galceran-gadea",
-  "co": "74e7a04464ec60753e08d00c92fd0e43",
-  "n": "María del Mar Galcerán Gadea",
-  "ap": "Galcerán Gadea",
-  "pt": "PP",
-  "g": "Popular",
-  "pr": "Valencia",
-  "url": "/es/composicion/diputados/xi/galceran_gadea_maria_del_mar/74e7a04464ec60753e08d00c92fd0e43",
-  "bio": [
-   "Escaño 72 de la XI legislatura."
-  ]
- },
- {
-  "id": "maria-teresa-garcia-madrid",
-  "co": "d5569b6db7f2a0438ab63f77d1ca2357",
-  "n": "María Teresa García Madrid",
-  "ap": "García Madrid",
-  "pt": "PSOE",
-  "g": "Socialista",
-  "pr": "Alicante",
-  "url": "/es/composicion/diputados/xi/garcia_madrid_maria_teresa/d5569b6db7f2a0438ab63f77d1ca2357",
-  "bio": [
-   "Escaño 18 de la XI legislatura."
-  ]
- },
- {
-  "id": "beatriz-gasco-enriquez",
-  "co": "23b3c40600cda23fb0e9bac612fb5aa8",
-  "n": "Beatriz Gascó Enríquez",
-  "ap": "Gascó Enríquez",
-  "pt": "PP",
-  "g": "Popular",
-  "pr": "Castellón",
-  "url": "/es/composicion/diputados/xi/gasco_enriquez_beatriz/23b3c40600cda23fb0e9bac612fb5aa8",
-  "bio": [
-   "Escaño 48 de la XI legislatura."
-  ]
- },
- {
-  "id": "antoni-francesc-gaspar-ramos",
-  "co": "c854dd84c3c2e850ed4cce635e540bf5",
-  "n": "Antoni Francesc Gaspar Ramos",
-  "ap": "Gaspar Ramos",
-  "pt": "PSOE",
-  "g": "Socialista",
-  "pr": "Valencia",
-  "url": "/es/composicion/diputados/xi/gaspar_ramos_antoni_francesc/c854dd84c3c2e850ed4cce635e540bf5",
-  "bio": [
-   "Escaño 36 de la XI legislatura."
-  ]
- },
- {
-  "id": "maria-luisa-gayo-madera",
-  "co": "b27f3627e7552a5cadf74e7d977d7737",
-  "n": "María Luisa Gayo Madera",
-  "ap": "Gayo Madera",
-  "pt": "PP",
-  "g": "Popular",
-  "pr": "Alicante",
-  "url": "/es/composicion/diputados/xi/gayo_madera_maria_luisa/b27f3627e7552a5cadf74e7d977d7737",
-  "bio": [
-   "Escaño 46 de la XI legislatura."
-  ]
- },
- {
-  "id": "andrea-gigante-melego",
-  "co": "2c9dd0c2151fbe2f5ba4cab33f82db23",
-  "n": "Andrea Gigante Melego",
-  "ap": "Gigante Melego",
-  "pt": "PP",
-  "g": "Popular",
-  "pr": "Valencia",
-  "url": "/es/composicion/diputados/xi/gigante_melego_andrea/2c9dd0c2151fbe2f5ba4cab33f82db23",
-  "bio": [
-   "Escaño 106 de la XI legislatura."
-  ]
- },
- {
-  "id": "jose-domingo-giner-beltran",
-  "co": "b2a830265b3f092f4d6218075b0901a1",
-  "n": "José Domingo Giner Beltrán",
-  "ap": "Giner Beltrán",
-  "pt": "PP",
-  "g": "Popular",
-  "pr": "Castellón",
-  "url": "/es/composicion/diputados/xi/giner_beltran_jose_domingo/b2a830265b3f092f4d6218075b0901a1",
-  "bio": [
-   "Escaño 104 de la XI legislatura."
-  ]
- },
- {
-  "id": "silvia-gomez-rey",
-  "co": "e68c18e259b70c89e2b0197df85ed387",
-  "n": "Silvia Gómez Rey",
-  "ap": "Gómez Rey",
-  "pt": "PSOE",
-  "g": "Socialista",
-  "pr": "Castellón",
-  "url": "/es/composicion/diputados/xi/gomez_rey_silvia/e68c18e259b70c89e2b0197df85ed387",
-  "bio": [
-   "Escaño 33 de la XI legislatura."
-  ]
- },
- {
-  "id": "magdalena-maria-gonzalez-la-red",
-  "co": "59e4eac3f2df40960f3990b9205bdaf5",
-  "n": "Magdalena María González La Red",
-  "ap": "González La Red",
-  "pt": "PP",
-  "g": "Popular",
-  "pr": "Valencia",
-  "url": "/es/composicion/diputados/xi/gonzalez_la_red_magdalena_maria/59e4eac3f2df40960f3990b9205bdaf5",
-  "bio": [
-   "Escaño 111 de la XI legislatura."
-  ]
- },
- {
-  "id": "jose-ramon-gonzalez-de-zarate-unamuno",
-  "co": "3676a4e7e411c284c2db84e7eaf02c2e",
-  "n": "José Ramón González de Zárate Unamuno",
-  "ap": "González de Zárate Unamuno",
-  "pt": "PP",
-  "g": "Popular",
-  "pr": "Alicante",
-  "url": "/es/composicion/diputados/xi/gonzalez_de_zarate_unamuno_jose_ramon/3676a4e7e411c284c2db84e7eaf02c2e",
-  "bio": [
-   "Escaño 25 de la XI legislatura."
-  ]
- },
- {
-  "id": "vicent-granel-cabedo",
-  "co": "28659511b404396bcbf8d11ad63b68c4",
-  "n": "Vicent Granel Cabedo",
-  "ap": "Granel Cabedo",
-  "pt": "Compromís",
-  "g": "Compromís",
-  "pr": "Castellón",
-  "url": "/es/composicion/diputados/xi/granel_cabedo_vicent/28659511b404396bcbf8d11ad63b68c4",
-  "bio": [
-   "Escaño 41 de la XI legislatura."
-  ]
- },
- {
-  "id": "javier-gutierrez-martin",
-  "co": "d412ca3a60da0357e3939b322c79328e",
-  "n": "Javier Gutiérrez Martín",
-  "ap": "Gutiérrez Martín",
-  "pt": "PP",
-  "g": "Popular",
-  "pr": "Alicante",
-  "url": "/es/composicion/diputados/xi/gutierrez_martin_javier/d412ca3a60da0357e3939b322c79328e",
-  "bio": [
-   "Escaño 102 de la XI legislatura."
-  ]
- },
- {
-  "id": "rocio-ibanez-candelera",
-  "co": "5decc3b3ced261e07bc15ae20bad3b70",
-  "n": "Rocío Ibáñez Candelera",
-  "ap": "Ibáñez Candelera",
-  "pt": "PSOE",
-  "g": "Socialista",
-  "pr": "Castellón",
-  "url": "/es/composicion/diputados/xi/ibanez_candelera_rocio/5decc3b3ced261e07bc15ae20bad3b70",
-  "bio": [
-   "Escaño 82 de la XI legislatura."
-  ]
- },
- {
-  "id": "ana-belen-juarez-pastor",
-  "co": "539fa7dcf6011965f1d727a3bfc799aa",
-  "n": "Ana Belén Juárez Pastor",
-  "ap": "Juárez Pastor",
-  "pt": "PSOE",
-  "g": "Socialista",
-  "pr": "Alicante",
-  "url": "/es/composicion/diputados/xi/juarez_pastor_ana_belen/539fa7dcf6011965f1d727a3bfc799aa",
-  "bio": [
-   "Escaño 87 de la XI legislatura."
-  ]
- },
- {
-  "id": "jesus-antonio-lecha-tena",
-  "co": "e3b2502645d9dd61db18364abd797f61",
-  "n": "Jesús Antonio Lecha Tena",
-  "ap": "Lecha Tena",
-  "pt": "PP",
-  "g": "Popular",
-  "pr": "Castellón",
-  "url": "/es/composicion/diputados/xi/lecha_tena_jesus_antonio/e3b2502645d9dd61db18364abd797f61",
-  "bio": [
-   "Escaño 71 de la XI legislatura."
-  ]
- },
- {
-  "id": "jose-maria-llanos-pitarch",
-  "co": "88d9b6cffb6e6e0e1d499322b24b9006",
-  "n": "José María Llanos Pitarch",
-  "ap": "Llanos Pitarch",
-  "pt": "VOX",
-  "g": "Vox",
-  "pr": "Valencia",
-  "url": "/es/composicion/diputados/xi/llanos_pitarch_jose_maria/88d9b6cffb6e6e0e1d499322b24b9006",
-  "bio": [
-   "Escaño 23 de la XI legislatura."
-  ]
- },
- {
-  "id": "adoracion-llop-monton",
-  "co": "87f5c37757f4d4faec390cccb7215e59",
-  "n": "Adoración Llop Montón",
-  "ap": "Llop Montón",
-  "pt": "PP",
-  "g": "Popular",
-  "pr": "Castellón",
-  "url": "/es/composicion/diputados/xi/llop_monton_adoracion/87f5c37757f4d4faec390cccb7215e59",
-  "bio": [
-   "Escaño 78 de la XI legislatura."
-  ]
- },
- {
-  "id": "julia-maria-llopis-noheda",
-  "co": "c49430f119f51f9a3281cf5ade3f3d19",
-  "n": "Julia María Llopis Noheda",
-  "ap": "Llopis Noheda",
-  "pt": "VOX",
-  "g": "Vox",
-  "pr": "Alicante",
-  "url": "/es/composicion/diputados/xi/llopis_noheda_julia_maria/c49430f119f51f9a3281cf5ade3f3d19",
-  "bio": [
-   "Escaño 94 de la XI legislatura."
-  ]
- },
- {
-  "id": "jose-luis-lorenz-andres",
-  "co": "33196b0e2b986b4ef033f4d6785a70d6",
-  "n": "José Luis Lorenz Andrés",
-  "ap": "Lorenz Andrés",
-  "pt": "PSOE",
-  "g": "Socialista",
-  "pr": "Castellón",
-  "url": "/es/composicion/diputados/xi/lorenz_andres_jose_luis/33196b0e2b986b4ef033f4d6785a70d6",
-  "bio": [
-   "Escaño 56 de la XI legislatura."
-  ]
- },
- {
-  "id": "veronica-marcos-puig",
-  "co": "4befcd47989565d8ab3d9ef65d9b7ebc",
-  "n": "Verónica Marcos Puig",
-  "ap": "Marcos Puig",
-  "pt": "PP",
-  "g": "Popular",
-  "pr": "Valencia",
-  "url": "/es/composicion/diputados/xi/marcos_puig_veronica/4befcd47989565d8ab3d9ef65d9b7ebc",
-  "bio": [
-   "Escaño 73 de la XI legislatura."
-  ]
- },
- {
-  "id": "maria-del-carmen-martinez-clemor",
-  "co": "830dbc19265692af0c9ea073394e54c9",
-  "n": "María del Carmen Martínez Clemor",
-  "ap": "Martínez Clemor",
-  "pt": "PP",
-  "g": "Popular",
-  "pr": "Alicante",
-  "url": "/es/composicion/diputados/xi/martinez_clemor_maria_del_carmen/830dbc19265692af0c9ea073394e54c9",
-  "bio": [
-   "Escaño 99 de la XI legislatura."
-  ]
- },
- {
-  "id": "luis-martinez-fuentes",
-  "co": "68895633730c3cdf9cd6d9a6291c66d8",
-  "n": "Luis Martínez Fuentes",
-  "ap": "Martínez Fuentes",
-  "pt": "PP",
-  "g": "Popular",
-  "pr": "Castellón",
-  "url": "/es/composicion/diputados/xi/martinez_fuentes_luis/68895633730c3cdf9cd6d9a6291c66d8",
-  "bio": [
-   "Escaño 101 de la XI legislatura."
-  ]
- },
- {
-  "id": "cristina-martinez-garcia",
-  "co": "be5d7de42f88a4811f27df1769d9ed50",
-  "n": "Cristina Martínez García",
-  "ap": "Martínez García",
-  "pt": "PSOE",
-  "g": "Socialista",
-  "pr": "Valencia",
-  "url": "/es/composicion/diputados/xi/martinez_garcia_cristina/be5d7de42f88a4811f27df1769d9ed50",
-  "bio": [
-   "Escaño 61 de la XI legislatura."
-  ]
- },
- {
-  "id": "maria-nieves-martinez-tarazona",
-  "co": "9f6f0fd8fb7b8ec4b80b1c6951f78ef2",
-  "n": "María Nieves Martínez Tarazona",
-  "ap": "Martínez Tarazona",
-  "pt": "PP",
-  "g": "Popular",
-  "pr": "Castellón",
-  "url": "/es/composicion/diputados/xi/martinez_tarazona_maria_nieves/9f6f0fd8fb7b8ec4b80b1c6951f78ef2",
-  "bio": [
-   "Escaño 27 de la XI legislatura."
-  ]
- },
- {
-  "id": "aitana-joana-mas-mas",
-  "co": "95102e2466e7f2d31493a844b53087e4",
-  "n": "Aitana Joana Mas Mas",
-  "ap": "Mas Mas",
-  "pt": "Compromís",
-  "g": "Compromís",
-  "pr": "Alicante",
-  "url": "/es/composicion/diputados/xi/mas_mas_aitana_joana/95102e2466e7f2d31493a844b53087e4",
-  "bio": [
-   "Escaño 21 de la XI legislatura."
-  ]
- },
- {
-  "id": "maria-de-los-llanos-masso-linares",
-  "co": "50b62395136e98bd1d3b5c191a508355",
-  "n": "María de los Llanos Massó Linares",
-  "ap": "Massó Linares",
-  "pt": "VOX",
-  "g": "Vox",
-  "pr": "Castellón",
-  "url": "/es/composicion/diputados/xi/masso_linares_maria_de_los_llanos/50b62395136e98bd1d3b5c191a508355",
-  "bio": [
-   "Escaño 109 de la XI legislatura."
-  ]
- },
- {
-  "id": "carlos-arturo-mazon-guixot",
-  "co": "1c8a8943e5d69c215a32b4e229b75ee7",
-  "n": "Carlos Arturo Mazón Guixot",
-  "ap": "Mazón Guixot",
-  "pt": "PP",
-  "g": "Popular",
-  "pr": "Alicante",
-  "url": "/es/composicion/diputados/xi/mazon_guixot_carlos_arturo/1c8a8943e5d69c215a32b4e229b75ee7",
-  "bio": [
-   "Escaño 98 de la XI legislatura."
-  ]
- },
- {
-  "id": "juan-molina-beneito",
-  "co": "d4a6a6c79dd86f34628d113b3920bba1",
-  "n": "Juan Molina Beneito",
-  "ap": "Molina Beneito",
-  "pt": "PP",
-  "g": "Popular",
-  "pr": "Alicante",
-  "url": "/es/composicion/diputados/xi/molina_beneito_juan/d4a6a6c79dd86f34628d113b3920bba1",
-  "bio": [
-   "Escaño 51 de la XI legislatura."
-  ]
- },
- {
-  "id": "benjamin-mompo-peruga",
-  "co": "2fa9a687cb008794e7d0b1457d349593",
-  "n": "Benjamín Mompó Peruga",
-  "ap": "Mompó Peruga",
-  "pt": "PSOE",
-  "g": "Socialista",
-  "pr": "Valencia",
-  "url": "/es/composicion/diputados/xi/mompo_peruga_benjamin/2fa9a687cb008794e7d0b1457d349593",
-  "bio": [
-   "Escaño 55 de la XI legislatura."
-  ]
- },
- {
-  "id": "michel-montaner-berbel",
-  "co": "502e5a1fac82e85f3bc1f1150aff0365",
-  "n": "Michel Montaner Berbel",
-  "ap": "Montaner Berbel",
-  "pt": "PSOE",
-  "g": "Socialista",
-  "pr": "Valencia",
-  "url": "/es/composicion/diputados/xi/montaner_berbel_michel/502e5a1fac82e85f3bc1f1150aff0365",
-  "bio": [
-   "Escaño 84 de la XI legislatura."
-  ]
- },
- {
-  "id": "david-munoz-perez",
-  "co": "779d09ce8ff3f318677a1ba2aeafe0b8",
-  "n": "David Muñoz Pérez",
-  "ap": "Muñoz Pérez",
-  "pt": "VOX",
-  "g": "Vox",
-  "pr": "Castellón",
-  "url": "/es/composicion/diputados/xi/munoz_perez_david/779d09ce8ff3f318677a1ba2aeafe0b8",
-  "bio": [
-   "Escaño 24 de la XI legislatura."
-  ]
- },
- {
-  "id": "jose-munoz-salvador",
-  "co": "21388d4c40c6f090ac04d5c13a0824fb",
-  "n": "José Muñoz Salvador",
-  "ap": "Muñoz Salvador",
-  "pt": "VOX",
-  "g": "Vox",
-  "pr": "Alicante",
-  "url": "/es/composicion/diputados/xi/munoz_salvador_jose/21388d4c40c6f090ac04d5c13a0824fb",
-  "bio": [
-   "Escaño 93 de la XI legislatura."
-  ]
- },
- {
-  "id": "maria-rosario-navalon-garcia",
-  "co": "be1eb9a22b69481fafa518d6d9b4ee3d",
-  "n": "María Rosario Navalón García",
-  "ap": "Navalón García",
-  "pt": "PSOE",
-  "g": "Socialista",
-  "pr": "Alicante",
-  "url": "/es/composicion/diputados/xi/navalon_garcia_maria_rosario/be1eb9a22b69481fafa518d6d9b4ee3d",
-  "bio": [
-   "Escaño 58 de la XI legislatura."
-  ]
- },
- {
-  "id": "isaura-navarro-casillas",
-  "co": "19671dbd5959a180191c492455b7a323",
-  "n": "Isaura Navarro Casillas",
-  "ap": "Navarro Casillas",
-  "pt": "Compromís",
-  "g": "Compromís",
-  "pr": "Valencia",
-  "url": "/es/composicion/diputados/xi/navarro_casillas_isaura/19671dbd5959a180191c492455b7a323",
-  "bio": [
-   "Escaño 20 de la XI legislatura."
-  ]
- },
- {
-  "id": "maria-luisa-navarro-forcada",
-  "co": "e6c9b462efcd0b78cc731f96380d433c",
-  "n": "María Luisa Navarro Forcada",
-  "ap": "Navarro Forcada",
-  "pt": "PSOE",
-  "g": "Socialista",
-  "pr": "Alicante",
-  "url": "/es/composicion/diputados/xi/navarro_forcada_maria_luisa/e6c9b462efcd0b78cc731f96380d433c",
-  "bio": [
-   "Escaño 83 de la XI legislatura."
-  ]
- },
- {
-  "id": "miguel-pascual-perez",
-  "co": "624e0654ad6b2f95f0fa639332ae3c78",
-  "n": "Miguel Pascual Pérez",
-  "ap": "Pascual Pérez",
-  "pt": "VOX",
-  "g": "Vox",
-  "pr": "Alicante",
-  "url": "/es/composicion/diputados/xi/pascual_perez_miguel/624e0654ad6b2f95f0fa639332ae3c78",
-  "bio": [
-   "Escaño 66 de la XI legislatura."
-  ]
- },
- {
-  "id": "fernando-pastor-llorens",
-  "co": "c7fff7b455a6d18e9ee80465c8e59218",
-  "n": "Fernando Pastor Llorens",
-  "ap": "Pastor Llorens",
-  "pt": "PP",
-  "g": "Popular",
-  "pr": "Alicante",
-  "url": "/es/composicion/diputados/xi/pastor_llorens_fernando/c7fff7b455a6d18e9ee80465c8e59218",
-  "bio": [
-   "Escaño 30 de la XI legislatura."
-  ]
- },
- {
-  "id": "dolores-pena-villaescusa",
-  "co": "e1316c8e6c793c2c42844429e308cdd3",
-  "n": "Dolores Peña Villaescusa",
-  "ap": "Peña Villaescusa",
-  "pt": "PP",
-  "g": "Popular",
-  "pr": "Alicante",
-  "url": "/es/composicion/diputados/xi/pena_villaescusa_dolores/e1316c8e6c793c2c42844429e308cdd3",
-  "bio": [
-   "Escaño 100 de la XI legislatura."
-  ]
- },
- {
-  "id": "lucia-peral-mateos",
-  "co": "8a8706e9aa6bb4ead8790bf96e711189",
-  "n": "Lucía Peral Mateos",
-  "ap": "Peral Mateos",
-  "pt": "PP",
-  "g": "Popular",
-  "pr": "Alicante",
-  "url": "/es/composicion/diputados/xi/peral_mateos_lucia/8a8706e9aa6bb4ead8790bf96e711189",
-  "bio": [
-   "Escaño 49 de la XI legislatura."
-  ]
- },
- {
-  "id": "manuel-perez-fenoll",
-  "co": "6fbdc475600ed1a423f0b369070ed8a9",
-  "n": "Manuel Pérez Fenoll",
-  "ap": "Pérez Fenoll",
-  "pt": "PP",
-  "g": "Popular",
-  "pr": "Alicante",
-  "url": "/es/composicion/diputados/xi/perez_fenoll_manuel/6fbdc475600ed1a423f0b369070ed8a9",
-  "bio": [
-   "Escaño 108 de la XI legislatura."
-  ]
- },
- {
-  "id": "juan-francisco-perez-llorca",
-  "co": "3a8c3d3be5b3d510ea39429617ede0b0",
-  "n": "Juan Francisco Pérez Llorca",
-  "ap": "Pérez Llorca",
-  "pt": "PP",
-  "g": "Popular",
-  "pr": "Alicante",
-  "url": "/es/composicion/diputados/xi/perez_llorca_juan_francisco/3a8c3d3be5b3d510ea39429617ede0b0",
-  "bio": [
-   "Escaño 14 de la XI legislatura."
-  ]
- },
- {
-  "id": "rosa-peris-cervera",
-  "co": "6618d2f25f5118a06fb3a18e95023bf1",
-  "n": "Rosa Peris Cervera",
-  "ap": "Peris Cervera",
-  "pt": "PSOE",
-  "g": "Socialista",
-  "pr": "Valencia",
-  "url": "/es/composicion/diputados/xi/peris_cervera_rosa/6618d2f25f5118a06fb3a18e95023bf1",
-  "bio": [
-   "Escaño 15 de la XI legislatura."
-  ]
- },
- {
-  "id": "luis-peris-vigo",
-  "co": "f5db7e64de85e7eecc8ff27dcdcbd3bd",
-  "n": "Luis Peris Vigo",
-  "ap": "Peris Vigo",
-  "pt": "VOX",
-  "g": "Vox",
-  "pr": "Valencia",
-  "url": "/es/composicion/diputados/xi/peris_vigo_luis/f5db7e64de85e7eecc8ff27dcdcbd3bd",
-  "bio": [
-   "Su asiento está pendiente de confirmar."
-  ]
- },
- {
-  "id": "nuria-pina-huertas",
-  "co": "f2d2539d967af445c73fb1c4093d0247",
-  "n": "Núria Pina Huertas",
-  "ap": "Pina Huertas",
-  "pt": "PSOE",
-  "g": "Socialista",
-  "pr": "Alicante",
-  "url": "/es/composicion/diputados/xi/pina_huertas_nuria/f2d2539d967af445c73fb1c4093d0247",
-  "bio": [
-   "Escaño 57 de la XI legislatura."
-  ]
- },
- {
-  "id": "jesus-pla-herrero",
-  "co": "2e9c558fbbd13e0e16704f7674e21d0f",
-  "n": "Jesús Pla Herrero",
-  "ap": "Pla Herrero",
-  "pt": "Compromís",
-  "g": "Compromís",
-  "pr": "Valencia",
-  "url": "/es/composicion/diputados/xi/pla_herrero_jesus/2e9c558fbbd13e0e16704f7674e21d0f",
-  "bio": [
-   "Escaño 90 de la XI legislatura."
-  ]
- },
- {
-  "id": "jose-pons-cervera",
-  "co": "854c629beb7e4d6469ba4c68f2e0804d",
-  "n": "José Pons Cervera",
-  "ap": "Pons Cervera",
-  "pt": "PP",
-  "g": "Popular",
-  "pr": "Valencia",
-  "url": "/es/composicion/diputados/xi/pons_cervera_jose/854c629beb7e4d6469ba4c68f2e0804d",
-  "bio": [
-   "Escaño 52 de la XI legislatura."
-  ]
- },
- {
-  "id": "maria-teresa-ramirez-jurado",
-  "co": "cf05c4919e5d310ac916026435e30350",
-  "n": "María Teresa Ramírez Jurado",
-  "ap": "Ramírez Jurado",
-  "pt": "VOX",
-  "g": "Vox",
-  "pr": "Alicante",
-  "url": "/es/composicion/diputados/xi/ramirez_jurado_maria_teresa/cf05c4919e5d310ac916026435e30350",
-  "bio": [
-   "Escaño 96 de la XI legislatura."
-  ]
- },
- {
-  "id": "romina-maria-del-rey-tormos",
-  "co": "848fe2ff0d4f2b465aef9ca7ca0a0061",
-  "n": "Romina María del Rey Tormos",
-  "ap": "Rey Tormos",
-  "pt": "PSOE",
-  "g": "Socialista",
-  "pr": "Valencia",
-  "url": "/es/composicion/diputados/xi/rey_tormos_romina_maria_del/848fe2ff0d4f2b465aef9ca7ca0a0061",
-  "bio": [
-   "Escaño 80 de la XI legislatura."
-  ]
- },
- {
-  "id": "dolores-roch-cazorla",
-  "co": "a0644da1b302c0950410822c72a867f8",
-  "n": "Dolores Roch Cazorla",
-  "ap": "Roch Cazorla",
-  "pt": "PP",
-  "g": "Popular",
-  "pr": "Valencia",
-  "url": "/es/composicion/diputados/xi/roch_cazorla_dolores/a0644da1b302c0950410822c72a867f8",
-  "bio": [
-   "Escaño 45 de la XI legislatura."
-  ]
- },
- {
-  "id": "francesc-roig-oliver",
-  "co": "b2f7344348ea21d7636bb315b495b2e7",
-  "n": "Francesc Roig Oliver",
-  "ap": "Roig Oliver",
-  "pt": "Compromís",
-  "g": "Compromís",
-  "pr": "Valencia",
-  "url": "/es/composicion/diputados/xi/roig_oliver_francesc/b2f7344348ea21d7636bb315b495b2e7",
-  "bio": [
-   "Escaño 65 de la XI legislatura."
-  ]
- },
- {
-  "id": "pedro-ruiz-castell",
-  "co": "55625ff952ba3758f52f577a00b08863",
-  "n": "Pedro Ruiz Castell",
-  "ap": "Ruiz Castell",
-  "pt": "PSOE",
-  "g": "Socialista",
-  "pr": "Valencia",
-  "url": "/es/composicion/diputados/xi/ruiz_castell_pedro/55625ff952ba3758f52f577a00b08863",
-  "bio": [
-   "Escaño 85 de la XI legislatura."
-  ]
- },
- {
-  "id": "veronica-ruiz-escrig",
-  "co": "cee894ff61146f09bb05642a8ac5ad8a",
-  "n": "Verònica Ruiz Escrig",
-  "ap": "Ruiz Escrig",
-  "pt": "Compromís",
-  "g": "Compromís",
-  "pr": "Castellón",
-  "url": "/es/composicion/diputados/xi/ruiz_escrig_veronica/cee894ff61146f09bb05642a8ac5ad8a",
-  "bio": [
-   "Escaño 38 de la XI legislatura."
-  ]
- },
- {
-  "id": "jose-salas-maldonado",
-  "co": "ff746dfd0f9c3b1bf53fa631c3729271",
-  "n": "José Salas Maldonado",
-  "ap": "Salas Maldonado",
-  "pt": "PP",
-  "g": "Popular",
-  "pr": "Alicante",
-  "url": "/es/composicion/diputados/xi/salas_maldonado_jose/ff746dfd0f9c3b1bf53fa631c3729271",
-  "bio": [
-   "Escaño 105 de la XI legislatura."
-  ]
- },
- {
-  "id": "maria-jose-salvador-rubert",
-  "co": "9107223d2314a3e488c77cac83fd150e",
-  "n": "María José Salvador Rubert",
-  "ap": "Salvador Rubert",
-  "pt": "PSOE",
-  "g": "Socialista",
-  "pr": "Castellón",
-  "url": "/es/composicion/diputados/xi/salvador_rubert_maria_jose/9107223d2314a3e488c77cac83fd150e",
-  "bio": [
-   "Escaño 16 de la XI legislatura."
-  ]
- },
- {
-  "id": "yaissel-sanchez-orta",
-  "co": "4f8851af6bb85aaeae867dac96dcd40a",
-  "n": "Yaissel Sánchez Orta",
-  "ap": "Sánchez Orta",
-  "pt": "PSOE",
-  "g": "Socialista",
-  "pr": "Alicante",
-  "url": "/es/composicion/diputados/xi/sanchez_orta_yaissel/4f8851af6bb85aaeae867dac96dcd40a",
-  "bio": [
-   "Escaño 59 de la XI legislatura."
-  ]
- },
- {
-  "id": "rafael-simo-sancho",
-  "co": "f1564c5b4820f07749691b89865aeaab",
-  "n": "Rafael Simó Sancho",
-  "ap": "Simó Sancho",
-  "pt": "PSOE",
-  "g": "Socialista",
-  "pr": "Castellón",
-  "url": "/es/composicion/diputados/xi/simo_sancho_rafael/f1564c5b4820f07749691b89865aeaab",
-  "bio": [
-   "Escaño 19 de la XI legislatura."
-  ]
- },
- {
-  "id": "laura-soler-azorin",
-  "co": "938cbeb9d9a52027ac059bc7435788ec",
-  "n": "Laura Soler Azorín",
-  "ap": "Soler Azorín",
-  "pt": "PSOE",
-  "g": "Socialista",
-  "pr": "Alicante",
-  "url": "/es/composicion/diputados/xi/soler_azorin_laura/938cbeb9d9a52027ac059bc7435788ec",
-  "bio": [
-   "Escaño 79 de la XI legislatura."
-  ]
- },
- {
-  "id": "victor-soler-beneyto",
-  "co": "d0e0b98bcfd5dd8644f66e0113d8ff8d",
-  "n": "Víctor Soler Beneyto",
-  "ap": "Soler Beneyto",
-  "pt": "PP",
-  "g": "Popular",
-  "pr": "Valencia",
-  "url": "/es/composicion/diputados/xi/soler_beneyto_victor/d0e0b98bcfd5dd8644f66e0113d8ff8d",
-  "bio": [
-   "Escaño 112 de la XI legislatura."
-  ]
- },
- {
-  "id": "nathalie-torres-garcia",
-  "co": "a7a759060d10cd315995ba2f9fca16de",
-  "n": "Nathalie Torres García",
-  "ap": "Torres García",
-  "pt": "Compromís",
-  "g": "Compromís",
-  "pr": "Valencia",
-  "url": "/es/composicion/diputados/xi/torres_garcia_nathalie/a7a759060d10cd315995ba2f9fca16de",
-  "bio": [
-   "Escaño 62 de la XI legislatura."
-  ]
- },
- {
-  "id": "miriam-turiel-molla",
-  "co": "2eaf7fc8c0f5a6209bae8a51201c7489",
-  "n": "Miriam Turiel Mollá",
-  "ap": "Turiel Mollá",
-  "pt": "VOX",
-  "g": "Vox",
-  "pr": "Valencia",
-  "url": "/es/composicion/diputados/xi/turiel_molla_miriam/2eaf7fc8c0f5a6209bae8a51201c7489",
-  "bio": [
-   "Escaño 95 de la XI legislatura."
-  ]
- },
- {
-  "id": "ana-vega-campos",
-  "co": "ba526901b3070048086de06d8ab3074f",
-  "n": "Ana Vega Campos",
-  "ap": "Vega Campos",
-  "pt": "VOX",
-  "g": "Vox",
-  "pr": "Alicante",
-  "url": "/es/composicion/diputados/xi/vega_campos_ana/ba526901b3070048086de06d8ab3074f",
-  "bio": [
-   "Escaño 42 de la XI legislatura."
-  ]
- },
- {
-  "id": "mario-elias-villar-garcia",
-  "co": "0213888fead59ad3105761b593ef7335",
-  "n": "Mario Elías Villar García",
-  "ap": "Villar García",
-  "pt": "PSOE",
-  "g": "Socialista",
-  "pr": "Alicante",
-  "url": "/es/composicion/diputados/xi/villar_garcia_mario_elias/0213888fead59ad3105761b593ef7335",
-  "bio": [
-   "Escaño 81 de la XI legislatura."
-  ]
- },
- {
-  "id": "jose-juan-zaplana-lopez",
-  "co": "c42fc3925eea9704d2d5a14467546657",
-  "n": "José Juan Zaplana López",
-  "ap": "Zaplana López",
-  "pt": "PP",
-  "g": "Popular",
-  "pr": "Alicante",
-  "url": "/es/composicion/diputados/xi/zaplana_lopez_jose_juan/c42fc3925eea9704d2d5a14467546657",
-  "bio": [
-   "Escaño 76 de la XI legislatura."
-  ]
- }
+{
+"id": "ramon-abad-soler",
+"co": "14e506aa72d70d597b755db69897d454",
+"n": "Ramón Abad Soler",
+"ap": "Abad Soler",
+"pt": "PSOE",
+"g": "Socialista",
+"pr": "Alicante",
+"url": "/es/composicion/diputados/xi/abad_soler_ramon/14e506aa72d70d597b755db69897d454",
+"bio": [
+"Secretario de la Comisión de Justicia, Interior y Administración Pública.",
+"Portavoz de su grupo en la Comisión de Obras Públicas, Vivienda, Infraestructuras y Transportes.",
+"Escaño 31 de la XI legislatura."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asignación de diputado",
+37492.14,
+"cta",
+"14 pagas de 2678,01 €"
+],
+[
+"Secretario de una comisión",
+9283.54,
+"inv",
+"Complemento del cargo, en 14 pagas"
+]
+],
+"a": 46775.68
+}
+},
+{
+"id": "salvador-aguilella-ramos",
+"co": "7a90000d9960e85f6a30cc5266c78c84",
+"n": "Salvador Aguilella Ramos",
+"ap": "Aguilella Ramos",
+"pt": "PP",
+"g": "Popular",
+"pr": "Castellón",
+"url": "/es/composicion/diputados/xi/aguilella_ramos_salvador/7a90000d9960e85f6a30cc5266c78c84",
+"bio": [
+"Portavoz de su grupo en la Comisión de Empleo, Industria, Comercio y Turismo.",
+"Escaño 28 de la XI legislatura."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asignación de diputado",
+37492.14,
+"cta",
+"14 pagas de 2678,01 €"
+],
+[
+"Portavoz en una comisión",
+9283.54,
+"inv",
+"Complemento del cargo, en 14 pagas"
+]
+],
+"a": 46775.68
+}
+},
+{
+"id": "jesus-albiol-talaya",
+"co": "630c05f386273f073d04d47bc68d6a57",
+"n": "Jesús Albiol Talaya",
+"ap": "Albiol Talaya",
+"pt": "VOX",
+"g": "Vox",
+"pr": "Castellón",
+"url": "/es/composicion/diputados/xi/albiol_talaya_jesus/630c05f386273f073d04d47bc68d6a57",
+"bio": [
+"Vicepresidente de la Comisión de Educación y Cultura.",
+"Portavoz de su grupo en la Comisión de Empleo, Industria, Comercio y Turismo.",
+"Escaño 67 de la XI legislatura."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asignación de diputado",
+37492.14,
+"cta",
+"14 pagas de 2678,01 €"
+],
+[
+"Vicepresidente de una comisión",
+9283.54,
+"inv",
+"Complemento del cargo, en 14 pagas"
+]
+],
+"a": 46775.68
+}
+},
+{
+"id": "ignacio-jose-aleixandre-aleixandre",
+"co": "7422f819592729e31e0a9a5e05434111",
+"n": "Ignacio José Aleixandre Aleixandre",
+"ap": "Aleixandre Aleixandre",
+"pt": "PP",
+"g": "Popular",
+"pr": "Valencia",
+"url": "/es/composicion/diputados/xi/aleixandre_aleixandre_ignacio_jose/7422f819592729e31e0a9a5e05434111",
+"bio": [
+"Vicepresidente de la Comisión de Medio Ambiente, Agua y Ordenación del Territorio.",
+"Escaño 68 de la XI legislatura."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asignación de diputado",
+37492.14,
+"cta",
+"14 pagas de 2678,01 €"
+],
+[
+"Vicepresidente de una comisión",
+9283.54,
+"inv",
+"Complemento del cargo, en 14 pagas"
+]
+],
+"a": 46775.68
+}
+},
+{
+"id": "joaquin-maria-ales-estrella",
+"co": "8d7c19fdea18bc3d312884b041e59123",
+"n": "Joaquín María Alés Estrella",
+"ap": "Alés Estrella",
+"pt": "VOX",
+"g": "Vox",
+"pr": "Valencia",
+"url": "/es/composicion/diputados/xi/ales_estrella_joaquin_maria/8d7c19fdea18bc3d312884b041e59123",
+"bio": [
+"Presidente de la Comisión de Agricultura, Ganadería y Pesca.",
+"Secretario de la Comisión de Economía, Presupuestos y Hacienda.",
+"Portavoz de su grupo en la Comisión de Innovación, Universidades y Desarrollo Tecnológico.",
+"Portavoz de su grupo en la Comisión del Espacio Audiovisual.",
+"Escaño 43 de la XI legislatura."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asignación de diputado",
+37492.14,
+"cta",
+"14 pagas de 2678,01 €"
+],
+[
+"Presidente de una comisión",
+9283.54,
+"inv",
+"Complemento del cargo, en 14 pagas"
+]
+],
+"a": 46775.68
+}
+},
+{
+"id": "wenceslao-alos-valls",
+"co": "a12fe3e998f2faeb61a08887c626c538",
+"n": "Wenceslao Alós Valls",
+"ap": "Alós Valls",
+"pt": "PP",
+"g": "Popular",
+"pr": "Castellón",
+"url": "/es/composicion/diputados/xi/alos_valls_wenceslao/a12fe3e998f2faeb61a08887c626c538",
+"bio": [
+"Portavoz de su grupo en la Comisión de Justicia, Interior y Administración Pública.",
+"Portavoz de su grupo en la Comisión de Agricultura, Ganadería y Pesca.",
+"Escaño 77 de la XI legislatura."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asignación de diputado",
+37492.14,
+"cta",
+"14 pagas de 2678,01 €"
+],
+[
+"Portavoz en una comisión",
+9283.54,
+"inv",
+"Complemento del cargo, en 14 pagas"
+]
+],
+"a": 46775.68
+}
+},
+{
+"id": "monica-alvaro-cerezo",
+"co": "01d9f858b9b54660098060e7d6a90cb7",
+"n": "Mónica Álvaro Cerezo",
+"ap": "Álvaro Cerezo",
+"pt": "Compromís",
+"g": "Compromís",
+"pr": "Castellón",
+"url": "/es/composicion/diputados/xi/alvaro_cerezo_monica/01d9f858b9b54660098060e7d6a90cb7",
+"bio": [
+"Presidenta de la Comisión de Empleo, Industria, Comercio y Turismo.",
+"Escaño 91 de la XI legislatura."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asignación de diputada",
+37492.14,
+"cta",
+"14 pagas de 2678,01 €"
+],
+[
+"Presidenta de una comisión",
+9283.54,
+"inv",
+"Complemento del cargo, en 14 pagas"
+]
+],
+"a": 46775.68
+}
+},
+{
+"id": "maria-jose-amigo-laguarda",
+"co": "d163bb44951c4276030339689575058b",
+"n": "María José Amigó Laguarda",
+"ap": "Amigó Laguarda",
+"pt": "Compromís",
+"g": "Compromís",
+"pr": "Valencia",
+"url": "/es/composicion/diputados/xi/amigo_laguarda_maria_jose/d163bb44951c4276030339689575058b",
+"bio": [
+"Secretaria segunda de las Cortes.",
+"Escaño 113 de la XI legislatura."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asignación de diputada",
+37492.14,
+"cta",
+"14 pagas de 2678,01 €"
+],
+[
+"Secretaria segunda de las Cortes",
+51526.3,
+"inv",
+"Complemento del cargo, en 14 pagas"
+]
+],
+"a": 89018.44
+}
+},
+{
+"id": "alicia-andujar-dura",
+"co": "d9786f9873097c344577c4272117be04",
+"n": "Alicia Andújar Durá",
+"ap": "Andújar Durá",
+"pt": "PSOE",
+"g": "Socialista",
+"pr": "Valencia",
+"url": "/es/composicion/diputados/xi/andujar_dura_alicia/d9786f9873097c344577c4272117be04",
+"bio": [
+"Secretaria de la Comisión de investigación de la dana de 2024.",
+"Portavoz de su grupo en la Comisión de Justicia, Interior y Administración Pública.",
+"Escaño 54 de la XI legislatura."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asignación de diputada",
+37492.14,
+"cta",
+"14 pagas de 2678,01 €"
+],
+[
+"Secretaria de una comisión",
+9283.54,
+"inv",
+"Complemento del cargo, en 14 pagas"
+]
+],
+"a": 46775.68
+}
+},
+{
+"id": "candela-angles-querol",
+"co": "5f519c2d76455f5d0caab5eceb06bf3c",
+"n": "Candela Anglés Querol",
+"ap": "Anglés Querol",
+"pt": "PP",
+"g": "Popular",
+"pr": "Castellón",
+"url": "/es/composicion/diputados/xi/angles_querol_candela/5f519c2d76455f5d0caab5eceb06bf3c",
+"bio": [
+"Presidenta de la Comisión de Educación y Cultura.",
+"Portavoz de su grupo en la Comisión de Obras Públicas, Vivienda, Infraestructuras y Transportes.",
+"Escaño 107 de la XI legislatura."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asignación de diputada",
+37492.14,
+"cta",
+"14 pagas de 2678,01 €"
+],
+[
+"Presidenta de una comisión",
+9283.54,
+"inv",
+"Complemento del cargo, en 14 pagas"
+]
+],
+"a": 46775.68
+}
+},
+{
+"id": "maria-consuelo-angulo-luna",
+"co": "46bdc180ff02e95c0bdff74910919e8a",
+"n": "María Consuelo Angulo Luna",
+"ap": "Angulo Luna",
+"pt": "PSOE",
+"g": "Socialista",
+"pr": "Valencia",
+"url": "/es/composicion/diputados/xi/angulo_luna_maria_consuelo/46bdc180ff02e95c0bdff74910919e8a",
+"bio": [
+"Portavoz de su grupo en la Comisión de Régimen de las Instituciones de la Generalitat.",
+"Escaño 35 de la XI legislatura."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asignación de diputada",
+37492.14,
+"cta",
+"14 pagas de 2678,01 €"
+],
+[
+"Portavoz en una comisión",
+9283.54,
+"inv",
+"Complemento del cargo, en 14 pagas"
+]
+],
+"a": 46775.68
+}
+},
+{
+"id": "joan-josep-baldovi-roda",
+"co": "a49a07f8c0a306f0be940f9473579b74",
+"n": "Joan Josep Baldoví Roda",
+"ap": "Baldoví Roda",
+"pt": "Compromís",
+"g": "Compromís",
+"pr": "Valencia",
+"url": "/es/composicion/diputados/xi/baldovi_roda_joan_josep/a49a07f8c0a306f0be940f9473579b74",
+"bio": [
+"Síndico (portavoz) de Compromís.",
+"Escaño 22 de la XI legislatura."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asignación de diputado",
+37492.14,
+"cta",
+"14 pagas de 2678,01 €"
+],
+[
+"Síndico de su grupo",
+32560.36,
+"inv",
+"Complemento del cargo, en 14 pagas"
+]
+],
+"a": 70052.5
+}
+},
+{
+"id": "francisca-bartual-bermell",
+"co": "a915da294d6be24f6278e9a7cd17925a",
+"n": "Francisca Bartual Bermell",
+"ap": "Bartual Bermell",
+"pt": "PP",
+"g": "Popular",
+"pr": "Valencia",
+"url": "/es/composicion/diputados/xi/bartual_bermell_francisca/a915da294d6be24f6278e9a7cd17925a",
+"bio": [
+"Presidenta de la Comisión de Sanidad y Consumo.",
+"Escaño 50 de la XI legislatura."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asignación de diputada",
+37492.14,
+"cta",
+"14 pagas de 2678,01 €"
+],
+[
+"Presidenta de una comisión",
+9283.54,
+"inv",
+"Complemento del cargo, en 14 pagas"
+]
+],
+"a": 46775.68
+}
+},
+{
+"id": "elena-maria-bastidas-bono",
+"co": "a556a967528c40a208523cf700d1a73f",
+"n": "Elena María Bastidas Bono",
+"ap": "Bastidas Bono",
+"pt": "PP",
+"g": "Popular",
+"pr": "Valencia",
+"url": "/es/composicion/diputados/xi/bastidas_bono_elena_maria/a556a967528c40a208523cf700d1a73f",
+"bio": [
+"Portavoz de su grupo en la Comisión de Familia, Política Social e Igualdad.",
+"Portavoz de su grupo en la Comisión de políticas de discapacidad.",
+"Escaño 26 de la XI legislatura."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asignación de diputada",
+37492.14,
+"cta",
+"14 pagas de 2678,01 €"
+],
+[
+"Portavoz en una comisión",
+9283.54,
+"inv",
+"Complemento del cargo, en 14 pagas"
+]
+],
+"a": 46775.68
+}
+},
+{
+"id": "ana-besalduch-besalduch",
+"co": "e56249b5beaebd961c6e21213f7ef04d",
+"n": "Ana Besalduch Besalduch",
+"ap": "Besalduch Besalduch",
+"pt": "PSOE",
+"g": "Socialista",
+"pr": "Castellón",
+"url": "/es/composicion/diputados/xi/besalduch_besalduch_ana/e56249b5beaebd961c6e21213f7ef04d",
+"bio": [
+"Portavoz de su grupo en la Comisión de Agricultura, Ganadería y Pesca.",
+"Escaño 34 de la XI legislatura."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asignación de diputada",
+37492.14,
+"cta",
+"14 pagas de 2678,01 €"
+],
+[
+"Portavoz en una comisión",
+9283.54,
+"inv",
+"Complemento del cargo, en 14 pagas"
+]
+],
+"a": 46775.68
+}
+},
+{
+"id": "vicente-betoret-coll",
+"co": "802349dec6176f815e96ab76ac5c68c5",
+"n": "Vicente Betoret Coll",
+"ap": "Betoret Coll",
+"pt": "PP",
+"g": "Popular",
+"pr": "Valencia",
+"url": "/es/composicion/diputados/xi/betoret_coll_vicente/802349dec6176f815e96ab76ac5c68c5",
+"bio": [
+"Presidente de la Comisión de Innovación, Universidades y Desarrollo Tecnológico.",
+"Vicepresidente de la Comisión de investigación de la dana de 2024.",
+"Escaño 75 de la XI legislatura."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asignación de diputado",
+37492.14,
+"cta",
+"14 pagas de 2678,01 €"
+],
+[
+"Presidente de una comisión",
+9283.54,
+"inv",
+"Complemento del cargo, en 14 pagas"
+]
+],
+"a": 46775.68
+}
+},
+{
+"id": "ernesto-blanch-marin",
+"co": "644e683b12f8f892f11ee5e60ec73b57",
+"n": "Ernesto Blanch Marín",
+"ap": "Blanch Marín",
+"pt": "PSOE",
+"g": "Socialista",
+"pr": "Castellón",
+"url": "/es/composicion/diputados/xi/blanch_marin_ernesto/644e683b12f8f892f11ee5e60ec73b57",
+"bio": [
+"Secretario de la Comisión de Familia, Política Social e Igualdad.",
+"Portavoz de su grupo en la Comisión de Justicia, Interior y Administración Pública.",
+"Escaño 60 de la XI legislatura."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asignación de diputado",
+37492.14,
+"cta",
+"14 pagas de 2678,01 €"
+],
+[
+"Secretario de una comisión",
+9283.54,
+"inv",
+"Complemento del cargo, en 14 pagas"
+]
+],
+"a": 46775.68
+}
+},
+{
+"id": "juan-bordera-roma",
+"co": "acb86fe099f83c904ca8fdd4fde14b9e",
+"n": "Juan Bordera Romá",
+"ap": "Bordera Romá",
+"pt": "Compromís",
+"g": "Compromís",
+"pr": "Alicante",
+"url": "/es/composicion/diputados/xi/bordera_roma_juan/acb86fe099f83c904ca8fdd4fde14b9e",
+"bio": [
+"Portavoz de su grupo en la Comisión de Medio Ambiente, Agua y Ordenación del Territorio.",
+"Escaño 63 de la XI legislatura."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asignación de diputado",
+37492.14,
+"cta",
+"14 pagas de 2678,01 €"
+],
+[
+"Portavoz en una comisión",
+9283.54,
+"inv",
+"Complemento del cargo, en 14 pagas"
+]
+],
+"a": 46775.68
+}
+},
+{
+"id": "mercedes-caballero-hueso",
+"co": "0f8051d8f31f74db98792b7b28b9ec43",
+"n": "Mercedes Caballero Hueso",
+"ap": "Caballero Hueso",
+"pt": "PSOE",
+"g": "Socialista",
+"pr": "Valencia",
+"url": "/es/composicion/diputados/xi/caballero_hueso_mercedes/0f8051d8f31f74db98792b7b28b9ec43",
+"bio": [
+"Vicepresidenta de la Comisión de Régimen de las Instituciones de la Generalitat.",
+"Portavoz de su grupo en la Comisión del Espacio Audiovisual.",
+"Escaño 32 de la XI legislatura."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asignación de diputada",
+37492.14,
+"cta",
+"14 pagas de 2678,01 €"
+],
+[
+"Vicepresidenta de una comisión",
+9283.54,
+"inv",
+"Complemento del cargo, en 14 pagas"
+]
+],
+"a": 46775.68
+}
+},
+{
+"id": "maria-jose-calabuig-vanyo",
+"co": "a8697d170151b9854a47cd0057cdb5e5",
+"n": "María José Calabuig Vanyó",
+"ap": "Calabuig Vanyó",
+"pt": "Compromís",
+"g": "Compromís",
+"pr": "Alicante",
+"url": "/es/composicion/diputados/xi/calabuig_vanyo_maria_jose/a8697d170151b9854a47cd0057cdb5e5",
+"bio": [
+"Portavoz de su grupo en la Comisión de Obras Públicas, Vivienda, Infraestructuras y Transportes.",
+"Portavoz de su grupo en la Comisión de investigación de las viviendas de Les Naus (Alicante).",
+"Escaño 64 de la XI legislatura."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asignación de diputada",
+37492.14,
+"cta",
+"14 pagas de 2678,01 €"
+],
+[
+"Portavoz en una comisión",
+9283.54,
+"inv",
+"Complemento del cargo, en 14 pagas"
+]
+],
+"a": 46775.68
+}
+},
+{
+"id": "raquel-camara-landete",
+"co": "cb0af9470474050df2a7168ad9c9e904",
+"n": "Raquel Cámara Landete",
+"ap": "Cámara Landete",
+"pt": "PSOE",
+"g": "Socialista",
+"pr": "Valencia",
+"url": "/es/composicion/diputados/xi/camara_landete_raquel/cb0af9470474050df2a7168ad9c9e904",
+"bio": [
+"Portavoz de su grupo en la Comisión de Empleo, Industria, Comercio y Turismo.",
+"Escaño 89 de la XI legislatura."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asignación de diputada",
+37492.14,
+"cta",
+"14 pagas de 2678,01 €"
+],
+[
+"Portavoz en una comisión",
+9283.54,
+"inv",
+"Complemento del cargo, en 14 pagas"
+]
+],
+"a": 46775.68
+}
+},
+{
+"id": "alfredo-cesareo-castello-saez",
+"co": "b30f7aacc1ac2a2c82272b0d145ee2c9",
+"n": "Alfredo Cesáreo Castelló Sáez",
+"ap": "Castelló Sáez",
+"pt": "PP",
+"g": "Popular",
+"pr": "Valencia",
+"url": "/es/composicion/diputados/xi/castello_saez_alfredo_cesareo/b30f7aacc1ac2a2c82272b0d145ee2c9",
+"bio": [
+"Vicepresidente primero de las Cortes.",
+"Escaño 110 de la XI legislatura."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asignación de diputado",
+37492.14,
+"cta",
+"14 pagas de 2678,01 €"
+],
+[
+"Vicepresidente primero de las Cortes",
+51526.3,
+"inv",
+"Complemento del cargo, en 14 pagas"
+]
+],
+"a": 89018.44
+}
+},
+{
+"id": "laura-chulia-serra",
+"co": "e0a762dabd3a90f9bd301b316e730340",
+"n": "Laura Chuliá Serra",
+"ap": "Chuliá Serra",
+"pt": "PP",
+"g": "Popular",
+"pr": "Valencia",
+"url": "/es/composicion/diputados/xi/chulia_serra_laura/e0a762dabd3a90f9bd301b316e730340",
+"bio": [
+"Portavoz de su grupo en la Comisión de Justicia, Interior y Administración Pública.",
+"Escaño 29 de la XI legislatura."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asignación de diputada",
+37492.14,
+"cta",
+"14 pagas de 2678,01 €"
+],
+[
+"Portavoz en una comisión",
+9283.54,
+"inv",
+"Complemento del cargo, en 14 pagas"
+]
+],
+"a": 46775.68
+}
+},
+{
+"id": "jose-chulvi-espanol",
+"co": "f5a747543aab0bb013aa7fd3ba85a50b",
+"n": "José Chulvi Español",
+"ap": "Chulvi Español",
+"pt": "PSOE",
+"g": "Socialista",
+"pr": "Alicante",
+"url": "/es/composicion/diputados/xi/chulvi_espanol_jose/f5a747543aab0bb013aa7fd3ba85a50b",
+"bio": [
+"Portavoz de su grupo en la Comisión de Educación y Cultura.",
+"Escaño 17 de la XI legislatura."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asignación de diputado",
+37492.14,
+"cta",
+"14 pagas de 2678,01 €"
+],
+[
+"Portavoz en una comisión",
+9283.54,
+"inv",
+"Complemento del cargo, en 14 pagas"
+]
+],
+"a": 46775.68
+}
+},
+{
+"id": "noelia-ciscar-martinez",
+"co": "ae8c5f31bd01d2b4fe5cf4d8dc62545c",
+"n": "Noelia Císcar Martínez",
+"ap": "Císcar Martínez",
+"pt": "PP",
+"g": "Popular",
+"pr": "Alicante",
+"url": "/es/composicion/diputados/xi/ciscar_martinez_noelia/ae8c5f31bd01d2b4fe5cf4d8dc62545c",
+"bio": [
+"Vicepresidenta de la Comisión de Economía, Presupuestos y Hacienda.",
+"Vicepresidenta de la Comisión de Familia, Política Social e Igualdad.",
+"Escaño 69 de la XI legislatura."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asignación de diputada",
+37492.14,
+"cta",
+"14 pagas de 2678,01 €"
+],
+[
+"Vicepresidenta de una comisión",
+9283.54,
+"inv",
+"Complemento del cargo, en 14 pagas"
+]
+],
+"a": 46775.68
+}
+},
+{
+"id": "maria-carmen-contelles-llopis",
+"co": "0ac8666d2dcad5c62a1c1a46afff4879",
+"n": "María Carmen Contelles Llopis",
+"ap": "Contelles Llopis",
+"pt": "PP",
+"g": "Popular",
+"pr": "Valencia",
+"url": "/es/composicion/diputados/xi/contelles_llopis_maria_carmen/0ac8666d2dcad5c62a1c1a46afff4879",
+"bio": [
+"Portavoz de su grupo en la Comisión de Economía, Presupuestos y Hacienda.",
+"Escaño 70 de la XI legislatura."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asignación de diputada",
+37492.14,
+"cta",
+"14 pagas de 2678,01 €"
+],
+[
+"Portavoz en una comisión",
+9283.54,
+"inv",
+"Complemento del cargo, en 14 pagas"
+]
+],
+"a": 46775.68
+}
+},
+{
+"id": "maria-de-los-angeles-criado-gonzalbez",
+"co": "1a4ed74b0988ef8a88b6bac7896db5e0",
+"n": "María de los Ángeles Criado Gonzálbez",
+"ap": "Criado Gonzálbez",
+"pt": "VOX",
+"g": "Vox",
+"pr": "Valencia",
+"url": "/es/composicion/diputados/xi/criado_gonzalbez_maria_de_los_angeles/1a4ed74b0988ef8a88b6bac7896db5e0",
+"bio": [
+"Portavoz de su grupo en la Comisión de Familia, Política Social e Igualdad.",
+"Portavoz de su grupo en la Comisión de políticas de discapacidad.",
+"Escaño 44 de la XI legislatura."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asignación de diputada",
+37492.14,
+"cta",
+"14 pagas de 2678,01 €"
+],
+[
+"Portavoz en una comisión",
+9283.54,
+"inv",
+"Complemento del cargo, en 14 pagas"
+]
+],
+"a": 46775.68
+}
+},
+{
+"id": "jose-antonio-diaz-fernandez",
+"co": "6a26a976a98fb83de940bcc927c75bc0",
+"n": "José Antonio Díaz Fernández",
+"ap": "Díaz Fernández",
+"pt": "PSOE",
+"g": "Socialista",
+"pr": "Alicante",
+"url": "/es/composicion/diputados/xi/diaz_fernandez_jose_antonio/6a26a976a98fb83de940bcc927c75bc0",
+"bio": [
+"Portavoz de su grupo en la Comisión de Economía, Presupuestos y Hacienda.",
+"Portavoz de su grupo en la Comisión de investigación de las viviendas de Les Naus (Alicante).",
+"Escaño 53 de la XI legislatura."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asignación de diputado",
+37492.14,
+"cta",
+"14 pagas de 2678,01 €"
+],
+[
+"Portavoz en una comisión",
+9283.54,
+"inv",
+"Complemento del cargo, en 14 pagas"
+]
+],
+"a": 46775.68
+}
+},
+{
+"id": "eduardo-jorge-dolon-sanchez",
+"co": "f3b3871b1265f2813c0455e6c12df7b1",
+"n": "Eduardo Jorge Dolón Sánchez",
+"ap": "Dolón Sánchez",
+"pt": "PP",
+"g": "Popular",
+"pr": "Alicante",
+"url": "/es/composicion/diputados/xi/dolon_sanchez_eduardo_jorge/f3b3871b1265f2813c0455e6c12df7b1",
+"bio": [
+"Portavoz de su grupo en la Comisión de Educación y Cultura.",
+"Escaño 47 de la XI legislatura."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asignación de diputado",
+37492.14,
+"cta",
+"14 pagas de 2678,01 €"
+],
+[
+"Portavoz en una comisión",
+9283.54,
+"inv",
+"Complemento del cargo, en 14 pagas"
+]
+],
+"a": 46775.68
+}
+},
+{
+"id": "paula-virginia-espinosa-gimenez",
+"co": "84f1bdf9e5261705ddb4f0c11ae95d8b",
+"n": "Paula Virgínia Espinosa Giménez",
+"ap": "Espinosa Giménez",
+"pt": "Compromís",
+"g": "Compromís",
+"pr": "Valencia",
+"url": "/es/composicion/diputados/xi/espinosa_gimenez_paula_virginia/84f1bdf9e5261705ddb4f0c11ae95d8b",
+"bio": [
+"Secretaria de la Comisión de Medio Ambiente, Agua y Ordenación del Territorio.",
+"Portavoz de su grupo en la Comisión de Agricultura, Ganadería y Pesca.",
+"Escaño 40 de la XI legislatura."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asignación de diputada",
+37492.14,
+"cta",
+"14 pagas de 2678,01 €"
+],
+[
+"Secretaria de una comisión",
+9283.54,
+"inv",
+"Complemento del cargo, en 14 pagas"
+]
+],
+"a": 46775.68
+}
+},
+{
+"id": "carlos-esteve-aparicio",
+"co": "0e3833abae65cabc1e04efda872089d7",
+"n": "Carlos Esteve Aparicio",
+"ap": "Esteve Aparicio",
+"pt": "Compromís",
+"g": "Compromís",
+"pr": "Valencia",
+"url": "/es/composicion/diputados/xi/esteve_aparicio_carlos/0e3833abae65cabc1e04efda872089d7",
+"bio": [
+"Portavoz de su grupo en la Comisión de Obras Públicas, Vivienda, Infraestructuras y Transportes.",
+"Portavoz de su grupo en la Comisión de Sanidad y Consumo.",
+"Escaño 37 de la XI legislatura."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asignación de diputado",
+37492.14,
+"cta",
+"14 pagas de 2678,01 €"
+],
+[
+"Portavoz en una comisión",
+9283.54,
+"inv",
+"Complemento del cargo, en 14 pagas"
+]
+],
+"a": 46775.68
+}
+},
+{
+"id": "sofia-fernandez-aparicio",
+"co": "71bcfcb525537ab1a3e771ef1404f14f",
+"n": "Sofía Fernández Aparicio",
+"ap": "Fernández Aparicio",
+"pt": "PSOE",
+"g": "Socialista",
+"pr": "Castellón",
+"url": "/es/composicion/diputados/xi/fernandez_aparicio_sofia/71bcfcb525537ab1a3e771ef1404f14f",
+"bio": [
+"Secretaria de la Comisión de Educación y Cultura.",
+"Escaño 86 de la XI legislatura."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asignación de diputada",
+37492.14,
+"cta",
+"14 pagas de 2678,01 €"
+],
+[
+"Secretaria de una comisión",
+9283.54,
+"inv",
+"Complemento del cargo, en 14 pagas"
+]
+],
+"a": 46775.68
+}
+},
+{
+"id": "alejo-font-de-mora-rullan",
+"co": "d23d8198c129f4f38c9efa014095fe53",
+"n": "Alejo Font de Mora Rullán",
+"ap": "Font de Mora Rullán",
+"pt": "PP",
+"g": "Popular",
+"pr": "Castellón",
+"url": "/es/composicion/diputados/xi/font_de_mora_rullan_alejo/d23d8198c129f4f38c9efa014095fe53",
+"bio": [
+"Portavoz de su grupo en la Comisión de Educación y Cultura.",
+"Escaño 74 de la XI legislatura."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asignación de diputado",
+37492.14,
+"cta",
+"14 pagas de 2678,01 €"
+],
+[
+"Portavoz en una comisión",
+9283.54,
+"inv",
+"Complemento del cargo, en 14 pagas"
+]
+],
+"a": 46775.68
+}
+},
+{
+"id": "jose-fores-sanz",
+"co": "363cb0d1d018035be2ce0d3dd94dd08f",
+"n": "José Forés Sanz",
+"ap": "Forés Sanz",
+"pt": "PP",
+"g": "Popular",
+"pr": "Valencia",
+"url": "/es/composicion/diputados/xi/fores_sanz_jose/363cb0d1d018035be2ce0d3dd94dd08f",
+"bio": [
+"Portavoz de su grupo en la Comisión de Obras Públicas, Vivienda, Infraestructuras y Transportes.",
+"Escaño 103 de la XI legislatura."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asignación de diputado",
+37492.14,
+"cta",
+"14 pagas de 2678,01 €"
+],
+[
+"Portavoz en una comisión",
+9283.54,
+"inv",
+"Complemento del cargo, en 14 pagas"
+]
+],
+"a": 46775.68
+}
+},
+{
+"id": "juan-carlos-fulgencio-tejedor",
+"co": "65edb47a41b4bc896c2b4ef0a8ac4766",
+"n": "Juan Carlos Fulgencio Tejedor",
+"ap": "Fulgencio Tejedor",
+"pt": "PSOE",
+"g": "Socialista",
+"pr": "Valencia",
+"url": "/es/composicion/diputados/xi/fulgencio_tejedor_juan_carlos/65edb47a41b4bc896c2b4ef0a8ac4766",
+"bio": [
+"Escaño 88 de la XI legislatura."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asignación de diputado",
+37492.14,
+"cta",
+"14 pagas de 2678,01 €"
+]
+],
+"a": 37492.14
+}
+},
+{
+"id": "gerard-fullana-martinez",
+"co": "d31a8c149d0919e093db4e37b21651aa",
+"n": "Gerard Fullana Martínez",
+"ap": "Fullana Martínez",
+"pt": "Compromís",
+"g": "Compromís",
+"pr": "Alicante",
+"url": "/es/composicion/diputados/xi/fullana_martinez_gerard/d31a8c149d0919e093db4e37b21651aa",
+"bio": [
+"Portavoz de su grupo en la Comisión de Educación y Cultura.",
+"Escaño 39 de la XI legislatura."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asignación de diputado",
+37492.14,
+"cta",
+"14 pagas de 2678,01 €"
+],
+[
+"Portavoz en una comisión",
+9283.54,
+"inv",
+"Complemento del cargo, en 14 pagas"
+]
+],
+"a": 46775.68
+}
+},
+{
+"id": "maria-del-mar-galceran-gadea",
+"co": "74e7a04464ec60753e08d00c92fd0e43",
+"n": "María del Mar Galcerán Gadea",
+"ap": "Galcerán Gadea",
+"pt": "PP",
+"g": "Popular",
+"pr": "Valencia",
+"url": "/es/composicion/diputados/xi/galceran_gadea_maria_del_mar/74e7a04464ec60753e08d00c92fd0e43",
+"bio": [
+"Vicepresidenta de la Comisión de políticas de discapacidad.",
+"Escaño 72 de la XI legislatura."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asignación de diputada",
+37492.14,
+"cta",
+"14 pagas de 2678,01 €"
+],
+[
+"Vicepresidenta de una comisión",
+9283.54,
+"inv",
+"Complemento del cargo, en 14 pagas"
+]
+],
+"a": 46775.68
+}
+},
+{
+"id": "maria-teresa-garcia-madrid",
+"co": "d5569b6db7f2a0438ab63f77d1ca2357",
+"n": "María Teresa García Madrid",
+"ap": "García Madrid",
+"pt": "PSOE",
+"g": "Socialista",
+"pr": "Alicante",
+"url": "/es/composicion/diputados/xi/garcia_madrid_maria_teresa/d5569b6db7f2a0438ab63f77d1ca2357",
+"bio": [
+"Portavoz de su grupo en la Comisión de Medio Ambiente, Agua y Ordenación del Territorio.",
+"Escaño 18 de la XI legislatura."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asignación de diputada",
+37492.14,
+"cta",
+"14 pagas de 2678,01 €"
+],
+[
+"Portavoz en una comisión",
+9283.54,
+"inv",
+"Complemento del cargo, en 14 pagas"
+]
+],
+"a": 46775.68
+}
+},
+{
+"id": "beatriz-gasco-enriquez",
+"co": "23b3c40600cda23fb0e9bac612fb5aa8",
+"n": "Beatriz Gascó Enríquez",
+"ap": "Gascó Enríquez",
+"pt": "PP",
+"g": "Popular",
+"pr": "Castellón",
+"url": "/es/composicion/diputados/xi/gasco_enriquez_beatriz/23b3c40600cda23fb0e9bac612fb5aa8",
+"bio": [
+"Portavoz de su grupo en la Comisión de Educación y Cultura.",
+"Escaño 48 de la XI legislatura."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asignación de diputada",
+37492.14,
+"cta",
+"14 pagas de 2678,01 €"
+],
+[
+"Portavoz en una comisión",
+9283.54,
+"inv",
+"Complemento del cargo, en 14 pagas"
+]
+],
+"a": 46775.68
+}
+},
+{
+"id": "antoni-francesc-gaspar-ramos",
+"co": "c854dd84c3c2e850ed4cce635e540bf5",
+"n": "Antoni Francesc Gaspar Ramos",
+"ap": "Gaspar Ramos",
+"pt": "PSOE",
+"g": "Socialista",
+"pr": "Valencia",
+"url": "/es/composicion/diputados/xi/gaspar_ramos_antoni_francesc/c854dd84c3c2e850ed4cce635e540bf5",
+"bio": [
+"Presidente de la Comisión de Economía, Presupuestos y Hacienda.",
+"Escaño 36 de la XI legislatura."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asignación de diputado",
+37492.14,
+"cta",
+"14 pagas de 2678,01 €"
+],
+[
+"Presidente de una comisión",
+9283.54,
+"inv",
+"Complemento del cargo, en 14 pagas"
+]
+],
+"a": 46775.68
+}
+},
+{
+"id": "maria-luisa-gayo-madera",
+"co": "b27f3627e7552a5cadf74e7d977d7737",
+"n": "María Luisa Gayo Madera",
+"ap": "Gayo Madera",
+"pt": "PP",
+"g": "Popular",
+"pr": "Alicante",
+"url": "/es/composicion/diputados/xi/gayo_madera_maria_luisa/b27f3627e7552a5cadf74e7d977d7737",
+"bio": [
+"Presidenta de la Comisión de Familia, Política Social e Igualdad.",
+"Escaño 46 de la XI legislatura."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asignación de diputada",
+37492.14,
+"cta",
+"14 pagas de 2678,01 €"
+],
+[
+"Presidenta de una comisión",
+9283.54,
+"inv",
+"Complemento del cargo, en 14 pagas"
+]
+],
+"a": 46775.68
+}
+},
+{
+"id": "andrea-gigante-melego",
+"co": "2c9dd0c2151fbe2f5ba4cab33f82db23",
+"n": "Andrea Gigante Melego",
+"ap": "Gigante Melego",
+"pt": "PP",
+"g": "Popular",
+"pr": "Valencia",
+"url": "/es/composicion/diputados/xi/gigante_melego_andrea/2c9dd0c2151fbe2f5ba4cab33f82db23",
+"bio": [
+"Portavoz de su grupo en la Comisión de Innovación, Universidades y Desarrollo Tecnológico.",
+"Escaño 106 de la XI legislatura."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asignación de diputada",
+37492.14,
+"cta",
+"14 pagas de 2678,01 €"
+],
+[
+"Portavoz en una comisión",
+9283.54,
+"inv",
+"Complemento del cargo, en 14 pagas"
+]
+],
+"a": 46775.68
+}
+},
+{
+"id": "jose-domingo-giner-beltran",
+"co": "b2a830265b3f092f4d6218075b0901a1",
+"n": "José Domingo Giner Beltrán",
+"ap": "Giner Beltrán",
+"pt": "PP",
+"g": "Popular",
+"pr": "Castellón",
+"url": "/es/composicion/diputados/xi/giner_beltran_jose_domingo/b2a830265b3f092f4d6218075b0901a1",
+"bio": [
+"Vicepresidente de la Comisión de Empleo, Industria, Comercio y Turismo.",
+"Portavoz de su grupo en la Comisión de Agricultura, Ganadería y Pesca.",
+"Escaño 104 de la XI legislatura."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asignación de diputado",
+37492.14,
+"cta",
+"14 pagas de 2678,01 €"
+],
+[
+"Vicepresidente de una comisión",
+9283.54,
+"inv",
+"Complemento del cargo, en 14 pagas"
+]
+],
+"a": 46775.68
+}
+},
+{
+"id": "silvia-gomez-rey",
+"co": "e68c18e259b70c89e2b0197df85ed387",
+"n": "Silvia Gómez Rey",
+"ap": "Gómez Rey",
+"pt": "PSOE",
+"g": "Socialista",
+"pr": "Castellón",
+"url": "/es/composicion/diputados/xi/gomez_rey_silvia/e68c18e259b70c89e2b0197df85ed387",
+"bio": [
+"Portavoz de su grupo en la Comisión de Familia, Política Social e Igualdad.",
+"Escaño 33 de la XI legislatura."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asignación de diputada",
+37492.14,
+"cta",
+"14 pagas de 2678,01 €"
+],
+[
+"Portavoz en una comisión",
+9283.54,
+"inv",
+"Complemento del cargo, en 14 pagas"
+]
+],
+"a": 46775.68
+}
+},
+{
+"id": "magdalena-maria-gonzalez-la-red",
+"co": "59e4eac3f2df40960f3990b9205bdaf5",
+"n": "Magdalena María González La Red",
+"ap": "González La Red",
+"pt": "PP",
+"g": "Popular",
+"pr": "Valencia",
+"url": "/es/composicion/diputados/xi/gonzalez_la_red_magdalena_maria/59e4eac3f2df40960f3990b9205bdaf5",
+"bio": [
+"Vicepresidenta segunda de las Cortes.",
+"Escaño 111 de la XI legislatura."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asignación de diputada",
+37492.14,
+"cta",
+"14 pagas de 2678,01 €"
+],
+[
+"Vicepresidenta segunda de las Cortes",
+51526.3,
+"inv",
+"Complemento del cargo, en 14 pagas"
+]
+],
+"a": 89018.44
+}
+},
+{
+"id": "jose-ramon-gonzalez-de-zarate-unamuno",
+"co": "3676a4e7e411c284c2db84e7eaf02c2e",
+"n": "José Ramón González de Zárate Unamuno",
+"ap": "González de Zárate Unamuno",
+"pt": "PP",
+"g": "Popular",
+"pr": "Alicante",
+"url": "/es/composicion/diputados/xi/gonzalez_de_zarate_unamuno_jose_ramon/3676a4e7e411c284c2db84e7eaf02c2e",
+"bio": [
+"Vicepresidente de la Comisión de investigación de las viviendas de Les Naus (Alicante).",
+"Portavoz de su grupo en la Comisión de Obras Públicas, Vivienda, Infraestructuras y Transportes.",
+"Escaño 25 de la XI legislatura."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asignación de diputado",
+37492.14,
+"cta",
+"14 pagas de 2678,01 €"
+],
+[
+"Vicepresidente de una comisión",
+9283.54,
+"inv",
+"Complemento del cargo, en 14 pagas"
+]
+],
+"a": 46775.68
+}
+},
+{
+"id": "vicent-granel-cabedo",
+"co": "28659511b404396bcbf8d11ad63b68c4",
+"n": "Vicent Granel Cabedo",
+"ap": "Granel Cabedo",
+"pt": "Compromís",
+"g": "Compromís",
+"pr": "Castellón",
+"url": "/es/composicion/diputados/xi/granel_cabedo_vicent/28659511b404396bcbf8d11ad63b68c4",
+"bio": [
+"Portavoz de su grupo en la Comisión de Empleo, Industria, Comercio y Turismo.",
+"Escaño 41 de la XI legislatura."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asignación de diputado",
+37492.14,
+"cta",
+"14 pagas de 2678,01 €"
+],
+[
+"Portavoz en una comisión",
+9283.54,
+"inv",
+"Complemento del cargo, en 14 pagas"
+]
+],
+"a": 46775.68
+}
+},
+{
+"id": "javier-gutierrez-martin",
+"co": "d412ca3a60da0357e3939b322c79328e",
+"n": "Javier Gutiérrez Martín",
+"ap": "Gutiérrez Martín",
+"pt": "PP",
+"g": "Popular",
+"pr": "Alicante",
+"url": "/es/composicion/diputados/xi/gutierrez_martin_javier/d412ca3a60da0357e3939b322c79328e",
+"bio": [
+"Portavoz de su grupo en la Comisión de Régimen de las Instituciones de la Generalitat.",
+"Portavoz de su grupo en la Comisión de Empleo, Industria, Comercio y Turismo.",
+"Portavoz de su grupo en la Comisión de investigación de las viviendas de Les Naus (Alicante).",
+"Escaño 102 de la XI legislatura."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asignación de diputado",
+37492.14,
+"cta",
+"14 pagas de 2678,01 €"
+],
+[
+"Portavoz en una comisión",
+9283.54,
+"inv",
+"Complemento del cargo, en 14 pagas"
+]
+],
+"a": 46775.68
+}
+},
+{
+"id": "rocio-ibanez-candelera",
+"co": "5decc3b3ced261e07bc15ae20bad3b70",
+"n": "Rocío Ibáñez Candelera",
+"ap": "Ibáñez Candelera",
+"pt": "PSOE",
+"g": "Socialista",
+"pr": "Castellón",
+"url": "/es/composicion/diputados/xi/ibanez_candelera_rocio/5decc3b3ced261e07bc15ae20bad3b70",
+"bio": [
+"Secretaria de la Comisión del Espacio Audiovisual.",
+"Escaño 82 de la XI legislatura."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asignación de diputada",
+37492.14,
+"cta",
+"14 pagas de 2678,01 €"
+],
+[
+"Secretaria de una comisión",
+9283.54,
+"inv",
+"Complemento del cargo, en 14 pagas"
+]
+],
+"a": 46775.68
+}
+},
+{
+"id": "ana-belen-juarez-pastor",
+"co": "539fa7dcf6011965f1d727a3bfc799aa",
+"n": "Ana Belén Juárez Pastor",
+"ap": "Juárez Pastor",
+"pt": "PSOE",
+"g": "Socialista",
+"pr": "Alicante",
+"url": "/es/composicion/diputados/xi/juarez_pastor_ana_belen/539fa7dcf6011965f1d727a3bfc799aa",
+"bio": [
+"Portavoz de su grupo en la Comisión de Medio Ambiente, Agua y Ordenación del Territorio.",
+"Escaño 87 de la XI legislatura."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asignación de diputada",
+37492.14,
+"cta",
+"14 pagas de 2678,01 €"
+],
+[
+"Portavoz en una comisión",
+9283.54,
+"inv",
+"Complemento del cargo, en 14 pagas"
+]
+],
+"a": 46775.68
+}
+},
+{
+"id": "jesus-antonio-lecha-tena",
+"co": "e3b2502645d9dd61db18364abd797f61",
+"n": "Jesús Antonio Lecha Tena",
+"ap": "Lecha Tena",
+"pt": "PP",
+"g": "Popular",
+"pr": "Castellón",
+"url": "/es/composicion/diputados/xi/lecha_tena_jesus_antonio/e3b2502645d9dd61db18364abd797f61",
+"bio": [
+"Portavoz de su grupo en la Comisión de Medio Ambiente, Agua y Ordenación del Territorio.",
+"Escaño 71 de la XI legislatura."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asignación de diputado",
+37492.14,
+"cta",
+"14 pagas de 2678,01 €"
+],
+[
+"Portavoz en una comisión",
+9283.54,
+"inv",
+"Complemento del cargo, en 14 pagas"
+]
+],
+"a": 46775.68
+}
+},
+{
+"id": "jose-maria-llanos-pitarch",
+"co": "88d9b6cffb6e6e0e1d499322b24b9006",
+"n": "José María Llanos Pitarch",
+"ap": "Llanos Pitarch",
+"pt": "VOX",
+"g": "Vox",
+"pr": "Valencia",
+"url": "/es/composicion/diputados/xi/llanos_pitarch_jose_maria/88d9b6cffb6e6e0e1d499322b24b9006",
+"bio": [
+"Síndico (portavoz) de Vox.",
+"Presidente de la Comisión de Justicia, Interior y Administración Pública.",
+"Portavoz de su grupo en la Comisión de investigación de la dana de 2024.",
+"Escaño 23 de la XI legislatura."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asignación de diputado",
+37492.14,
+"cta",
+"14 pagas de 2678,01 €"
+],
+[
+"Síndico de su grupo",
+32560.36,
+"inv",
+"Complemento del cargo, en 14 pagas"
+]
+],
+"a": 70052.5
+}
+},
+{
+"id": "adoracion-llop-monton",
+"co": "87f5c37757f4d4faec390cccb7215e59",
+"n": "Adoración Llop Montón",
+"ap": "Llop Montón",
+"pt": "PP",
+"g": "Popular",
+"pr": "Castellón",
+"url": "/es/composicion/diputados/xi/llop_monton_adoracion/87f5c37757f4d4faec390cccb7215e59",
+"bio": [
+"Secretaria de la Comisión de Empleo, Industria, Comercio y Turismo.",
+"Secretaria de la Comisión de Sanidad y Consumo.",
+"Escaño 78 de la XI legislatura."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asignación de diputada",
+37492.14,
+"cta",
+"14 pagas de 2678,01 €"
+],
+[
+"Secretaria de una comisión",
+9283.54,
+"inv",
+"Complemento del cargo, en 14 pagas"
+]
+],
+"a": 46775.68
+}
+},
+{
+"id": "julia-maria-llopis-noheda",
+"co": "c49430f119f51f9a3281cf5ade3f3d19",
+"n": "Julia María Llopis Noheda",
+"ap": "Llopis Noheda",
+"pt": "VOX",
+"g": "Vox",
+"pr": "Alicante",
+"url": "/es/composicion/diputados/xi/llopis_noheda_julia_maria/c49430f119f51f9a3281cf5ade3f3d19",
+"bio": [
+"Vicepresidenta de la Comisión de Innovación, Universidades y Desarrollo Tecnológico.",
+"Portavoz de su grupo en la Comisión de Educación y Cultura.",
+"Escaño 94 de la XI legislatura."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asignación de diputada",
+37492.14,
+"cta",
+"14 pagas de 2678,01 €"
+],
+[
+"Vicepresidenta de una comisión",
+9283.54,
+"inv",
+"Complemento del cargo, en 14 pagas"
+]
+],
+"a": 46775.68
+}
+},
+{
+"id": "jose-luis-lorenz-andres",
+"co": "33196b0e2b986b4ef033f4d6785a70d6",
+"n": "José Luis Lorenz Andrés",
+"ap": "Lorenz Andrés",
+"pt": "PSOE",
+"g": "Socialista",
+"pr": "Castellón",
+"url": "/es/composicion/diputados/xi/lorenz_andres_jose_luis/33196b0e2b986b4ef033f4d6785a70d6",
+"bio": [
+"Portavoz de su grupo en la Comisión de Educación y Cultura.",
+"Escaño 56 de la XI legislatura."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asignación de diputado",
+37492.14,
+"cta",
+"14 pagas de 2678,01 €"
+],
+[
+"Portavoz en una comisión",
+9283.54,
+"inv",
+"Complemento del cargo, en 14 pagas"
+]
+],
+"a": 46775.68
+}
+},
+{
+"id": "veronica-marcos-puig",
+"co": "4befcd47989565d8ab3d9ef65d9b7ebc",
+"n": "Verónica Marcos Puig",
+"ap": "Marcos Puig",
+"pt": "PP",
+"g": "Popular",
+"pr": "Valencia",
+"url": "/es/composicion/diputados/xi/marcos_puig_veronica/4befcd47989565d8ab3d9ef65d9b7ebc",
+"bio": [
+"Vicepresidenta de la Comisión de Justicia, Interior y Administración Pública.",
+"Portavoz de su grupo en la Comisión de Medio Ambiente, Agua y Ordenación del Territorio.",
+"Escaño 73 de la XI legislatura."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asignación de diputada",
+37492.14,
+"cta",
+"14 pagas de 2678,01 €"
+],
+[
+"Vicepresidenta de una comisión",
+9283.54,
+"inv",
+"Complemento del cargo, en 14 pagas"
+]
+],
+"a": 46775.68
+}
+},
+{
+"id": "maria-del-carmen-martinez-clemor",
+"co": "830dbc19265692af0c9ea073394e54c9",
+"n": "María del Carmen Martínez Clemor",
+"ap": "Martínez Clemor",
+"pt": "PP",
+"g": "Popular",
+"pr": "Alicante",
+"url": "/es/composicion/diputados/xi/martinez_clemor_maria_del_carmen/830dbc19265692af0c9ea073394e54c9",
+"bio": [
+"Vicepresidenta de la Comisión de Agricultura, Ganadería y Pesca.",
+"Escaño 99 de la XI legislatura."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asignación de diputada",
+37492.14,
+"cta",
+"14 pagas de 2678,01 €"
+],
+[
+"Vicepresidenta de una comisión",
+9283.54,
+"inv",
+"Complemento del cargo, en 14 pagas"
+]
+],
+"a": 46775.68
+}
+},
+{
+"id": "luis-martinez-fuentes",
+"co": "68895633730c3cdf9cd6d9a6291c66d8",
+"n": "Luis Martínez Fuentes",
+"ap": "Martínez Fuentes",
+"pt": "PP",
+"g": "Popular",
+"pr": "Castellón",
+"url": "/es/composicion/diputados/xi/martinez_fuentes_luis/68895633730c3cdf9cd6d9a6291c66d8",
+"bio": [
+"Presidente de la Comisión de Régimen de las Instituciones de la Generalitat.",
+"Portavoz de su grupo en la Comisión de Agricultura, Ganadería y Pesca.",
+"Escaño 101 de la XI legislatura."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asignación de diputado",
+37492.14,
+"cta",
+"14 pagas de 2678,01 €"
+],
+[
+"Presidente de una comisión",
+9283.54,
+"inv",
+"Complemento del cargo, en 14 pagas"
+]
+],
+"a": 46775.68
+}
+},
+{
+"id": "cristina-martinez-garcia",
+"co": "be5d7de42f88a4811f27df1769d9ed50",
+"n": "Cristina Martínez García",
+"ap": "Martínez García",
+"pt": "PSOE",
+"g": "Socialista",
+"pr": "Valencia",
+"url": "/es/composicion/diputados/xi/martinez_garcia_cristina/be5d7de42f88a4811f27df1769d9ed50",
+"bio": [
+"Portavoz de su grupo en la Comisión de Sanidad y Consumo.",
+"Escaño 61 de la XI legislatura."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asignación de diputada",
+37492.14,
+"cta",
+"14 pagas de 2678,01 €"
+],
+[
+"Portavoz en una comisión",
+9283.54,
+"inv",
+"Complemento del cargo, en 14 pagas"
+]
+],
+"a": 46775.68
+}
+},
+{
+"id": "maria-nieves-martinez-tarazona",
+"co": "9f6f0fd8fb7b8ec4b80b1c6951f78ef2",
+"n": "María Nieves Martínez Tarazona",
+"ap": "Martínez Tarazona",
+"pt": "PP",
+"g": "Popular",
+"pr": "Castellón",
+"url": "/es/composicion/diputados/xi/martinez_tarazona_maria_nieves/9f6f0fd8fb7b8ec4b80b1c6951f78ef2",
+"bio": [
+"Portavoz de su grupo en la Comisión de Sanidad y Consumo.",
+"Escaño 27 de la XI legislatura."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asignación de diputada",
+37492.14,
+"cta",
+"14 pagas de 2678,01 €"
+],
+[
+"Portavoz en una comisión",
+9283.54,
+"inv",
+"Complemento del cargo, en 14 pagas"
+]
+],
+"a": 46775.68
+}
+},
+{
+"id": "aitana-joana-mas-mas",
+"co": "95102e2466e7f2d31493a844b53087e4",
+"n": "Aitana Joana Mas Mas",
+"ap": "Mas Mas",
+"pt": "Compromís",
+"g": "Compromís",
+"pr": "Alicante",
+"url": "/es/composicion/diputados/xi/mas_mas_aitana_joana/95102e2466e7f2d31493a844b53087e4",
+"bio": [
+"Portavoz de su grupo en la Comisión de Economía, Presupuestos y Hacienda.",
+"Escaño 21 de la XI legislatura."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asignación de diputada",
+37492.14,
+"cta",
+"14 pagas de 2678,01 €"
+],
+[
+"Portavoz en una comisión",
+9283.54,
+"inv",
+"Complemento del cargo, en 14 pagas"
+]
+],
+"a": 46775.68
+}
+},
+{
+"id": "maria-de-los-llanos-masso-linares",
+"co": "50b62395136e98bd1d3b5c191a508355",
+"n": "María de los Llanos Massó Linares",
+"ap": "Massó Linares",
+"pt": "VOX",
+"g": "Vox",
+"pr": "Castellón",
+"url": "/es/composicion/diputados/xi/masso_linares_maria_de_los_llanos/50b62395136e98bd1d3b5c191a508355",
+"bio": [
+"Presidenta de las Cortes.",
+"Escaño 109 de la XI legislatura."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asignación de diputada",
+37492.14,
+"cta",
+"14 pagas de 2678,01 €"
+],
+[
+"Presidenta de las Cortes",
+62502.86,
+"inv",
+"Complemento del cargo, en 14 pagas"
+]
+],
+"a": 99995.0
+}
+},
+{
+"id": "carlos-arturo-mazon-guixot",
+"co": "1c8a8943e5d69c215a32b4e229b75ee7",
+"n": "Carlos Arturo Mazón Guixot",
+"ap": "Mazón Guixot",
+"pt": "PP",
+"g": "Popular",
+"pr": "Alicante",
+"url": "/es/composicion/diputados/xi/mazon_guixot_carlos_arturo/1c8a8943e5d69c215a32b4e229b75ee7",
+"bio": [
+"Escaño 98 de la XI legislatura."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asignación de diputado",
+37492.14,
+"cta",
+"14 pagas de 2678,01 €"
+]
+],
+"a": 37492.14
+}
+},
+{
+"id": "juan-molina-beneito",
+"co": "d4a6a6c79dd86f34628d113b3920bba1",
+"n": "Juan Molina Beneito",
+"ap": "Molina Beneito",
+"pt": "PP",
+"g": "Popular",
+"pr": "Alicante",
+"url": "/es/composicion/diputados/xi/molina_beneito_juan/d4a6a6c79dd86f34628d113b3920bba1",
+"bio": [
+"Escaño 51 de la XI legislatura."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asignación de diputado",
+37492.14,
+"cta",
+"14 pagas de 2678,01 €"
+]
+],
+"a": 37492.14
+}
+},
+{
+"id": "benjamin-mompo-peruga",
+"co": "2fa9a687cb008794e7d0b1457d349593",
+"n": "Benjamín Mompó Peruga",
+"ap": "Mompó Peruga",
+"pt": "PSOE",
+"g": "Socialista",
+"pr": "Valencia",
+"url": "/es/composicion/diputados/xi/mompo_peruga_benjamin/2fa9a687cb008794e7d0b1457d349593",
+"bio": [
+"Vicepresidente de la Comisión de Sanidad y Consumo.",
+"Portavoz de su grupo en la Comisión de Obras Públicas, Vivienda, Infraestructuras y Transportes.",
+"Escaño 55 de la XI legislatura."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asignación de diputado",
+37492.14,
+"cta",
+"14 pagas de 2678,01 €"
+],
+[
+"Vicepresidente de una comisión",
+9283.54,
+"inv",
+"Complemento del cargo, en 14 pagas"
+]
+],
+"a": 46775.68
+}
+},
+{
+"id": "michel-montaner-berbel",
+"co": "502e5a1fac82e85f3bc1f1150aff0365",
+"n": "Michel Montaner Berbel",
+"ap": "Montaner Berbel",
+"pt": "PSOE",
+"g": "Socialista",
+"pr": "Valencia",
+"url": "/es/composicion/diputados/xi/montaner_berbel_michel/502e5a1fac82e85f3bc1f1150aff0365",
+"bio": [
+"Secretario de la Comisión de políticas de discapacidad.",
+"Portavoz de su grupo en la Comisión de Obras Públicas, Vivienda, Infraestructuras y Transportes.",
+"Escaño 84 de la XI legislatura."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asignación de diputado",
+37492.14,
+"cta",
+"14 pagas de 2678,01 €"
+],
+[
+"Secretario de una comisión",
+9283.54,
+"inv",
+"Complemento del cargo, en 14 pagas"
+]
+],
+"a": 46775.68
+}
+},
+{
+"id": "david-munoz-perez",
+"co": "779d09ce8ff3f318677a1ba2aeafe0b8",
+"n": "David Muñoz Pérez",
+"ap": "Muñoz Pérez",
+"pt": "VOX",
+"g": "Vox",
+"pr": "Castellón",
+"url": "/es/composicion/diputados/xi/munoz_perez_david/779d09ce8ff3f318677a1ba2aeafe0b8",
+"bio": [
+"Portavoz de su grupo en la Comisión de Régimen de las Instituciones de la Generalitat.",
+"Portavoz de su grupo en la Comisión de Justicia, Interior y Administración Pública.",
+"Escaño 24 de la XI legislatura."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asignación de diputado",
+37492.14,
+"cta",
+"14 pagas de 2678,01 €"
+],
+[
+"Portavoz en una comisión",
+9283.54,
+"inv",
+"Complemento del cargo, en 14 pagas"
+]
+],
+"a": 46775.68
+}
+},
+{
+"id": "jose-munoz-salvador",
+"co": "21388d4c40c6f090ac04d5c13a0824fb",
+"n": "José Muñoz Salvador",
+"ap": "Muñoz Salvador",
+"pt": "VOX",
+"g": "Vox",
+"pr": "Alicante",
+"url": "/es/composicion/diputados/xi/munoz_salvador_jose/21388d4c40c6f090ac04d5c13a0824fb",
+"bio": [
+"Portavoz de su grupo en la Comisión de Agricultura, Ganadería y Pesca.",
+"Portavoz de su grupo en la Comisión de Medio Ambiente, Agua y Ordenación del Territorio.",
+"Escaño 93 de la XI legislatura."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asignación de diputado",
+37492.14,
+"cta",
+"14 pagas de 2678,01 €"
+],
+[
+"Portavoz en una comisión",
+9283.54,
+"inv",
+"Complemento del cargo, en 14 pagas"
+]
+],
+"a": 46775.68
+}
+},
+{
+"id": "maria-rosario-navalon-garcia",
+"co": "be1eb9a22b69481fafa518d6d9b4ee3d",
+"n": "María Rosario Navalón García",
+"ap": "Navalón García",
+"pt": "PSOE",
+"g": "Socialista",
+"pr": "Alicante",
+"url": "/es/composicion/diputados/xi/navalon_garcia_maria_rosario/be1eb9a22b69481fafa518d6d9b4ee3d",
+"bio": [
+"Portavoz de su grupo en la Comisión de Medio Ambiente, Agua y Ordenación del Territorio.",
+"Escaño 58 de la XI legislatura."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asignación de diputada",
+37492.14,
+"cta",
+"14 pagas de 2678,01 €"
+],
+[
+"Portavoz en una comisión",
+9283.54,
+"inv",
+"Complemento del cargo, en 14 pagas"
+]
+],
+"a": 46775.68
+}
+},
+{
+"id": "isaura-navarro-casillas",
+"co": "19671dbd5959a180191c492455b7a323",
+"n": "Isaura Navarro Casillas",
+"ap": "Navarro Casillas",
+"pt": "Compromís",
+"g": "Compromís",
+"pr": "Valencia",
+"url": "/es/composicion/diputados/xi/navarro_casillas_isaura/19671dbd5959a180191c492455b7a323",
+"bio": [
+"Portavoz de su grupo en la Comisión de Régimen de las Instituciones de la Generalitat.",
+"Portavoz de su grupo en la Comisión de investigación de la dana de 2024.",
+"Escaño 20 de la XI legislatura."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asignación de diputada",
+37492.14,
+"cta",
+"14 pagas de 2678,01 €"
+],
+[
+"Portavoz en una comisión",
+9283.54,
+"inv",
+"Complemento del cargo, en 14 pagas"
+]
+],
+"a": 46775.68
+}
+},
+{
+"id": "maria-luisa-navarro-forcada",
+"co": "e6c9b462efcd0b78cc731f96380d433c",
+"n": "María Luisa Navarro Forcada",
+"ap": "Navarro Forcada",
+"pt": "PSOE",
+"g": "Socialista",
+"pr": "Alicante",
+"url": "/es/composicion/diputados/xi/navarro_forcada_maria_luisa/e6c9b462efcd0b78cc731f96380d433c",
+"bio": [
+"Portavoz de su grupo en la Comisión de Justicia, Interior y Administración Pública.",
+"Escaño 83 de la XI legislatura."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asignación de diputada",
+37492.14,
+"cta",
+"14 pagas de 2678,01 €"
+],
+[
+"Portavoz en una comisión",
+9283.54,
+"inv",
+"Complemento del cargo, en 14 pagas"
+]
+],
+"a": 46775.68
+}
+},
+{
+"id": "miguel-pascual-perez",
+"co": "624e0654ad6b2f95f0fa639332ae3c78",
+"n": "Miguel Pascual Pérez",
+"ap": "Pascual Pérez",
+"pt": "VOX",
+"g": "Vox",
+"pr": "Alicante",
+"url": "/es/composicion/diputados/xi/pascual_perez_miguel/624e0654ad6b2f95f0fa639332ae3c78",
+"bio": [
+"Presidente de la Comisión de políticas de discapacidad.",
+"Vicepresidente de la Comisión del Espacio Audiovisual.",
+"Portavoz de su grupo en la Comisión de Obras Públicas, Vivienda, Infraestructuras y Transportes.",
+"Portavoz de su grupo en la Comisión de investigación de las viviendas de Les Naus (Alicante).",
+"Escaño 66 de la XI legislatura."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asignación de diputado",
+37492.14,
+"cta",
+"14 pagas de 2678,01 €"
+],
+[
+"Presidente de una comisión",
+9283.54,
+"inv",
+"Complemento del cargo, en 14 pagas"
+]
+],
+"a": 46775.68
+}
+},
+{
+"id": "fernando-pastor-llorens",
+"co": "c7fff7b455a6d18e9ee80465c8e59218",
+"n": "Fernando Pastor Llorens",
+"ap": "Pastor Llorens",
+"pt": "PP",
+"g": "Popular",
+"pr": "Alicante",
+"url": "/es/composicion/diputados/xi/pastor_llorens_fernando/c7fff7b455a6d18e9ee80465c8e59218",
+"bio": [
+"Síndico (portavoz) del PP.",
+"Portavoz de su grupo en la Comisión de investigación de la dana de 2024.",
+"Escaño 30 de la XI legislatura."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asignación de diputado",
+37492.14,
+"cta",
+"14 pagas de 2678,01 €"
+],
+[
+"Síndico de su grupo",
+32560.36,
+"inv",
+"Complemento del cargo, en 14 pagas"
+]
+],
+"a": 70052.5
+}
+},
+{
+"id": "dolores-pena-villaescusa",
+"co": "e1316c8e6c793c2c42844429e308cdd3",
+"n": "Dolores Peña Villaescusa",
+"ap": "Peña Villaescusa",
+"pt": "PP",
+"g": "Popular",
+"pr": "Alicante",
+"url": "/es/composicion/diputados/xi/pena_villaescusa_dolores/e1316c8e6c793c2c42844429e308cdd3",
+"bio": [
+"Escaño 100 de la XI legislatura."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asignación de diputada",
+37492.14,
+"cta",
+"14 pagas de 2678,01 €"
+]
+],
+"a": 37492.14
+}
+},
+{
+"id": "lucia-peral-mateos",
+"co": "8a8706e9aa6bb4ead8790bf96e711189",
+"n": "Lucía Peral Mateos",
+"ap": "Peral Mateos",
+"pt": "PP",
+"g": "Popular",
+"pr": "Alicante",
+"url": "/es/composicion/diputados/xi/peral_mateos_lucia/8a8706e9aa6bb4ead8790bf96e711189",
+"bio": [
+"Secretaria de la Comisión de Obras Públicas, Vivienda, Infraestructuras y Transportes.",
+"Portavoz de su grupo en la Comisión de Familia, Política Social e Igualdad.",
+"Escaño 49 de la XI legislatura."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asignación de diputada",
+37492.14,
+"cta",
+"14 pagas de 2678,01 €"
+],
+[
+"Secretaria de una comisión",
+9283.54,
+"inv",
+"Complemento del cargo, en 14 pagas"
+]
+],
+"a": 46775.68
+}
+},
+{
+"id": "manuel-perez-fenoll",
+"co": "6fbdc475600ed1a423f0b369070ed8a9",
+"n": "Manuel Pérez Fenoll",
+"ap": "Pérez Fenoll",
+"pt": "PP",
+"g": "Popular",
+"pr": "Alicante",
+"url": "/es/composicion/diputados/xi/perez_fenoll_manuel/6fbdc475600ed1a423f0b369070ed8a9",
+"bio": [
+"Portavoz de su grupo en la Comisión de Empleo, Industria, Comercio y Turismo.",
+"Escaño 108 de la XI legislatura."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asignación de diputado",
+37492.14,
+"cta",
+"14 pagas de 2678,01 €"
+],
+[
+"Portavoz en una comisión",
+9283.54,
+"inv",
+"Complemento del cargo, en 14 pagas"
+]
+],
+"a": 46775.68
+}
+},
+{
+"id": "juan-francisco-perez-llorca",
+"co": "3a8c3d3be5b3d510ea39429617ede0b0",
+"n": "Juan Francisco Pérez Llorca",
+"ap": "Pérez Llorca",
+"pt": "PP",
+"g": "Popular",
+"pr": "Alicante",
+"url": "/es/composicion/diputados/xi/perez_llorca_juan_francisco/3a8c3d3be5b3d510ea39429617ede0b0",
+"bio": [
+"Presidente de la Generalitat Valenciana.",
+"Escaño 14 de la XI legislatura."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Presidente de la Generalitat",
+83819.88,
+"cta",
+"Doce mensualidades, sin pagas extra. Cantidad de 2026"
+],
+[
+"Indemnización por residencia",
+11734.8,
+"inv",
+"Por vivir fuera de València"
+]
+],
+"a": 95554.68
+}
+},
+{
+"id": "rosa-peris-cervera",
+"co": "6618d2f25f5118a06fb3a18e95023bf1",
+"n": "Rosa Peris Cervera",
+"ap": "Peris Cervera",
+"pt": "PSOE",
+"g": "Socialista",
+"pr": "Valencia",
+"url": "/es/composicion/diputados/xi/peris_cervera_rosa/6618d2f25f5118a06fb3a18e95023bf1",
+"bio": [
+"Síndica (portavoz) del PSOE.",
+"Portavoz de su grupo en la Comisión de Familia, Política Social e Igualdad.",
+"Escaño 15 de la XI legislatura."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asignación de diputada",
+37492.14,
+"cta",
+"14 pagas de 2678,01 €"
+],
+[
+"Síndica de su grupo",
+32560.36,
+"inv",
+"Complemento del cargo, en 14 pagas"
+]
+],
+"a": 70052.5
+}
+},
+{
+"id": "luis-peris-vigo",
+"co": "f5db7e64de85e7eecc8ff27dcdcbd3bd",
+"n": "Luis Peris Vigo",
+"ap": "Peris Vigo",
+"pt": "VOX",
+"g": "Vox",
+"pr": "Valencia",
+"url": "/es/composicion/diputados/xi/peris_vigo_luis/f5db7e64de85e7eecc8ff27dcdcbd3bd",
+"bio": [
+"Su asiento está pendiente de confirmar."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asignación de diputado",
+37492.14,
+"cta",
+"14 pagas de 2678,01 €"
+]
+],
+"a": 37492.14
+}
+},
+{
+"id": "nuria-pina-huertas",
+"co": "f2d2539d967af445c73fb1c4093d0247",
+"n": "Núria Pina Huertas",
+"ap": "Pina Huertas",
+"pt": "PSOE",
+"g": "Socialista",
+"pr": "Alicante",
+"url": "/es/composicion/diputados/xi/pina_huertas_nuria/f2d2539d967af445c73fb1c4093d0247",
+"bio": [
+"Portavoz de su grupo en la Comisión de Empleo, Industria, Comercio y Turismo.",
+"Escaño 57 de la XI legislatura."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asignación de diputada",
+37492.14,
+"cta",
+"14 pagas de 2678,01 €"
+],
+[
+"Portavoz en una comisión",
+9283.54,
+"inv",
+"Complemento del cargo, en 14 pagas"
+]
+],
+"a": 46775.68
+}
+},
+{
+"id": "jesus-pla-herrero",
+"co": "2e9c558fbbd13e0e16704f7674e21d0f",
+"n": "Jesús Pla Herrero",
+"ap": "Pla Herrero",
+"pt": "Compromís",
+"g": "Compromís",
+"pr": "Valencia",
+"url": "/es/composicion/diputados/xi/pla_herrero_jesus/2e9c558fbbd13e0e16704f7674e21d0f",
+"bio": [
+"Portavoz de su grupo en la Comisión de Justicia, Interior y Administración Pública.",
+"Escaño 90 de la XI legislatura."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asignación de diputado",
+37492.14,
+"cta",
+"14 pagas de 2678,01 €"
+],
+[
+"Portavoz en una comisión",
+9283.54,
+"inv",
+"Complemento del cargo, en 14 pagas"
+]
+],
+"a": 46775.68
+}
+},
+{
+"id": "jose-pons-cervera",
+"co": "854c629beb7e4d6469ba4c68f2e0804d",
+"n": "José Pons Cervera",
+"ap": "Pons Cervera",
+"pt": "PP",
+"g": "Popular",
+"pr": "Valencia",
+"url": "/es/composicion/diputados/xi/pons_cervera_jose/854c629beb7e4d6469ba4c68f2e0804d",
+"bio": [
+"Escaño 52 de la XI legislatura."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asignación de diputado",
+37492.14,
+"cta",
+"14 pagas de 2678,01 €"
+]
+],
+"a": 37492.14
+}
+},
+{
+"id": "maria-teresa-ramirez-jurado",
+"co": "cf05c4919e5d310ac916026435e30350",
+"n": "María Teresa Ramírez Jurado",
+"ap": "Ramírez Jurado",
+"pt": "VOX",
+"g": "Vox",
+"pr": "Alicante",
+"url": "/es/composicion/diputados/xi/ramirez_jurado_maria_teresa/cf05c4919e5d310ac916026435e30350",
+"bio": [
+"Portavoz de su grupo en la Comisión de Economía, Presupuestos y Hacienda.",
+"Portavoz de su grupo en la Comisión de Empleo, Industria, Comercio y Turismo.",
+"Escaño 96 de la XI legislatura."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asignación de diputada",
+37492.14,
+"cta",
+"14 pagas de 2678,01 €"
+],
+[
+"Portavoz en una comisión",
+9283.54,
+"inv",
+"Complemento del cargo, en 14 pagas"
+]
+],
+"a": 46775.68
+}
+},
+{
+"id": "romina-maria-del-rey-tormos",
+"co": "848fe2ff0d4f2b465aef9ca7ca0a0061",
+"n": "Romina María del Rey Tormos",
+"ap": "Rey Tormos",
+"pt": "PSOE",
+"g": "Socialista",
+"pr": "Valencia",
+"url": "/es/composicion/diputados/xi/rey_tormos_romina_maria_del/848fe2ff0d4f2b465aef9ca7ca0a0061",
+"bio": [
+"Portavoz de su grupo en la Comisión de Innovación, Universidades y Desarrollo Tecnológico.",
+"Escaño 80 de la XI legislatura."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asignación de diputada",
+37492.14,
+"cta",
+"14 pagas de 2678,01 €"
+],
+[
+"Portavoz en una comisión",
+9283.54,
+"inv",
+"Complemento del cargo, en 14 pagas"
+]
+],
+"a": 46775.68
+}
+},
+{
+"id": "dolores-roch-cazorla",
+"co": "a0644da1b302c0950410822c72a867f8",
+"n": "Dolores Roch Cazorla",
+"ap": "Roch Cazorla",
+"pt": "PP",
+"g": "Popular",
+"pr": "Valencia",
+"url": "/es/composicion/diputados/xi/roch_cazorla_dolores/a0644da1b302c0950410822c72a867f8",
+"bio": [
+"Presidenta de la Comisión del Espacio Audiovisual.",
+"Portavoz de su grupo en la Comisión de Innovación, Universidades y Desarrollo Tecnológico.",
+"Escaño 45 de la XI legislatura."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asignación de diputada",
+37492.14,
+"cta",
+"14 pagas de 2678,01 €"
+],
+[
+"Presidenta de una comisión",
+9283.54,
+"inv",
+"Complemento del cargo, en 14 pagas"
+]
+],
+"a": 46775.68
+}
+},
+{
+"id": "francesc-roig-oliver",
+"co": "b2f7344348ea21d7636bb315b495b2e7",
+"n": "Francesc Roig Oliver",
+"ap": "Roig Oliver",
+"pt": "Compromís",
+"g": "Compromís",
+"pr": "Valencia",
+"url": "/es/composicion/diputados/xi/roig_oliver_francesc/b2f7344348ea21d7636bb315b495b2e7",
+"bio": [
+"Portavoz de su grupo en la Comisión de Familia, Política Social e Igualdad.",
+"Portavoz de su grupo en la Comisión de políticas de discapacidad.",
+"Escaño 65 de la XI legislatura."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asignación de diputado",
+37492.14,
+"cta",
+"14 pagas de 2678,01 €"
+],
+[
+"Portavoz en una comisión",
+9283.54,
+"inv",
+"Complemento del cargo, en 14 pagas"
+]
+],
+"a": 46775.68
+}
+},
+{
+"id": "pedro-ruiz-castell",
+"co": "55625ff952ba3758f52f577a00b08863",
+"n": "Pedro Ruiz Castell",
+"ap": "Ruiz Castell",
+"pt": "PSOE",
+"g": "Socialista",
+"pr": "Valencia",
+"url": "/es/composicion/diputados/xi/ruiz_castell_pedro/55625ff952ba3758f52f577a00b08863",
+"bio": [
+"Secretario de la Comisión de Innovación, Universidades y Desarrollo Tecnológico.",
+"Escaño 85 de la XI legislatura."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asignación de diputado",
+37492.14,
+"cta",
+"14 pagas de 2678,01 €"
+],
+[
+"Secretario de una comisión",
+9283.54,
+"inv",
+"Complemento del cargo, en 14 pagas"
+]
+],
+"a": 46775.68
+}
+},
+{
+"id": "veronica-ruiz-escrig",
+"co": "cee894ff61146f09bb05642a8ac5ad8a",
+"n": "Verònica Ruiz Escrig",
+"ap": "Ruiz Escrig",
+"pt": "Compromís",
+"g": "Compromís",
+"pr": "Castellón",
+"url": "/es/composicion/diputados/xi/ruiz_escrig_veronica/cee894ff61146f09bb05642a8ac5ad8a",
+"bio": [
+"Portavoz de su grupo en la Comisión de Innovación, Universidades y Desarrollo Tecnológico.",
+"Escaño 38 de la XI legislatura."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asignación de diputada",
+37492.14,
+"cta",
+"14 pagas de 2678,01 €"
+],
+[
+"Portavoz en una comisión",
+9283.54,
+"inv",
+"Complemento del cargo, en 14 pagas"
+]
+],
+"a": 46775.68
+}
+},
+{
+"id": "jose-salas-maldonado",
+"co": "ff746dfd0f9c3b1bf53fa631c3729271",
+"n": "José Salas Maldonado",
+"ap": "Salas Maldonado",
+"pt": "PP",
+"g": "Popular",
+"pr": "Alicante",
+"url": "/es/composicion/diputados/xi/salas_maldonado_jose/ff746dfd0f9c3b1bf53fa631c3729271",
+"bio": [
+"Portavoz de su grupo en la Comisión de Sanidad y Consumo.",
+"Escaño 105 de la XI legislatura."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asignación de diputado",
+37492.14,
+"cta",
+"14 pagas de 2678,01 €"
+],
+[
+"Portavoz en una comisión",
+9283.54,
+"inv",
+"Complemento del cargo, en 14 pagas"
+]
+],
+"a": 46775.68
+}
+},
+{
+"id": "maria-jose-salvador-rubert",
+"co": "9107223d2314a3e488c77cac83fd150e",
+"n": "María José Salvador Rubert",
+"ap": "Salvador Rubert",
+"pt": "PSOE",
+"g": "Socialista",
+"pr": "Castellón",
+"url": "/es/composicion/diputados/xi/salvador_rubert_maria_jose/9107223d2314a3e488c77cac83fd150e",
+"bio": [
+"Secretaria de la Comisión de investigación de las viviendas de Les Naus (Alicante).",
+"Escaño 16 de la XI legislatura."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asignación de diputada",
+37492.14,
+"cta",
+"14 pagas de 2678,01 €"
+],
+[
+"Secretaria de una comisión",
+9283.54,
+"inv",
+"Complemento del cargo, en 14 pagas"
+]
+],
+"a": 46775.68
+}
+},
+{
+"id": "yaissel-sanchez-orta",
+"co": "4f8851af6bb85aaeae867dac96dcd40a",
+"n": "Yaissel Sánchez Orta",
+"ap": "Sánchez Orta",
+"pt": "PSOE",
+"g": "Socialista",
+"pr": "Alicante",
+"url": "/es/composicion/diputados/xi/sanchez_orta_yaissel/4f8851af6bb85aaeae867dac96dcd40a",
+"bio": [
+"Portavoz de su grupo en la Comisión de Sanidad y Consumo.",
+"Escaño 59 de la XI legislatura."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asignación de diputada",
+37492.14,
+"cta",
+"14 pagas de 2678,01 €"
+],
+[
+"Portavoz en una comisión",
+9283.54,
+"inv",
+"Complemento del cargo, en 14 pagas"
+]
+],
+"a": 46775.68
+}
+},
+{
+"id": "rafael-simo-sancho",
+"co": "f1564c5b4820f07749691b89865aeaab",
+"n": "Rafael Simó Sancho",
+"ap": "Simó Sancho",
+"pt": "PSOE",
+"g": "Socialista",
+"pr": "Castellón",
+"url": "/es/composicion/diputados/xi/simo_sancho_rafael/f1564c5b4820f07749691b89865aeaab",
+"bio": [
+"Vicepresidente de la Comisión de Obras Públicas, Vivienda, Infraestructuras y Transportes.",
+"Portavoz de su grupo en la Comisión de Empleo, Industria, Comercio y Turismo.",
+"Escaño 19 de la XI legislatura."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asignación de diputado",
+37492.14,
+"cta",
+"14 pagas de 2678,01 €"
+],
+[
+"Vicepresidente de una comisión",
+9283.54,
+"inv",
+"Complemento del cargo, en 14 pagas"
+]
+],
+"a": 46775.68
+}
+},
+{
+"id": "laura-soler-azorin",
+"co": "938cbeb9d9a52027ac059bc7435788ec",
+"n": "Laura Soler Azorín",
+"ap": "Soler Azorín",
+"pt": "PSOE",
+"g": "Socialista",
+"pr": "Alicante",
+"url": "/es/composicion/diputados/xi/soler_azorin_laura/938cbeb9d9a52027ac059bc7435788ec",
+"bio": [
+"Portavoz de su grupo en la Comisión de Familia, Política Social e Igualdad.",
+"Portavoz de su grupo en la Comisión de políticas de discapacidad.",
+"Escaño 79 de la XI legislatura."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asignación de diputada",
+37492.14,
+"cta",
+"14 pagas de 2678,01 €"
+],
+[
+"Portavoz en una comisión",
+9283.54,
+"inv",
+"Complemento del cargo, en 14 pagas"
+]
+],
+"a": 46775.68
+}
+},
+{
+"id": "victor-soler-beneyto",
+"co": "d0e0b98bcfd5dd8644f66e0113d8ff8d",
+"n": "Víctor Soler Beneyto",
+"ap": "Soler Beneyto",
+"pt": "PP",
+"g": "Popular",
+"pr": "Valencia",
+"url": "/es/composicion/diputados/xi/soler_beneyto_victor/d0e0b98bcfd5dd8644f66e0113d8ff8d",
+"bio": [
+"Secretario primero de las Cortes.",
+"Escaño 112 de la XI legislatura."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asignación de diputado",
+37492.14,
+"cta",
+"14 pagas de 2678,01 €"
+],
+[
+"Secretario primero de las Cortes",
+51526.3,
+"inv",
+"Complemento del cargo, en 14 pagas"
+]
+],
+"a": 89018.44
+}
+},
+{
+"id": "nathalie-torres-garcia",
+"co": "a7a759060d10cd315995ba2f9fca16de",
+"n": "Nathalie Torres García",
+"ap": "Torres García",
+"pt": "Compromís",
+"g": "Compromís",
+"pr": "Valencia",
+"url": "/es/composicion/diputados/xi/torres_garcia_nathalie/a7a759060d10cd315995ba2f9fca16de",
+"bio": [
+"Portavoz de su grupo en la Comisión del Espacio Audiovisual.",
+"Escaño 62 de la XI legislatura."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asignación de diputada",
+37492.14,
+"cta",
+"14 pagas de 2678,01 €"
+],
+[
+"Portavoz en una comisión",
+9283.54,
+"inv",
+"Complemento del cargo, en 14 pagas"
+]
+],
+"a": 46775.68
+}
+},
+{
+"id": "miriam-turiel-molla",
+"co": "2eaf7fc8c0f5a6209bae8a51201c7489",
+"n": "Miriam Turiel Mollá",
+"ap": "Turiel Mollá",
+"pt": "VOX",
+"g": "Vox",
+"pr": "Valencia",
+"url": "/es/composicion/diputados/xi/turiel_molla_miriam/2eaf7fc8c0f5a6209bae8a51201c7489",
+"bio": [
+"Presidenta de la Comisión de Obras Públicas, Vivienda, Infraestructuras y Transportes.",
+"Presidenta de la Comisión de investigación de la dana de 2024.",
+"Portavoz de su grupo en la Comisión de Familia, Política Social e Igualdad.",
+"Escaño 95 de la XI legislatura."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asignación de diputada",
+37492.14,
+"cta",
+"14 pagas de 2678,01 €"
+],
+[
+"Presidenta de una comisión",
+9283.54,
+"inv",
+"Complemento del cargo, en 14 pagas"
+]
+],
+"a": 46775.68
+}
+},
+{
+"id": "ana-vega-campos",
+"co": "ba526901b3070048086de06d8ab3074f",
+"n": "Ana Vega Campos",
+"ap": "Vega Campos",
+"pt": "VOX",
+"g": "Vox",
+"pr": "Alicante",
+"url": "/es/composicion/diputados/xi/vega_campos_ana/ba526901b3070048086de06d8ab3074f",
+"bio": [
+"Presidenta de la Comisión de investigación de las viviendas de Les Naus (Alicante).",
+"Portavoz de su grupo en la Comisión de Régimen de las Instituciones de la Generalitat.",
+"Portavoz de su grupo en la Comisión de Sanidad y Consumo.",
+"Escaño 42 de la XI legislatura."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asignación de diputada",
+37492.14,
+"cta",
+"14 pagas de 2678,01 €"
+],
+[
+"Presidenta de una comisión",
+9283.54,
+"inv",
+"Complemento del cargo, en 14 pagas"
+]
+],
+"a": 46775.68
+}
+},
+{
+"id": "mario-elias-villar-garcia",
+"co": "0213888fead59ad3105761b593ef7335",
+"n": "Mario Elías Villar García",
+"ap": "Villar García",
+"pt": "PSOE",
+"g": "Socialista",
+"pr": "Alicante",
+"url": "/es/composicion/diputados/xi/villar_garcia_mario_elias/0213888fead59ad3105761b593ef7335",
+"bio": [
+"Secretario de la Comisión de Agricultura, Ganadería y Pesca.",
+"Portavoz de su grupo en la Comisión de Empleo, Industria, Comercio y Turismo.",
+"Escaño 81 de la XI legislatura."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asignación de diputado",
+37492.14,
+"cta",
+"14 pagas de 2678,01 €"
+],
+[
+"Secretario de una comisión",
+9283.54,
+"inv",
+"Complemento del cargo, en 14 pagas"
+]
+],
+"a": 46775.68
+}
+},
+{
+"id": "jose-juan-zaplana-lopez",
+"co": "c42fc3925eea9704d2d5a14467546657",
+"n": "José Juan Zaplana López",
+"ap": "Zaplana López",
+"pt": "PP",
+"g": "Popular",
+"pr": "Alicante",
+"url": "/es/composicion/diputados/xi/zaplana_lopez_jose_juan/c42fc3925eea9704d2d5a14467546657",
+"bio": [
+"Secretario de la Comisión de Régimen de las Instituciones de la Generalitat.",
+"Portavoz de su grupo en la Comisión de Innovación, Universidades y Desarrollo Tecnológico.",
+"Portavoz de su grupo en la Comisión del Espacio Audiovisual.",
+"Escaño 76 de la XI legislatura."
+],
+"su": {
+"an": 1,
+"l": [
+[
+"Asignación de diputado",
+37492.14,
+"cta",
+"14 pagas de 2678,01 €"
+],
+[
+"Secretario de una comisión",
+9283.54,
+"inv",
+"Complemento del cargo, en 14 pagas"
+]
+],
+"a": 46775.68
+}
+}
 ]

@@ -422,7 +422,7 @@
 "d": "Cuentas en BBVA y Unicaja",
 "v": 147250.75
 },
-"irpf": 14337.26
+"irpf": 17381.62
 },
 "m": {
 "dep": 147250.75,
@@ -431,7 +431,7 @@
 "inm": 3,
 "viv": 1,
 "veh": 1,
-"irpf": 14337.26
+"irpf": 17381.62
 }
 },
 {
@@ -491,7 +491,7 @@
 "d": "Cuentas en BBVA y Unicaja",
 "v": 150114.2
 },
-"irpf": 14337.26
+"irpf": 18490.74
 },
 "nt": "Avisa de que alquila desde 2020 un Peugeot 508 con opción a compra.",
 "m": {
@@ -501,7 +501,7 @@
 "inm": 3,
 "viv": 1,
 "veh": 1,
-"irpf": 14337.26
+"irpf": 18490.74
 }
 }
 ],
@@ -1581,7 +1581,7 @@
 "d": "Tres cuentas corrientes en Santander e ING",
 "v": 14289.0
 },
-"irpf": 22640.99
+"irpf": 15889.02
 },
 "m": {
 "dep": 14289.0,
@@ -1590,7 +1590,7 @@
 "inm": 7,
 "viv": 2,
 "veh": 0,
-"irpf": 22640.99
+"irpf": 15889.02
 }
 }
 ],
@@ -4948,7 +4948,7 @@
 "d": "Cuenta corriente",
 "v": 21000.0
 },
-"irpf": 24581.49
+"irpf": 33011.96
 },
 "m": {
 "dep": 21000.0,
@@ -4957,7 +4957,7 @@
 "inm": 6,
 "viv": 2,
 "veh": 1,
-"irpf": 24581.49
+"irpf": 33011.96
 }
 }
 ],
@@ -18379,7 +18379,7 @@
 "d": "Cuenta de ahorro",
 "v": 6000.0
 },
-"irpf": 1371.09
+"irpf": 1383.29
 },
 "m": {
 "dep": 6000.0,
@@ -18388,7 +18388,7 @@
 "inm": 5,
 "viv": 3,
 "veh": 0,
-"irpf": 1371.09
+"irpf": 1383.29
 }
 },
 {
@@ -18474,7 +18474,7 @@
 "d": "Cuentas en CaixaBank y Banco Santander",
 "v": 5092.59
 },
-"irpf": 1371.09
+"irpf": 13362.1
 },
 "m": {
 "dep": 5092.59,
@@ -18483,7 +18483,7 @@
 "inm": 5,
 "viv": 3,
 "veh": 0,
-"irpf": 1371.09
+"irpf": 13362.1
 }
 }
 ],
@@ -19077,7 +19077,7 @@
 "d": "Cuentas corrientes",
 "v": 56378.0
 },
-"irpf": 40207.0
+"irpf": 41219.0
 },
 "m": {
 "dep": 56378.0,
@@ -19086,7 +19086,7 @@
 "inm": 2,
 "viv": 2,
 "veh": 2,
-"irpf": 40207.0
+"irpf": 41219.0
 }
 }
 ],
@@ -19213,7 +19213,7 @@
 "d": "Tres cuentas corrientes",
 "v": 7567.63
 },
-"irpf": 18578.54
+"irpf": 18278.54
 },
 "m": {
 "dep": 7567.63,
@@ -19222,7 +19222,7 @@
 "inm": 1,
 "viv": 1,
 "veh": 1,
-"irpf": 18578.54
+"irpf": 18278.54
 }
 }
 ],
@@ -19538,7 +19538,7 @@
 "d": "Cuentas corrientes",
 "v": 282437.33
 },
-"irpf": 58116.42
+"irpf": 60277.12
 },
 "m": {
 "dep": 282437.33,
@@ -19547,7 +19547,7 @@
 "inm": 1,
 "viv": 1,
 "veh": 2,
-"irpf": 58116.42
+"irpf": 60277.12
 }
 }
 ],
@@ -20238,7 +20238,7 @@
 "d": "Cuenta corriente y plan de ahorro",
 "v": 96918.65
 },
-"irpf": 0.0
+"irpf": 12684.7
 },
 "m": {
 "dep": 96918.65,
@@ -20247,7 +20247,7 @@
 "inm": 0,
 "viv": 0,
 "veh": 1,
-"irpf": 0.0
+"irpf": 12684.7
 }
 }
 ],
@@ -20807,7 +20807,7 @@
 "d": "Cuenta corriente en Caja Rural",
 "v": 14385.42
 },
-"irpf": 10700.62
+"irpf": 15481.76
 },
 "m": {
 "dep": 14385.42,
@@ -20816,7 +20816,7 @@
 "inm": 3,
 "viv": 2,
 "veh": 2,
-"irpf": 10700.62
+"irpf": 15481.76
 }
 }
 ],
@@ -22511,7 +22511,7 @@
 "d": "Caja Rural",
 "v": 6000.0
 },
-"irpf": -87.04
+"irpf": 12598.78
 },
 "m": {
 "dep": 6000.0,
@@ -22520,7 +22520,7 @@
 "inm": 2,
 "viv": 1,
 "veh": 0,
-"irpf": -87.04
+"irpf": 12598.78
 }
 },
 {
@@ -22585,7 +22585,7 @@
 "d": "Caja Rural",
 "v": 13000.0
 },
-"irpf": -87.04
+"irpf": 11802.89
 },
 "m": {
 "dep": 13000.0,
@@ -22594,7 +22594,7 @@
 "inm": 2,
 "viv": 1,
 "veh": 0,
-"irpf": -87.04
+"irpf": 11802.89
 }
 }
 ],
@@ -22711,7 +22711,7 @@
 "d": "Cuenta corriente (compartida al 50 %)",
 "v": 27000.0
 },
-"irpf": 6149.4
+"irpf": 7267.27
 },
 "m": {
 "dep": 27000.0,
@@ -22720,7 +22720,7 @@
 "inm": 1,
 "viv": 1,
 "veh": 0,
-"irpf": 6149.4
+"irpf": 7267.27
 }
 },
 {
@@ -22762,7 +22762,7 @@
 "d": "Cuenta corriente (compartida al 50 %)",
 "v": 21000.0
 },
-"irpf": 6149.4
+"irpf": 7267.27
 },
 "m": {
 "dep": 21000.0,
@@ -22771,7 +22771,7 @@
 "inm": 1,
 "viv": 1,
 "veh": 0,
-"irpf": 6149.4
+"irpf": 7267.27
 }
 },
 {
@@ -22813,7 +22813,7 @@
 "d": "Cuenta corriente (compartida al 50 %)",
 "v": 21000.0
 },
-"irpf": 6149.4
+"irpf": 7267.27
 },
 "nt": "Solo cambia una explicación: entraron en esa hipoteca en 2008, cuando ya la tenía la dueña anterior de la casa.",
 "m": {
@@ -22823,7 +22823,7 @@
 "inm": 1,
 "viv": 1,
 "veh": 0,
-"irpf": 6149.4
+"irpf": 7267.27
 }
 }
 ],
@@ -22944,7 +22944,7 @@
 "d": "Cuenta corriente y otra compartida al 25 %",
 "v": 189983.92
 },
-"irpf": null
+"irpf": 14127.41
 },
 "m": {
 "dep": 189983.92,
@@ -22953,7 +22953,7 @@
 "inm": 1,
 "viv": 1,
 "veh": 1,
-"irpf": null
+"irpf": 14127.41
 }
 }
 ],
@@ -23231,7 +23231,7 @@
 "d": "Cuentas corrientes",
 "v": 8968.22
 },
-"irpf": 45361.64
+"irpf": 11989.76
 },
 "nt": "Corrige lo que pagó de IRPF.",
 "m": {
@@ -23241,7 +23241,7 @@
 "inm": 1,
 "viv": 1,
 "veh": 1,
-"irpf": 45361.64
+"irpf": 11989.76
 }
 }
 ],
@@ -23758,7 +23758,7 @@
 "d": "Plan de ahorro y cinco cuentas corrientes",
 "v": 64985.36
 },
-"irpf": 14165.71
+"irpf": 16572.81
 },
 "m": {
 "dep": 64985.36,
@@ -23767,7 +23767,7 @@
 "inm": 1,
 "viv": 1,
 "veh": 1,
-"irpf": 14165.71
+"irpf": 16572.81
 }
 },
 {
@@ -23830,7 +23830,7 @@
 "d": "Plan de ahorro y cinco cuentas corrientes",
 "v": 64985.36
 },
-"irpf": 14165.71
+"irpf": 16572.81
 },
 "m": {
 "dep": 64985.36,
@@ -23839,7 +23839,7 @@
 "inm": 1,
 "viv": 1,
 "veh": 1,
-"irpf": 14165.71
+"irpf": 16572.81
 }
 },
 {
@@ -23890,7 +23890,7 @@
 "d": "Plan de ahorro y cuentas corrientes",
 "v": 89502.48
 },
-"irpf": 14165.71
+"irpf": 25396.01
 },
 "m": {
 "dep": 89502.48,
@@ -23899,7 +23899,7 @@
 "inm": 1,
 "viv": 1,
 "veh": 1,
-"irpf": 14165.71
+"irpf": 25396.01
 }
 }
 ],

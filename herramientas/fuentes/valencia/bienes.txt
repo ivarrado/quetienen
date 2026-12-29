@@ -1,1 +1,1573 @@
-=Cortes Valencianas, XI legislatura|Comunidad Valenciana|https://www.cortsvalencianes.es
+// Cortes Valencianas, XI legislatura. Leídas una a una las declaraciones del Boletín Oficial (2023-2026) y la declaración anual de rentas de cada diputado. Llevan al boletín sin número de página las que ponen referencias catastrales, matrículas, número de préstamo o datos de una escritura.
+=Cortes Valencianas, XI legislatura|Comunidad Valenciana|https://www.cortsvalencianes.es|https://www.cortsvalencianes.es/es/composicion/diputados
+@ramon-abad-soler
+#2023-07-06|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00003000&idioma=es_ES#page=7|Casado|Gananciales|
+V ;Skoda Fabia 1.0;3800
+V ;Opel Zafira;9447
+N Pone 4.500 € en el apartado de deudas, sin decir de qué son.
+P Deudas, sin detallar;;;4500
+#2024-01-10|1|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00040000&idioma=es_ES#page=202|Casado|Gananciales|
+V ;Opel Zafira;9447
+C Dos cuentas en CaixaBank=4636.25
+N Escribe las cuentas en el apartado de deudas. Aquí cuentan como dinero.
+#2026-07-29|1|https://www.cortsvalencianes.es/es/external-data/pdf/XI/14e506aa72d70d597b755db69897d454|Casado|Gananciales|14454.4
+=
+-R
+R s Cortes Valencianas=65151.80
+N Es la declaración anual de rentas: solo da los ingresos y el IRPF. Los bienes son los de la última declaración.
+@salvador-aguilella-ramos
+#2023-06-16|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00003000&idioma=es_ES#page=10|||
+I v;Castellón;;50;;pleno dominio;;;35807.98
+I o;Castellón;;50;;pleno dominio;;;2344.91
+I o;Castellón;;25;;pleno dominio;;;29766.74
+V ;Peugeot 2008;7600
+V ;Peugeot 308;7850
+C Cuenta corriente=11773.63
+P Préstamo hipotecario;;;34803.67
+#2026-07-31|1|https://www.cortsvalencianes.es/es/external-data/pdf/XI/7a90000d9960e85f6a30cc5266c78c84|||22286.0
+=
+-R
+R s Sueldos=76014.38
+N Es la declaración anual de rentas: solo da los ingresos y el IRPF. Los bienes son los de la última declaración.
+@jesus-albiol-talaya
+#2023-06-21|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00003000&idioma=es_ES#page=22|||
+V ;Renault Scenic;1500
+P Préstamo personal de ING;;;347.24
+#2025-07-30|1|https://www.cortsvalencianes.es/es/external-data/pdf/XI/630c05f386273f073d04d47bc68d6a57|||12011.35
+=
+-R
+R s Cortes Valencianas y ayuntamiento=73406.06
+N Es la declaración anual de rentas: solo da los ingresos y el IRPF. Los bienes son los de la última declaración.
+#2025-12-23|1|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00197000&idioma=es_ES#page=68|||
+=
+V ;SsangYong Rexton 200E-XDI 4X;12000
+N Comunica que ha comprado el SsangYong. Lo demás es de antes.
+@ignacio-jose-aleixandre-aleixandre
+#2024-01-25|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00051000&idioma=es_ES#page=491|Casado|Separación de bienes|
+C Cuentas corrientes=81445.49
+A Fondo garantizado de Cajamar=30582.25
+V ;Mini Countryman;8500
+#2026-09-23|1|https://www.cortsvalencianes.es/es/external-data/pdf/XI/7422f819592729e31e0a9a5e05434111|Casado|Separación de bienes|11476.98
+=
+-R
+R s Cortes Valencianas=58593.33
+R d Dividendos=296.00
+R d Dividendos=27.96
+N Es la declaración anual de rentas: solo da los ingresos y el IRPF. Los bienes son los de la última declaración.
+@joaquin-maria-ales-estrella
+#2023-06-22|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00003000&idioma=es_ES#page=25|Casado|Separación de bienes|
+I o;Valencia;;;;;Solo declara el valor de todos sus inmuebles juntos, sin decir cuántos son;;1000000
+V ;Volvo S60;30000
+P Hipoteca de Bankinter;;;100000
+#2026-07-31|1|https://www.cortsvalencianes.es/es/external-data/pdf/XI/8d7c19fdea18bc3d312884b041e59123|Casado|Separación de bienes|1457.21
+=
+-R
+R s Cortes Valencianas=58356.76
+N Es la declaración anual de rentas: solo da los ingresos y el IRPF. Los bienes son los de la última declaración.
+@wenceslao-alos-valls
+#2026-09-06|0|https://www.cortsvalencianes.es/es/external-data/pdf/XI/a12fe3e998f2faeb61a08887c626c538|||22776.73
+* Las Cortes solo publican su declaración de rentas, que no dice lo que tiene. En 2025 ganó: 52.916,35 € de las Cortes Valencianas; 8.125,00 € de Ayuntamiento de Moncofa; 854,00 € de Consorcio Fem; 450,00 € de Consorcio de Aguas de Castellón; 190,38 € de dividendos; 14.799,16 € de alquileres; 10.859,37 € de venta de parte de unos naranjos en Xilxes.
+@monica-alvaro-cerezo
+#2023-07-04|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00003000&idioma=es_ES|Divorciada||
+I l;Castellón;;;;pleno dominio;;;81065.79
+I v;Castellón;;;;pleno dominio;;;84711.36
+I v;Castellón;;;;pleno dominio;;;77996.78
+I l;Castellón;;;;pleno dominio;;;45240.34
+I l;Castellón;;;;pleno dominio;;;31297.40
+I g;Castellón;;;;pleno dominio;;;4960.17
+R i Rendimientos de valores=104.34
+P Préstamo familiar;;;73600
+P Financiación de un vehículo;;;8208.96
+#2025-09-09|1|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00197000&idioma=es_ES|Divorciada||
+=
+-P
+N Ya no pone ninguna deuda.
+#2026-01-21|1|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00197000&idioma=es_ES|Divorciada||
+=
+#2026-07-21|1|https://www.cortsvalencianes.es/es/external-data/pdf/XI/01d9f858b9b54660098060e7d6a90cb7|Divorciada||25082.6
+=
+-R
+R s Cortes Valencianas=56636.06
+R s Mancomunidad de la Ribera Alta=9092.98
+R i Intereses=1.74
+R o Inmuebles=12923.16
+N Es la declaración anual de rentas: solo da los ingresos y el IRPF. Los bienes son los de la última declaración.
+@maria-jose-amigo-laguarda
+#2023-06-22|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00003000&idioma=es_ES#page=37|||
+I v;Valencia;;100;;pleno dominio;;;65036.96
+I v;Valencia;;16.66;;pleno dominio;;;191643.27
+I v;Valencia;;8.33;;nuda propiedad;;;191643.27
+I o;Valencia;;16.66;;pleno dominio;;;113737.92
+I o;Valencia;;8.33;;nuda propiedad;;;113737.92
+V ;Ford Kuga;18000
+A Fondo de ahorro para la jubilación=55978.15
+P Hipoteca de Cajamar;;;132361.79
+P Su mitad de una hipoteca de CaixaBank;;;14647
+#2023-07-26|1|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00040000&idioma=es_ES|||
+=
+#2026-07-29|1|https://www.cortsvalencianes.es/es/external-data/pdf/XI/d163bb44951c4276030339689575058b|||31225.13
+=
+-R
+R s Cortes Valencianas=90051.35
+R i Intereses=6.05
+R o Inmuebles=638.56
+N Es la declaración anual de rentas: solo da los ingresos y el IRPF. Los bienes son los de la última declaración.
+@alicia-andujar-dura
+#2023-06-21|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00003000&idioma=es_ES#page=43|Soltera||
+I v;Valencia;;100;;pleno dominio;;;30057.72
+A Su parte (40 %) de una comunidad de bienes=3600
+C Tres cuentas (de una, solo la cuarta parte, que es lo suyo)=2449.40
+P Hipoteca;;;20474.41
+P Crédito;;;3787.09
+#2025-03-03|1|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00197000&idioma=es_ES#page=83|Soltera||
+I v;Valencia;;100;;pleno dominio;;;30057.72
+I o;Valencia;;100;;pleno dominio;;;10268.25
+C Dos cuentas=3630.16
+P Hipoteca;;;13337.98
+P Préstamo personal;;;32724.81
+#2026-01-17|1|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00197000&idioma=es_ES#page=92|Soltera||
+I v;Valencia;;100;;pleno dominio;;;30057.72
+I o;Valencia;;100;;pleno dominio;;;10268.25
+C Dos cuentas=664.87
+P Hipoteca;;;9487.88
+P Préstamo personal;;;29739.23
+#2026-07-23|1|https://www.cortsvalencianes.es/es/external-data/pdf/XI/d9786f9873097c344577c4272117be04|Soltera||12276.13
+=
+-R
+R s Cortes Valencianas=53842.26
+R o Abogacía=11406.00
+R o Alquileres=11697.00
+N Es la declaración anual de rentas: solo da los ingresos y el IRPF. Los bienes son los de la última declaración.
+@candela-angles-querol
+#2023-08-01|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00019000&idioma=es_ES#page=116|Soltera||
+N Deja en blanco los apartados de bienes y de deudas.
+#2026-09-14|1|https://www.cortsvalencianes.es/es/external-data/pdf/XI/5f519c2d76455f5d0caab5eceb06bf3c|Soltera||17198.49
+=
+-R
+R s Cortes Valencianas=60195.80
+R i Intereses=1.64
+N Es la declaración anual de rentas: solo da los ingresos y el IRPF. Los bienes son los de la última declaración.
+@maria-consuelo-angulo-luna
+#2023-12-14|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00037000&idioma=es_ES#page=153|Casada|Gananciales|
+I v;Valencia;;50;;pleno dominio;;;70972.93
+I o;Valencia;;50;;pleno dominio;;;1788.78
+I o;Valencia;;50;;pleno dominio;;;1254.80
+P Préstamo personal, solo la mitad suya;;;23367.68
+P Préstamo personal, solo la mitad suya;;;9451.09
+#2026-07-19|1|https://www.cortsvalencianes.es/es/external-data/pdf/XI/46bdc180ff02e95c0bdff74910919e8a|Casada|Gananciales|21174.58
+=
+-R
+R s Cortes Valencianas y Ayuntamiento de Xàtiva=75386.72
+N Es la declaración anual de rentas: solo da los ingresos y el IRPF. Los bienes son los de la última declaración.
+@joan-josep-baldovi-roda
+#2023-06-21|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00003000&idioma=es_ES#page=46|||
+I v;Valencia;;50;;pleno dominio;;;87135
+I v;Valencia;;50;;pleno dominio;;;84569
+I r;Valencia;;41.66;;pleno dominio;;r;6749
+I v;Valencia;;50;;pleno dominio;;;62020
+I l;Valencia;;50;;pleno dominio;;;5243
+A Campos=40000
+C Cuentas bancarias=265000
+A Letras del Tesoro=80000
+V ;Dacia Dokker;8000
+#2026-07-31|1|https://www.cortsvalencianes.es/es/external-data/pdf/XI/a49a07f8c0a306f0be940f9473579b74|||25878.82
+=
+-R
+R s Cortes Valencianas=76996.02
+R i Cuentas y letras del Tesoro=5045.98
+R o Inmuebles=898.12
+N Es la declaración anual de rentas: solo da los ingresos y el IRPF. Los bienes son los de la última declaración.
+@francisca-bartual-bermell
+#2023-06-19|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00003000&idioma=es_ES#page=61|Soltera||
+I v;Valencia;;100;;pleno dominio;;;61030.10
+I v;Castellón;;16.66;;pleno dominio;;;9170.52
+I v;Valencia;;16;;pleno dominio;;;10969.70
+V ;Moto;6500
+C Cuenta corriente=5000
+P Préstamo;;;62461.29
+#2026-09-23|1|https://www.cortsvalencianes.es/es/external-data/pdf/XI/a915da294d6be24f6278e9a7cd17925a|Soltera||21015.81
+=
+-R
+R s Trabajo=69588.83
+N Es la declaración anual de rentas: solo da los ingresos y el IRPF. Los bienes son los de la última declaración.
+@elena-maria-bastidas-bono
+#2023-06-20|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00003000&idioma=es_ES#page=67|Soltera||
+I v;Valencia;;100;;pleno dominio;;;180000
+I v;Valencia;;100;;pleno dominio;;;150000
+I v;Valencia;;100;;pleno dominio;;;180000
+I o;Valencia;;100;;pleno dominio;;;20000
+A Cuentas, plan de pensiones, fondos y un vehículo (una sola cifra)=245000
+V ;Vehículo, sin decir cuál;
+P Deudas, sin detallar;;;8000
+#2024-09-05|1|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00120000&idioma=es_ES#page=151|Soltera||
+I v;Valencia;;100;;pleno dominio;;;180000
+I v;Valencia;;100;;pleno dominio;;;180000
+I v;Alicante;;50;;pleno dominio;;;80000
+I o;Valencia;;100;;pleno dominio;;;20000
+I o;Alicante;;50;;pleno dominio;;;10000
+A Cuentas, plan de pensiones, fondos y un vehículo (una sola cifra)=280000
+V ;Vehículo, sin decir cuál;
+P Préstamo personal;;;6100
+P Su mitad de una hipoteca;;;80000
+#2025-11-24|1|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00197000&idioma=es_ES#page=95|Soltera||
+=
+I o;Málaga;;50;;pleno dominio;;;15000
+N Comunica un inmueble más, en Málaga. Lo demás es de antes.
+#2026-09-03|1|https://www.cortsvalencianes.es/es/external-data/pdf/XI/a556a967528c40a208523cf700d1a73f|Soltera||17962.95
+=
+-R
+R s Cortes Valencianas y universidad=60372.63
+R d Dividendos=158.00
+R i Intereses=4076.68
+R o Otras rentas=4434.91
+N Es la declaración anual de rentas: solo da los ingresos y el IRPF. Los bienes son los de la última declaración.
+@ana-besalduch-besalduch
+#2023-06-20|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00003000&idioma=es_ES#page=70|||
+I v;Castellón;;100;;pleno dominio;;;36157.50
+V ;Volkswagen Tiguan;13000
+C Cuenta en Cajamar=80000
+#2026-07-30|1|https://www.cortsvalencianes.es/es/external-data/pdf/XI/e56249b5beaebd961c6e21213f7ef04d|||17224.96
+=
+-R
+R s Cortes Valencianas=45767.38
+R s Ayuntamiento de Sant Mateu=4900.00
+N Es la declaración anual de rentas: solo da los ingresos y el IRPF. Los bienes son los de la última declaración.
+@vicente-betoret-coll
+#2023-06-19|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00003000&idioma=es_ES#page=76|Casado|Separación de bienes|
+I v;Valencia;;100;;pleno dominio;;;76358
+I v;Valencia;;100;;pleno dominio;;;92000
+I v;Valencia;;50;;pleno dominio;;;32000
+V ;Vehículo, sin decir cuál;33000
+C Cuenta corriente=3000
+P Préstamo hipotecario;;;36761
+P Préstamo hipotecario;;;148298
+P Préstamo de un vehículo;;;3000
+#2026-07-31|1|https://www.cortsvalencianes.es/es/external-data/pdf/XI/802349dec6176f815e96ab76ac5c68c5|Casado|Separación de bienes|22186.32
+=
+-R
+R s Cortes Valencianas=55065.34
+R o Actividad como autónomo=3219.00
+N Es la declaración anual de rentas: solo da los ingresos y el IRPF. Los bienes son los de la última declaración.
+@ernesto-blanch-marin
+#2023-06-21|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00003000&idioma=es_ES#page=82|||
+I v;Castellón;;50;;pleno dominio;;;44302.57
+C Cuatro cuentas=18828.53
+P Hipoteca de Liberbank;;;86000
+#2026-10-23|1|https://www.cortsvalencianes.es/es/external-data/pdf/XI/644e683b12f8f892f11ee5e60ec73b57|||12081.58
+=
+-R
+R s Cortes Valencianas=57815.95
+N Es la declaración anual de rentas: solo da los ingresos y el IRPF. Los bienes son los de la última declaración.
+@juan-bordera-roma
+#2023-06-22|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00003000&idioma=es_ES#page=85|Soltero||
+I r;Alicante;;;;propiedad compartida;;r;5562.47
+C Cuenta bancaria=10536.08
+N Escribe la cuenta en el apartado de deudas. Aquí cuenta como dinero.
+#2025-07-05|1|https://www.cortsvalencianes.es/es/external-data/pdf/XI/acb86fe099f83c904ca8fdd4fde14b9e|Soltero||961.2
+=
+-R
+R s Cortes Valencianas=56620.45
+N Es la declaración anual de rentas: solo da los ingresos y el IRPF. Los bienes son los de la última declaración.
+@mercedes-caballero-hueso
+#2023-06-19|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00003000&idioma=es_ES#page=100|Pareja de hecho||
+I v;Valencia;;50;;nuda propiedad;;;87435.57
+I l;Valencia;;20;;nuda propiedad;;;125000
+I g;Valencia;;100;;pleno dominio;;;8552
+V ;Seat Ibiza;6500
+A 4 acciones del Levante UD=240
+A Comunidad de bienes Hermanos Caballero=100
+C Cuentas en Banco Santander y BBVA=23000
+P Hipoteca de Banco Santander;;;167378.90
+P Crédito personal de BBVA;;;15534
+N Escribe las cuentas en el apartado de deudas. Aquí cuentan como dinero.
+#2024-04-16|1|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00120000&idioma=es_ES#page=157|Pareja de hecho||
+=
+-I
+I v;Valencia;;50;;nuda propiedad;;;87435.57
+I g;Valencia;;100;;pleno dominio;;;8552
+C Cuentas en Banco Santander y BBVA=38000
+N Comunica que ha vendido su 20 % de un local y que la cuenta de Banco Santander ha subido a 35.000 €. Lo demás es de antes.
+#2026-01-07|1|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00197000&idioma=es_ES#page=104|Pareja de hecho||
+I v;Valencia;;50;;nuda propiedad;;;87435.57
+I g;Valencia;;100;;pleno dominio;;;8552
+V ;Seat Ibiza;6500
+A 4 acciones del Levante UD=240
+A Comunidad de bienes Hermanos Caballero=100
+C Tres cuentas en Banco Santander y BBVA=62452.07
+P Hipoteca de Banco Santander;;;149332.84
+P Crédito personal de BBVA;;;11282.29
+N Escribe las cuentas en el apartado de deudas. Aquí cuentan como dinero.
+#2026-06-30|1|https://www.cortsvalencianes.es/es/external-data/pdf/XI/0f8051d8f31f74db98792b7b28b9ec43|Pareja de hecho||15021.89
+=
+-R
+R s Cortes Valencianas=54668.07
+R s Trienios de la Generalitat Valenciana=6825.11
+N Es la declaración anual de rentas: solo da los ingresos y el IRPF. Los bienes son los de la última declaración.
+@maria-jose-calabuig-vanyo
+#2023-06-22|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00003000&idioma=es_ES#page=106|Soltera||
+I v;Alicante;;;;nuda propiedad;;;26056.73
+I o;Alicante;;;;nuda propiedad;;;3278.94
+V ;Vehículo, por lo que costó;16483.20
+C Cuenta bancaria=5869.90
+P Deudas, sin detallar;;;9533.86
+#2024-01-08|1|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00040000&idioma=es_ES#page=223|Soltera||
+=
+-VP
+V ;Vehículo, por lo que costó;22365.12
+C Dos cuentas=9249.49
+P Préstamo;;;12805.17
+N En los inmuebles no pone nada nuevo, así que se dejan los de antes.
+#2026-07-16|1|https://www.cortsvalencianes.es/es/external-data/pdf/XI/a8697d170151b9854a47cd0057cdb5e5|Soltera||16072.48
+=
+-R
+R s Cortes Valencianas=57595.89
+N Es la declaración anual de rentas: solo da los ingresos y el IRPF. Los bienes son los de la última declaración.
+@raquel-camara-landete
+#2026-02-05|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00208000&idioma=es_ES#page=122|Casada|Gananciales|
+I v;Valencia;;25;;pleno dominio;;;12330.18
+#2026-07-31|1|https://www.cortsvalencianes.es/es/external-data/pdf/XI/cb0af9470474050df2a7168ad9c9e904|Casada|Gananciales|2940.16
+=
+-R
+R s Trabajo=36315.00
+R i Plan de ahorro=13.18
+N Es la declaración anual de rentas: solo da los ingresos y el IRPF. Los bienes son los de la última declaración.
+@alfredo-cesareo-castello-saez
+#2023-06-19|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00003000&idioma=es_ES#page=112|Viudo||
+I v;Valencia;;50;;pleno dominio;;;
+I o;Valencia;;50;;pleno dominio;;;
+I v;Valencia;;33;;nuda propiedad;;;
+I v;Valencia;;33;;nuda propiedad;;;
+A Planes de pensiones=82000
+V ;Automóvil, sin decir cuál;3000
+#2024-10-22|1|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00120000&idioma=es_ES#page=163|Viudo||
+I o;Valencia;;50;;pleno dominio;;;
+I v;Valencia;;16.6;;nuda propiedad;;;
+I v;Valencia;;16.6;;nuda propiedad;;;
+A Planes de pensiones=60000
+V ;Automóvil, sin decir cuál;3000
+V ;Automóvil, sin decir cuál;25000
+#2026-07-31|1|https://www.cortsvalencianes.es/es/external-data/pdf/XI/b30f7aacc1ac2a2c82272b0d145ee2c9|Viudo||49105.6
+=
+-R
+R s Cortes Valencianas y otros=118590.50
+R i Intereses=7.18
+R o Venta de su parte (16,6 %) de una vivienda=21695.93
+N Es la declaración anual de rentas: solo da los ingresos y el IRPF. Los bienes son los de la última declaración.
+@laura-chulia-serra
+#2023-06-19|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00003000&idioma=es_ES#page=121|Casada|Separación de bienes|
+I v;Valencia;;100;;pleno dominio;;;58361.26
+I l;Valencia;;50;;pleno dominio;;;11679.37
+C Dos cuentas corrientes=27.37
+A Fondos de inversión=1947.15
+A Acciones=298.95
+P Hipoteca;;;82186.26
+P Hipoteca;;;9000
+P Préstamo personal;;;5481
+P Préstamo personal;;;2300
+#2024-09-11|1|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00120000&idioma=es_ES#page=175|Casada|Separación de bienes|
+I v;Valencia;;100;;pleno dominio;;;58361.26
+C Cuentas corrientes=102.45
+A Fondos de inversión=6818.63
+A Acciones=298.95
+P Hipoteca;;;76794.87
+P Préstamo personal;;;570
+#2026-07-28|1|https://www.cortsvalencianes.es/es/external-data/pdf/XI/e0a762dabd3a90f9bd301b316e730340|Casada|Separación de bienes|17924.45
+=
+-R
+R s Cortes Valencianas=46170.13
+N Es la declaración anual de rentas: solo da los ingresos y el IRPF. Los bienes son los de la última declaración.
+@jose-chulvi-espanol
+#2023-06-19|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00003000&idioma=es_ES#page=124|||
+I v;Alicante:Xàbia;;50;;pleno dominio;;;36872.85
+I g;Alicante:Xàbia;;50;;pleno dominio;;;3279.79
+I g;Alicante:Xàbia;;50;;pleno dominio;;;2981.63
+V ;Volkswagen T-Roc;14585.35
+V ;Vespa Primavera PK 75;500
+C Su mitad de dos cuentas en Banco Santander y BBVA=88521.33
+P Volkswagen Finance;;;14585.35
+P Hipoteca de Banco Santander;;;95014.71
+#2026-07-30|1|https://www.cortsvalencianes.es/es/external-data/pdf/XI/f5a747543aab0bb013aa7fd3ba85a50b|||29982.01
+=
+-R
+R s Cortes Valencianas y Ayuntamiento de Xàbia=88770.06
+N Es la declaración anual de rentas: solo da los ingresos y el IRPF. Los bienes son los de la última declaración.
+@noelia-ciscar-martinez
+#2023-06-19|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00003000&idioma=es_ES#page=130|Soltera||
+I v;Alicante;;25;;pleno dominio;Declara solo el valor de su parte;;129000.00
+I o;Valencia;;25;;pleno dominio;Declara solo el valor de su parte;;34400.00
+V ;Vehículo, sin decir cuál;6000
+C Cuenta corriente=6000
+A Plan de ahorro=4000
+A Plan de pensiones=1900
+P Préstamo personal;;;1320
+#2025-01-15|1|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00120000&idioma=es_ES#page=187|Soltera||
+=
+I v;Alicante:Calpe;;100;;pleno dominio;;;
+P Préstamo hipotecario;;;212800
+N Comunica que ha comprado una vivienda en Calpe con hipoteca. Lo demás es de antes.
+#2026-09-28|1|https://www.cortsvalencianes.es/es/external-data/pdf/XI/ae8c5f31bd01d2b4fe5cf4d8dc62545c|Soltera||25615.93
+=
+-R
+R s Cortes Valencianas y una clínica=77704.56
+N Es la declaración anual de rentas: solo da los ingresos y el IRPF. Los bienes son los de la última declaración.
+@maria-carmen-contelles-llopis
+#2023-08-02|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00019000&idioma=es_ES#page=134|Casada|Gananciales|
+I v;Valencia;;50;;pleno dominio;;;99720.34
+I v;Valencia;;50;;pleno dominio;;;36312.52
+I o;Valencia;;7.34;;pleno dominio;;;68118.45
+C Cuentas corrientes=18751
+A Planes de pensiones=16679.79
+P Préstamo personal;;;7057.56
+#2023-09-01|1|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00040000&idioma=es_ES#page=226|Casada|Gananciales|
+=
+V 2007;BMW 118i;4500
+#2026-09-07|1|https://www.cortsvalencianes.es/es/external-data/pdf/XI/0ac8666d2dcad5c62a1c1a46afff4879|Casada|Gananciales|14556.53
+=
+-R
+R s Cortes Valencianas=56750.50
+N Es la declaración anual de rentas: solo da los ingresos y el IRPF. Los bienes son los de la última declaración.
+@maria-de-los-angeles-criado-gonzalbez
+#2023-06-22|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00003000&idioma=es_ES#page=133|Soltera||
+I v;Valencia;;100;;pleno dominio;;;35242
+I v;Valencia;;100;;pleno dominio;;;33745.40
+I v;Valencia;;100;;pleno dominio;;;28563.70
+I v;Valencia;;27;;pleno dominio;;;34245.90
+I v;Valencia;;100;;pleno dominio;;;27792.80
+I v;Valencia;;100;;pleno dominio;;;26343.10
+I v;Valencia;;100;;pleno dominio;;;30422.34
+A Participaciones en empresas familiares=4651342.88
+C Cuentas corrientes=88446.51
+A Acciones y fondos de bolsa=8014.35
+A Un crédito que le deben=182702.32
+V ;Coche, sin decir cuál;1500
+P Préstamos pendientes;;;38186.62
+#2025-01-29|1|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00120000&idioma=es_ES#page=193|Soltera||
+=
+A Una donación que ha recibido=165000
+N Comunica que ha recibido una donación. Lo demás es de antes.
+#2026-11-11|1|https://www.cortsvalencianes.es/es/external-data/pdf/XI/1a4ed74b0988ef8a88b6bac7896db5e0|Soltera||15050.19
+=
+-R
+R s Cortes Valencianas=50609.54
+R d Dividendos=696.90
+R i Intereses=3247.12
+R o Inmuebles=5343.12
+N Es la declaración anual de rentas: solo da los ingresos y el IRPF. Los bienes son los de la última declaración.
+@jose-antonio-diaz-fernandez
+#2023-09-14|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00019000&idioma=es_ES#page=140|Casado|Separación de bienes|
+I v;Alicante;;50;;pleno dominio;;;18386.09
+I v;Alicante;;50;;pleno dominio;;;76056.83
+V ;Volvo;41000
+P Hipoteca de CaixaBank;;;5245.11
+P Hipoteca de CaixaBank;;;123953.25
+P Préstamo de un negocio;;;12298.30
+#2026-07-29|1|https://www.cortsvalencianes.es/es/external-data/pdf/XI/6a26a976a98fb83de940bcc927c75bc0|Casado|Separación de bienes|20688.39
+=
+-R
+R o Abogacía=14018.00
+R s Cortes Valencianas=61085.27
+R i Intereses=9.73
+N Es la declaración anual de rentas: solo da los ingresos y el IRPF. Los bienes son los de la última declaración.
+@eduardo-jorge-dolon-sanchez
+#2023-06-15|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00003000&idioma=es_ES|Casado|Gananciales|
+I o;Alicante;;50;;propiedad compartida;;;14118.61
+I o;Alicante;;50;;propiedad compartida;;;4706.20
+C Cuentas bancarias=40130.42
+V ;BMW 320;4000
+V ;Peugeot 5008;13000
+P Tarjeta bancaria;;;543.72
+#2026-09-10|1|https://www.cortsvalencianes.es/es/external-data/pdf/XI/f3b3871b1265f2813c0455e6c12df7b1|Casado|Gananciales|31184.07
+=
+-R
+R s Cortes Valencianas y Ayuntamiento de Torrevieja=98104.31
+R i Intereses=51.88
+N Es la declaración anual de rentas: solo da los ingresos y el IRPF. Los bienes son los de la última declaración.
+@paula-virginia-espinosa-gimenez
+#2023-06-22|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00003000&idioma=es_ES|Soltera||
+I v;Valencia;;50;donación;nuda propiedad;Declara solo el valor de su parte;;45106.80
+I v;Valencia;;100;donación;nuda propiedad;Declara solo el valor de su parte;;27780.10
+I o;Valencia;;50;donación;nuda propiedad;Declara solo el valor de su parte;;11096.62
+I l;Valencia;;50;donación;nuda propiedad;Declara solo el valor de su parte;;12580.00
+I r;Albacete;;50;donación;nuda propiedad;Declara solo el valor de su parte;r;4292.24
+I v;Albacete;;50;donación;nuda propiedad;Declara solo el valor de su parte;;22209.16
+C Cuenta en Caixa Popular=17300
+N Explica que los inmuebles le llegaron por una donación y que ya ha puesto solo el valor de su parte, sin contar el usufructo.
+#2026-01-30|1|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00197000&idioma=es_ES#page=113|Soltera||
+=
+V ;Ford Fiesta;1200
+N Comunica que tiene un Ford Fiesta. Lo demás es de antes.
+#2026-10-15|1|https://www.cortsvalencianes.es/es/external-data/pdf/XI/84f1bdf9e5261705ddb4f0c11ae95d8b|Soltera||19263.47
+=
+-R
+R s Cortes Valencianas=64734.28
+N Es la declaración anual de rentas: solo da los ingresos y el IRPF. Los bienes son los de la última declaración.
+@carlos-esteve-aparicio
+#2023-06-23|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00003000&idioma=es_ES#page=159|||
+V ;Furgoneta Peugeot Partner;4000
+A Parte de una oficina de farmacia, por herencia=1476812.29
+C Dos cuentas en CaixaBank y su mitad de otra en Caja Rural=98946.81
+P Lo que debe por el reparto de esa herencia;;;960869.31
+N Escribe las cuentas en el apartado de deudas. Aquí cuentan como dinero.
+#2026-07-28|1|https://www.cortsvalencianes.es/es/external-data/pdf/XI/0e3833abae65cabc1e04efda872089d7|||34345.76
+=
+-R
+R s Cortes Valencianas=47045.11
+R o Farmacia=49473.74
+R i Intereses=2603.91
+N Es la declaración anual de rentas: solo da los ingresos y el IRPF. Los bienes son los de la última declaración.
+@sofia-fernandez-aparicio
+#2023-10-17|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00034000&idioma=es_ES#page=100|Soltera||
+C Dos cuentas corrientes=22600
+#2026-07-16|1|https://www.cortsvalencianes.es/es/external-data/pdf/XI/71bcfcb525537ab1a3e771ef1404f14f|Soltera||13104.86
+=
+-R
+R s Cortes Valencianas=53772.00
+N Es la declaración anual de rentas: solo da los ingresos y el IRPF. Los bienes son los de la última declaración.
+@alejo-font-de-mora-rullan
+#2024-07-19|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00113000&idioma=es_ES#page=117|Casado|Gananciales|
+I v;Castellón;;100;;pleno dominio;;;115937.86
+I v;Castellón;;50;;pleno dominio;;;44316.45
+I v;Castellón;;50;;pleno dominio;;;148263.22
+I v;Castellón;;25;;pleno dominio;;;10992.62
+I o;Castellón;;100;;pleno dominio;;;6514.44
+I o;Castellón;;100;;pleno dominio;;;4622.51
+I o;Castellón;;50;;pleno dominio;;;3222.12
+I o;Castellón;;50;;pleno dominio;;;1586.43
+I o;Castellón;;50;;pleno dominio;;;1319.89
+I o;Castellón;;50;;pleno dominio;;;887.04
+A Dos planes de pensiones=24451.63
+A Seguro de ahorro (SIALP)=4829.54
+A Participaciones en una empresa=5258.93
+A Participaciones en otra empresa=39144.71
+C Cuentas=7469.54
+V ;Vehículo, sin decir cuál;2567
+V ;Vehículo, sin decir cuál;12079
+P Hipoteca;;;68574.20
+P Hipoteca;;;82838.16
+P Préstamo de un vehículo;;;6000
+P Otros préstamos;;;3984.78
+#2026-07-31|1|https://www.cortsvalencianes.es/es/external-data/pdf/XI/d23d8198c129f4f38c9efa014095fe53|Casado|Gananciales|16516.63
+=
+-R
+R s Cortes Valencianas=42479.51
+R d Participación en una sociedad civil=5606.35
+R i Intereses=80.26
+R o Actividad económica=2107.71
+R o Alquiler de una vivienda=1508.25
+N Es la declaración anual de rentas: solo da los ingresos y el IRPF. Los bienes son los de la última declaración.
+@jose-fores-sanz
+#2023-08-02|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00019000&idioma=es_ES#page=146|Casado|Separación de bienes|
+I v;Valencia;;50;;pleno dominio;;;48729.45
+I l;Valencia;;50;;pleno dominio;;;17972.92
+C Cuentas bancarias=4307
+P Préstamo hipotecario;;;118000
+P Préstamo hipotecario;;;26000
+#2025-09-10|1|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00197000&idioma=es_ES#page=116|Casado|Separación de bienes|
+=
+I v;Alicante;;50;;pleno dominio;;;32707.77
+N Comunica que tiene otra vivienda, en Alicante. Lo demás es de antes.
+#2026-07-31|1|https://www.cortsvalencianes.es/es/external-data/pdf/XI/363cb0d1d018035be2ce0d3dd94dd08f|Casado|Separación de bienes|12906.24
+=
+-R
+R s Cortes Valencianas=62520.00
+N Es la declaración anual de rentas: solo da los ingresos y el IRPF. Los bienes son los de la última declaración.
+@juan-carlos-fulgencio-tejedor
+#2026-12-22|0|https://www.cortsvalencianes.es/es/external-data/pdf/XI/65edb47a41b4bc896c2b4ef0a8ac4766|||8433.31
+* Las Cortes solo publican su declaración de rentas, que no dice lo que tiene. En 2025 ganó: 45.897,74 € de pensión de la Seguridad Social.
+@gerard-fullana-martinez
+#2023-06-18|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00040000&idioma=es_ES#page=232|||
+I v;Alicante;;50;;pleno dominio;;;87000
+V ;Vehículo, sin decir cuál;30000
+P Hipoteca (50 %);;;76000
+P Préstamo (50 %);;;12500
+N Dos días antes había presentado otra con 121.000 € de valor catastral. Esta es la corregida.
+#2026-07-28|1|https://www.cortsvalencianes.es/es/external-data/pdf/XI/d31a8c149d0919e093db4e37b21651aa|||7680.53
+=
+-R
+R s Cortes Valencianas=62431.65
+R o Inmuebles=5500.00
+N Es la declaración anual de rentas: solo da los ingresos y el IRPF. Los bienes son los de la última declaración.
+@maria-del-mar-galceran-gadea
+#2023-09-15|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00019000&idioma=es_ES#page=152|Soltera||
+I v;Valencia;;100;;pleno dominio;;;28246.93
+C Cuenta corriente y plazo fijo=101400
+P Hipoteca;;;86000
+#2026-09-04|1|https://www.cortsvalencianes.es/es/external-data/pdf/XI/74e7a04464ec60753e08d00c92fd0e43|Soltera||13503.86
+=
+-R
+R s Cortes Valencianas=48928.35
+R o Alquiler=3301.66
+N Es la declaración anual de rentas: solo da los ingresos y el IRPF. Los bienes son los de la última declaración.
+@maria-teresa-garcia-madrid
+#2023-06-20|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00003000&idioma=es_ES#page=180|||
+I v;Alicante;;50;;pleno dominio;;;20109.47
+I v;Alicante;;50;;pleno dominio;;;5353
+I o;Alicante;;50;;pleno dominio;;;2918.30
+I r;Alicante;;16.67;;pleno dominio;;r;5000
+C Cuentas bancarias=22769.70
+V ;Peugeot 2008;13609.04
+P Crédito al consumo;;;5399.29
+P Hipoteca;;;35539.77
+P Hipoteca;;;18863.62
+P Préstamo para placas solares y reforma;;;4501.31
+#2026-07-30|1|https://www.cortsvalencianes.es/es/external-data/pdf/XI/d5569b6db7f2a0438ab63f77d1ca2357|||20240.64
+=
+-R
+R s Cortes Valencianas=69321.55
+N Es la declaración anual de rentas: solo da los ingresos y el IRPF. Los bienes son los de la última declaración.
+@beatriz-gasco-enriquez
+#2023-06-16|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00003000&idioma=es_ES#page=186|Divorciada||
+I v;Castellón;;50;;propiedad compartida;;;66257.15
+I o;Castellón;;50;;propiedad compartida;;;5368.75
+V ;Nissan Qashqai +2;8000
+C Cuenta corriente=6000
+P Hipoteca (50 %);;;143069.04
+P Préstamo personal (50 %);;;21377.44
+#2026-07-31|1|https://www.cortsvalencianes.es/es/external-data/pdf/XI/23b3c40600cda23fb0e9bac612fb5aa8|Divorciada||14360.3
+=
+-R
+R s Cortes Valencianas=53665.15
+R o Alquiler=4620.00
+N Es la declaración anual de rentas: solo da los ingresos y el IRPF. Los bienes son los de la última declaración.
+@antoni-francesc-gaspar-ramos
+#2023-06-16|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00003000&idioma=es_ES#page=189|Soltero||
+V ;Vehículo, sin decir cuál;10000
+C Cuentas bancarias=87229.91
+A Fondos de inversión=45099.78
+A Acciones=6126.12
+A Acciones del Levante UD=1200
+A Plan de pensiones=100413.19
+A Préstamo al PSOE=5000
+P Préstamo hipotecario;;;38654.92
+P Tarjeta;;;113.20
+#2025-01-14|1|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00120000&idioma=es_ES#page=208|Soltero||
+V ;Vehículo, sin decir cuál;10000
+C Cuentas bancarias=130000
+A Fondos de inversión=80000
+A Acciones=102000
+A Planes de pensiones=125000
+A Acciones del Levante UD=1200
+P Deudas, sin detallar;;;500
+N Dice que vendió su vivienda en mayo de 2024.
+#2026-01-07|1|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00197000&idioma=es_ES#page=119|Soltero||
+C Dos cuentas corrientes=177698.75
+A Plan de pensiones de empleo=114836.98
+A Plan de pensiones privado=24442.71
+A Acciones y valores=207152.20
+V ;Vehículo, sin decir cuál;6000
+A Acciones del Levante UD=1200
+N En las deudas repite el total de sus bienes (531.330,64 €). Es un error del formulario y no se cuenta.
+#2026-07-02|1|https://www.cortsvalencianes.es/es/external-data/pdf/XI/c854dd84c3c2e850ed4cce635e540bf5|Soltero||34290.37
+=
+-R
+R s Cortes Valencianas=49809.23
+R o Economista por cuenta propia=9944.94
+R o Plan de pensiones de empleo=4981.88
+R d Dividendos=5602.35
+R i Intereses=4224.58
+R o Ganancia por la venta de acciones=47692.88
+N Es la declaración anual de rentas: solo da los ingresos y el IRPF. Los bienes son los de la última declaración.
+@maria-luisa-gayo-madera
+#2023-06-20|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00003000&idioma=es_ES#page=192|Soltera||
+I v;Alicante;;50;;pleno dominio;;;28618.59
+V ;Hyundai Tucson;20000
+#2026-09-15|1|https://www.cortsvalencianes.es/es/external-data/pdf/XI/b27f3627e7552a5cadf74e7d977d7737|Soltera||20786.04
+=
+-R
+R s Cortes Valencianas=57609.59
+N Es la declaración anual de rentas: solo da los ingresos y el IRPF. Los bienes son los de la última declaración.
+@andrea-gigante-melego
+#2023-10-03|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00022000&idioma=es_ES#page=123|Soltera||
+I r;Ciudad Real;;50;;pleno dominio;;r;31.77
+I r;Ciudad Real;;50;;pleno dominio;;r;8.25
+I r;Ciudad Real;;50;;pleno dominio;;r;117.33
+I r;Ciudad Real;;50;;pleno dominio;;r;34.73
+C Cuentas bancarias=16000
+#2026-08-13|1|https://www.cortsvalencianes.es/es/external-data/pdf/XI/2c9dd0c2151fbe2f5ba4cab33f82db23|Soltera||12829.83
+=
+-R
+R s Cortes Valencianas=50074.23
+N Es la declaración anual de rentas: solo da los ingresos y el IRPF. Los bienes son los de la última declaración.
+@jose-domingo-giner-beltran
+#2023-07-31|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00019000&idioma=es_ES#page=158|Casado|Separación de bienes|
+I v;Castellón:San Rafael del Río;;50;;propiedad compartida;;;5998.50
+I r;Castellón:San Rafael del Río;;50;;propiedad compartida;;r;4600
+I r;Castellón:Canet lo Roig;;50;;propiedad compartida;;r;18000
+I r;Tarragona:La Sénia;;50;;propiedad compartida;;r;4200
+V ;Ford Mondeo;3000
+V ;Dos vehículos agrícolas Fiat;10000
+#2026-09-06|1|https://www.cortsvalencianes.es/es/external-data/pdf/XI/b2a830265b3f092f4d6218075b0901a1|Casado|Separación de bienes|24645.94
+=
+-R
+R s Cortes Valencianas=77641.79
+N Es la declaración anual de rentas: solo da los ingresos y el IRPF. Los bienes son los de la última declaración.
+@silvia-gomez-rey
+#2023-06-21|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00003000&idioma=es_ES#page=199|Casada|Gananciales|
+I v;Castellón;;50;;pleno dominio;;;17561.48
+I v;Castellón;;50;;pleno dominio;;;45927.41
+C Cuentas en CAM y Banco Santander=17100
+A Acciones de Banco Santander=740
+P Préstamo de la CAM;;;18057
+P Préstamo de Banco Santander;;;41781
+P Crédito;;;2500
+#2026-09-29|1|https://www.cortsvalencianes.es/es/external-data/pdf/XI/e68c18e259b70c89e2b0197df85ed387|Casada|Gananciales|14261.89
+=
+-R
+R s Cortes Valencianas=56255.42
+R i Intereses=1.51
+N Es la declaración anual de rentas: solo da los ingresos y el IRPF. Los bienes son los de la última declaración.
+@magdalena-maria-gonzalez-la-red
+#2023-06-15|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00003000&idioma=es_ES#page=208|Casada|Separación de bienes|
+I v;Valencia;;100;;pleno dominio;;;128733
+I v;Alicante;;100;;pleno dominio;;;96553
+I r;Burgos;;100;;pleno dominio;;r;55386
+I v;Vizcaya;;25;;pleno dominio;;;30486
+I v;Álava;;75;;pleno dominio;;;68895.06
+I o;Álava;;75;;pleno dominio;;;8524.65
+V ;Vehículos, sin decir cuáles;30000
+A La mitad de una sociedad mercantil=3761.50
+A Valores y cuentas (una sola cifra)=72052.04
+P Crédito hipotecario;;;108076
+#2026-08-22|1|https://www.cortsvalencianes.es/es/external-data/pdf/XI/59e4eac3f2df40960f3990b9205bdaf5|Casada|Separación de bienes|28966.78
+=
+-R
+R s Cortes Valencianas=86375.50
+R d Dividendos=11877.00
+R i Intereses=52.20
+N Es la declaración anual de rentas: solo da los ingresos y el IRPF. Los bienes son los de la última declaración.
+@jose-ramon-gonzalez-de-zarate-unamuno
+#2023-06-16|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00003000&idioma=es_ES#page=202|Casado|Separación de bienes|
+I v;Alicante;;100;;pleno dominio;;;82478.30
+#2026-07-31|1|https://www.cortsvalencianes.es/es/external-data/pdf/XI/3676a4e7e411c284c2db84e7eaf02c2e|Casado|Separación de bienes|26930.97
+=
+-R
+R s Cortes Valencianas y Ayuntamiento de Benidorm=82766.99
+R o Alquiler=406.05
+N Es la declaración anual de rentas: solo da los ingresos y el IRPF. Los bienes son los de la última declaración.
+@vicent-granel-cabedo
+#2024-07-02|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00087000&idioma=es_ES#page=104|||
+V 2010;Ford Focus 1.6 TDCi;3000
+C Cuenta bancaria=447.19
+#2026-06-29|1|https://www.cortsvalencianes.es/es/external-data/pdf/XI/28659511b404396bcbf8d11ad63b68c4|||14960.7
+=
+-R
+R s Cortes Valencianas=53624.26
+R i Fondo de ahorro=5595.16
+N Es la declaración anual de rentas: solo da los ingresos y el IRPF. Los bienes son los de la última declaración.
+@javier-gutierrez-martin
+#2023-07-31|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00019000&idioma=es_ES#page=161|Casado|Separación de bienes|
+I v;Alicante:Finestrat;;58;;pleno dominio;;;140658.90
+I v;Alicante:Xixona;;50;;pleno dominio;;;40157.31
+I v;Alicante:El Campello;;100;;pleno dominio;;;136415.10
+I v;Alicante:El Campello;;50;;pleno dominio;;;56865.15
+I v;Alicante:El Campello;;50;;pleno dominio;;;51759.55
+I l;Alicante:Xixona;;50;;pleno dominio;;;25006.78
+I o;Alicante:Xixona;;100;;pleno dominio;;;6553.89
+I v;Alicante:Xixona;;50;;pleno dominio;;;5233.99
+I o;Alicante:Xixona;;50;;pleno dominio;;;2180
+C Cuentas bancarias=51689.79
+A Participaciones en una sociedad=98613.07
+A Depósito en una empresa privada=224053
+V ;Vehículo, sin decir cuál;8040
+P Hipotecas de vivienda;;;162110
+P Préstamos de consumo;;;12249
+#2026-07-31|1|https://www.cortsvalencianes.es/es/external-data/pdf/XI/d412ca3a60da0357e3939b322c79328e|Casado|Separación de bienes|25087.12
+=
+-R
+R s Cortes Valencianas=66420.29
+R o Profesional liberal=32646.08
+R i Intereses=3293.17
+R o Inmuebles=10455.00
+N Es la declaración anual de rentas: solo da los ingresos y el IRPF. Los bienes son los de la última declaración.
+@rocio-ibanez-candelera
+#2023-06-22|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00003000&idioma=es_ES#page=214|Casada|Separación de bienes|
+V 2009;Ford Focus;2000
+V 2017;Ford C-Max;7000
+C Dos cuentas de ahorro en CaixaBank=371.99
+N Escribe las cuentas en el apartado de deudas. Aquí cuentan como dinero.
+#2026-07-29|1|https://www.cortsvalencianes.es/es/external-data/pdf/XI/5decc3b3ced261e07bc15ae20bad3b70|Casada|Separación de bienes|15160.77
+=
+-R
+R s Cortes Valencianas=58536.39
+R s Conselleria de Sanidad=1697.94
+R s Asistencias a la Mancomunidad del Alto Palancia=140.00
+R s Asistencias al Ayuntamiento de Altura=3160.00
+N Es la declaración anual de rentas: solo da los ingresos y el IRPF. Los bienes son los de la última declaración.
+@ana-belen-juarez-pastor
+#2024-03-12|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00055000&idioma=es_ES#page=118|Divorciada||
+I v;Alicante;;100;;pleno dominio;;;40840.58
+I o;Alicante;;100;;pleno dominio;;;1263.45
+I v;Alicante;;100;;pleno dominio;;;33906.97
+I o;Alicante;;100;;pleno dominio;;;14351.66
+V ;Nissan Juke;
+#2025-07-21|1|https://www.cortsvalencianes.es/es/external-data/pdf/XI/539fa7dcf6011965f1d727a3bfc799aa|Divorciada||6567.39
+=
+-R
+N Los ingresos los deja en blanco. Solo pone el IRPF. Es la declaración anual de rentas: solo da los ingresos y el IRPF. Los bienes son los de la última declaración.
+@jesus-antonio-lecha-tena
+#2023-08-02|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00019000&idioma=es_ES#page=164|Soltero||
+I v;Teruel;;100;;pleno dominio;;;28941.06
+I v;Teruel;;100;;pleno dominio;;;29185.45
+I v;Valencia;;100;;pleno dominio;;;20578.24
+I o;Valencia;;100;;pleno dominio;;;4798.59
+V ;BMW 320;6000
+C Cuenta en BBVA=6000
+A Seguro de ahorro e inversión=38034.86
+A Plan de pensiones=3664.16
+A Préstamo personal a una sociedad=63600
+P Préstamo hipotecario;;;28576.61
+#2025-09-22|1|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00197000&idioma=es_ES#page=134|Soltero||
+=
+-I
+I v;Teruel;;100;;pleno dominio;;;28941.06
+I v;Teruel;;100;;pleno dominio;;;29185.45
+I v;Valencia;;100;;pleno dominio;;;20578.24
+N Solo vuelve a declarar los inmuebles. Lo demás es de antes.
+#2026-07-21|1|https://www.cortsvalencianes.es/es/external-data/pdf/XI/e3b2502645d9dd61db18364abd797f61|Soltero||46400.04
+=
+-R
+R s Cortes Valencianas=67197.12
+R s Cortes Valencianas, en especie=270.80
+R i Intereses=11571.28
+R o Actividades económicas=50232.69
+N Es la declaración anual de rentas: solo da los ingresos y el IRPF. Los bienes son los de la última declaración.
+@jose-maria-llanos-pitarch
+#2023-06-20|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00003000&idioma=es_ES#page=224|Casado|Separación de bienes|
+I v;Valencia;;100;;pleno dominio;;;31912.07
+I o;Valencia;;100;;pleno dominio;;;4522.09
+I v;Valencia;;50;;propiedad compartida;;;44892.15
+P Su mitad de un préstamo hipotecario;;;115000
+P Préstamo hipotecario;;;65000
+#2026-07-23|1|https://www.cortsvalencianes.es/es/external-data/pdf/XI/88d9b6cffb6e6e0e1d499322b24b9006|Casado|Separación de bienes|27104.73
+=
+-R
+R s Cortes Valencianas=77134.53
+R s Trienios de la Universidad de Valencia=7558.82
+R s Universidad Internacional de La Rioja=1090.42
+N Es la declaración anual de rentas: solo da los ingresos y el IRPF. Los bienes son los de la última declaración.
+@adoracion-llop-monton
+#2023-06-16|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00003000&idioma=es_ES#page=227|Casada|Gananciales|
+I v;Castellón:Vila-real;;50;;pleno dominio;;;84500
+I o;Castellón:Vila-real;;50;;pleno dominio;;;5430
+I v;Teruel:Valdelinares;;100;;pleno dominio;;;4313
+C Cuenta corriente y libreta de ahorro=5000
+A El 10 % de Todonova Tradi=1000
+P Crédito;;;90000
+#2026-09-16|1|https://www.cortsvalencianes.es/es/external-data/pdf/XI/87f5c37757f4d4faec390cccb7215e59|Casada|Gananciales|14600.65
+=
+-R
+R s Cortes Valencianas=54312.31
+N Es la declaración anual de rentas: solo da los ingresos y el IRPF. Los bienes son los de la última declaración.
+@julia-maria-llopis-noheda
+#2023-06-20|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00003000&idioma=es_ES#page=233|Casada|Separación de bienes|
+I v;Alicante;;50;;pleno dominio;;;39160
+I v;Alicante;;50;;pleno dominio;;;23164.84
+I o;Alicante;;50;;pleno dominio;;;14328.76
+I o;Alicante;;50;;pleno dominio;;;3235.87
+I l;Alicante;;100;;nuda propiedad;;;42406.26
+I v;Alicante;;50;;pleno dominio;;;123608.07
+I v;Alicante;;100;;nuda propiedad;;;39225.71
+V ;Mercedes GLC 220d;36000
+C Cuentas en Banco Santander y CaixaBank=298943.63
+A Plan de pensiones de CaixaBank=38350.89
+N En las deudas repite el total de sus bienes (658.724,03 €). Es un error del formulario y no se cuenta.
+#2026-07-21|1|https://www.cortsvalencianes.es/es/external-data/pdf/XI/c49430f119f51f9a3281cf5ade3f3d19|Casada|Separación de bienes|15299.15
+=
+-R
+R s Trabajo=58118.92
+R i Intereses=3964.40
+R o Otras rentas=2753.15
+N Es la declaración anual de rentas: solo da los ingresos y el IRPF. Los bienes son los de la última declaración.
+@jose-luis-lorenz-andres
+#2023-06-16|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00003000&idioma=es_ES#page=241|||
+I v;Castellón;;100;;pleno dominio;;;65331.23
+I v;Castellón;;50;;pleno dominio;;;21807.46
+C Cuenta en Ibercaja=26983.76
+A Inversión=10000
+P Hipoteca de Ibercaja;;;24662.76
+#2026-10-15|1|https://www.cortsvalencianes.es/es/external-data/pdf/XI/33196b0e2b986b4ef033f4d6785a70d6|||13937.38
+=
+-R
+R s Trabajo=63762.72
+R i Intereses=248.34
+R o Inmuebles=239.88
+N Es la declaración anual de rentas: solo da los ingresos y el IRPF. Los bienes son los de la última declaración.
+@veronica-marcos-puig
+#2023-06-19|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00003000&idioma=es_ES#page=246|Casada|Separación de bienes|
+I v;Valencia;;100;;pleno dominio;;;50062.77
+I v;Valencia;;33.33;;propiedad compartida;;;70312.33
+I o;Valencia;;100;;pleno dominio;;;7471.34
+I o;Valencia;;33.33;;propiedad compartida;;;6026.83
+I o;Valencia;;33.33;;propiedad compartida;;;9551.74
+V ;Turismo, sin decir cuál;42000
+C Cuentas corrientes=15430
+A Planes de ahorro=11260
+P Deudas, sin detallar;;;205345
+#2026-07-31|1|https://www.cortsvalencianes.es/es/external-data/pdf/XI/4befcd47989565d8ab3d9ef65d9b7ebc|Casada|Separación de bienes|12528.06
+=
+-R
+R s Cortes Valencianas=53903.77
+R i Intereses=1017.60
+R o Alquiler=12684.00
+N Es la declaración anual de rentas: solo da los ingresos y el IRPF. Los bienes son los de la última declaración.
+@maria-del-carmen-martinez-clemor
+#2023-08-01|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00019000&idioma=es_ES#page=170|Casada|Gananciales|
+I v;Alicante;;50;;pleno dominio;;;73976
+I v;Alicante;;50;;pleno dominio;;;66721.68
+I o;Alicante;;50;;pleno dominio;;;13371
+I o;Alicante;;50;;pleno dominio;;;5664.60
+V 2004;Mazda2;16000
+V 2009;Audi A4;31000
+V 2015;Mini One Cabrio;6000
+C Cuenta corriente=5000
+P Hipoteca;;;60613
+#2026-09-30|1|https://www.cortsvalencianes.es/es/external-data/pdf/XI/830dbc19265692af0c9ea073394e54c9|Casada|Gananciales|
+=
+-R
+R s Cortes Valencianas=62400.86
+R i Intereses=20.98
+R o Inmuebles=667.22
+N En el IRPF pone 116.113,93 €, que no cuadra con lo que dice que ganó. No se cuenta. Es la declaración anual de rentas: solo da los ingresos y el IRPF. Los bienes son los de la última declaración.
+@luis-martinez-fuentes
+#2023-09-04|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00019000&idioma=es_ES#page=176|Casado|Gananciales|
+I v;Castellón;;50;;pleno dominio;;;36800
+I l;Castellón;;30;;pleno dominio;;;9400
+I v;Castellón;;25;;pleno dominio;;;42323
+I l;Castellón;;25;;pleno dominio;;;9604
+I v;Castellón;;10;;pleno dominio;;;6340
+C Libretas de ahorro y plazo fijo=42455
+V ;Vehículo, sin decir cuál;15000
+A Plan de pensiones=34627
+P Préstamo de Caixa Almassora;;;35603
+#2026-07-31|1|https://www.cortsvalencianes.es/es/external-data/pdf/XI/68895633730c3cdf9cd6d9a6291c66d8|Casado|Gananciales|18020.71
+=
+-R
+R s Cortes Valencianas y Conselleria de Educación=62335.43
+N Es la declaración anual de rentas: solo da los ingresos y el IRPF. Los bienes son los de la última declaración.
+@cristina-martinez-garcia
+#2023-06-21|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00003000&idioma=es_ES#page=249|Soltera||
+N Deja en blanco los apartados de bienes y de deudas.
+#2026-07-31|1|https://www.cortsvalencianes.es/es/external-data/pdf/XI/be5d7de42f88a4811f27df1769d9ed50|Soltera||14918.93
+=
+-R
+R s Cortes Valencianas y asociación Backslash=57415.98
+R i Intereses=172.19
+N Es la declaración anual de rentas: solo da los ingresos y el IRPF. Los bienes son los de la última declaración.
+@maria-nieves-martinez-tarazona
+#2023-09-11|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00019000&idioma=es_ES#page=182|Casada|Gananciales|
+I v;Castellón;;50;;pleno dominio;;;75784.92
+I r;Castellón;;50;;pleno dominio;;r;595.33
+V ;Vehículos, sin decir cuáles;2600
+C Cuentas bancarias=40000
+A Plan de pensiones=33111.93
+#2024-02-20|1|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00120000&idioma=es_ES#page=217|Casada|Gananciales|
+=
+#2026-07-29|1|https://www.cortsvalencianes.es/es/external-data/pdf/XI/9f6f0fd8fb7b8ec4b80b1c6951f78ef2|Casada|Gananciales|19704.07
+=
+-R
+R s Cortes Valencianas=50457.58
+R s Generalitat Valenciana=2375.53
+N Es la declaración anual de rentas: solo da los ingresos y el IRPF. Los bienes son los de la última declaración.
+@aitana-joana-mas-mas
+#2023-06-18|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00003000&idioma=es_ES#page=264|||
+I o;Alicante:Crevillent;;50;;propiedad compartida;;;44000
+V ;Vehículo, sin decir cuál;25000
+C Tres cuentas (de una, solo la mitad, que es lo suyo)=62688.98
+#2023-09-14|1|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00040000&idioma=es_ES#page=235|||
+=
+I v;Alicante;;50;;pleno dominio;;;158000
+P Hipoteca;;;121600
+N Comunica que ha comprado una vivienda con hipoteca. Lo demás es de antes.
+#2026-01-11|1|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00197000&idioma=es_ES#page=137|||
+I v;Alicante;;50;;pleno dominio;;;158000
+I o;Alicante;;50;;pleno dominio;;;44000
+C Tres cuentas=2871.18
+P Su mitad de una hipoteca;;;113696
+P Préstamo personal;;;27000
+#2026-06-30|1|https://www.cortsvalencianes.es/es/external-data/pdf/XI/95102e2466e7f2d31493a844b53087e4|||22341.09
+=
+-R
+R s Cortes Valencianas=73165.03
+R i Intereses=41.45
+N Es la declaración anual de rentas: solo da los ingresos y el IRPF. Los bienes son los de la última declaración.
+@maria-de-los-llanos-masso-linares
+#2023-06-20|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00003000&idioma=es_ES#page=267|Casada|Gananciales|
+I o;Albacete;;16.66;;pleno dominio;;;219752.41
+I v;Albacete;;100;;pleno dominio;;;118923.12
+I v;Castellón;;50;;pleno dominio;;;110827.90
+I l;Albacete;;100;;pleno dominio;;;101479.65
+I l;Albacete;;100;;pleno dominio;;;89668.73
+I l;Albacete;;100;;pleno dominio;;;31901.36
+V 2007;Volvo XC90;7000
+C Su mitad de dos cuentas compartidas y otra cuenta suya=57560.74
+N Escribe las cuentas en el apartado de deudas. Aquí cuentan como dinero.
+#2026-09-09|1|https://www.cortsvalencianes.es/es/external-data/pdf/XI/50b62395136e98bd1d3b5c191a508355|Casada|Gananciales|46983.85
+=
+-R
+R s Cortes Valencianas=100665.07
+R i Intereses=49.61
+R o Imputación de rentas=17852.60
+N Es la declaración anual de rentas: solo da los ingresos y el IRPF. Los bienes son los de la última declaración.
+@carlos-arturo-mazon-guixot
+#2023-06-19|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00003000&idioma=es_ES#page=270|Casado|Separación de bienes|
+I v;Alicante;;50;;pleno dominio;;;49667.94
+I v;Alicante;;20;;pleno dominio;;;16413.36
+I l;Alicante;;20;;pleno dominio;;;1132.37
+V ;Mazda CX-30;24000
+C Depósitos bancarios=30975
+A Planes de pensiones y ahorro=41000
+P Crédito hipotecario;;;67683.69
+P Préstamo del coche;;;27000
+#2023-08-02|1|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00040000&idioma=es_ES#page=238|Casado|Separación de bienes|
+=
+#2026-01-28|1|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00197000&idioma=es_ES#page=140|Casado|Separación de bienes|
+I v;Alicante;;50;;pleno dominio;;;49667.94
+I v;Alicante;;20;;pleno dominio;;;16413.36
+I l;Alicante;;20;;pleno dominio;;;1132.37
+A Depósitos bancarios, planes de pensiones y el coche (una sola cifra)=187714.85
+V ;Mazda CX-30;
+P Hipoteca y préstamo del coche (una sola cifra);;;82638.90
+N De los inmuebles solo da el total, que es el mismo que en 2023, así que se dejan los valores de entonces.
+#2026-07-31|1|https://www.cortsvalencianes.es/es/external-data/pdf/XI/1c8a8943e5d69c215a32b4e229b75ee7|Casado|Separación de bienes|27845.82
+=
+-R
+R s Trabajo=86372.12
+N Es la declaración anual de rentas: solo da los ingresos y el IRPF. Los bienes son los de la última declaración.
+@juan-molina-beneito
+@benjamin-mompo-peruga
+#2023-12-19|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00037000&idioma=es_ES#page=165|Soltero||
+I v;Valencia;;8.38;;pleno dominio;Declara solo el valor de su parte;;29459.43
+I v;Valencia;;8.38;;pleno dominio;Declara solo el valor de su parte;;4932.34
+V ;Vehículo, sin decir cuál;8700
+C Cuenta bancaria=7359.24
+P Préstamo personal;;;6107.83
+P Préstamo;;;5400
+#2026-07-31|1|https://www.cortsvalencianes.es/es/external-data/pdf/XI/2fa9a687cb008794e7d0b1457d349593|Soltero||13324.27
+=
+-R
+R s Cortes Valencianas=55992.74
+R o Inmuebles=57.64
+N También declara 2.967,65 € de pérdidas en actividades económicas. Es la declaración anual de rentas: solo da los ingresos y el IRPF. Los bienes son los de la última declaración.
+@michel-montaner-berbel
+#2023-10-05|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00019000&idioma=es_ES|Divorciado||
+I v;Valencia;;100;;pleno dominio;;;62862
+I o;Valencia;;100;;pleno dominio;;;1182
+I o;Valencia;;100;;pleno dominio;;;675
+V 2008;Vehículo, sin decir cuál;2100
+V 2006;Vehículo, sin decir cuál;2400
+C Cuentas en Openbank e Ibercaja=453
+P Préstamo;;;49555
+P Préstamo;;;15391
+#2025-12-27|1|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00197000&idioma=es_ES|Divorciado||
+I v;Valencia:Xirivella;;100;;pleno dominio;;;62862
+I o;Valencia:Xirivella;;100;;pleno dominio;;;1182
+V 2025;Vehículo, sin decir cuál;35000
+C Cuentas en Openbank e Ibercaja=10000
+P Préstamo;;;36362
+P Préstamo;;;11106
+P Préstamo;;;5920
+P Préstamo del vehículo;;;27000
+#2026-07-06|1|https://www.cortsvalencianes.es/es/external-data/pdf/XI/502e5a1fac82e85f3bc1f1150aff0365|Divorciado||13544.08
+=
+-R
+R s Cortes Valencianas y ayuntamiento=59480.00
+R i Intereses=1.64
+R o Ganancia por una venta=6320.68
+N Es la declaración anual de rentas: solo da los ingresos y el IRPF. Los bienes son los de la última declaración.
+@david-munoz-perez
+#2023-06-21|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00003000&idioma=es_ES#page=292|Casado|Separación de bienes|
+V ;Volkswagen Golf V 1.6;1500
+C Su mitad de una cuenta y de un plazo fijo, y otra cuenta suya=38734.61
+A Su mitad de una cuenta de valores de Banco Santander=377.32
+A Plan de pensiones Europensión=5692.14
+P Su mitad de un préstamo;;;3721.96
+#2025-10-27|1|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00197000&idioma=es_ES#page=146|Casado|Separación de bienes|
+=
+V ;Skoda Elroq 60 Sportline;30641
+N Comunica que ha comprado el Skoda. Lo demás es de antes.
+#2026-07-21|1|https://www.cortsvalencianes.es/es/external-data/pdf/XI/779d09ce8ff3f318677a1ba2aeafe0b8|Casado|Separación de bienes|24338.25
+=
+-R
+R s Sueldos=92064.03
+R i Intereses=149.35
+N Es la declaración anual de rentas: solo da los ingresos y el IRPF. Los bienes son los de la última declaración.
+@jose-munoz-salvador
+#2023-06-22|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00003000&idioma=es_ES#page=298|Soltero||
+N Deja en blanco los apartados de bienes y de deudas.
+#2026-07-21|1|https://www.cortsvalencianes.es/es/external-data/pdf/XI/21388d4c40c6f090ac04d5c13a0824fb|Soltero||15321.59
+=
+-R
+R s Cortes Valencianas=62404.35
+N Es la declaración anual de rentas: solo da los ingresos y el IRPF. Los bienes son los de la última declaración.
+@maria-rosario-navalon-garcia
+#2023-06-20|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00003000&idioma=es_ES#page=301|Casada|Gananciales|
+I v;Alicante;;25;;pleno dominio;;;29719.25
+I o;Alicante;;50;;pleno dominio;;;1205.91
+I o;Alicante;;50;;pleno dominio;;;1901.72
+I v;Alicante;;50;;pleno dominio;;;54595.75
+A Muebles e instrumentos musicales=29000
+C Cuentas corrientes=12584
+V ;Kia Niro;
+P Financiación del Kia Niro;;;10000
+#2026-10-06|1|https://www.cortsvalencianes.es/es/external-data/pdf/XI/be1eb9a22b69481fafa518d6d9b4ee3d|Casada|Gananciales|17514.9
+=
+-R
+R s Cortes Valencianas=63925.28
+N Es la declaración anual de rentas: solo da los ingresos y el IRPF. Los bienes son los de la última declaración.
+@isaura-navarro-casillas
+#2023-06-20|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00003000&idioma=es_ES#page=306|Soltera||
+I v;Valencia;;100;;pleno dominio;;;
+I o;Valencia;;100;;pleno dominio;;;54198.69
+I o;Valencia;;100;;pleno dominio;;;5553.19
+#2023-09-12|1|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00040000&idioma=es_ES#page=254|Soltera||
+=
+V ;Toyota Auris híbrido;10000
+C Cuenta bancaria=70000
+A Plan de pensiones=14736
+A Planes de ahorro e inversiones=136423
+#2023-09-13|1|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00040000&idioma=es_ES#page=248|Soltera||
+=
+-A
+A Ahorro y jubilación=191407.32
+#2026-09-23|1|https://www.cortsvalencianes.es/es/external-data/pdf/XI/19671dbd5959a180191c492455b7a323|Soltera||17277.83
+=
+-R
+R s Cortes Valencianas=69823.00
+R d Dividendos=0.23
+R i Intereses=312.26
+N Es la declaración anual de rentas: solo da los ingresos y el IRPF. Los bienes son los de la última declaración.
+@maria-luisa-navarro-forcada
+#2023-06-16|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00003000&idioma=es_ES#page=309|Casada|Gananciales|
+I v;Alicante;;50;;pleno dominio;;;80184.64
+I v;Alicante;;50;;pleno dominio;;;33702.01
+I v;Alicante:San Vicente del Raspeig;;50;;pleno dominio;;;49515.45
+I g;Alicante:San Vicente del Raspeig;;50;;pleno dominio;;;4088.97
+I o;Alicante:San Vicente del Raspeig;;50;;pleno dominio;;;2794.37
+I v;Alicante:Benidorm;;50;;pleno dominio;;;24813.75
+V 2018;BMW X1;18000
+V 2023;Toyota Aygo X Cross;15000
+V 2017;Moto Suzuki V-Strom 650;6000
+P Hipoteca de CaixaBank;;;28380.40
+P Hipoteca de Bankinter;;;82494.61
+P Hipoteca de Bankinter, vivienda habitual;;;49781.63
+#2025-01-07|1|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00120000&idioma=es_ES|Casada|Gananciales|
+I v;Alicante;;50;;pleno dominio;;;80184.64
+I v;Alicante;;50;;pleno dominio;;;33702.01
+I v;Alicante;;50;;pleno dominio;;;24813.75
+I o;Alicante;;50;;pleno dominio;;;4088.97
+I o;Alicante;;50;;pleno dominio;;;2794.37
+V 2018;BMW X1;16400
+V 2023;Toyota Aygo X Cross;14000
+V 2017;Moto Suzuki V-Strom 650;6000
+C Depósitos en CaixaBank y Bankinter=152762.51
+P Hipoteca de Bankinter, vivienda habitual;;;44597.50
+P Hipoteca de CaixaBank;;;23930.76
+P Financiación del Toyota;;;8215.30
+#2026-09-25|1|https://www.cortsvalencianes.es/es/external-data/pdf/XI/e6c9b462efcd0b78cc731f96380d433c|Casada|Gananciales|17372.78
+=
+-R
+R s Cortes Valencianas=62389.63
+R o Ganancias patrimoniales=3419.81
+R i Intereses=25.51
+R o Inmuebles=1067.00
+N Es la declaración anual de rentas: solo da los ingresos y el IRPF. Los bienes son los de la última declaración.
+@miguel-pascual-perez
+#2023-06-22|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00003000&idioma=es_ES#page=324|Casado|Separación de bienes|
+I o;Alicante;;100;;pleno dominio;;;9000
+I v;Alicante;;100;;nuda propiedad;;;52000
+V ;Seat León;18000
+A Dos fondos de inversión=93000
+#2026-06-26|1|https://www.cortsvalencianes.es/es/external-data/pdf/XI/624e0654ad6b2f95f0fa639332ae3c78|Casado|Separación de bienes|15618.97
+=
+-R
+R s Cortes Valencianas=56298.23
+R i Capital mobiliario=55.72
+R o Alquileres=701.76
+N Es la declaración anual de rentas: solo da los ingresos y el IRPF. Los bienes son los de la última declaración.
+@fernando-pastor-llorens
+#2023-06-15|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00003000&idioma=es_ES#page=327|Casado|Separación de bienes|
+I o;Alicante;;;;;Solo declara el valor de todos sus inmuebles juntos, sin decir cuántos son;;130000
+V ;Audi A4;10000
+C Cuentas de ahorro=40000
+A Plan de pensiones=7000
+A Su parte (33 %) de una consultoría=105000
+P Hipoteca;;;7793
+#2026-07-29|1|https://www.cortsvalencianes.es/es/external-data/pdf/XI/c7fff7b455a6d18e9ee80465c8e59218|Casado|Separación de bienes|23091.31
+=
+-R
+R s Cortes Valencianas=62967.71
+N Es la declaración anual de rentas: solo da los ingresos y el IRPF. Los bienes son los de la última declaración.
+@dolores-pena-villaescusa
+#2023-08-01|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00019000&idioma=es_ES#page=194|Casada|Separación de bienes|
+I v;Alicante;;100;;pleno dominio;;;216402.87
+I v;Alicante;;100;;pleno dominio;;;146087.60
+I v;Alicante;;100;;pleno dominio;;;146544.17
+C Cuentas corrientes=75000
+A Participaciones en sociedades=5200
+P Préstamo hipotecario;;;250000
+#2026-09-29|1|https://www.cortsvalencianes.es/es/external-data/pdf/XI/e1316c8e6c793c2c42844429e308cdd3|Casada|Separación de bienes|26181.02
+=
+-R
+R s Cortes Valencianas=46484.62
+R d Dividendos=10708.87
+R o Inmobiliarias=47744.90
+N Es la declaración anual de rentas: solo da los ingresos y el IRPF. Los bienes son los de la última declaración.
+@lucia-peral-mateos
+#2023-06-15|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00003000&idioma=es_ES#page=330|Soltera||
+N Deja en blanco los apartados de bienes y de deudas.
+#2024-09-10|1|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00120000&idioma=es_ES#page=235|Soltera||
+V ;Hyundai Kona;31000
+P Préstamo de CaixaBank;;;30000
+#2026-09-28|1|https://www.cortsvalencianes.es/es/external-data/pdf/XI/8a8706e9aa6bb4ead8790bf96e711189|Soltera||15969.27
+=
+-R
+R s Cortes Valencianas=57595.89
+N Es la declaración anual de rentas: solo da los ingresos y el IRPF. Los bienes son los de la última declaración.
+@manuel-perez-fenoll
+#2023-08-02|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00019000&idioma=es_ES#page=200|Casado|Gananciales|
+I v;Alicante;;50;;pleno dominio;;;60619.57
+I v;Alicante;;50;;pleno dominio;;;393110.02
+I o;Alicante;;50;;pleno dominio;;;5568.58
+I o;Alicante;;50;;pleno dominio;;;3145.21
+I o;Alicante;;50;;pleno dominio;;;14972.24
+I r;Alicante;;25;;propiedad compartida;;r;25390.65
+I r;Alicante;;50;;pleno dominio;;r;29503.04
+I v;Alicante;;50;;pleno dominio;;;61864.14
+I v;Alicante;;50;;pleno dominio;;;61964.14
+I v;Alicante;;50;;pleno dominio;;;38638.84
+I l;Alicante;;50;;pleno dominio;;;31986.43
+I o;Alicante;;50;;pleno dominio;;;821.14
+I v;Alicante;;50;;pleno dominio;;;85465.75
+I r;Alicante;;25;;propiedad compartida;;r;2579.40
+I r;Alicante;;25;;propiedad compartida;;r;2695.24
+I v;Alicante;;50;;pleno dominio;;;61864.14
+A Participaciones en sociedades, solo la mitad suya=143140.79
+V ;Vehículos, sin decir cuáles (50 %);28000
+V ;Barco, sin decir cuál (50 %);10000
+A Otros bienes, solo la mitad suya=20000
+C Cuentas bancarias, solo la mitad suya=140731.05
+A Planes de pensiones=200340.76
+A Seguro de Mapfre, solo la mitad suya=13000
+A Préstamo a sociedades, solo la mitad suya=49119.96
+A 10 acciones de ArcelorMittal, solo la mitad suya=128.72
+A Acciones de BBVA, solo la mitad suya=36.62
+A Acciones de Inditex, solo la mitad suya=10365
+P Préstamo de CaixaBank, solo la mitad suya;;;28432.96
+P Leasing de Société Générale, solo la mitad suya;;;11331.88
+#2026-08-07|1|https://www.cortsvalencianes.es/es/external-data/pdf/XI/6fbdc475600ed1a423f0b369070ed8a9|Casado|Gananciales|55520.07
+=
+-R
+R s Trabajo=67531.08
+R d Dividendos=96.78
+R i Intereses=4785.34
+R o Otras rentas=3865.37
+N Es la declaración anual de rentas: solo da los ingresos y el IRPF. Los bienes son los de la última declaración.
+@juan-francisco-perez-llorca
+#2023-06-20|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00003000&idioma=es_ES#page=333|Divorciado||
+A Cuentas, valores, vehículos y acciones de Alt de Pérez SL y Rancallosa I SL (una sola cifra)=113442.50
+V ;Vehículos, sin decir cuáles;
+#2026-01-22|1|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00197000&idioma=es_ES#page=159|Divorciado||
+A Cuentas, vehículos, 126 acciones de Alt de Pérez SL y 15 de Rancallosa I SL (una sola cifra)=193523.50
+V ;Vehículos, sin decir cuáles;
+P Préstamo personal;;;28648.29
+#2026-07-31|1|https://www.cortsvalencianes.es/es/external-data/pdf/XI/3a8c3d3be5b3d510ea39429617ede0b0|Divorciado||23999.83
+=
+-R
+R s Trabajo=87886.98
+R d Dividendos=2670.83
+N Es la declaración anual de rentas: solo da los ingresos y el IRPF. Los bienes son los de la última declaración.
+@rosa-peris-cervera
+#2023-06-21|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00003000&idioma=es_ES#page=336|Soltera||
+I v;Madrid;;100;;pleno dominio;;;25941
+V ;Seat Exeo;5000
+C Cuentas en Banco Santander y CaixaBank=3740
+P Préstamo hipotecario;;;73851
+#2026-10-07|1|https://www.cortsvalencianes.es/es/external-data/pdf/XI/6618d2f25f5118a06fb3a18e95023bf1|Soltera||15670.38
+=
+-R
+R s Cortes Valencianas=59716.39
+R o Alquiler de un inmueble=1727.00
+N Es la declaración anual de rentas: solo da los ingresos y el IRPF. Los bienes son los de la última declaración.
+@luis-peris-vigo
+#2026-12-23|0|https://www.cortsvalencianes.es/es/external-data/pdf/XI/f5db7e64de85e7eecc8ff27dcdcbd3bd|Casado|Gananciales|19399.17
+* Las Cortes solo publican su declaración de rentas, que no dice lo que tiene. En 2025 ganó: 58.003,22 € de General Electric Healthcare; 2.179,71 € de inmuebles; 18.626,43 € de ganancias patrimoniales.
+@nuria-pina-huertas
+#2023-06-20|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00003000&idioma=es_ES#page=342|||
+I v;Alicante;;50;;pleno dominio;;;70899.45
+#2026-07-30|1|https://www.cortsvalencianes.es/es/external-data/pdf/XI/f2d2539d967af445c73fb1c4093d0247|||18555.54
+=
+-R
+R s Trabajo=68647.57
+N Es la declaración anual de rentas: solo da los ingresos y el IRPF. Los bienes son los de la última declaración.
+@jesus-pla-herrero
+#2023-06-22|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00003000&idioma=es_ES#page=345|Soltero||
+I v;Valencia;;100;;pleno dominio;;;51571.68
+I l;Valencia;;50;;pleno dominio;;;13086.70
+I l;Valencia;;100;;pleno dominio;;;22704.57
+I r;Valencia;;100;;pleno dominio;;r;915.40
+C Tres cuentas bancarias=188832.77
+A La mitad de Advocats Associats CB=
+V ;Vehículo, sin decir cuál;6000
+P Préstamo hipotecario;;;35872.82
+#2026-07-01|1|https://www.cortsvalencianes.es/es/external-data/pdf/XI/2e9c558fbbd13e0e16704f7674e21d0f|Soltero||22162.17
+=
+-R
+R s Cortes Valencianas=48676.96
+R i Intereses=1510.70
+R o Comunidad de bienes=23104.53
+R o Inmuebles=528.42
+N Es la declaración anual de rentas: solo da los ingresos y el IRPF. Los bienes son los de la última declaración.
+@jose-pons-cervera
+@maria-teresa-ramirez-jurado
+#2023-06-20|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00003000&idioma=es_ES#page=363|Casada|Separación de bienes|
+I v;Alicante;;100;;pleno dominio;;;85603.25
+I v;Alicante;;100;;pleno dominio;;;76282.13
+I o;Alicante;;100;;pleno dominio;;;9733.59
+V ;Toyota RAV4;20000
+A Plan de ahorro y de pensiones=60800
+C Cuenta de ahorro=25000
+N Escribe la cuenta y el plan en el apartado de deudas. Aquí cuentan como suyos.
+#2026-07-16|1|https://www.cortsvalencianes.es/es/external-data/pdf/XI/cf05c4919e5d310ac916026435e30350|Casada|Separación de bienes|23484.03
+=
+-R
+R s Cortes Valencianas=62404.35
+R i Intereses=1130.99
+R o Alquileres=13200.00
+N Es la declaración anual de rentas: solo da los ingresos y el IRPF. Los bienes son los de la última declaración.
+@romina-maria-del-rey-tormos
+#2025-01-24|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00133000&idioma=es_ES#page=36|Casada|Separación de bienes|
+I v;Valencia;;50;;pleno dominio;;;44552.30
+I v;Valencia;;50;;pleno dominio;;;33167.91
+C Cuentas bancarias=49500
+P Hipoteca;;;35864
+#2026-07-20|1|https://www.cortsvalencianes.es/es/external-data/pdf/XI/848fe2ff0d4f2b465aef9ca7ca0a0061|Casada|Separación de bienes|18537.6
+=
+-R
+R s Cortes Valencianas=65256.26
+R i Intereses=7.40
+N Es la declaración anual de rentas: solo da los ingresos y el IRPF. Los bienes son los de la última declaración.
+@dolores-roch-cazorla
+#2023-06-19|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00003000&idioma=es_ES#page=366|Divorciada||
+I v;Valencia;;100;;pleno dominio;;;73767.79
+V ;Vehículo, sin decir cuál;1000
+C Dos cuentas corrientes=95010
+#2026-07-01|1|https://www.cortsvalencianes.es/es/external-data/pdf/XI/a0644da1b302c0950410822c72a867f8|Divorciada||14336.22
+=
+-R
+R s Cortes Valencianas=39997.45
+N Es la declaración anual de rentas: solo da los ingresos y el IRPF. Los bienes son los de la última declaración.
+@francesc-roig-oliver
+#2023-06-21|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00003000&idioma=es_ES#page=369|||
+V 2020;Peugeot 2008, por lo que costó;20000
+C Cuenta bancaria=6502
+P Préstamo del coche;;;5390
+#2026-07-30|1|https://www.cortsvalencianes.es/es/external-data/pdf/XI/b2f7344348ea21d7636bb315b495b2e7|||14794.08
+=
+-R
+R s Cortes Valencianas=54715.19
+N Es la declaración anual de rentas: solo da los ingresos y el IRPF. Los bienes son los de la última declaración.
+@pedro-ruiz-castell
+#2023-12-14|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00037000&idioma=es_ES#page=159|||
+I v;Valencia;;50;;pleno dominio;;;43881.48
+I o;Valencia;;50;;pleno dominio;;;5128.67
+C Cuentas en CaixaBank, Ibercaja e ING=23519.78
+A Plan de pensiones de CaixaBank=5750.38
+P Hipoteca de CaixaBank;;;126849.45
+#2026-07-30|1|https://www.cortsvalencianes.es/es/external-data/pdf/XI/55625ff952ba3758f52f577a00b08863|||16013.67
+=
+-R
+R s Trabajo=59023.11
+R o Inmuebles=51.29
+N Es la declaración anual de rentas: solo da los ingresos y el IRPF. Los bienes son los de la última declaración.
+@veronica-ruiz-escrig
+#2023-06-20|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00003000&idioma=es_ES#page=378|Soltera||
+I v;Castellón;;100;;pleno dominio;;;65938.50
+I o;Castellón;;100;;pleno dominio;;;1145.33
+I o;Castellón;;100;;pleno dominio;;;5722.05
+I v;Castellón;;50;;pleno dominio;;;6610
+V ;Nissan Juke, por lo que costó;20000
+P Hipoteca de la vivienda;;;2908.64
+#2026-07-16|1|https://www.cortsvalencianes.es/es/external-data/pdf/XI/cee894ff61146f09bb05642a8ac5ad8a|Soltera||14360.67
+=
+-R
+R s Cortes Valencianas=53914.92
+N Es la declaración anual de rentas: solo da los ingresos y el IRPF. Los bienes son los de la última declaración.
+@jose-salas-maldonado
+#2023-08-01|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00019000&idioma=es_ES#page=208|||
+V 2002;Moto Suzuki Burgman 125;500
+C Cuenta corriente=12755
+A Planes de pensiones=38421
+N Escribe la cuenta y los planes en el apartado de deudas. Aquí cuentan como suyos.
+#2026-08-10|1|https://www.cortsvalencianes.es/es/external-data/pdf/XI/ff746dfd0f9c3b1bf53fa631c3729271|||-27.61
+=
+-R
+R s Cortes Valencianas=58570.23
+N Es la declaración anual de rentas: solo da los ingresos y el IRPF. Los bienes son los de la última declaración.
+@maria-jose-salvador-rubert
+#2023-06-20|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00003000&idioma=es_ES#page=384|Divorciada||
+I v;Castellón;;50;;pleno dominio;;;55629.12
+A Cuentas, depósitos y el coche (una sola cifra)=180000
+V ;Fiat 500X;
+P Su mitad de una hipoteca;;;26652.50
+#2026-01-02|1|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00197000&idioma=es_ES#page=162|Divorciada||
+I v;Castellón;;100;;pleno dominio;;;55629.12
+A Cuentas, depósitos y el coche (una sola cifra)=190827.69
+V ;Fiat 500X;
+P Hipoteca;;;46027.36
+#2026-07-27|1|https://www.cortsvalencianes.es/es/external-data/pdf/XI/9107223d2314a3e488c77cac83fd150e|Divorciada||20450.87
+=
+-R
+R s Cortes Valencianas=69022.37
+N Es la declaración anual de rentas: solo da los ingresos y el IRPF. Los bienes son los de la última declaración.
+@yaissel-sanchez-orta
+#2023-06-15|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00003000&idioma=es_ES#page=389|Casada|Separación de bienes|
+C Su mitad de una cuenta compartida y otra cuenta suya=12605.44
+P Su mitad de un préstamo hipotecario;;;42628.60
+N Escribe las cuentas en el apartado de deudas. Aquí cuentan como dinero. No pone ningún inmueble, aunque declara una hipoteca.
+#2026-10-15|1|https://www.cortsvalencianes.es/es/external-data/pdf/XI/4f8851af6bb85aaeae867dac96dcd40a|Casada|Separación de bienes|14938.57
+=
+-R
+R s Cortes Valencianas=57541.27
+N Es la declaración anual de rentas: solo da los ingresos y el IRPF. Los bienes son los de la última declaración.
+@rafael-simo-sancho
+#2023-06-16|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00003000&idioma=es_ES#page=400|||
+I v;Castellón;;100;;pleno dominio;;;38531
+I o;Castellón;;100;;pleno dominio;;;2106.79
+I o;Castellón;;100;;pleno dominio;;;12769.23
+V ;Toyota RAV4;31500
+C Cuentas en CaixaBank y Banco Sabadell=26733.16
+P Hipoteca de CaixaBank;;;41887.02
+N Escribe las cuentas en el apartado de deudas. Aquí cuentan como dinero.
+#2025-07-08|1|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00197000&idioma=es_ES#page=168|||
+I v;Castellón;;100;;pleno dominio;;;38531
+I o;Castellón;;100;;pleno dominio;;;2106.79
+I o;Castellón;;100;;pleno dominio;;;12769.23
+I v;Castellón;;50;;pleno dominio;;;117036.45
+V ;Toyota RAV4;31500
+C Cuenta en CaixaBank y su mitad de otra en Banco Sabadell=9748.08
+P Hipoteca de CaixaBank;;;33876.45
+P Hipoteca de Banco Sabadell (50 %);;;204976.80
+N Escribe las cuentas en el apartado de deudas. Aquí cuentan como dinero.
+#2025-12-19|1|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00197000&idioma=es_ES#page=165|||
+I v;Castellón;;50;;pleno dominio;;;117036.45
+V ;Toyota RAV4;31500
+C Cuenta en CaixaBank y su mitad de otra en Banco Sabadell=23644.94
+P Hipoteca de Banco Sabadell (50 %);;;202934.56
+N Escribe las cuentas en el apartado de deudas. Aquí cuentan como dinero.
+#2026-07-31|1|https://www.cortsvalencianes.es/es/external-data/pdf/XI/f1564c5b4820f07749691b89865aeaab|||8667.53
+=
+-R
+R s Cortes Valencianas=44775.67
+R o Alquiler de una vivienda=1800.00
+N Es la declaración anual de rentas: solo da los ingresos y el IRPF. Los bienes son los de la última declaración.
+@laura-soler-azorin
+#2023-06-23|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00003000&idioma=es_ES#page=403|Soltera||
+I v;Alicante;;100;;pleno dominio;;;93688.35
+I v;Alicante;;100;;pleno dominio;;;60282.83
+I v;;;100;;pleno dominio;;;42866.82
+I v;Alicante;;100;;pleno dominio;;;23938.46
+I v;Alicante;;100;;pleno dominio;;;19491.84
+A Su parte de una zona común=1205.41
+V ;Ford Focus familiar;18400
+A Fondo de inversión de Banco Sabadell=3270.37
+C Tres cuentas en Banco Sabadell y CaixaBank=14805.95
+P Hipoteca de CaixaBank;;;27854.20
+P Préstamo personal de CaixaBank;;;37446.16
+#2023-07-13|1|https://www.cortsvalencianes.es/es/external-data/pdf/XI/938cbeb9d9a52027ac059bc7435788ec|Soltera||15676.48
+=
+-R
+R s Trabajo=56334.60
+R d Dividendos=62.02
+R i Intereses=62.02
+R o Otras rentas=7937.35
+N Es la declaración anual de rentas: solo da los ingresos y el IRPF. Los bienes son los de la última declaración.
+@victor-soler-beneyto
+#2023-06-19|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00003000&idioma=es_ES#page=409|Soltero||
+I v;Valencia;;70;;pleno dominio;;;87006
+C Cuentas corrientes=6980.79
+A Fondos de inversión=44117.62
+A Seguros de vida, ahorro e inversión=20411
+P Préstamo hipotecario;;;105173.13
+#2026-07-29|1|https://www.cortsvalencianes.es/es/external-data/pdf/XI/d0e0b98bcfd5dd8644f66e0113d8ff8d|Soltero||35490.55
+=
+-R
+R s Trabajo=97719.64
+R i Cuentas y depósitos=217.48
+R i Seguros de vida y de ahorro=436.70
+N Es la declaración anual de rentas: solo da los ingresos y el IRPF. Los bienes son los de la última declaración.
+@nathalie-torres-garcia
+#2023-06-19|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00003000&idioma=es_ES#page=412|||
+I o;Valencia;;100;;pleno dominio;;;82216.20
+C Cuentas bancarias=22747.02
+V 2022;Renault Arkana, por lo que costó;26000
+P Préstamo;;;4775.25
+#2025-01-16|1|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00120000&idioma=es_ES#page=241|||
+=
+I v;Valencia;;100;;pleno dominio;;;69511.89
+P Hipoteca para comprar la vivienda;;;178500
+N Comunica que ha comprado una vivienda con hipoteca. Lo demás es de antes.
+#2026-07-01|1|https://www.cortsvalencianes.es/es/external-data/pdf/XI/a7a759060d10cd315995ba2f9fca16de|||17749.48
+=
+-R
+R s Cortes Valencianas=58259.83
+N Es la declaración anual de rentas: solo da los ingresos y el IRPF. Los bienes son los de la última declaración.
+@miriam-turiel-molla
+#2023-06-21|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00003000&idioma=es_ES#page=420|Soltera||
+I v;Valencia;;30;;pleno dominio;;;125804.06
+I v;Valencia;;50;;pleno dominio;;;13759.25
+C Cuenta en Mediolanum=4800
+P Hipoteca de Banco Santander;;;9330
+#2026-07-31|1|https://www.cortsvalencianes.es/es/external-data/pdf/XI/2eaf7fc8c0f5a6209bae8a51201c7489|Soltera||12939.44
+=
+-R
+R s Cortes Valencianas=49560.54
+N Es la declaración anual de rentas: solo da los ingresos y el IRPF. Los bienes son los de la última declaración.
+@ana-vega-campos
+#2023-06-21|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00003000&idioma=es_ES#page=426|Casada|Separación de bienes|
+I v;Alicante;;50;;propiedad compartida;;;16000
+C Cuenta de la nómina y cuenta de ahorro=30709.57
+A Seguro de ahorro (PIAS) de AXA=10000
+A Plan de ahorro de AXA=1000
+P Su mitad de una hipoteca;;;36750
+P Préstamo personal;;;6000
+#2026-07-10|1|https://www.cortsvalencianes.es/es/external-data/pdf/XI/ba526901b3070048086de06d8ab3074f|Casada|Separación de bienes|21278.3
+=
+-R
+R s Cortes Valencianas=86904.00
+R i Intereses=50.00
+N Es la declaración anual de rentas: solo da los ingresos y el IRPF. Los bienes son los de la última declaración.
+@mario-elias-villar-garcia
+#2023-06-19|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00003000&idioma=es_ES#page=429|Soltero||
+I v;Alicante;;100;;pleno dominio;;;38869.75
+I v;Alicante;;50;;pleno dominio;;;33483.04
+A Fondo de Bankinter=25700
+A Indexa Capital=10000
+V ;Moto Honda SES 125;300
+V ;Volkswagen Passat;3000
+P Préstamo bancario;;;129920.40
+#2023-07-24|1|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00040000&idioma=es_ES#page=260|Soltero||
+=
+-A
+A Fondo de Bankinter=25700
+A Indexa Capital=15000
+A Inversiones=7000
+#2026-07-23|1|https://www.cortsvalencianes.es/es/external-data/pdf/XI/0213888fead59ad3105761b593ef7335|Soltero||16135.67
+=
+-R
+R s Cortes Valencianas=57495.07
+R o Alquiler de una vivienda=1056.43
+R i Intereses=1181.35
+N Es la declaración anual de rentas: solo da los ingresos y el IRPF. Los bienes son los de la última declaración.
+@jose-juan-zaplana-lopez
+#2023-06-15|0|https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfBO?f_id_bocv=XI00003000&idioma=es_ES#page=432|Casado|Gananciales|
+I v;Alicante;;50;;pleno dominio;;;31903.38
+I o;Alicante;;50;;pleno dominio;;;1949.39
+V 2015;BMW 318 GT;12500
+V ;Moto Daelim Roadwin 125;900
+C Cuenta corriente=6000
+P Préstamo hipotecario;;;59317.74
+#2026-07-16|1|https://www.cortsvalencianes.es/es/external-data/pdf/XI/c42fc3925eea9704d2d5a14467546657|Casado|Gananciales|12448.22
+=
+-R
+R s Cortes Valencianas=57838.49
+N Es la declaración anual de rentas: solo da los ingresos y el IRPF. Los bienes son los de la última declaración.
