@@ -355,9 +355,9 @@ V 2022;Moto
 I v+g;;2003;50;;;Con hipoteca
 I v;;2007;50;;;Con hipoteca
 V 2012;Kia Sportage
-=Ayuntamiento de Huelva|Ayto. Huelva|http://www.huelva.es/portal/sites/default/files/documentos/
+=Ayuntamiento de Huelva|Ayto. Huelva|https://www.huelva.es/portal/sites/default/files/documentos/
 @congreso/gabriel-cruz-santana
-#2015-06-13~mandato 2015-2019|0|transparencia/e_altos_cargos/registro_pag._web_gabriel_cruz.pdf
+#2015-06-13~mandato 2015-2019|0|transparencia/ley_autonomica/registro_pag._web_gabriel_cruz.pdf
 I v;Huelva;2002;50;;Pleno dominio;;;40373
 C Banco Pastor, Caja Rural y La Caixa=1466.77
 O Mutualidad de la Abogacía=35828.52
@@ -432,7 +432,7 @@ P Pensión de alimentos (5.040 € al año);;;
 C BBVA y cuenta de ahorro en Openbank=54147.06
 P Hipoteca de BBVA;;;142795.69
 P Pensión de alimentos (5.040 € al año);;;
-#2023-05-31|2|https://www.huelva.es/portal/documentos/registro-de-intereses-de-actividades-y-de-bienes-de-francisco-josé-balufo-ávila
+#2023-05-31|2|transparencia/a_institucional_organizativa/registro_de_intereses_francisco_balufo_cese.pdf
 =
 -CP
 C BBVA y cuenta de ahorro en Openbank=64154.78
