@@ -28,10 +28,10 @@ for V in P.values():
                 for d in r2['docs']: e=copy.deepcopy(d); e['u']=F[k2][1]+e['u']; e['oi'],e['o']=k2,F[k2][2]; pon(k,r,e)
             if k2=='andalucia':
                 for d in an.get(r2['id'],[]): e=copy.deepcopy(d); e['u']=A+e['u']; e['oi'],e['o']='andalucia','Andalucía, XII legislatura'; pon(k,r,e)
-        for leg,L in (co.get(f"{k}/{r['id']}") or {}).items():
+        for leg,L in {l:u for k2,r2 in V for l,u in (co.get(f"{k2}/{r2['id']}") or {}).items()}.items(): # las legislaturas antiguas del Congreso, en todas las fichas de la persona
             for u in L:
                 m=re.search(r'_(\d{3})_e_\d+_(\d{4})(\d\d)(\d\d)',u)
                 if m: pon(k,r,{'f':f'{m[2]}-{m[3]}-{m[4]}','t':{'000':0,'002':2}.get(m[1],1),'u':W+u,'oi':'congreso','o':f'Congreso, {leg} legislatura',**copy.deepcopy(le.get(u,{}))})
-for v in H.values(): v['docs'].sort(key=lambda d:d['f'])
+for v in H.values(): v['docs']=sorted({(d['u'],d['f'],d['t']):d for d in v['docs']}.values(),key=lambda d:d['f']) # sin repetir la misma, que puede llegar por dos caminos
 json.dump(H,open(R+'/data/historial.json','w'),ensure_ascii=False,separators=(',',':'))
 print(len(H),'personas',sum(len(v['docs']) for v in H.values()),'documentos',sum('s' in d for v in H.values() for d in v['docs']),'leídos',os.path.getsize(R+'/data/historial.json')//1024,'KB')
