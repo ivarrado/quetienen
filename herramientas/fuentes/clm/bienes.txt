@@ -132,12 +132,13 @@ R o Alquiler de un inmueble=6600
 I v;Toledo:Madridejos;2009;50;compra;;Vivienda habitual de 160 m²
 I o;Toledo:Madridejos;2010;50;compra;;Inmueble accesorio de 152 m²
 I v;Toledo:Toledo;2004;100;compra;;Inmueble de 73 m²
-C Cuentas corrientes=75461.67
+C Cuentas corrientes=130125.18
 A Acciones=4116.7
 A Fondo de inversión=27092.37
 A Fondo de inversión, posterior=7718.05
-O Plan de pensiones=6061.98
+O Plan de pensiones=23177.18
 V 2006;Audi A4
+N Reparte las cuentas, el fondo y el plan de pensiones entre lo de antes y lo de después de la toma de posesión. Aquí está la suma.
 @silvia-fernandez-garcia
 #2026-07-28|0|https://www.cortesclm.es/web2/paginas/transparencia/2026/2026_FernandezGarcia_Censurado.pdf|Casada|Gananciales|10457.62
 R s Cortes de Castilla-La Mancha=36613.31
@@ -230,9 +231,12 @@ P Préstamo personal de BBVA;;;9485.52
 R s Cortes de Castilla-La Mancha=60737.21
 R s Indemnización de diputado=18757
 R o Alquileres de dos pisos y un local=4050
-I v;Ciudad Real:Campo de Criptana;1989;50;compra;;Casa de 66 m²
+I v;Ciudad Real:Campo de Criptana;1989;50;compra;;Casa de 88 m²
+I v;Ciudad Real:Campo de Criptana;2022;50;compra;;Casa de 177 m²
 I v;Ciudad Real:Campo de Criptana;2006;50;compra;;Casa de 154 m²
-I g;Ciudad Real:Campo de Criptana;2006;50;compra
+I g*2;Ciudad Real:Campo de Criptana;2006;50;compra
+I v;Ciudad Real:Alcázar de San Juan;2010;50;compra;;Casa de 63 m²
+I v;Madrid:Madrid;1995;100;herencia;;Piso de 136 m²
 I v*3;Toledo:Miguel Esteban;1998;50;compra;;Tres casas
 I v;Ciudad Real:Arenales de San Gregorio;2010;50;compra;;Casa de 624 m²
 I g;Ciudad Real:Campo de Criptana;2017;100;compra

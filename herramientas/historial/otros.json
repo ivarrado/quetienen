@@ -64043,11 +64043,6 @@
 "v": 24700.02
 },
 {
-"k": "otras",
-"d": "Locomoción de las Cortes",
-"v": 1535.1
-},
-{
 "k": "dividendos",
 "d": "Fondo de inversión",
 "v": 87.93
@@ -64098,11 +64093,6 @@
 "k": "salario",
 "d": "Indemnización y asistencias de las Cortes",
 "v": 24700.02
-},
-{
-"k": "otras",
-"d": "Locomoción de las Cortes",
-"v": 1535.1
 },
 {
 "k": "dividendos",
@@ -64157,11 +64147,6 @@
 "v": 4235.28
 },
 {
-"k": "otras",
-"d": "Locomoción de las Cortes",
-"v": 412.5
-},
-{
 "k": "dividendos",
 "d": "Fondo de inversión",
 "v": 17.2
@@ -64202,7 +64187,7 @@
 {
 "f": "2017-07-18",
 "t": 1,
-"u": "https://www.cortesclm.es/web2/paginas/transparencia/2017/2017_211.pdf#page=5",
+"u": "https://www.cortesclm.es/index.php/portal-de-transparencia",
 "oi": "local",
 "o": "Cortes de Castilla-La Mancha",
 "oc": "Castilla-La Mancha",
@@ -64216,11 +64201,6 @@
 "k": "salario",
 "d": "Dietas de la Diputación de Toledo",
 "v": 7700.0
-},
-{
-"k": "otras",
-"d": "Locomoción de las Cortes",
-"v": 990.0
 },
 {
 "k": "dividendos",
@@ -64250,6 +64230,7 @@
 },
 "irpf": 658.8
 },
+"nt": "No se enlaza el documento porque deja ver un DNI. Está en la ficha oficial.",
 "m": {
 "dep": 7395.91,
 "inv": 2500.0,
@@ -64263,7 +64244,7 @@
 {
 "f": "2018-07-12",
 "t": 1,
-"u": "https://www.cortesclm.es/web2/paginas/transparencia/2018/2018_Diputados.pdf#page=5",
+"u": "https://www.cortesclm.es/index.php/portal-de-transparencia",
 "oi": "local",
 "o": "Cortes de Castilla-La Mancha",
 "oc": "Castilla-La Mancha",
@@ -64272,11 +64253,6 @@
 "k": "salario",
 "d": "Cortes de Castilla-La Mancha",
 "v": 50688.64
-},
-{
-"k": "otras",
-"d": "Locomoción de las Cortes",
-"v": 1292.5
 },
 {
 "k": "dividendos",
@@ -64306,6 +64282,7 @@
 },
 "irpf": 6012.24
 },
+"nt": "No se enlaza el documento porque deja ver un DNI. Está en la ficha oficial.",
 "m": {
 "dep": 13370.36,
 "inv": 3764.35,
@@ -64319,7 +64296,7 @@
 {
 "f": "2019-07-18",
 "t": 2,
-"u": "https://www.cortesclm.es/web2/paginas/transparencia/2019/Agudo2019.pdf",
+"u": "https://www.cortesclm.es/index.php/portal-de-transparencia",
 "oi": "local",
 "o": "Cortes de Castilla-La Mancha",
 "oc": "Castilla-La Mancha",
@@ -64328,11 +64305,6 @@
 "k": "salario",
 "d": "Cortes de Castilla-La Mancha",
 "v": 51095.56
-},
-{
-"k": "otras",
-"d": "Locomoción de las Cortes",
-"v": 1017.5
 },
 {
 "k": "dividendos",
@@ -64366,6 +64338,7 @@
 },
 "irpf": 6754.62
 },
+"nt": "No se enlaza el documento porque deja ver un DNI. Está en la ficha oficial.",
 "m": {
 "dep": 13197.25,
 "inv": 8825.14,
@@ -64619,7 +64592,7 @@
 {
 "f": "2015-06-30",
 "t": 0,
-"u": "https://www.cortesclm.es/web2/paginas/transparencia/2015/DOCM2015_204.pdf#page=28",
+"u": "https://www.cortesclm.es/index.php/portal-de-transparencia",
 "oi": "local",
 "o": "Cortes de Castilla-La Mancha",
 "oc": "Castilla-La Mancha",
@@ -64711,6 +64684,7 @@
 },
 "irpf": 10233.99
 },
+"nt": "No se enlaza el documento porque deja ver un DNI. Está en la ficha oficial.",
 "m": {
 "dep": 11913.0,
 "inv": null,
@@ -64724,7 +64698,7 @@
 {
 "f": "2016-09-15",
 "t": 1,
-"u": "https://www.cortesclm.es/web2/paginas/transparencia/2016/DOCM2016_209.pdf#page=27",
+"u": "https://www.cortesclm.es/index.php/portal-de-transparencia",
 "oi": "local",
 "o": "Cortes de Castilla-La Mancha",
 "oc": "Castilla-La Mancha",
@@ -64738,11 +64712,6 @@
 "k": "salario",
 "d": "Indemnización y asistencias de las Cortes",
 "v": 10508.19
-},
-{
-"k": "otras",
-"d": "Locomoción de las Cortes",
-"v": 1899.5
 },
 {
 "k": "otras",
@@ -64826,6 +64795,7 @@
 },
 "irpf": 11248.07
 },
+"nt": "No se enlaza el documento porque deja ver un DNI. Está en la ficha oficial.",
 "m": {
 "dep": 16420.7,
 "inv": null,
@@ -64839,7 +64809,7 @@
 {
 "f": "2017-07-27",
 "t": 1,
-"u": "https://www.cortesclm.es/web2/paginas/transparencia/2017/2017_211.pdf#page=31",
+"u": "https://www.cortesclm.es/index.php/portal-de-transparencia",
 "oi": "local",
 "o": "Cortes de Castilla-La Mancha",
 "oc": "Castilla-La Mancha",
@@ -64853,11 +64823,6 @@
 "k": "salario",
 "d": "Indemnización y asistencias de las Cortes",
 "v": 21207.0
-},
-{
-"k": "otras",
-"d": "Locomoción de las Cortes",
-"v": 3406.0
 },
 {
 "k": "intereses",
@@ -64936,6 +64901,7 @@
 },
 "irpf": 10855.44
 },
+"nt": "No se enlaza el documento porque deja ver un DNI. Está en la ficha oficial.",
 "m": {
 "dep": 11041.64,
 "inv": null,
@@ -64949,7 +64915,7 @@
 {
 "f": "2018-07-12",
 "t": 1,
-"u": "https://www.cortesclm.es/web2/paginas/transparencia/2018/2018_Diputados.pdf#page=31",
+"u": "https://www.cortesclm.es/index.php/portal-de-transparencia",
 "oi": "local",
 "o": "Cortes de Castilla-La Mancha",
 "oc": "Castilla-La Mancha",
@@ -64963,11 +64929,6 @@
 "k": "salario",
 "d": "Indemnización y asistencias de las Cortes",
 "v": 23157.0
-},
-{
-"k": "otras",
-"d": "Locomoción de las Cortes",
-"v": 4257.5
 },
 {
 "k": "intereses",
@@ -65051,6 +65012,7 @@
 },
 "irpf": 11813.16
 },
+"nt": "No se enlaza el documento porque deja ver un DNI. Está en la ficha oficial.",
 "m": {
 "dep": 11099.0,
 "inv": null,
@@ -65064,7 +65026,7 @@
 {
 "f": "2019-06-10",
 "t": 2,
-"u": "https://www.cortesclm.es/web2/paginas/transparencia/2019/Esteban2019.pdf",
+"u": "https://www.cortesclm.es/index.php/portal-de-transparencia",
 "oi": "local",
 "o": "Cortes de Castilla-La Mancha",
 "oc": "Castilla-La Mancha",
@@ -65165,6 +65127,7 @@
 },
 "irpf": 11480.14
 },
+"nt": "No se enlaza el documento porque deja ver un DNI. Está en la ficha oficial.",
 "m": {
 "dep": 12537.84,
 "inv": null,
@@ -65173,6 +65136,12598 @@
 "viv": 2,
 "veh": 3,
 "irpf": 11480.14
+}
+}
+],
+"clm/tania-maria-andicoberry-esparcia": [
+{
+"f": "2023-07-10",
+"ft": "Al tomar posesión en 2023",
+"t": 0,
+"u": "https://www.cortesclm.es/web2/paginas/transparencia/2023/AndicoberryEsparcia_TP.pdf",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Ayuntamiento de Almansa",
+"v": 24591.96
+},
+{
+"k": "otras",
+"d": "Trabajo de abogada",
+"v": 8782.13
+},
+{
+"k": "intereses",
+"d": "Intereses",
+"v": 3.34
+}
+],
+"civ": "Casada",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Albacete",
+"l": "Almansa",
+"y": 2009,
+"pc": 50.0,
+"h": "compra",
+"q": "Piso de 95 m²"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Albacete",
+"l": "Almansa",
+"y": 2011,
+"pc": 50.0,
+"h": "compra"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Alicante",
+"l": "Santa Pola",
+"y": 2016,
+"pc": 50.0,
+"h": "compra",
+"q": "Apartamento de 80 m²"
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Plan y seguro de vida de la Mutualidad de la Abogacía",
+"v": 150000.0,
+"n": "seguro"
+}
+],
+"veh": [
+{
+"d": "Peugeot 407",
+"y": 2005,
+"v": 1300.0
+},
+{
+"d": "Peugeot 208",
+"y": 2016,
+"v": 3000.0
+},
+{
+"d": "Moto BMW",
+"y": 2019,
+"v": 2000.0
+}
+],
+"pre": [],
+"dep": {
+"d": "Saldo bancario",
+"v": 12700.0
+},
+"irpf": 2535.86
+},
+"m": {
+"dep": 12700.0,
+"inv": null,
+"deu": null,
+"inm": 3,
+"viv": 2,
+"veh": 3,
+"irpf": 2535.86
+}
+},
+{
+"f": "2024-07-25",
+"t": 1,
+"u": "https://www.cortesclm.es/web2/paginas/transparencia/2024/2024_AndicoberryEsparcia.pdf",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Cortes de Castilla-La Mancha",
+"v": 30765.83
+},
+{
+"k": "salario",
+"d": "Ayuntamiento de Almansa",
+"v": 10377.93
+},
+{
+"k": "salario",
+"d": "Indemnización de diputada",
+"v": 9283.6
+},
+{
+"k": "otras",
+"d": "Trabajo de abogada",
+"v": 1001.41
+},
+{
+"k": "intereses",
+"d": "Intereses",
+"v": 269.42
+}
+],
+"civ": "Casada",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Albacete",
+"l": "Almansa",
+"y": 2009,
+"pc": 50.0,
+"h": "compra",
+"q": "Piso de 95 m²"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Albacete",
+"l": "Almansa",
+"y": 2011,
+"pc": 50.0,
+"h": "compra"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Alicante",
+"l": "Santa Pola",
+"y": 2016,
+"pc": 50.0,
+"h": "compra",
+"q": "Apartamento de 80 m²"
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Plan y seguro de vida de la Mutualidad de la Abogacía",
+"v": 150000.0,
+"n": "seguro"
+}
+],
+"veh": [
+{
+"d": "Peugeot 407",
+"y": 2005,
+"v": 1300.0
+},
+{
+"d": "Peugeot 208",
+"y": 2016,
+"v": 3000.0
+},
+{
+"d": "Moto BMW",
+"y": 2019,
+"v": 2000.0
+},
+{
+"d": "Audi Q3",
+"y": 2024,
+"v": 40000.0
+}
+],
+"pre": [],
+"dep": {
+"d": "Saldo bancario",
+"v": 8800.0
+},
+"irpf": 6893.88
+},
+"m": {
+"dep": 8800.0,
+"inv": null,
+"deu": null,
+"inm": 3,
+"viv": 2,
+"veh": 4,
+"irpf": 6893.88
+}
+},
+{
+"f": "2025-07-10",
+"t": 1,
+"u": "https://www.cortesclm.es/web2/paginas/transparencia/2025/2025_AndicoberryEsparcia.pdf",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Cortes de Castilla-La Mancha",
+"v": 61832.0
+},
+{
+"k": "salario",
+"d": "Indemnización de diputada",
+"v": 18757.0
+},
+{
+"k": "intereses",
+"d": "Intereses",
+"v": 699.92
+}
+],
+"civ": "Casada",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Albacete",
+"l": "Almansa",
+"y": 2009,
+"pc": 50.0,
+"h": "compra",
+"q": "Piso de 95 m²"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Albacete",
+"l": "Almansa",
+"y": 2011,
+"pc": 50.0,
+"h": "compra"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Alicante",
+"l": "Santa Pola",
+"y": 2016,
+"pc": 50.0,
+"h": "compra",
+"q": "Apartamento de 80 m²"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Albacete",
+"l": "Albacete",
+"pc": 12.5,
+"h": "herencia",
+"q": "Piso de 100 m², la herencia aún no está repartida"
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Plan y seguro de vida de la Mutualidad de la Abogacía",
+"v": 150000.0,
+"n": "seguro"
+}
+],
+"veh": [
+{
+"d": "Peugeot 407",
+"y": 2005,
+"v": 1300.0
+},
+{
+"d": "Peugeot 208",
+"y": 2016,
+"v": 3000.0
+},
+{
+"d": "Moto BMW",
+"y": 2019,
+"v": 2000.0
+},
+{
+"d": "Audi Q3",
+"y": 2024,
+"v": 40000.0
+}
+],
+"pre": [],
+"dep": {
+"d": "Saldo bancario",
+"v": 28155.76
+},
+"irpf": 15343.46
+},
+"m": {
+"dep": 28155.76,
+"inv": null,
+"deu": null,
+"inm": 4,
+"viv": 3,
+"veh": 4,
+"irpf": 15343.46
+}
+}
+],
+"clm/maria-jose-gil-martinez": [
+{
+"f": "2023-07-19",
+"t": 0,
+"u": "https://www.cortesclm.es/web2/paginas/transparencia/2023/GilMartinez_TP.pdf",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Junta de Castilla-La Mancha",
+"v": 49285.84
+},
+{
+"k": "salario",
+"d": "Dietas del Ayuntamiento de Albacete",
+"v": 19650.0
+}
+],
+"civ": "Casada",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Albacete",
+"l": "Albacete",
+"y": 2003,
+"pc": 50.0,
+"h": "compra",
+"q": "91 m²"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Albacete",
+"l": "Albacete",
+"y": 2003,
+"pc": 50.0,
+"h": "compra"
+},
+{
+"t": {
+"trastero": 1
+},
+"p": "Albacete",
+"l": "Albacete",
+"y": 2003,
+"pc": 50.0,
+"h": "compra"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Alicante",
+"l": "Alicante",
+"y": 2018,
+"pc": 50.0,
+"h": "compra",
+"q": "60 m²"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Alicante",
+"l": "Alicante",
+"y": 2018,
+"pc": 50.0,
+"h": "compra"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Mercedes GLK (50 %)",
+"y": 2011
+},
+{
+"d": "Citroën C3 (50 %)",
+"y": 2014
+}
+],
+"pre": [],
+"dep": {
+"d": "Cuentas bancarias",
+"v": 61626.36
+},
+"irpf": 19952.72
+},
+"m": {
+"dep": 61626.36,
+"inv": null,
+"deu": null,
+"inm": 5,
+"viv": 2,
+"veh": 2,
+"irpf": 19952.72
+}
+},
+{
+"f": "2024-07-23",
+"ft": "Julio de 2024",
+"t": 1,
+"u": "https://www.cortesclm.es/web2/paginas/transparencia/2024/2024_GilMartinez.pdf",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Junta de Castilla-La Mancha",
+"v": 25856.11
+},
+{
+"k": "salario",
+"d": "Cortes de Castilla-La Mancha",
+"v": 22080.3
+},
+{
+"k": "salario",
+"d": "Indemnización de diputada",
+"v": 9283.6
+},
+{
+"k": "salario",
+"d": "Dietas del Ayuntamiento de Albacete",
+"v": 11100.0
+}
+],
+"civ": "Casada",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Albacete",
+"l": "Albacete",
+"y": 2003,
+"pc": 50.0,
+"h": "compra",
+"q": "91 m²"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Albacete",
+"l": "Albacete",
+"y": 2003,
+"pc": 50.0,
+"h": "compra"
+},
+{
+"t": {
+"trastero": 1
+},
+"p": "Albacete",
+"l": "Albacete",
+"y": 2003,
+"pc": 50.0,
+"h": "compra"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Alicante",
+"l": "Alicante",
+"y": 2018,
+"pc": 50.0,
+"h": "compra",
+"q": "60 m²"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Alicante",
+"l": "Alicante",
+"y": 2018,
+"pc": 50.0,
+"h": "compra"
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Plan de pensiones",
+"v": 1500.0
+}
+],
+"veh": [
+{
+"d": "Mercedes GLK (50 %)",
+"y": 2011
+},
+{
+"d": "Citroën C3 (50 %)",
+"y": 2014
+}
+],
+"pre": [],
+"dep": {
+"d": "Cuentas bancarias",
+"v": 40911.0
+},
+"irpf": 14174.88
+},
+"m": {
+"dep": 40911.0,
+"inv": 1500.0,
+"deu": null,
+"inm": 5,
+"viv": 2,
+"veh": 2,
+"irpf": 14174.88
+}
+},
+{
+"f": "2025-07-23",
+"t": 1,
+"u": "https://www.cortesclm.es/index.php/portal-de-transparencia",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Cortes de Castilla-La Mancha",
+"v": 44906.89
+},
+{
+"k": "salario",
+"d": "Indemnización de diputada",
+"v": 18757.0
+},
+{
+"k": "intereses",
+"d": "Intereses",
+"v": 117.28
+}
+],
+"civ": "Casada",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Albacete",
+"l": "Albacete",
+"y": 2003,
+"pc": 50.0,
+"h": "compra",
+"q": "91 m²"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Albacete",
+"l": "Albacete",
+"y": 2003,
+"pc": 50.0,
+"h": "compra"
+},
+{
+"t": {
+"trastero": 1
+},
+"p": "Albacete",
+"l": "Albacete",
+"y": 2003,
+"pc": 50.0,
+"h": "compra"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Alicante",
+"l": "Alicante",
+"y": 2018,
+"pc": 50.0,
+"h": "compra",
+"q": "60 m²"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Alicante",
+"l": "Alicante",
+"y": 2018,
+"pc": 50.0,
+"h": "compra"
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Plan de pensiones",
+"v": 3000.0
+}
+],
+"veh": [
+{
+"d": "Mercedes GLK (50 %)",
+"y": 2011
+},
+{
+"d": "Citroën C3 (50 %)",
+"y": 2014
+}
+],
+"pre": [],
+"dep": {
+"d": "Cuentas bancarias",
+"v": 47034.16
+},
+"irpf": 8996.98
+},
+"nt": "No se enlaza el documento porque deja ver un DNI. Está en la ficha oficial.",
+"m": {
+"dep": 47034.16,
+"inv": 3000.0,
+"deu": null,
+"inm": 5,
+"viv": 2,
+"veh": 2,
+"irpf": 8996.98
+}
+}
+],
+"clm/santiago-lucas-torres-lopez-casero": [
+{
+"f": "2023-08-03",
+"t": 0,
+"u": "https://www.cortesclm.es/index.php/portal-de-transparencia",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Mutua de accidentes Solimat",
+"v": 2880.0
+},
+{
+"k": "otras",
+"d": "Consultoría en Agromajanar Consulting",
+"v": 10040.0
+},
+{
+"k": "intereses",
+"d": "Intereses de CaixaBank",
+"v": 96.22
+},
+{
+"k": "otras",
+"d": "Alquileres",
+"v": 5280.0
+}
+],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Ciudad Real",
+"l": "Campo de Criptana",
+"y": 1989,
+"pc": 50.0,
+"h": "compra",
+"q": "Casa de 88 m²"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Ciudad Real",
+"l": "Campo de Criptana",
+"y": 2022,
+"pc": 50.0,
+"h": "compra",
+"q": "Casa de 177 m²"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Ciudad Real",
+"l": "Campo de Criptana",
+"y": 2006,
+"pc": 50.0,
+"h": "compra",
+"q": "Casa de 154 m²"
+},
+{
+"t": {
+"garaje": 2
+},
+"p": "Ciudad Real",
+"l": "Campo de Criptana",
+"y": 2006,
+"pc": 50.0,
+"h": "compra"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Ciudad Real",
+"l": "Campo de Criptana",
+"y": 2017,
+"pc": 100.0,
+"h": "compra"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Ciudad Real",
+"l": "Campo de Criptana",
+"y": 2021,
+"pc": 33.33,
+"h": "compra",
+"q": "Casa de 178 m²"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Ciudad Real",
+"l": "Campo de Criptana",
+"y": 1994,
+"pc": 100.0,
+"h": "compra",
+"q": "Piso de 130 m²"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Ciudad Real",
+"l": "Campo de Criptana",
+"y": 1997,
+"pc": 100.0,
+"h": "compra"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Ciudad Real",
+"l": "Alcázar de San Juan",
+"y": 2010,
+"pc": 50.0,
+"h": "compra",
+"q": "Casa de 63 m²"
+},
+{
+"t": {
+"vivienda": 3
+},
+"p": "Toledo",
+"l": "Miguel Esteban",
+"y": 1998,
+"pc": 50.0,
+"h": "compra",
+"q": "Tres casas"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Madrid",
+"l": "Madrid",
+"y": 1995,
+"pc": 100.0,
+"h": "herencia",
+"q": "Piso de 136 m²"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Ciudad Real",
+"l": "Arenales de San Gregorio",
+"y": 2010,
+"pc": 50.0,
+"h": "compra",
+"q": "Casa de 624 m²"
+}
+],
+"val": [
+{
+"d": "Agromajanar Consulting, S.L.",
+"v": 101500.0
+},
+{
+"d": "Agroencina, S.L.",
+"v": 60101.2
+},
+{
+"d": "Hermanos de la Guía Leal, S.L.",
+"v": 219400.0
+},
+{
+"d": "Reinavisión, S.L.",
+"v": 95000.0
+}
+],
+"otros": [
+{
+"d": "Fondo de pensiones",
+"v": 11256.93
+},
+{
+"d": "Seguros de VidaCaixa",
+"v": 15606.25
+}
+],
+"veh": [
+{
+"d": "Moto Vespa Iris 200",
+"y": 1992
+},
+{
+"d": "Citroën Dyane 6",
+"y": 1972
+},
+{
+"d": "Moto Derbi Senda",
+"y": 2008
+},
+{
+"d": "Semirremolque",
+"y": 2000
+},
+{
+"d": "Tractor David Brown",
+"y": 1981
+}
+],
+"pre": [],
+"dep": {
+"d": "Cuenta en CaixaBank",
+"v": 31480.0
+},
+"irpf": 0.0
+},
+"nt": "No se enlaza el documento porque deja ver datos personales suyos. Está en la ficha oficial.",
+"m": {
+"dep": 31480.0,
+"inv": 502864.38,
+"deu": null,
+"inm": 15,
+"viv": 11,
+"veh": 5,
+"irpf": 0.0
+}
+},
+{
+"f": "2024-07-04",
+"t": 1,
+"u": "https://www.cortesclm.es/index.php/portal-de-transparencia",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Cortes de Castilla-La Mancha",
+"v": 30765.83
+},
+{
+"k": "salario",
+"d": "Indemnización de diputado",
+"v": 9283.6
+},
+{
+"k": "salario",
+"d": "Mutua de accidentes Solimat",
+"v": 1560.0
+},
+{
+"k": "otras",
+"d": "Servicios de consultoría",
+"v": 9420.0
+},
+{
+"k": "otras",
+"d": "Alquileres",
+"v": 3000.0
+}
+],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Ciudad Real",
+"l": "Campo de Criptana",
+"y": 1989,
+"pc": 50.0,
+"h": "compra",
+"q": "Casa de 88 m²"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Ciudad Real",
+"l": "Campo de Criptana",
+"y": 2022,
+"pc": 50.0,
+"h": "compra",
+"q": "Casa de 177 m²"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Ciudad Real",
+"l": "Campo de Criptana",
+"y": 2006,
+"pc": 50.0,
+"h": "compra",
+"q": "Casa de 154 m²"
+},
+{
+"t": {
+"garaje": 2
+},
+"p": "Ciudad Real",
+"l": "Campo de Criptana",
+"y": 2006,
+"pc": 50.0,
+"h": "compra"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Ciudad Real",
+"l": "Campo de Criptana",
+"y": 2017,
+"pc": 100.0,
+"h": "compra"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Ciudad Real",
+"l": "Campo de Criptana",
+"y": 2021,
+"pc": 33.33,
+"h": "compra",
+"q": "Casa de 178 m²"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Ciudad Real",
+"l": "Campo de Criptana",
+"y": 1994,
+"pc": 100.0,
+"h": "compra",
+"q": "Piso de 130 m²"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Ciudad Real",
+"l": "Campo de Criptana",
+"y": 1997,
+"pc": 100.0,
+"h": "compra"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Ciudad Real",
+"l": "Alcázar de San Juan",
+"y": 2010,
+"pc": 50.0,
+"h": "compra",
+"q": "Casa de 63 m²"
+},
+{
+"t": {
+"vivienda": 3
+},
+"p": "Toledo",
+"l": "Miguel Esteban",
+"y": 1998,
+"pc": 50.0,
+"h": "compra",
+"q": "Tres casas"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Madrid",
+"l": "Madrid",
+"y": 1995,
+"pc": 100.0,
+"h": "herencia",
+"q": "Piso de 136 m²"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Ciudad Real",
+"l": "Arenales de San Gregorio",
+"y": 2010,
+"pc": 50.0,
+"h": "compra",
+"q": "Casa de 624 m²"
+}
+],
+"val": [
+{
+"d": "Agromajanar Consulting, S.L.",
+"v": 101500.0
+},
+{
+"d": "Agroencina, S.L.",
+"v": 60101.2
+},
+{
+"d": "Hermanos de la Guía Leal, S.L.",
+"v": 219400.0
+},
+{
+"d": "Reinavisión, S.L.",
+"v": 95000.0
+}
+],
+"otros": [
+{
+"d": "Fondo de pensiones",
+"v": 11256.93
+},
+{
+"d": "Seguros de VidaCaixa",
+"v": 15606.25
+}
+],
+"veh": [
+{
+"d": "Moto Vespa Iris 200",
+"y": 1992
+},
+{
+"d": "Citroën Dyane 6",
+"y": 1972
+},
+{
+"d": "Moto Derbi Senda",
+"y": 2008
+},
+{
+"d": "Semirremolque",
+"y": 2000
+},
+{
+"d": "Tractor David Brown",
+"y": 1981
+}
+],
+"pre": [],
+"dep": {
+"d": "Cuenta en CaixaBank",
+"v": 34550.0
+},
+"irpf": 5363.66
+},
+"nt": "No se enlaza el documento porque deja ver las direcciones de sus casas. Está en la ficha oficial.",
+"m": {
+"dep": 34550.0,
+"inv": 502864.38,
+"deu": null,
+"inm": 15,
+"viv": 11,
+"veh": 5,
+"irpf": 5363.66
+}
+},
+{
+"f": "2025-07-10",
+"ft": "Julio de 2025",
+"t": 1,
+"u": "https://www.cortesclm.es/index.php/portal-de-transparencia",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Cortes de Castilla-La Mancha",
+"v": 61832.0
+},
+{
+"k": "salario",
+"d": "Indemnización de diputado",
+"v": 18757.0
+},
+{
+"k": "otras",
+"d": "Alquileres",
+"v": 3000.0
+}
+],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Ciudad Real",
+"l": "Campo de Criptana",
+"y": 1989,
+"pc": 50.0,
+"h": "compra",
+"q": "Casa de 88 m²"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Ciudad Real",
+"l": "Campo de Criptana",
+"y": 2022,
+"pc": 50.0,
+"h": "compra",
+"q": "Casa de 177 m²"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Ciudad Real",
+"l": "Campo de Criptana",
+"y": 2006,
+"pc": 50.0,
+"h": "compra",
+"q": "Casa de 154 m²"
+},
+{
+"t": {
+"garaje": 2
+},
+"p": "Ciudad Real",
+"l": "Campo de Criptana",
+"y": 2006,
+"pc": 50.0,
+"h": "compra"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Ciudad Real",
+"l": "Campo de Criptana",
+"y": 2017,
+"pc": 100.0,
+"h": "compra"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Ciudad Real",
+"l": "Campo de Criptana",
+"y": 2021,
+"pc": 33.33,
+"h": "compra",
+"q": "Casa de 178 m²"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Ciudad Real",
+"l": "Campo de Criptana",
+"y": 1994,
+"pc": 100.0,
+"h": "compra",
+"q": "Piso de 130 m²"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Ciudad Real",
+"l": "Campo de Criptana",
+"y": 1997,
+"pc": 100.0,
+"h": "compra"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Ciudad Real",
+"l": "Alcázar de San Juan",
+"y": 2010,
+"pc": 50.0,
+"h": "compra",
+"q": "Casa de 63 m²"
+},
+{
+"t": {
+"vivienda": 3
+},
+"p": "Toledo",
+"l": "Miguel Esteban",
+"y": 1998,
+"pc": 50.0,
+"h": "compra",
+"q": "Tres casas"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Madrid",
+"l": "Madrid",
+"y": 1995,
+"pc": 100.0,
+"h": "herencia",
+"q": "Piso de 136 m²"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Ciudad Real",
+"l": "Arenales de San Gregorio",
+"y": 2010,
+"pc": 50.0,
+"h": "compra",
+"q": "Casa de 624 m²"
+}
+],
+"val": [
+{
+"d": "Agromajanar Consulting, S.L.",
+"v": 101500.0
+},
+{
+"d": "Agroencina, S.L.",
+"v": 60101.2
+},
+{
+"d": "Hermanos de la Guía Leal, S.L.",
+"v": 219400.0
+},
+{
+"d": "Reinavisión, S.L.",
+"v": 95000.0
+}
+],
+"otros": [
+{
+"d": "Fondo de pensiones",
+"v": 11256.93
+},
+{
+"d": "Seguros de VidaCaixa",
+"v": 17235.11
+}
+],
+"veh": [
+{
+"d": "Moto Vespa Iris 200",
+"y": 1992
+},
+{
+"d": "Citroën Dyane 6",
+"y": 1972
+},
+{
+"d": "Moto Derbi Senda",
+"y": 2008
+},
+{
+"d": "Semirremolque",
+"y": 2000
+},
+{
+"d": "Tractor David Brown",
+"y": 1981
+}
+],
+"pre": [],
+"dep": {
+"d": "Cuenta en CaixaBank",
+"v": 41550.0
+},
+"irpf": 16799.5
+},
+"nt": "No se enlaza el documento porque deja ver las direcciones de sus casas. Está en la ficha oficial.",
+"m": {
+"dep": 41550.0,
+"inv": 504493.24,
+"deu": null,
+"inm": 15,
+"viv": 11,
+"veh": 5,
+"irpf": 16799.5
+}
+}
+],
+"clm/jose-antonio-martin-buro-manas": [
+{
+"f": "2023-07-10",
+"ft": "Al tomar posesión en 2023",
+"t": 0,
+"u": "https://www.cortesclm.es/web2/paginas/transparencia/2023/MartinBuro_TP.pdf",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Junta de Castilla-La Mancha",
+"v": 45444.71
+},
+{
+"k": "dividendos",
+"d": "Dividendos",
+"v": 97.66
+}
+],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Cuenca",
+"l": "Cuenca",
+"y": 2007,
+"pc": 50.0,
+"q": "Vivienda de 108 m²"
+},
+{
+"t": {
+"garaje": 2
+},
+"p": "Cuenca",
+"l": "Cuenca",
+"y": 2007,
+"pc": 50.0
+},
+{
+"t": {
+"trastero": 1
+},
+"p": "Cuenca",
+"l": "Cuenca",
+"y": 2007,
+"pc": 50.0
+}
+],
+"val": [
+{
+"d": "Fondos de inversión de Unicaja",
+"v": 46979.6
+}
+],
+"otros": [
+{
+"d": "Plan de pensiones",
+"v": 11161.04
+}
+],
+"veh": [
+{
+"d": "Peugeot 308",
+"y": 2010
+}
+],
+"pre": [],
+"dep": {
+"d": "Cuenta en Santander",
+"v": 10950.74
+},
+"irpf": 7468.6
+},
+"m": {
+"dep": 10950.74,
+"inv": 58140.64,
+"deu": null,
+"inm": 4,
+"viv": 1,
+"veh": 1,
+"irpf": 7468.6
+}
+},
+{
+"f": "2024-08-26",
+"t": 1,
+"u": "https://www.cortesclm.es/web2/paginas/transparencia/2024/2024_Martin-BuroMa%25C3%25B1as.pdf",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Junta de Castilla-La Mancha",
+"v": 24062.8
+},
+{
+"k": "salario",
+"d": "Cortes de Castilla-La Mancha",
+"v": 21992.1
+},
+{
+"k": "salario",
+"d": "Indemnización de diputado",
+"v": 9283.6
+},
+{
+"k": "otras",
+"d": "Actividades profesionales",
+"v": 124.56
+}
+],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Cuenca",
+"l": "Cuenca",
+"y": 2007,
+"pc": 50.0,
+"q": "Vivienda de 108 m²"
+},
+{
+"t": {
+"garaje": 2
+},
+"p": "Cuenca",
+"l": "Cuenca",
+"y": 2007,
+"pc": 50.0
+},
+{
+"t": {
+"trastero": 1
+},
+"p": "Cuenca",
+"l": "Cuenca",
+"y": 2007,
+"pc": 50.0
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Cuenca",
+"y": 2024,
+"pc": 50.0,
+"q": "Vivienda de 230 m²"
+}
+],
+"val": [
+{
+"d": "Acciones de Banco Santander",
+"v": 2930.0
+},
+{
+"d": "Fondos de inversión de Unicaja",
+"v": 46979.6
+}
+],
+"otros": [
+{
+"d": "Plan de pensiones",
+"v": 11161.04
+}
+],
+"veh": [
+{
+"d": "Peugeot 308",
+"y": 2010
+}
+],
+"pre": [
+{
+"d": "Hipoteca de la vivienda familiar",
+"p": 127500.0
+}
+],
+"dep": {
+"d": "Cuentas bancarias",
+"v": 12000.0
+},
+"irpf": 7571.42
+},
+"m": {
+"dep": 12000.0,
+"inv": 61070.64,
+"deu": 127500.0,
+"inm": 5,
+"viv": 2,
+"veh": 1,
+"irpf": 7571.42
+}
+},
+{
+"f": "2025-07-01",
+"t": 1,
+"u": "https://www.cortesclm.es/index.php/portal-de-transparencia",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Cortes de Castilla-La Mancha",
+"v": 44729.76
+},
+{
+"k": "salario",
+"d": "Indemnización de diputado",
+"v": 18757.0
+},
+{
+"k": "dividendos",
+"d": "Acciones",
+"v": 173.45
+},
+{
+"k": "intereses",
+"d": "Fondos",
+"v": 456.06
+}
+],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Cuenca",
+"l": "Cuenca",
+"y": 2007,
+"pc": 50.0,
+"q": "Vivienda de 108 m²"
+},
+{
+"t": {
+"garaje": 2
+},
+"p": "Cuenca",
+"l": "Cuenca",
+"y": 2007,
+"pc": 50.0
+},
+{
+"t": {
+"trastero": 1
+},
+"p": "Cuenca",
+"l": "Cuenca",
+"y": 2007,
+"pc": 50.0
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Cuenca",
+"y": 2024,
+"pc": 50.0,
+"q": "Vivienda de 230 m²"
+}
+],
+"val": [
+{
+"d": "Acciones de Banco Santander",
+"v": 2930.0
+},
+{
+"d": "Fondos de inversión de Unicaja",
+"v": 46979.6
+}
+],
+"otros": [
+{
+"d": "Plan de pensiones",
+"v": 11161.04
+}
+],
+"veh": [
+{
+"d": "Peugeot 308",
+"y": 2010
+}
+],
+"pre": [
+{
+"d": "Hipoteca de la vivienda familiar",
+"p": 119000.0
+}
+],
+"dep": {
+"d": "Cuentas bancarias",
+"v": 15000.0
+},
+"irpf": 7850.28
+},
+"nt": "No se enlaza el documento porque deja ver un DNI. Está en la ficha oficial.",
+"m": {
+"dep": 15000.0,
+"inv": 61070.64,
+"deu": 119000.0,
+"inm": 5,
+"viv": 2,
+"veh": 1,
+"irpf": 7850.28
+}
+}
+],
+"clm/ignacio-manuel-redondo-alba": [
+{
+"f": "2023-07-19",
+"t": 0,
+"u": "https://www.cortesclm.es/web2/paginas/transparencia/2023/RedondoAlba_TP.pdf",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "otras",
+"d": "Trabajo como autónomo",
+"v": 71698.25
+}
+],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Guadalajara",
+"l": "Cabanillas del Campo",
+"y": 2006,
+"pc": 50.0,
+"q": "Vivienda de 265 m²"
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Plan de pensiones",
+"v": 52438.24
+}
+],
+"veh": [
+{
+"d": "Moto BMW R 1200 RT",
+"y": 2008
+},
+{
+"d": "Mitsubishi Montero",
+"y": 2002
+},
+{
+"d": "Skoda Octavia",
+"y": 2023
+}
+],
+"pre": [
+{
+"d": "Cuenta de crédito",
+"p": 8000.0
+},
+{
+"d": "Avales",
+"p": 14586.3
+}
+],
+"dep": {
+"d": "Cuentas a la vista",
+"v": 8156.97
+},
+"irpf": 4434.34
+},
+"m": {
+"dep": 8156.97,
+"inv": 52438.24,
+"deu": 22586.3,
+"inm": 1,
+"viv": 1,
+"veh": 3,
+"irpf": 4434.34
+}
+},
+{
+"f": "2024-07-10",
+"ft": "Julio de 2024",
+"t": 1,
+"u": "https://www.cortesclm.es/web2/paginas/transparencia/2024/2024_RedondoAlba.pdf",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Cortes de Castilla-La Mancha",
+"v": 20244.71
+},
+{
+"k": "salario",
+"d": "Indemnización de diputado",
+"v": 9283.6
+},
+{
+"k": "otras",
+"d": "Trabajo como autónomo",
+"v": 50482.74
+}
+],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Guadalajara",
+"l": "Cabanillas del Campo",
+"y": 2006,
+"pc": 50.0,
+"q": "Vivienda de 265 m²"
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Plan de pensiones",
+"v": 56847.57
+}
+],
+"veh": [
+{
+"d": "Moto BMW R 1200 RT",
+"y": 2008
+},
+{
+"d": "Mitsubishi Montero",
+"y": 2002
+},
+{
+"d": "Skoda Octavia",
+"y": 2023
+},
+{
+"d": "Mini",
+"y": 2019
+}
+],
+"pre": [
+{
+"d": "Préstamo hipotecario",
+"p": 165309.34
+},
+{
+"d": "Préstamo personal",
+"p": 16800.0
+}
+],
+"dep": {
+"d": "Cuentas a la vista",
+"v": 15054.44
+},
+"irpf": 12174.3
+},
+"m": {
+"dep": 15054.44,
+"inv": 56847.57,
+"deu": 182109.34,
+"inm": 1,
+"viv": 1,
+"veh": 4,
+"irpf": 12174.3
+}
+},
+{
+"f": "2025-07-10",
+"ft": "Julio de 2025",
+"t": 1,
+"u": "https://www.cortesclm.es/web2/paginas/transparencia/2025/2025_RedondoAlba.pdf",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Cortes de Castilla-La Mancha",
+"v": 41218.78
+},
+{
+"k": "salario",
+"d": "Indemnización de diputado",
+"v": 18757.0
+}
+],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Guadalajara",
+"l": "Cabanillas del Campo",
+"y": 2006,
+"pc": 50.0,
+"q": "Vivienda de 265 m²"
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Plan de pensiones",
+"v": 58838.95
+}
+],
+"veh": [
+{
+"d": "Moto BMW R 1200 RT",
+"y": 2008
+},
+{
+"d": "Mitsubishi Montero",
+"y": 2002
+},
+{
+"d": "Skoda Octavia",
+"y": 2023
+},
+{
+"d": "Mini",
+"y": 2019
+}
+],
+"pre": [
+{
+"d": "Préstamo hipotecario",
+"p": 151768.94
+},
+{
+"d": "Préstamo personal",
+"p": 21736.92
+}
+],
+"dep": {
+"d": "Cuentas a la vista",
+"v": 8392.76
+},
+"irpf": 7008.5
+},
+"m": {
+"dep": 8392.76,
+"inv": 58838.95,
+"deu": 173505.86,
+"inm": 1,
+"viv": 1,
+"veh": 4,
+"irpf": 7008.5
+}
+}
+],
+"clm/santiago-serrano-godoy": [
+{
+"f": "2023-07-18",
+"t": 0,
+"u": "https://www.cortesclm.es/web2/paginas/transparencia/2023/SerranoGodoy_TP.pdf",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Ayuntamiento de Talavera de la Reina",
+"v": 24792.46
+},
+{
+"k": "intereses",
+"d": "Intereses de ING",
+"v": 1.01
+}
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Volkswagen Golf",
+"y": 2013
+}
+],
+"pre": [
+{
+"d": "Préstamo de ING",
+"p": 1000.0
+}
+],
+"dep": {
+"d": "Cuentas en ING",
+"v": 2604.39
+},
+"irpf": 3068.14
+},
+"m": {
+"dep": 2604.39,
+"inv": null,
+"deu": 1000.0,
+"inm": 0,
+"viv": 0,
+"veh": 1,
+"irpf": 3068.14
+}
+},
+{
+"f": "2024-07-30",
+"t": 1,
+"u": "https://www.cortesclm.es/web2/paginas/transparencia/2024/2024_SerranoGodoy.pdf",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Cortes de Castilla-La Mancha",
+"v": 20631.87
+},
+{
+"k": "salario",
+"d": "Indemnización de diputado",
+"v": 9283.6
+},
+{
+"k": "salario",
+"d": "Ayuntamiento de Talavera de la Reina",
+"v": 10944.12
+},
+{
+"k": "salario",
+"d": "Instituto Nacional de Administración Pública y Ministerio de Hacienda",
+"v": 5716.22
+},
+{
+"k": "intereses",
+"d": "Intereses de ING",
+"v": 2.03
+}
+],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Toledo",
+"l": "Talavera de la Reina",
+"y": 2024,
+"pc": 25.0,
+"h": "herencia",
+"q": "Finca urbana de 131 m²"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Toledo",
+"l": "Talavera de la Reina",
+"y": 2024,
+"pc": 50.0,
+"h": "herencia",
+"q": "Finca urbana de 101 m²"
+},
+{
+"t": {
+"otro": 1
+},
+"p": "Madrid",
+"l": "Madrid",
+"y": 2024,
+"pc": 4.16,
+"h": "herencia",
+"q": "Finca urbana de 25,5 m²"
+},
+{
+"t": {
+"terreno": 1
+},
+"p": "Toledo",
+"l": "Talavera de la Reina",
+"y": 2024,
+"pc": 16.66,
+"h": "herencia",
+"q": "Finca urbana de 1.001 m²"
+},
+{
+"t": {
+"terreno": 1
+},
+"p": "Toledo",
+"l": "Talavera de la Reina",
+"y": 2024,
+"pc": 16.66,
+"h": "herencia",
+"q": "Finca rústica de 1,58 hectáreas",
+"s": "r"
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Seguro de vida",
+"v": 146.36
+}
+],
+"veh": [
+{
+"d": "Volkswagen Golf",
+"y": 2013
+},
+{
+"d": "Fiat Brava",
+"y": 2024
+}
+],
+"pre": [
+{
+"d": "Préstamo de Santander",
+"p": 2111.39
+}
+],
+"dep": {
+"d": "Cuentas en ING, CaixaBank y Sabadell",
+"v": 56446.58
+},
+"irpf": 6642.0
+},
+"m": {
+"dep": 56446.58,
+"inv": 146.36,
+"deu": 2111.39,
+"inm": 5,
+"viv": 2,
+"veh": 2,
+"irpf": 6642.0
+}
+},
+{
+"f": "2025-07-23",
+"t": 1,
+"u": "https://www.cortesclm.es/web2/paginas/transparencia/2025/2025_SerranoGodoy.pdf",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Cortes de Castilla-La Mancha",
+"v": 41936.27
+},
+{
+"k": "salario",
+"d": "Indemnización de diputado",
+"v": 18757.0
+},
+{
+"k": "salario",
+"d": "Ayuntamiento de Talavera de la Reina",
+"v": 53.1
+},
+{
+"k": "intereses",
+"d": "Intereses de ING",
+"v": 354.41
+}
+],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Toledo",
+"l": "Talavera de la Reina",
+"y": 2024,
+"pc": 25.0,
+"h": "herencia",
+"q": "Finca urbana de 131 m²"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Toledo",
+"l": "Talavera de la Reina",
+"y": 2024,
+"pc": 33.34,
+"h": "herencia",
+"q": "Finca urbana de 101 m²"
+},
+{
+"t": {
+"terreno": 1
+},
+"p": "Toledo",
+"l": "Talavera de la Reina",
+"y": 2025,
+"pc": 100.0,
+"h": "compra",
+"q": "Finca urbana de 1.001 m²"
+},
+{
+"t": {
+"terreno": 1
+},
+"p": "Toledo",
+"l": "Talavera de la Reina",
+"y": 2024,
+"pc": 16.66,
+"h": "herencia",
+"q": "Finca rústica de 1,58 hectáreas",
+"s": "r"
+}
+],
+"val": [
+{
+"d": "Depósito en BiG, la mitad de dos donaciones",
+"v": 40000.0
+}
+],
+"otros": [
+{
+"d": "Guitarra Paul Reed Smith",
+"v": 6098.8
+}
+],
+"veh": [
+{
+"d": "Volkswagen Golf",
+"y": 2013
+}
+],
+"pre": [],
+"dep": {
+"d": "Cuentas en ING y Sabadell",
+"v": 45007.48
+},
+"irpf": 8879.48
+},
+"nt": "Apunta también un depósito de 70.000 € en ING que ya había vencido en abril de 2025. Aquí no cuenta.",
+"m": {
+"dep": 45007.48,
+"inv": 46098.8,
+"deu": null,
+"inm": 4,
+"viv": 2,
+"veh": 1,
+"irpf": 8879.48
+}
+}
+],
+"clm/francisco-jose-cobo-navarro": [
+{
+"f": "2023-07-20",
+"t": 0,
+"u": "https://www.cortesclm.es/index.php/portal-de-transparencia",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Alcantud Roldán, S.L.",
+"v": 755.77
+},
+{
+"k": "otras",
+"d": "Trabajo de arquitecto e ingeniero",
+"v": 12924.52
+}
+],
+"civ": "Casado",
+"reg": "Separación de bienes",
+"s": {
+"inm": [],
+"val": [
+{
+"d": "Toda la empresa Cobo Estudio Ingarq",
+"v": 209266.57
+}
+],
+"otros": [
+{
+"d": "Plan de pensiones",
+"v": 4702.0
+},
+{
+"d": "Acción de un club social",
+"v": 10000.0
+}
+],
+"veh": [
+{
+"d": "Moto Harley-Davidson",
+"y": 2006
+},
+{
+"d": "Mercedes C 220",
+"y": 2008
+}
+],
+"pre": [],
+"dep": {
+"d": "Dinero en cuentas",
+"v": 7525.0
+},
+"irpf": 0.0
+},
+"nt": "No se enlaza el documento porque deja ver matrículas y datos de un inmueble de su familia. Está en la ficha oficial.",
+"m": {
+"dep": 7525.0,
+"inv": 223968.57,
+"deu": null,
+"inm": 0,
+"viv": 0,
+"veh": 2,
+"irpf": 0.0
+}
+},
+{
+"f": "2024-07-22",
+"t": 1,
+"u": "https://www.cortesclm.es/index.php/portal-de-transparencia",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Cortes de Castilla-La Mancha",
+"v": 18459.48
+},
+{
+"k": "salario",
+"d": "Indemnización de diputado",
+"v": 9283.6
+}
+],
+"civ": "Casado",
+"reg": "Separación de bienes",
+"s": {
+"inm": [],
+"val": [
+{
+"d": "Toda la empresa Cobo Estudio Ingarq",
+"v": 220313.19
+}
+],
+"otros": [
+{
+"d": "Plan de pensiones",
+"v": 4850.0
+},
+{
+"d": "Acción de un club social",
+"v": 10000.0
+}
+],
+"veh": [
+{
+"d": "Moto Harley-Davidson",
+"y": 2006
+},
+{
+"d": "Mercedes C 220",
+"y": 2008
+}
+],
+"pre": [],
+"dep": {
+"d": "Dinero en cuentas",
+"v": 7939.43
+},
+"irpf": 0.0
+},
+"nt": "No se enlaza el documento porque deja ver matrículas y datos de un inmueble de su familia. Está en la ficha oficial.",
+"m": {
+"dep": 7939.43,
+"inv": 235163.19,
+"deu": null,
+"inm": 0,
+"viv": 0,
+"veh": 2,
+"irpf": 0.0
+}
+},
+{
+"f": "2025-07-14",
+"t": 1,
+"u": "https://www.cortesclm.es/index.php/portal-de-transparencia",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Cortes de Castilla-La Mancha",
+"v": 37099.2
+},
+{
+"k": "salario",
+"d": "Indemnización de diputado",
+"v": 18757.0
+}
+],
+"civ": "Casado",
+"reg": "Separación de bienes",
+"s": {
+"inm": [],
+"val": [
+{
+"d": "Toda la empresa Cobo Estudio Ingarq",
+"v": 191455.19
+}
+],
+"otros": [
+{
+"d": "Plan de pensiones",
+"v": 4702.0
+},
+{
+"d": "Acción de un club social",
+"v": 10000.0
+}
+],
+"veh": [
+{
+"d": "Moto Harley-Davidson",
+"y": 2006
+},
+{
+"d": "Mercedes C 220",
+"y": 2008
+}
+],
+"pre": [
+{
+"d": "Préstamo hipotecario",
+"p": 30000.0
+}
+],
+"dep": {
+"d": "Dinero en cuentas",
+"v": 33770.39
+},
+"irpf": 6574.24
+},
+"nt": "No se enlaza el documento porque deja ver su DNI y matrículas. Está en la ficha oficial.",
+"m": {
+"dep": 33770.39,
+"inv": 206157.19,
+"deu": 30000.0,
+"inm": 0,
+"viv": 0,
+"veh": 2,
+"irpf": 6574.24
+}
+}
+],
+"clm/luis-juan-blazquez-garcia-valenzuela": [
+{
+"f": "2023-07-19",
+"t": 0,
+"u": "https://www.cortesclm.es/web2/paginas/transparencia/2023/BlazquezGarcia_TP.pdf",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Ayuntamiento de Ciudad Real",
+"v": 20296.5
+},
+{
+"k": "otras",
+"d": "Trabajo en Blázquez Abogados",
+"v": 23201.25
+},
+{
+"k": "otras",
+"d": "Alquileres",
+"v": 13538.07
+}
+],
+"civ": "Casado",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Ciudad Real",
+"l": "Ciudad Real",
+"y": 2018,
+"pc": 50.0,
+"h": "compra",
+"q": "Inmueble urbano de 440 m²"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Ciudad Real",
+"l": "Ciudad Real",
+"y": 2002,
+"pc": 33.33,
+"h": "compra",
+"q": "Inmueble urbano de 193 m²"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Ciudad Real",
+"l": "Ciudad Real",
+"y": 2002,
+"pc": 100.0,
+"h": "compra",
+"q": "Inmueble urbano de 28 m²"
+},
+{
+"t": {
+"terreno": 1
+},
+"p": "Granada",
+"l": "Baza",
+"y": 1997,
+"pc": 6.66,
+"h": "herencia",
+"q": "Terreno urbano de 8.535 m²"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Granada",
+"l": "Ogíjares",
+"y": 2007,
+"pc": 98.0,
+"h": "compra",
+"q": "Vivienda de 92 m²"
+},
+{
+"t": {
+"terreno": 2
+},
+"p": "Granada",
+"l": "Baza",
+"y": 1998,
+"pc": 6.66,
+"h": "herencia",
+"s": "r"
+},
+{
+"t": {
+"terreno": 4
+},
+"p": "Granada",
+"l": "Cúllar",
+"y": 1998,
+"pc": 6.66,
+"h": "herencia",
+"s": "r"
+},
+{
+"t": {
+"terreno": 1
+},
+"p": "Granada",
+"l": "Pulianas",
+"y": 1998,
+"pc": 3.33,
+"h": "herencia",
+"q": "Terreno urbano de 12.019 m²"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Málaga",
+"l": "Marbella",
+"y": 1997,
+"pc": 33.33,
+"h": "herencia",
+"q": "Inmueble urbano de 101 m²"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Málaga",
+"l": "Marbella",
+"y": 1997,
+"pc": 33.33,
+"h": "herencia",
+"q": "Inmueble urbano de 39 m²"
+}
+],
+"val": [
+{
+"d": "Cartera de acciones",
+"v": 7161.36
+}
+],
+"otros": [
+{
+"d": "Mutualidad de la Abogacía",
+"v": 24304.61
+}
+],
+"veh": [
+{
+"d": "Suzuki Vitara",
+"y": 1993
+},
+{
+"d": "Rover 114 GTI",
+"y": 1995
+},
+{
+"d": "Moto Rieju Tango",
+"y": 2020
+}
+],
+"pre": [
+{
+"d": "Hipoteca de Unicaja",
+"p": 235743.22
+},
+{
+"d": "Préstamo personal de Unicaja",
+"p": 13212.45
+},
+{
+"d": "Hipoteca de CaixaBank",
+"p": 50731.6
+}
+],
+"dep": null,
+"irpf": 8939.5
+},
+"m": {
+"dep": null,
+"inv": 31465.97,
+"deu": 299687.27,
+"inm": 14,
+"viv": 4,
+"veh": 3,
+"irpf": 8939.5
+}
+},
+{
+"f": "2024-07-24",
+"ft": "Julio de 2024",
+"t": 1,
+"u": "https://www.cortesclm.es/web2/paginas/transparencia/2024/2024_BlazquezGarcia-Valenzuela.pdf",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Cortes de Castilla-La Mancha",
+"v": 18459.48
+},
+{
+"k": "salario",
+"d": "Indemnización de diputado",
+"v": 9283.6
+},
+{
+"k": "salario",
+"d": "Ayuntamiento de Ciudad Real",
+"v": 9639.69
+},
+{
+"k": "otras",
+"d": "Trabajo en Blázquez Abogados",
+"v": 6618.0
+},
+{
+"k": "intereses",
+"d": "Intereses de Pibank",
+"v": 116.69
+},
+{
+"k": "otras",
+"d": "Alquileres",
+"v": 10781.22
+}
+],
+"civ": "Casado",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Ciudad Real",
+"l": "Ciudad Real",
+"y": 2018,
+"pc": 50.0,
+"h": "compra",
+"q": "Inmueble urbano de 440 m²"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Ciudad Real",
+"l": "Ciudad Real",
+"y": 2002,
+"pc": 33.33,
+"h": "compra",
+"q": "Inmueble urbano de 193 m²"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Ciudad Real",
+"l": "Ciudad Real",
+"y": 2002,
+"pc": 100.0,
+"h": "compra",
+"q": "Inmueble urbano de 28 m²"
+},
+{
+"t": {
+"terreno": 1
+},
+"p": "Granada",
+"l": "Baza",
+"y": 1997,
+"pc": 6.66,
+"h": "herencia",
+"q": "Terreno urbano de 8.535 m²"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Granada",
+"l": "Ogíjares",
+"y": 2007,
+"pc": 98.0,
+"h": "compra",
+"q": "Vivienda de 92 m²"
+},
+{
+"t": {
+"terreno": 2
+},
+"p": "Granada",
+"l": "Baza",
+"y": 1998,
+"pc": 6.66,
+"h": "herencia",
+"s": "r"
+},
+{
+"t": {
+"terreno": 4
+},
+"p": "Granada",
+"l": "Cúllar",
+"y": 1998,
+"pc": 6.66,
+"h": "herencia",
+"s": "r"
+},
+{
+"t": {
+"terreno": 1
+},
+"p": "Granada",
+"l": "Pulianas",
+"y": 1998,
+"pc": 3.33,
+"h": "herencia",
+"q": "Terreno de 12.019 m²"
+}
+],
+"val": [
+{
+"d": "Cartera de acciones",
+"v": 9553.0
+}
+],
+"otros": [
+{
+"d": "Mutualidad de la Abogacía",
+"v": 24772.5
+}
+],
+"veh": [
+{
+"d": "Suzuki Vitara",
+"y": 1993
+},
+{
+"d": "Rover 114 GTI",
+"y": 1995
+},
+{
+"d": "Moto Rieju Tango",
+"y": 2020
+}
+],
+"pre": [
+{
+"d": "Hipoteca de Unicaja",
+"p": 227525.42
+},
+{
+"d": "Hipoteca de CaixaBank",
+"p": 46874.38
+}
+],
+"dep": {
+"d": "Dinero en cuentas",
+"v": 121000.0
+},
+"irpf": 4778.66
+},
+"m": {
+"dep": 121000.0,
+"inv": 34325.5,
+"deu": 274399.8,
+"inm": 12,
+"viv": 3,
+"veh": 3,
+"irpf": 4778.66
+}
+},
+{
+"f": "2025-07-24",
+"t": 1,
+"u": "https://www.cortesclm.es/index.php/portal-de-transparencia",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Cortes de Castilla-La Mancha",
+"v": 37099.2
+},
+{
+"k": "salario",
+"d": "Indemnización de diputado",
+"v": 18757.0
+},
+{
+"k": "intereses",
+"d": "Intereses de Pibank",
+"v": 165.09
+},
+{
+"k": "otras",
+"d": "Alquileres",
+"v": 6519.87
+}
+],
+"civ": "Casado",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Ciudad Real",
+"l": "Ciudad Real",
+"y": 2018,
+"pc": 50.0,
+"h": "compra",
+"q": "Inmueble urbano de 440 m²"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Ciudad Real",
+"l": "Ciudad Real",
+"y": 2002,
+"pc": 33.33,
+"h": "compra",
+"q": "Inmueble urbano de 193 m²"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Ciudad Real",
+"l": "Ciudad Real",
+"y": 2002,
+"pc": 100.0,
+"h": "compra",
+"q": "Inmueble urbano"
+},
+{
+"t": {
+"terreno": 1
+},
+"p": "Granada",
+"l": "Baza",
+"y": 1997,
+"pc": 6.66,
+"h": "herencia",
+"q": "Terreno urbano de 8.535 m²"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Granada",
+"l": "Ogíjares",
+"y": 2007,
+"pc": 98.0,
+"h": "compra",
+"q": "Vivienda de 92 m²"
+},
+{
+"t": {
+"terreno": 2
+},
+"p": "Granada",
+"l": "Baza",
+"y": 1998,
+"pc": 6.66,
+"h": "herencia",
+"s": "r"
+},
+{
+"t": {
+"terreno": 2
+},
+"p": "Granada",
+"l": "Cúllar",
+"y": 1998,
+"pc": 6.66,
+"h": "herencia",
+"s": "r"
+},
+{
+"t": {
+"terreno": 1
+},
+"p": "Granada",
+"l": "Pulianas",
+"y": 1998,
+"pc": 3.33,
+"h": "herencia",
+"q": "Terreno urbano de 12.019 m²"
+},
+{
+"t": {
+"terreno": 1
+},
+"p": "Ciudad Real",
+"l": "Poblete",
+"y": 2024,
+"pc": 25.0,
+"h": "herencia",
+"q": "2,64 hectáreas",
+"s": "r"
+},
+{
+"t": {
+"terreno": 1
+},
+"p": "Ciudad Real",
+"l": "Los Pozuelos de Calatrava",
+"y": 2024,
+"pc": 25.0,
+"h": "herencia",
+"q": "5,46 hectáreas",
+"s": "r"
+},
+{
+"t": {
+"otro": 2
+},
+"p": "Ciudad Real",
+"l": "Los Pozuelos de Calatrava",
+"y": 2024,
+"pc": 25.0,
+"h": "herencia",
+"q": "Dos inmuebles urbanos de 2.600 y 360 m²"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Ciudad Real",
+"l": "Ciudad Real",
+"y": 2024,
+"pc": 50.0,
+"h": "herencia",
+"q": "Piso de 87 m²"
+}
+],
+"val": [
+{
+"d": "Cartera de acciones",
+"v": 15000.0
+}
+],
+"otros": [
+{
+"d": "Mutualidad de la Abogacía",
+"v": 25301.91
+}
+],
+"veh": [
+{
+"d": "Suzuki Vitara",
+"y": 1993
+},
+{
+"d": "Rover 114 GTI",
+"y": 1995
+},
+{
+"d": "Moto Rieju Tango",
+"y": 2020
+}
+],
+"pre": [
+{
+"d": "Hipoteca de Unicaja",
+"p": 220448.38
+},
+{
+"d": "Hipoteca de CaixaBank",
+"p": 45263.76
+}
+],
+"dep": {
+"d": "Dinero en cuentas",
+"v": 150000.0
+},
+"irpf": 23049.46
+},
+"nt": "No se enlaza el documento porque deja ver su DNI. Está en la ficha oficial.",
+"m": {
+"dep": 150000.0,
+"inv": 40301.91,
+"deu": 265712.14,
+"inm": 15,
+"viv": 4,
+"veh": 3,
+"irpf": 23049.46
+}
+}
+],
+"clm/david-moreno-ramos": [
+{
+"f": "2023-07-21",
+"t": 0,
+"u": "https://www.cortesclm.es/index.php/portal-de-transparencia",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Ayuntamiento de Talavera de la Reina",
+"v": 24952.46
+},
+{
+"k": "otras",
+"d": "Trabajo en Sobresuelo, S.L.",
+"v": 6000.0
+},
+{
+"k": "otras",
+"d": "Alquiler de una nave",
+"v": 2065.42
+}
+],
+"civ": "Casado",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Toledo",
+"l": "Talavera de la Reina",
+"y": 1995,
+"pc": 16.66,
+"h": "donación",
+"q": "Casa de 180 m²"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Toledo",
+"l": "Talavera de la Reina",
+"y": 1995,
+"pc": 16.66,
+"h": "donación",
+"q": "Casa de 120 m²"
+},
+{
+"t": {
+"local": 1
+},
+"p": "Toledo",
+"l": "Talavera de la Reina",
+"y": 1995,
+"pc": 16.66,
+"h": "donación",
+"q": "Nave de 76 m²"
+},
+{
+"t": {
+"local": 1
+},
+"p": "Toledo",
+"l": "Talavera de la Reina",
+"y": 1995,
+"pc": 16.66,
+"h": "donación",
+"q": "Nave de 480 m²"
+},
+{
+"t": {
+"local": 1
+},
+"p": "Toledo",
+"l": "Talavera de la Reina",
+"y": 1995,
+"pc": 16.66,
+"h": "donación",
+"q": "Local de 125 m²"
+},
+{
+"t": {
+"terreno": 1
+},
+"p": "Toledo",
+"l": "Cazalegas",
+"y": 1995,
+"pc": 16.66,
+"h": "donación",
+"q": "Solar industrial de 2.000 m²"
+},
+{
+"t": {
+"terreno": 1
+},
+"p": "Toledo",
+"l": "Las Herencias",
+"y": 1995,
+"pc": 16.66,
+"h": "donación",
+"q": "Solar urbano de 245 m²"
+}
+],
+"val": [
+{
+"d": "Sobresuelo, S.L.",
+"v": 1000.0
+},
+{
+"d": "Mittos Contract, S.L.",
+"v": 990.0
+}
+],
+"otros": [],
+"veh": [
+{
+"d": "Citroën 2 CV",
+"y": 1979,
+"v": 5000.0
+},
+{
+"d": "BMW Z3",
+"y": 1999,
+"v": 13000.0
+},
+{
+"d": "Seat Altea",
+"y": 2006,
+"v": 2500.0
+}
+],
+"pre": [],
+"dep": {
+"d": "Dinero en cuentas",
+"v": 2386.0
+},
+"irpf": 3538.04
+},
+"nt": "No se enlaza el documento porque deja ver su DNI. Está en la ficha oficial.",
+"m": {
+"dep": 2386.0,
+"inv": 1990.0,
+"deu": null,
+"inm": 7,
+"viv": 2,
+"veh": 3,
+"irpf": 3538.04
+}
+},
+{
+"f": "2024-07-30",
+"t": 1,
+"u": "https://www.cortesclm.es/web2/paginas/transparencia/2024/2024_MorenoRamos.pdf",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Cortes de Castilla-La Mancha",
+"v": 30765.83
+},
+{
+"k": "salario",
+"d": "Indemnización de diputado",
+"v": 9283.6
+},
+{
+"k": "salario",
+"d": "Ayuntamiento de Talavera de la Reina",
+"v": 13768.28
+},
+{
+"k": "salario",
+"d": "Instituto de promoción económica de Talavera",
+"v": 40.0
+},
+{
+"k": "otras",
+"d": "Trabajo en Sobresuelo, S.L.",
+"v": 3500.0
+},
+{
+"k": "otras",
+"d": "Alquiler de una nave",
+"v": 2062.57
+}
+],
+"civ": "Casado",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Toledo",
+"l": "Talavera de la Reina",
+"y": 1995,
+"pc": 16.66,
+"h": "donación",
+"q": "Casa de 180 m²"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Toledo",
+"l": "Talavera de la Reina",
+"y": 1995,
+"pc": 16.66,
+"h": "donación",
+"q": "Casa de 120 m²"
+},
+{
+"t": {
+"local": 1
+},
+"p": "Toledo",
+"l": "Talavera de la Reina",
+"y": 1995,
+"pc": 16.66,
+"h": "donación",
+"q": "Nave de 76 m²"
+},
+{
+"t": {
+"local": 1
+},
+"p": "Toledo",
+"l": "Talavera de la Reina",
+"y": 1995,
+"pc": 16.66,
+"h": "donación",
+"q": "Nave de 480 m²"
+},
+{
+"t": {
+"local": 1
+},
+"p": "Toledo",
+"l": "Talavera de la Reina",
+"y": 1995,
+"pc": 16.66,
+"h": "donación",
+"q": "Local de 125 m²"
+},
+{
+"t": {
+"terreno": 1
+},
+"p": "Toledo",
+"l": "Cazalegas",
+"y": 1995,
+"pc": 16.66,
+"h": "donación",
+"q": "Solar industrial de 2.000 m²"
+},
+{
+"t": {
+"terreno": 1
+},
+"p": "Toledo",
+"l": "Las Herencias",
+"y": 1995,
+"pc": 16.66,
+"h": "donación",
+"q": "Solar urbano de 245 m²"
+}
+],
+"val": [
+{
+"d": "Sobresuelo, S.L.",
+"v": 1000.0
+},
+{
+"d": "Mittos Contract, S.L.",
+"v": 990.0
+}
+],
+"otros": [],
+"veh": [
+{
+"d": "Citroën 2 CV",
+"y": 1979,
+"v": 5000.0
+},
+{
+"d": "BMW Z3",
+"y": 1999,
+"v": 13000.0
+},
+{
+"d": "Seat Altea",
+"y": 2006,
+"v": 2500.0
+}
+],
+"pre": [],
+"dep": {
+"d": "Dinero en cuentas",
+"v": 2820.0
+},
+"irpf": 9687.76
+},
+"m": {
+"dep": 2820.0,
+"inv": 1990.0,
+"deu": null,
+"inm": 7,
+"viv": 2,
+"veh": 3,
+"irpf": 9687.76
+}
+},
+{
+"f": "2025-07-24",
+"t": 1,
+"u": "https://www.cortesclm.es/index.php/portal-de-transparencia",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Cortes de Castilla-La Mancha",
+"v": 61832.0
+},
+{
+"k": "salario",
+"d": "Indemnización de diputado",
+"v": 18757.0
+},
+{
+"k": "otras",
+"d": "Alquiler de una nave",
+"v": 2867.24
+}
+],
+"civ": "Casado",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Toledo",
+"l": "Talavera de la Reina",
+"y": 1995,
+"pc": 16.66,
+"h": "donación",
+"q": "Casa de 180 m²"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Toledo",
+"l": "Talavera de la Reina",
+"y": 1995,
+"pc": 16.66,
+"h": "donación",
+"q": "Casa de 120 m²"
+},
+{
+"t": {
+"local": 1
+},
+"p": "Toledo",
+"l": "Talavera de la Reina",
+"y": 1995,
+"pc": 16.66,
+"h": "donación",
+"q": "Nave de 76 m²"
+},
+{
+"t": {
+"local": 1
+},
+"p": "Toledo",
+"l": "Talavera de la Reina",
+"y": 1995,
+"pc": 16.66,
+"h": "donación",
+"q": "Nave de 480 m²"
+},
+{
+"t": {
+"local": 1
+},
+"p": "Toledo",
+"l": "Talavera de la Reina",
+"y": 1995,
+"pc": 16.66,
+"h": "donación",
+"q": "Local de 125 m²"
+},
+{
+"t": {
+"terreno": 1
+},
+"p": "Toledo",
+"l": "Cazalegas",
+"y": 1995,
+"pc": 16.66,
+"h": "donación",
+"q": "Solar industrial de 2.000 m²"
+},
+{
+"t": {
+"terreno": 1
+},
+"p": "Toledo",
+"l": "Las Herencias",
+"y": 1995,
+"pc": 16.66,
+"h": "donación",
+"q": "Solar urbano de 245 m²"
+}
+],
+"val": [
+{
+"d": "Sobresuelo, S.L.",
+"v": 1000.0
+},
+{
+"d": "Mittos Contract, S.L.",
+"v": 990.0
+},
+{
+"d": "M.G. Gestinter, S.L.",
+"v": 1021.7
+}
+],
+"otros": [],
+"veh": [
+{
+"d": "Citroën 2 CV",
+"y": 1979,
+"v": 5000.0
+},
+{
+"d": "BMW Z3",
+"y": 1999,
+"v": 13000.0
+},
+{
+"d": "Seat Altea",
+"y": 2006,
+"v": 2500.0
+}
+],
+"pre": [],
+"dep": {
+"d": "Dinero en cuentas",
+"v": 3768.0
+},
+"irpf": 16047.36
+},
+"nt": "No se enlaza el documento porque deja ver su DNI. Está en la ficha oficial.",
+"m": {
+"dep": 3768.0,
+"inv": 3011.7,
+"deu": null,
+"inm": 7,
+"viv": 2,
+"veh": 3,
+"irpf": 16047.36
+}
+}
+],
+"clm/ivan-sanchez-serrano": [
+{
+"f": "2023-06-27",
+"t": 0,
+"u": "https://www.cortesclm.es/web2/paginas/transparencia/2023/SanchezSerrano_TP.pdf",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Diputación de Guadalajara",
+"v": 28951.0
+},
+{
+"k": "salario",
+"d": "Ayuntamiento de Alovera",
+"v": 16100.0
+},
+{
+"k": "otras",
+"d": "Trabajo en Chicho Lorenzo School",
+"v": 20843.0
+}
+],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Guadalajara",
+"l": "Alovera",
+"y": 2006,
+"pc": 50.0,
+"h": "compra",
+"q": "Vivienda unifamiliar de 280 m²"
+}
+],
+"val": [
+{
+"d": "Lorenzo Word Racing School, S.L.",
+"v": 10500.0
+},
+{
+"d": "Chicho Lorenzo School, S.L.",
+"v": 12089.0
+}
+],
+"otros": [
+{
+"d": "Seguro de vida",
+"v": 350000.0,
+"n": "seguro"
+}
+],
+"veh": [
+{
+"d": "Moto Suzuki GSX-R 600",
+"y": 2014
+}
+],
+"pre": [
+{
+"d": "Préstamo hipotecario",
+"p": 99500.0
+}
+],
+"dep": {
+"d": "Dinero en cuentas",
+"v": 32250.0
+},
+"irpf": 14602.76
+},
+"m": {
+"dep": 32250.0,
+"inv": 22589.0,
+"deu": 99500.0,
+"inm": 1,
+"viv": 1,
+"veh": 1,
+"irpf": 14602.76
+}
+},
+{
+"f": "2024-07-27",
+"t": 1,
+"u": "https://www.cortesclm.es/web2/paginas/transparencia/2024/2024_SanchezSerrano.pdf",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Cortes de Castilla-La Mancha",
+"v": 30765.83
+},
+{
+"k": "salario",
+"d": "Indemnización de diputado",
+"v": 9283.6
+},
+{
+"k": "salario",
+"d": "Diputación de Guadalajara",
+"v": 14247.92
+},
+{
+"k": "salario",
+"d": "Ayuntamiento de Alovera",
+"v": 7613.88
+}
+],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Guadalajara",
+"l": "Alovera",
+"y": 2006,
+"pc": 50.0,
+"h": "compra",
+"q": "Vivienda unifamiliar de 280 m²"
+}
+],
+"val": [
+{
+"d": "Lorenzo Word Racing School, S.L.",
+"v": 10500.0
+},
+{
+"d": "Chicho Lorenzo School, S.L.",
+"v": 12089.0
+}
+],
+"otros": [
+{
+"d": "Seguro de vida",
+"v": 350000.0,
+"n": "seguro"
+}
+],
+"veh": [
+{
+"d": "Moto Suzuki GSX-R 600",
+"y": 2014
+}
+],
+"pre": [
+{
+"d": "Préstamo hipotecario",
+"p": 94500.0
+}
+],
+"dep": {
+"d": "Dinero en cuentas",
+"v": 33700.0
+},
+"irpf": 9335.54
+},
+"m": {
+"dep": 33700.0,
+"inv": 22589.0,
+"deu": 94500.0,
+"inm": 1,
+"viv": 1,
+"veh": 1,
+"irpf": 9335.54
+}
+},
+{
+"f": "2025-07-15",
+"t": 1,
+"u": "https://www.cortesclm.es/index.php/portal-de-transparencia",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Cortes de Castilla-La Mancha",
+"v": 61832.0
+},
+{
+"k": "salario",
+"d": "Indemnización de diputado",
+"v": 18757.0
+}
+],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Guadalajara",
+"l": "Alovera",
+"y": 2006,
+"pc": 50.0,
+"h": "compra",
+"q": "Vivienda unifamiliar de 280 m²"
+}
+],
+"val": [
+{
+"d": "Lorenzo Word Racing School, S.L.",
+"v": 10500.0
+},
+{
+"d": "Chicho Lorenzo School, S.L.",
+"v": 12089.0
+}
+],
+"otros": [
+{
+"d": "Seguro de vida",
+"v": 350000.0,
+"n": "seguro"
+}
+],
+"veh": [],
+"pre": [
+{
+"d": "Préstamo hipotecario",
+"p": 90000.0
+}
+],
+"dep": {
+"d": "Dinero en cuentas",
+"v": 35000.0
+},
+"irpf": 14175.26
+},
+"nt": "No se enlaza el documento porque deja ver su DNI. Está en la ficha oficial.",
+"m": {
+"dep": 35000.0,
+"inv": 22589.0,
+"deu": 90000.0,
+"inm": 1,
+"viv": 1,
+"veh": 0,
+"irpf": 14175.26
+}
+}
+],
+"clm/paloma-jimenez-gomez": [
+{
+"f": "2023-07-06",
+"t": 0,
+"u": "https://www.cortesclm.es/web2/paginas/transparencia/2023/JimenezGomez_TP.pdf",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "otras",
+"d": "Trabajo de abogada",
+"v": 16722.99
+}
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [
+{
+"d": "Plan de ahorro",
+"v": 685.0
+}
+],
+"veh": [
+{
+"d": "Volkswagen T-Roc",
+"y": 2020
+}
+],
+"pre": [],
+"dep": {
+"d": "Cuenta corriente",
+"v": 10000.0
+},
+"irpf": null
+},
+"m": {
+"dep": 10000.0,
+"inv": 685.0,
+"deu": null,
+"inm": 0,
+"viv": 0,
+"veh": 1,
+"irpf": null
+}
+},
+{
+"f": "2024-07-25",
+"t": 1,
+"u": "https://www.cortesclm.es/web2/paginas/transparencia/2024/2024_JimenezGomez.pdf",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Cortes de Castilla-La Mancha",
+"v": 21103.43
+},
+{
+"k": "salario",
+"d": "Indemnización de diputada",
+"v": 9283.6
+},
+{
+"k": "salario",
+"d": "Ayuntamiento de Saelices",
+"v": 540.0
+},
+{
+"k": "otras",
+"d": "Trabajo de abogada",
+"v": 9240.0
+}
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [
+{
+"d": "Plan de ahorro",
+"v": 900.0
+},
+{
+"d": "Mutualidad de la Abogacía",
+"v": 5243.82
+}
+],
+"veh": [
+{
+"d": "Volkswagen T-Roc",
+"y": 2020
+}
+],
+"pre": [],
+"dep": {
+"d": "Cuenta corriente",
+"v": 25337.21
+},
+"irpf": 3481.11
+},
+"m": {
+"dep": 25337.21,
+"inv": 6143.82,
+"deu": null,
+"inm": 0,
+"viv": 0,
+"veh": 1,
+"irpf": 3481.11
+}
+},
+{
+"f": "2025-07-11",
+"t": 1,
+"u": "https://www.cortesclm.es/index.php/portal-de-transparencia",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Cortes de Castilla-La Mancha",
+"v": 45330.06
+},
+{
+"k": "salario",
+"d": "Indemnización de diputada",
+"v": 18757.0
+}
+],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Cuenca",
+"l": "Saelices",
+"y": 2024,
+"pc": 100.0,
+"h": "compra",
+"q": "Vivienda de 160 m²"
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Plan de ahorro",
+"v": 1244.52
+},
+{
+"d": "Mutualidad de la Abogacía",
+"v": 5243.82
+}
+],
+"veh": [
+{
+"d": "Volvo XC40",
+"y": 2024
+}
+],
+"pre": [
+{
+"d": "Préstamo hipotecario de Globalcaja",
+"p": 74667.47
+},
+{
+"d": "Préstamo personal de BBVA",
+"p": 13043.4
+}
+],
+"dep": {
+"d": "Cuenta corriente",
+"v": 11988.0
+},
+"irpf": 7301.65
+},
+"nt": "No se enlaza el documento porque deja ver su DNI. Está en la ficha oficial.",
+"m": {
+"dep": 11988.0,
+"inv": 6488.34,
+"deu": 87710.87,
+"inm": 1,
+"viv": 1,
+"veh": 1,
+"irpf": 7301.65
+}
+}
+],
+"clm/francisco-jose-barato-perona": [
+{
+"f": "2023-07-20",
+"t": 0,
+"u": "https://www.cortesclm.es/index.php/portal-de-transparencia",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Ayuntamiento de Tomelloso",
+"v": 29600.06
+},
+{
+"k": "salario",
+"d": "Asistencias de la Diputación de Ciudad Real",
+"v": 24450.0
+}
+],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Ciudad Real",
+"l": "Tomelloso",
+"y": 2022,
+"pc": 50.0,
+"h": "compra",
+"q": "Casa de 141 m²"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Ciudad Real",
+"l": "Tomelloso",
+"y": 2022,
+"pc": 50.0,
+"h": "compra"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Seat Toledo heredado",
+"y": 2001
+},
+{
+"d": "Dacia Duster",
+"y": 2019
+}
+],
+"pre": [
+{
+"d": "Hipoteca de Unicaja (50 %)",
+"p": 67776.33
+},
+{
+"d": "Préstamo personal de Unicaja",
+"p": 1223.07
+},
+{
+"d": "Financiación del coche",
+"p": 3714.04
+},
+{
+"d": "Préstamo familiar para reformar la vivienda",
+"p": 16500.0
+}
+],
+"dep": {
+"d": "Libreta en Unicaja (50 %)",
+"v": 13000.0
+},
+"irpf": 11315.56
+},
+"nt": "No se enlaza el documento porque nombra a un familiar. Está en la ficha oficial.",
+"m": {
+"dep": 13000.0,
+"inv": null,
+"deu": 89213.44,
+"inm": 2,
+"viv": 1,
+"veh": 2,
+"irpf": 11315.56
+}
+},
+{
+"f": "2024-07-26",
+"t": 1,
+"u": "https://www.cortesclm.es/index.php/portal-de-transparencia",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Cortes de Castilla-La Mancha",
+"v": 22029.92
+},
+{
+"k": "salario",
+"d": "Indemnización de diputado",
+"v": 9283.6
+},
+{
+"k": "salario",
+"d": "Ayuntamiento de Tomelloso",
+"v": 13998.22
+},
+{
+"k": "salario",
+"d": "Diputación de Ciudad Real",
+"v": 13500.0
+}
+],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Ciudad Real",
+"l": "Tomelloso",
+"y": 2022,
+"pc": 50.0,
+"h": "compra",
+"q": "Casa de 141 m²"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Ciudad Real",
+"l": "Tomelloso",
+"y": 2022,
+"pc": 50.0,
+"h": "compra"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Seat Toledo heredado",
+"y": 2001
+},
+{
+"d": "Dacia Duster",
+"y": 2019
+}
+],
+"pre": [
+{
+"d": "Hipoteca de Unicaja (50 %)",
+"p": 65514.56
+},
+{
+"d": "Financiación del coche",
+"p": 721.94
+},
+{
+"d": "Préstamo familiar para reformar la vivienda",
+"p": 15000.0
+}
+],
+"dep": {
+"d": "Libreta en Unicaja (50 %)",
+"v": 15000.0
+},
+"irpf": 9828.14
+},
+"nt": "No se enlaza el documento porque nombra a un familiar. Está en la ficha oficial.",
+"m": {
+"dep": 15000.0,
+"inv": null,
+"deu": 81236.5,
+"inm": 2,
+"viv": 1,
+"veh": 2,
+"irpf": 9828.14
+}
+},
+{
+"f": "2025-07-24",
+"t": 1,
+"u": "https://www.cortesclm.es/index.php/portal-de-transparencia",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Cortes de Castilla-La Mancha",
+"v": 45338.31
+},
+{
+"k": "salario",
+"d": "Indemnización de diputado",
+"v": 18757.0
+}
+],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Ciudad Real",
+"l": "Tomelloso",
+"y": 2022,
+"pc": 50.0,
+"h": "compra",
+"q": "Casa de 141 m²"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Ciudad Real",
+"l": "Tomelloso",
+"y": 2022,
+"pc": 50.0,
+"h": "compra"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Seat Toledo heredado",
+"y": 2001
+},
+{
+"d": "Dacia Duster",
+"y": 2019
+}
+],
+"pre": [
+{
+"d": "Hipoteca de Unicaja (50 %)",
+"p": 63207.23
+},
+{
+"d": "Préstamo familiar para reformar la vivienda",
+"p": 12000.0
+}
+],
+"dep": {
+"d": "Libreta en Unicaja (50 %)",
+"v": 15000.0
+},
+"irpf": 7528.6
+},
+"nt": "No se enlaza el documento porque deja ver su DNI y nombra a un familiar. Está en la ficha oficial.",
+"m": {
+"dep": 15000.0,
+"inv": null,
+"deu": 75207.23,
+"inm": 2,
+"viv": 1,
+"veh": 2,
+"irpf": 7528.6
+}
+}
+],
+"clm/angel-tomas-godoy-martinez": [
+{
+"f": "2019-07-01",
+"t": 0,
+"u": "https://www.cortesclm.es/index.php/portal-de-transparencia",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Junta de Castilla-La Mancha",
+"v": 66895.71
+},
+{
+"k": "otras",
+"d": "Actividades agrícolas",
+"v": 3836.76
+},
+{
+"k": "otras",
+"d": "Producción de energía",
+"v": 4013.27
+},
+{
+"k": "intereses",
+"d": "Intereses",
+"v": 54.1
+},
+{
+"k": "otras",
+"d": "Alquiler de una vivienda",
+"v": 3600.0
+}
+],
+"civ": "Casado",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1,
+"garaje": 1,
+"trastero": 1
+},
+"p": "Cuenca",
+"l": "Cuenca",
+"y": 2006,
+"pc": 50.0,
+"h": "compra",
+"q": "Vivienda con garaje y trastero, 170 m²"
+},
+{
+"t": {
+"vivienda": 1,
+"garaje": 1
+},
+"p": "Cuenca",
+"l": "Cuenca",
+"y": 1997,
+"pc": 100.0,
+"h": "compra",
+"q": "Vivienda con garaje, 99 m²"
+},
+{
+"t": {
+"terreno": 1
+},
+"p": "Cuenca",
+"l": "Casas de Fernando Alonso",
+"y": 1997,
+"pc": 50.0,
+"h": "compra",
+"q": "3,15 hectáreas",
+"s": "r"
+},
+{
+"t": {
+"terreno": 4
+},
+"p": "Cuenca",
+"l": "Casas de Haro",
+"y": 1997,
+"pc": 50.0,
+"h": "compra",
+"q": "4,3 hectáreas en total",
+"s": "r"
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Plan de pensiones de Liberbank",
+"v": 12700.0
+},
+{
+"d": "Seguros de Mapfre y de vida",
+"v": 7200.0
+}
+],
+"veh": [
+{
+"d": "Audi A4",
+"y": 2012,
+"v": 5000.0
+}
+],
+"pre": [
+{
+"d": "Préstamo hipotecario",
+"p": 40800.0
+}
+],
+"dep": {
+"d": "Cuentas bancarias",
+"v": 40000.0
+},
+"irpf": 17330.24
+},
+"nt": "No se enlaza el documento porque deja ver un DNI. Está en la ficha oficial.",
+"m": {
+"dep": 40000.0,
+"inv": 19900.0,
+"deu": 40800.0,
+"inm": 10,
+"viv": 2,
+"veh": 1,
+"irpf": 17330.24
+}
+},
+{
+"f": "2020-07-17",
+"t": 1,
+"u": "https://www.cortesclm.es/index.php/portal-de-transparencia",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Junta de Castilla-La Mancha",
+"v": 28735.72
+},
+{
+"k": "salario",
+"d": "Cortes de Castilla-La Mancha",
+"v": 30632.89
+},
+{
+"k": "salario",
+"d": "Indemnización de diputado",
+"v": 8006.94
+},
+{
+"k": "otras",
+"d": "Actividades agrícolas",
+"v": 4145.67
+},
+{
+"k": "otras",
+"d": "Producción de energía",
+"v": 3515.42
+},
+{
+"k": "intereses",
+"d": "Intereses",
+"v": 3.75
+},
+{
+"k": "otras",
+"d": "Alquiler de una vivienda",
+"v": 4500.0
+}
+],
+"civ": "Casado",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1,
+"garaje": 1,
+"trastero": 1
+},
+"p": "Cuenca",
+"l": "Cuenca",
+"y": 2006,
+"pc": 50.0,
+"h": "compra",
+"q": "Vivienda con garaje y trastero, 170 m²"
+},
+{
+"t": {
+"vivienda": 1,
+"garaje": 1
+},
+"p": "Cuenca",
+"l": "Cuenca",
+"y": 1997,
+"pc": 100.0,
+"h": "compra",
+"q": "Vivienda con garaje, 99 m²"
+},
+{
+"t": {
+"terreno": 1
+},
+"p": "Cuenca",
+"l": "Casas de Fernando Alonso",
+"y": 1997,
+"pc": 50.0,
+"h": "compra",
+"q": "3,15 hectáreas",
+"s": "r"
+},
+{
+"t": {
+"terreno": 4
+},
+"p": "Cuenca",
+"l": "Casas de Haro",
+"y": 1997,
+"pc": 50.0,
+"h": "compra",
+"q": "4,3 hectáreas en total",
+"s": "r"
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Plan de pensiones de Liberbank",
+"v": 14580.02
+},
+{
+"d": "Seguros de Mapfre y de vida",
+"v": 9124.0
+}
+],
+"veh": [
+{
+"d": "Audi A4",
+"y": 2012,
+"v": 5000.0
+}
+],
+"pre": [
+{
+"d": "Préstamo hipotecario",
+"p": 30618.75
+}
+],
+"dep": {
+"d": "Cuentas bancarias",
+"v": 48000.0
+},
+"irpf": 13118.44
+},
+"nt": "No se enlaza el documento porque deja ver un DNI. Está en la ficha oficial.",
+"m": {
+"dep": 48000.0,
+"inv": 23704.02,
+"deu": 30618.75,
+"inm": 10,
+"viv": 2,
+"veh": 1,
+"irpf": 13118.44
+}
+},
+{
+"f": "2021-07-22",
+"t": 1,
+"u": "https://www.cortesclm.es/index.php/portal-de-transparencia",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Cortes de Castilla-La Mancha",
+"v": 61143.74
+},
+{
+"k": "salario",
+"d": "Indemnización y asistencias de diputado",
+"v": 20975.0
+},
+{
+"k": "otras",
+"d": "Actividades agrícolas",
+"v": 2976.0
+},
+{
+"k": "otras",
+"d": "Producción de energía",
+"v": 4119.17
+},
+{
+"k": "intereses",
+"d": "Intereses",
+"v": 59.29
+},
+{
+"k": "otras",
+"d": "Alquiler de una vivienda",
+"v": 4500.0
+}
+],
+"civ": "Casado",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1,
+"garaje": 1,
+"trastero": 1
+},
+"p": "Cuenca",
+"l": "Cuenca",
+"y": 2006,
+"pc": 50.0,
+"h": "compra",
+"q": "Vivienda con garaje y trastero, 170 m²"
+},
+{
+"t": {
+"vivienda": 1,
+"garaje": 1
+},
+"p": "Cuenca",
+"l": "Cuenca",
+"y": 1997,
+"pc": 100.0,
+"h": "compra",
+"q": "Vivienda con garaje, 99 m²"
+},
+{
+"t": {
+"terreno": 1
+},
+"p": "Cuenca",
+"l": "Casas de Fernando Alonso",
+"y": 1997,
+"pc": 50.0,
+"h": "compra",
+"q": "3,15 hectáreas",
+"s": "r"
+},
+{
+"t": {
+"terreno": 4
+},
+"p": "Cuenca",
+"l": "Casas de Haro",
+"y": 1997,
+"pc": 50.0,
+"h": "compra",
+"q": "4,3 hectáreas en total",
+"s": "r"
+}
+],
+"val": [
+{
+"d": "Fondos de inversión",
+"v": 9841.26
+}
+],
+"otros": [
+{
+"d": "Plan de pensiones",
+"v": 26001.18
+}
+],
+"veh": [
+{
+"d": "Audi A4",
+"y": 2012,
+"v": 5000.0
+},
+{
+"d": "Mercedes 200",
+"y": 2021,
+"v": 25500.0
+}
+],
+"pre": [
+{
+"d": "Préstamo hipotecario",
+"p": 19655.06
+}
+],
+"dep": {
+"d": "Cuentas bancarias",
+"v": 61000.0
+},
+"irpf": 13045.88
+},
+"nt": "No se enlaza el documento porque deja ver un DNI. Está en la ficha oficial.",
+"m": {
+"dep": 61000.0,
+"inv": 35842.44,
+"deu": 19655.06,
+"inm": 10,
+"viv": 2,
+"veh": 2,
+"irpf": 13045.88
+}
+},
+{
+"f": "2022-07-25",
+"t": 1,
+"u": "https://www.cortesclm.es/index.php/portal-de-transparencia",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Cortes de Castilla-La Mancha",
+"v": 61186.58
+},
+{
+"k": "salario",
+"d": "Indemnización de diputado",
+"v": 16425.0
+},
+{
+"k": "otras",
+"d": "Actividades agrícolas",
+"v": 3867.39
+},
+{
+"k": "otras",
+"d": "Producción de energía",
+"v": 4772.07
+},
+{
+"k": "intereses",
+"d": "Intereses",
+"v": 186.8
+},
+{
+"k": "otras",
+"d": "Alquiler de una vivienda",
+"v": 4500.0
+}
+],
+"civ": "Casado",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1,
+"garaje": 1,
+"trastero": 1
+},
+"p": "Cuenca",
+"l": "Cuenca",
+"y": 2006,
+"pc": 50.0,
+"h": "compra",
+"q": "Vivienda con garaje y trastero, 170 m²"
+},
+{
+"t": {
+"vivienda": 1,
+"garaje": 1
+},
+"p": "Cuenca",
+"l": "Cuenca",
+"y": 1997,
+"pc": 100.0,
+"h": "compra",
+"q": "Vivienda con garaje, 99 m²"
+},
+{
+"t": {
+"terreno": 1
+},
+"p": "Cuenca",
+"l": "Casas de Fernando Alonso",
+"y": 1997,
+"pc": 50.0,
+"h": "compra",
+"q": "3,15 hectáreas",
+"s": "r"
+},
+{
+"t": {
+"terreno": 4
+},
+"p": "Cuenca",
+"l": "Casas de Haro",
+"y": 1997,
+"pc": 50.0,
+"h": "compra",
+"q": "4,3 hectáreas en total",
+"s": "r"
+}
+],
+"val": [
+{
+"d": "Fondo de inversión",
+"v": 14692.35
+}
+],
+"otros": [
+{
+"d": "Plan de pensiones",
+"v": 26925.17
+}
+],
+"veh": [
+{
+"d": "Audi A4",
+"y": 2012,
+"v": 5000.0
+},
+{
+"d": "Mercedes 200",
+"y": 2021,
+"v": 20600.0
+}
+],
+"pre": [
+{
+"d": "Préstamo hipotecario",
+"p": 9752.76
+}
+],
+"dep": {
+"d": "Cuentas bancarias",
+"v": 65000.0
+},
+"irpf": 16204.58
+},
+"nt": "No se enlaza el documento porque deja ver un DNI. Está en la ficha oficial.",
+"m": {
+"dep": 65000.0,
+"inv": 41617.52,
+"deu": 9752.76,
+"inm": 10,
+"viv": 2,
+"veh": 2,
+"irpf": 16204.58
+}
+},
+{
+"f": "2023-07-07",
+"t": 2,
+"u": "https://www.cortesclm.es/index.php/portal-de-transparencia",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Cortes de Castilla-La Mancha",
+"v": 63406.5
+},
+{
+"k": "salario",
+"d": "Indemnización de diputado",
+"v": 16425.0
+},
+{
+"k": "otras",
+"d": "Actividades agrícolas",
+"v": 7951.38
+},
+{
+"k": "otras",
+"d": "Producción de energía",
+"v": 5023.28
+},
+{
+"k": "intereses",
+"d": "Intereses",
+"v": 0.82
+},
+{
+"k": "otras",
+"d": "Alquiler de una vivienda",
+"v": 4500.0
+}
+],
+"civ": "Casado",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1,
+"garaje": 1,
+"trastero": 1
+},
+"p": "Cuenca",
+"l": "Cuenca",
+"y": 2006,
+"pc": 50.0,
+"h": "compra",
+"q": "Vivienda con garaje y trastero, 170 m²"
+},
+{
+"t": {
+"vivienda": 1,
+"garaje": 1
+},
+"p": "Cuenca",
+"l": "Cuenca",
+"y": 1997,
+"pc": 100.0,
+"h": "compra",
+"q": "Vivienda con garaje, 99 m²"
+},
+{
+"t": {
+"terreno": 1
+},
+"p": "Cuenca",
+"l": "Casas de Fernando Alonso",
+"y": 1997,
+"pc": 50.0,
+"h": "compra",
+"q": "3,15 hectáreas",
+"s": "r"
+},
+{
+"t": {
+"terreno": 4
+},
+"p": "Cuenca",
+"l": "Casas de Haro",
+"y": 1997,
+"pc": 50.0,
+"h": "compra",
+"q": "4,3 hectáreas en total",
+"s": "r"
+}
+],
+"val": [
+{
+"d": "El 25 % de Edelweis Cuenca, S.L.",
+"v": 18000.0
+},
+{
+"d": "Fondo de inversión",
+"v": 16000.0
+}
+],
+"otros": [
+{
+"d": "Plan de pensiones",
+"v": 26954.0
+}
+],
+"veh": [
+{
+"d": "Audi A4",
+"y": 2012,
+"v": 5000.0
+},
+{
+"d": "Mercedes 200",
+"y": 2021,
+"v": 16500.0
+}
+],
+"pre": [
+{
+"d": "Hipoteca, solo su mitad",
+"p": 4041.73
+}
+],
+"dep": {
+"d": "Cuenta corriente",
+"v": 62000.0
+},
+"irpf": 19710.4
+},
+"nt": "No se enlaza el documento porque nombra a un familiar. Está en la ficha oficial.",
+"m": {
+"dep": 62000.0,
+"inv": 60954.0,
+"deu": 4041.73,
+"inm": 10,
+"viv": 2,
+"veh": 2,
+"irpf": 19710.4
+}
+},
+{
+"f": "2023-07-07",
+"ft": "Al tomar posesión en julio de 2023",
+"t": 0,
+"u": "https://www.cortesclm.es/index.php/portal-de-transparencia",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Cortes de Castilla-La Mancha",
+"v": 63406.5
+},
+{
+"k": "salario",
+"d": "Indemnización de diputado",
+"v": 16425.0
+},
+{
+"k": "otras",
+"d": "Actividades agrícolas",
+"v": 7951.38
+},
+{
+"k": "otras",
+"d": "Producción de energía",
+"v": 5023.28
+},
+{
+"k": "intereses",
+"d": "Intereses",
+"v": 0.82
+},
+{
+"k": "otras",
+"d": "Alquiler de una vivienda",
+"v": 4500.0
+}
+],
+"civ": "Casado",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1,
+"garaje": 1,
+"trastero": 1
+},
+"p": "Cuenca",
+"l": "Cuenca",
+"y": 2006,
+"pc": 50.0,
+"h": "compra",
+"q": "Vivienda con garaje y trastero, 170 m²"
+},
+{
+"t": {
+"vivienda": 1,
+"garaje": 1,
+"trastero": 1
+},
+"p": "Cuenca",
+"l": "Cuenca",
+"y": 1997,
+"pc": 100.0,
+"h": "compra",
+"q": "Vivienda con garaje y trastero, 99 m²"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Cuenca",
+"l": "Casas de Fernando Alonso",
+"y": 2023,
+"pc": 12.0,
+"h": "herencia",
+"q": "Vivienda de 322 m²"
+},
+{
+"t": {
+"terreno": 1
+},
+"p": "Cuenca",
+"l": "Casas de Fernando Alonso",
+"y": 1997,
+"pc": 50.0,
+"h": "compra",
+"q": "3,15 hectáreas",
+"s": "r"
+},
+{
+"t": {
+"terreno": 4
+},
+"p": "Cuenca",
+"l": "Casas de Haro",
+"y": 1997,
+"pc": 50.0,
+"h": "compra",
+"q": "4,63 hectáreas en total",
+"s": "r"
+},
+{
+"t": {
+"terreno": 6
+},
+"p": "Cuenca",
+"l": "Casas de Fernando Alonso",
+"y": 2023,
+"pc": 100.0,
+"h": "herencia",
+"q": "3,11 hectáreas en total",
+"s": "r"
+},
+{
+"t": {
+"terreno": 2
+},
+"p": "Cuenca",
+"l": "San Clemente",
+"y": 2023,
+"pc": 100.0,
+"h": "herencia",
+"q": "3,6 hectáreas en total",
+"s": "r"
+},
+{
+"t": {
+"terreno": 2
+},
+"p": "Cuenca",
+"l": "Casas de los Pinos",
+"y": 2023,
+"pc": 100.0,
+"h": "herencia",
+"q": "1,24 hectáreas en total",
+"s": "r"
+},
+{
+"t": {
+"terreno": 2
+},
+"p": "Cuenca",
+"l": "Casas de Haro",
+"y": 2023,
+"pc": 100.0,
+"h": "herencia",
+"q": "8,15 hectáreas en total",
+"s": "r"
+}
+],
+"val": [
+{
+"d": "El 25 % de Edelweis Cuenca, S.L.",
+"v": 18000.0
+},
+{
+"d": "Fondo de inversión",
+"v": 16000.0
+}
+],
+"otros": [
+{
+"d": "Plan de pensiones",
+"v": 26954.0
+}
+],
+"veh": [
+{
+"d": "Audi A4",
+"y": 2012,
+"v": 5000.0
+},
+{
+"d": "Mercedes 200",
+"y": 2021,
+"v": 16500.0
+}
+],
+"pre": [
+{
+"d": "Hipoteca, solo su mitad",
+"p": 4041.73
+}
+],
+"dep": {
+"d": "Cuenta corriente",
+"v": 62000.0
+},
+"irpf": 19710.4
+},
+"nt": "No se enlaza el documento porque nombra a un familiar. Está en la ficha oficial.",
+"m": {
+"dep": 62000.0,
+"inv": 60954.0,
+"deu": 4041.73,
+"inm": 24,
+"viv": 3,
+"veh": 2,
+"irpf": 19710.4
+}
+},
+{
+"f": "2024-07-17",
+"t": 1,
+"u": "https://www.cortesclm.es/web2/paginas/transparencia/2024/2024_GodoyMartinez.pdf",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Cortes de Castilla-La Mancha",
+"v": 66107.66
+},
+{
+"k": "salario",
+"d": "Indemnización de diputado",
+"v": 17548.6
+},
+{
+"k": "otras",
+"d": "Actividades agrícolas",
+"v": 4078.82
+},
+{
+"k": "otras",
+"d": "Producción de energía",
+"v": 3612.32
+},
+{
+"k": "intereses",
+"d": "Intereses",
+"v": 22.95
+},
+{
+"k": "otras",
+"d": "Alquiler de una vivienda",
+"v": 4500.0
+}
+],
+"civ": "Casado",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1,
+"garaje": 1,
+"trastero": 1
+},
+"p": "Cuenca",
+"l": "Cuenca",
+"y": 2006,
+"pc": 50.0,
+"h": "compra",
+"q": "Vivienda con garaje y trastero, 170 m²"
+},
+{
+"t": {
+"vivienda": 1,
+"garaje": 1,
+"trastero": 1
+},
+"p": "Cuenca",
+"l": "Cuenca",
+"y": 1997,
+"pc": 100.0,
+"h": "compra",
+"q": "Vivienda con garaje y trastero, 99 m²"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Cuenca",
+"l": "Casas de Fernando Alonso",
+"y": 2023,
+"pc": 12.0,
+"h": "herencia",
+"q": "Vivienda de 322 m²"
+},
+{
+"t": {
+"terreno": 1
+},
+"p": "Cuenca",
+"l": "Casas de Fernando Alonso",
+"y": 1997,
+"pc": 50.0,
+"h": "compra",
+"q": "3,15 hectáreas",
+"s": "r"
+},
+{
+"t": {
+"terreno": 4
+},
+"p": "Cuenca",
+"l": "Casas de Haro",
+"y": 1997,
+"pc": 50.0,
+"h": "compra",
+"q": "4,63 hectáreas en total",
+"s": "r"
+},
+{
+"t": {
+"terreno": 6
+},
+"p": "Cuenca",
+"l": "Casas de Fernando Alonso",
+"y": 2023,
+"pc": 100.0,
+"h": "herencia",
+"q": "3,11 hectáreas en total",
+"s": "r"
+},
+{
+"t": {
+"terreno": 2
+},
+"p": "Cuenca",
+"l": "San Clemente",
+"y": 2023,
+"pc": 100.0,
+"h": "herencia",
+"q": "3,6 hectáreas en total",
+"s": "r"
+},
+{
+"t": {
+"terreno": 2
+},
+"p": "Cuenca",
+"l": "Casas de los Pinos",
+"y": 2023,
+"pc": 100.0,
+"h": "herencia",
+"q": "1,24 hectáreas en total",
+"s": "r"
+},
+{
+"t": {
+"terreno": 2
+},
+"p": "Cuenca",
+"l": "Casas de Haro",
+"y": 2023,
+"pc": 100.0,
+"h": "herencia",
+"q": "8,15 hectáreas en total",
+"s": "r"
+}
+],
+"val": [
+{
+"d": "El 25 % de Edelweis Cuenca, S.L.",
+"v": 18000.0
+},
+{
+"d": "Fondo de inversión",
+"v": 16000.0
+}
+],
+"otros": [
+{
+"d": "Plan de pensiones",
+"v": 26954.0
+}
+],
+"veh": [
+{
+"d": "Mercedes 200",
+"y": 2021,
+"v": 16500.0
+}
+],
+"pre": [],
+"dep": {
+"d": "Cuenta corriente",
+"v": 38000.0
+},
+"irpf": 17682.8
+},
+"m": {
+"dep": 38000.0,
+"inv": 60954.0,
+"deu": null,
+"inm": 24,
+"viv": 3,
+"veh": 1,
+"irpf": 17682.8
+}
+},
+{
+"f": "2025-07-10",
+"t": 1,
+"u": "https://www.cortesclm.es/web2/paginas/transparencia/2025/2025_GodoyMartinez.pdf",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Cortes de Castilla-La Mancha",
+"v": 67446.04
+},
+{
+"k": "salario",
+"d": "Indemnización de diputado",
+"v": 18757.0
+},
+{
+"k": "salario",
+"d": "Consejo Social de la Universidad",
+"v": 299.94
+},
+{
+"k": "otras",
+"d": "Actividades agrícolas",
+"v": 4384.28
+},
+{
+"k": "otras",
+"d": "Producción de energía",
+"v": 3411.37
+},
+{
+"k": "intereses",
+"d": "Intereses",
+"v": 1614.55
+},
+{
+"k": "otras",
+"d": "Alquiler de una vivienda",
+"v": 4500.0
+}
+],
+"civ": "Casado",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1,
+"garaje": 1,
+"trastero": 1
+},
+"p": "Cuenca",
+"l": "Cuenca",
+"y": 2006,
+"pc": 50.0,
+"h": "compra",
+"q": "Vivienda con garaje y trastero, 170 m²"
+},
+{
+"t": {
+"vivienda": 1,
+"garaje": 1,
+"trastero": 1
+},
+"p": "Cuenca",
+"l": "Cuenca",
+"y": 1997,
+"pc": 100.0,
+"h": "compra",
+"q": "Vivienda con garaje y trastero, 99 m²"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Cuenca",
+"l": "Casas de Fernando Alonso",
+"y": 2023,
+"pc": 12.0,
+"h": "herencia",
+"q": "Vivienda de 322 m²"
+},
+{
+"t": {
+"terreno": 1
+},
+"p": "Cuenca",
+"l": "Casas de Fernando Alonso",
+"y": 1997,
+"pc": 50.0,
+"h": "compra",
+"q": "3,15 hectáreas",
+"s": "r"
+},
+{
+"t": {
+"terreno": 4
+},
+"p": "Cuenca",
+"l": "Casas de Haro",
+"y": 1997,
+"pc": 50.0,
+"h": "compra",
+"q": "4,63 hectáreas en total",
+"s": "r"
+},
+{
+"t": {
+"terreno": 6
+},
+"p": "Cuenca",
+"l": "Casas de Fernando Alonso",
+"y": 2023,
+"pc": 100.0,
+"h": "herencia",
+"q": "3,11 hectáreas en total",
+"s": "r"
+},
+{
+"t": {
+"terreno": 2
+},
+"p": "Cuenca",
+"l": "San Clemente",
+"y": 2023,
+"pc": 100.0,
+"h": "herencia",
+"q": "3,6 hectáreas en total",
+"s": "r"
+},
+{
+"t": {
+"terreno": 2
+},
+"p": "Cuenca",
+"l": "Casas de los Pinos",
+"y": 2023,
+"pc": 100.0,
+"h": "herencia",
+"q": "1,24 hectáreas en total",
+"s": "r"
+},
+{
+"t": {
+"terreno": 2
+},
+"p": "Cuenca",
+"l": "Casas de Haro",
+"y": 2023,
+"pc": 100.0,
+"h": "herencia",
+"q": "8,15 hectáreas en total",
+"s": "r"
+}
+],
+"val": [
+{
+"d": "El 25 % de Edelweis Cuenca, S.L.",
+"v": 18000.0
+},
+{
+"d": "Fondo de inversión",
+"v": 16000.0
+}
+],
+"otros": [
+{
+"d": "Plan de pensiones",
+"v": 26954.0
+},
+{
+"d": "Aportado en 2024 a fondos o planes",
+"v": 6373.36
+}
+],
+"veh": [
+{
+"d": "Mercedes C 200",
+"y": 2021
+}
+],
+"pre": [],
+"dep": {
+"d": "Cuenta corriente",
+"v": 31000.0
+},
+"irpf": 18085.66
+},
+"m": {
+"dep": 31000.0,
+"inv": 67327.36,
+"deu": null,
+"inm": 24,
+"viv": 3,
+"veh": 1,
+"irpf": 18085.66
+}
+}
+],
+"clm/jose-antonio-contreras-nieves": [
+{
+"f": "2019-06-19",
+"t": 0,
+"u": "https://www.cortesclm.es/index.php/portal-de-transparencia",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Ayuntamiento de Madridejos",
+"v": 47999.98
+},
+{
+"k": "dividendos",
+"d": "Dividendos",
+"v": 194.45
+},
+{
+"k": "intereses",
+"d": "Intereses",
+"v": 280.86
+},
+{
+"k": "otras",
+"d": "Alquiler de un inmueble",
+"v": 4560.0
+}
+],
+"civ": "Casado",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Toledo",
+"l": "Madridejos",
+"y": 2009,
+"pc": 50.0,
+"h": "compra",
+"q": "Vivienda habitual de 160 m²"
+},
+{
+"t": {
+"otro": 1
+},
+"p": "Toledo",
+"l": "Madridejos",
+"y": 2010,
+"pc": 50.0,
+"h": "compra",
+"q": "Inmueble accesorio de 152 m²"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Toledo",
+"l": "Toledo",
+"y": 2004,
+"pc": 100.0,
+"h": "compra",
+"q": "Inmueble de 73 m²"
+}
+],
+"val": [
+{
+"d": "Acciones",
+"v": 4316.74
+}
+],
+"otros": [
+{
+"d": "Plan de pensiones",
+"v": 7688.82
+}
+],
+"veh": [],
+"pre": [],
+"dep": {
+"d": "Cuenta de depósito",
+"v": 30000.0
+},
+"irpf": 9101.94
+},
+"nt": "No se enlaza el documento porque deja ver un DNI. Está en la ficha oficial.",
+"m": {
+"dep": 30000.0,
+"inv": 12005.56,
+"deu": null,
+"inm": 3,
+"viv": 2,
+"veh": 0,
+"irpf": 9101.94
+}
+},
+{
+"f": "2020-07-24",
+"t": 1,
+"u": "https://www.cortesclm.es/index.php/portal-de-transparencia",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Ayuntamiento de Madridejos",
+"v": 22570.52
+},
+{
+"k": "salario",
+"d": "Cortes de Castilla-La Mancha",
+"v": 17308.65
+},
+{
+"k": "salario",
+"d": "Indemnización y asistencias de diputado",
+"v": 8156.94
+},
+{
+"k": "dividendos",
+"d": "Dividendos",
+"v": 199.11
+},
+{
+"k": "intereses",
+"d": "Intereses",
+"v": 2.83
+},
+{
+"k": "otras",
+"d": "Alquiler de un inmueble",
+"v": 4200.0
+}
+],
+"civ": "Casado",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Toledo",
+"l": "Madridejos",
+"y": 2009,
+"pc": 50.0,
+"h": "compra",
+"q": "Vivienda habitual de 160 m²"
+},
+{
+"t": {
+"otro": 1
+},
+"p": "Toledo",
+"l": "Madridejos",
+"y": 2010,
+"pc": 50.0,
+"h": "compra",
+"q": "Inmueble accesorio de 152 m²"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Toledo",
+"l": "Toledo",
+"y": 2004,
+"pc": 100.0,
+"h": "compra",
+"q": "Inmueble de 73 m²"
+}
+],
+"val": [
+{
+"d": "Acciones",
+"v": 4316.74
+},
+{
+"d": "Fondo de inversión",
+"v": 30000.0
+}
+],
+"otros": [
+{
+"d": "Plan de pensiones",
+"v": 5120.54
+}
+],
+"veh": [],
+"pre": [],
+"dep": {
+"d": "Cuentas corrientes",
+"v": 25408.43
+},
+"irpf": 5812.5
+},
+"nt": "No se enlaza el documento porque deja ver un DNI. Está en la ficha oficial.",
+"m": {
+"dep": 25408.43,
+"inv": 39437.28,
+"deu": null,
+"inm": 3,
+"viv": 2,
+"veh": 0,
+"irpf": 5812.5
+}
+},
+{
+"f": "2021-07-22",
+"t": 1,
+"u": "https://www.cortesclm.es/index.php/portal-de-transparencia",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Cortes de Castilla-La Mancha",
+"v": 41347.88
+},
+{
+"k": "salario",
+"d": "Indemnización de diputado",
+"v": 16425.0
+},
+{
+"k": "dividendos",
+"d": "Dividendos",
+"v": 35.49
+},
+{
+"k": "otras",
+"d": "Alquiler de un inmueble",
+"v": 4200.0
+}
+],
+"civ": "Casado",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Toledo",
+"l": "Madridejos",
+"y": 2009,
+"pc": 50.0,
+"h": "compra",
+"q": "Vivienda habitual de 160 m²"
+},
+{
+"t": {
+"otro": 1
+},
+"p": "Toledo",
+"l": "Madridejos",
+"y": 2010,
+"pc": 50.0,
+"h": "compra",
+"q": "Inmueble accesorio de 152 m²"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Toledo",
+"l": "Toledo",
+"y": 2004,
+"pc": 100.0,
+"h": "compra",
+"q": "Inmueble de 73 m²"
+}
+],
+"val": [
+{
+"d": "Acciones",
+"v": 4316.74
+},
+{
+"d": "Fondo de inversión",
+"v": 30000.0
+}
+],
+"otros": [
+{
+"d": "Plan de pensiones",
+"v": 8901.9
+}
+],
+"veh": [],
+"pre": [],
+"dep": {
+"d": "Cuentas corrientes",
+"v": 43317.93
+},
+"irpf": 8013.04
+},
+"nt": "No se enlaza el documento porque deja ver un DNI. Está en la ficha oficial.",
+"m": {
+"dep": 43317.93,
+"inv": 43218.64,
+"deu": null,
+"inm": 3,
+"viv": 2,
+"veh": 0,
+"irpf": 8013.04
+}
+},
+{
+"f": "2022-07-07",
+"t": 1,
+"u": "https://www.cortesclm.es/index.php/portal-de-transparencia",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Cortes de Castilla-La Mancha",
+"v": 41347.88
+},
+{
+"k": "salario",
+"d": "Indemnización de diputado",
+"v": 16425.0
+},
+{
+"k": "dividendos",
+"d": "Dividendos",
+"v": 46.23
+},
+{
+"k": "otras",
+"d": "Alquiler de un inmueble",
+"v": 4200.0
+}
+],
+"civ": "Casado",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Toledo",
+"l": "Madridejos",
+"y": 2009,
+"pc": 50.0,
+"h": "compra",
+"q": "Vivienda habitual de 160 m²"
+},
+{
+"t": {
+"otro": 1
+},
+"p": "Toledo",
+"l": "Madridejos",
+"y": 2010,
+"pc": 50.0,
+"h": "compra",
+"q": "Inmueble accesorio de 152 m²"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Toledo",
+"l": "Toledo",
+"y": 2004,
+"pc": 100.0,
+"h": "compra",
+"q": "Inmueble de 73 m²"
+}
+],
+"val": [
+{
+"d": "Acciones",
+"v": 4316.74
+},
+{
+"d": "Fondo de inversión",
+"v": 30000.0
+}
+],
+"otros": [
+{
+"d": "Plan de pensiones",
+"v": 9501.9
+}
+],
+"veh": [],
+"pre": [],
+"dep": {
+"d": "Cuentas corrientes",
+"v": 54663.51
+},
+"irpf": 7483.28
+},
+"nt": "No se enlaza el documento porque deja ver un DNI. Está en la ficha oficial.",
+"m": {
+"dep": 54663.51,
+"inv": 43818.64,
+"deu": null,
+"inm": 3,
+"viv": 2,
+"veh": 0,
+"irpf": 7483.28
+}
+},
+{
+"f": "2023-06-05",
+"t": 2,
+"u": "https://www.cortesclm.es/web2/paginas/transparencia/2023/ContrerasNieves_cese.pdf",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Cortes de Castilla-La Mancha",
+"v": 42795.06
+},
+{
+"k": "salario",
+"d": "Indemnización de diputado",
+"v": 16425.0
+},
+{
+"k": "dividendos",
+"d": "Dividendos",
+"v": 148.07
+},
+{
+"k": "otras",
+"d": "Alquiler de un inmueble",
+"v": 4200.0
+}
+],
+"civ": "Casado",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Toledo",
+"l": "Madridejos",
+"y": 2009,
+"pc": 50.0,
+"h": "compra",
+"q": "Vivienda habitual de 160 m²"
+},
+{
+"t": {
+"otro": 1
+},
+"p": "Toledo",
+"l": "Madridejos",
+"y": 2010,
+"pc": 50.0,
+"h": "compra",
+"q": "Inmueble accesorio de 152 m²"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Toledo",
+"l": "Toledo",
+"y": 2004,
+"pc": 100.0,
+"h": "compra",
+"q": "Inmueble de 73 m²"
+}
+],
+"val": [
+{
+"d": "Acciones",
+"v": 4316.74
+},
+{
+"d": "Fondo de inversión",
+"v": 27092.37
+}
+],
+"otros": [
+{
+"d": "Plan de pensiones",
+"v": 17115.2
+}
+],
+"veh": [],
+"pre": [],
+"dep": {
+"d": "Cuentas corrientes",
+"v": 54663.51
+},
+"irpf": 8133.88
+},
+"nt": "Reparte las cuentas y el plan de pensiones entre lo de antes y lo de después de ser diputado. Aquí está la suma.",
+"m": {
+"dep": 54663.51,
+"inv": 48524.31,
+"deu": null,
+"inm": 3,
+"viv": 2,
+"veh": 0,
+"irpf": 8133.88
+}
+},
+{
+"f": "2023-07-05",
+"t": 0,
+"u": "https://www.cortesclm.es/web2/paginas/transparencia/2023/ContrerasNieves_TP.pdf",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Cortes de Castilla-La Mancha",
+"v": 42795.06
+},
+{
+"k": "salario",
+"d": "Indemnización de diputado",
+"v": 16425.0
+},
+{
+"k": "dividendos",
+"d": "Dividendos",
+"v": 148.07
+},
+{
+"k": "otras",
+"d": "Alquiler de un inmueble",
+"v": 4200.0
+}
+],
+"civ": "Casado",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Toledo",
+"l": "Madridejos",
+"y": 2009,
+"pc": 50.0,
+"h": "compra",
+"q": "Vivienda habitual de 160 m²"
+},
+{
+"t": {
+"otro": 1
+},
+"p": "Toledo",
+"l": "Madridejos",
+"y": 2010,
+"pc": 50.0,
+"h": "compra",
+"q": "Inmueble accesorio de 152 m²"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Toledo",
+"l": "Toledo",
+"y": 2004,
+"pc": 100.0,
+"h": "compra",
+"q": "Inmueble de 73 m²"
+}
+],
+"val": [
+{
+"d": "Acciones",
+"v": 4116.7
+},
+{
+"d": "Fondo de inversión",
+"v": 27092.37
+}
+],
+"otros": [
+{
+"d": "Plan de pensiones",
+"v": 17115.2
+}
+],
+"veh": [],
+"pre": [],
+"dep": {
+"d": "Cuentas corrientes",
+"v": 54663.51
+},
+"irpf": 8133.88
+},
+"m": {
+"dep": 54663.51,
+"inv": 48324.27,
+"deu": null,
+"inm": 3,
+"viv": 2,
+"veh": 0,
+"irpf": 8133.88
+}
+},
+{
+"f": "2024-07-04",
+"t": 1,
+"u": "https://www.cortesclm.es/web2/paginas/transparencia/2024/2024_ContrerasNieves.pdf",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Cortes de Castilla-La Mancha",
+"v": 40585.43
+},
+{
+"k": "salario",
+"d": "Indemnización de diputado",
+"v": 16436.93
+},
+{
+"k": "salario",
+"d": "Ayuntamiento de Madridejos",
+"v": 430.0
+},
+{
+"k": "dividendos",
+"d": "Dividendos",
+"v": 211.46
+},
+{
+"k": "otras",
+"d": "Alquiler de un inmueble",
+"v": 4900.0
+}
+],
+"civ": "Casado",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Toledo",
+"l": "Madridejos",
+"y": 2009,
+"pc": 50.0,
+"h": "compra",
+"q": "Vivienda habitual de 160 m²"
+},
+{
+"t": {
+"otro": 1
+},
+"p": "Toledo",
+"l": "Madridejos",
+"y": 2010,
+"pc": 50.0,
+"h": "compra",
+"q": "Inmueble accesorio de 152 m²"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Toledo",
+"l": "Toledo",
+"y": 2004,
+"pc": 100.0,
+"h": "compra",
+"q": "Inmueble de 73 m²"
+}
+],
+"val": [
+{
+"d": "Acciones",
+"v": 4116.7
+},
+{
+"d": "Fondo de inversión",
+"v": 27092.37
+}
+],
+"otros": [
+{
+"d": "Plan de pensiones",
+"v": 20131.68
+}
+],
+"veh": [],
+"pre": [],
+"dep": {
+"d": "Cuentas corrientes",
+"v": 110000.0
+},
+"irpf": 7100.86
+},
+"nt": "Reparte las cuentas y el plan de pensiones entre lo de antes y lo de después de la toma de posesión. Aquí está la suma.",
+"m": {
+"dep": 110000.0,
+"inv": 51340.75,
+"deu": null,
+"inm": 3,
+"viv": 2,
+"veh": 0,
+"irpf": 7100.86
+}
+},
+{
+"f": "2025-07-10",
+"t": 1,
+"u": "https://www.cortesclm.es/index.php/portal-de-transparencia",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Cortes de Castilla-La Mancha",
+"v": 45519.35
+},
+{
+"k": "salario",
+"d": "Indemnización de diputado",
+"v": 18757.0
+},
+{
+"k": "dividendos",
+"d": "Dividendos",
+"v": 405.37
+},
+{
+"k": "otras",
+"d": "Alquiler de un inmueble",
+"v": 4800.0
+}
+],
+"civ": "Casado",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Toledo",
+"l": "Madridejos",
+"y": 2009,
+"pc": 50.0,
+"h": "compra",
+"q": "Vivienda habitual de 160 m²"
+},
+{
+"t": {
+"otro": 1
+},
+"p": "Toledo",
+"l": "Madridejos",
+"y": 2010,
+"pc": 50.0,
+"h": "compra",
+"q": "Inmueble accesorio de 152 m²"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Toledo",
+"l": "Toledo",
+"y": 2004,
+"pc": 100.0,
+"h": "compra",
+"q": "Inmueble de 73 m²"
+}
+],
+"val": [
+{
+"d": "Acciones",
+"v": 4116.7
+},
+{
+"d": "Fondo de inversión",
+"v": 27092.37
+}
+],
+"otros": [
+{
+"d": "Plan de pensiones",
+"v": 21577.39
+}
+],
+"veh": [
+{
+"d": "Audi A4",
+"y": 2006
+}
+],
+"pre": [],
+"dep": {
+"d": "Cuentas corrientes",
+"v": 132992.49
+},
+"irpf": 8185.42
+},
+"nt": "No se enlaza el documento porque deja ver un DNI. Está en la ficha oficial.",
+"m": {
+"dep": 132992.49,
+"inv": 52786.46,
+"deu": null,
+"inm": 3,
+"viv": 2,
+"veh": 1,
+"irpf": 8185.42
+}
+}
+],
+"clm/maria-isabel-sanchez-cerro": [
+{
+"f": "2019-07-03",
+"t": 0,
+"u": "https://www.cortesclm.es/index.php/portal-de-transparencia",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Ayuntamiento de Albacete",
+"v": 46014.69
+},
+{
+"k": "dividendos",
+"d": "Acciones de BBVA",
+"v": 65.76
+}
+],
+"civ": "Casada",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Albacete",
+"l": "Albacete",
+"y": 2003,
+"pc": 50.0,
+"h": "compra",
+"q": "Vivienda de 96 m²"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Albacete",
+"l": "Pozohondo",
+"y": 2005,
+"pc": 50.0,
+"h": "compra",
+"q": "Vivienda de 125 m²"
+}
+],
+"val": [
+{
+"d": "Acciones de BBVA",
+"v": 1365.0
+}
+],
+"otros": [
+{
+"d": "Plan de Nationale-Nederlanden",
+"v": 6300.0
+}
+],
+"veh": [
+{
+"d": "Citroën C8 (50 %)",
+"y": 2005
+}
+],
+"pre": [],
+"dep": {
+"d": "Cuentas en BBVA, Bankia y Globalcaja",
+"v": 20000.0
+},
+"irpf": 9037.26
+},
+"nt": "No se enlaza el documento porque deja ver un DNI. Está en la ficha oficial.",
+"m": {
+"dep": 20000.0,
+"inv": 7665.0,
+"deu": null,
+"inm": 2,
+"viv": 2,
+"veh": 1,
+"irpf": 9037.26
+}
+},
+{
+"f": "2020-07-29",
+"t": 1,
+"u": "https://www.cortesclm.es/index.php/portal-de-transparencia",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Ayuntamiento de Albacete",
+"v": 24268.06
+},
+{
+"k": "salario",
+"d": "Cortes de Castilla-La Mancha",
+"v": 17308.65
+},
+{
+"k": "salario",
+"d": "Indemnización y asistencias de diputada",
+"v": 8156.94
+},
+{
+"k": "dividendos",
+"d": "Acciones de BBVA",
+"v": 71.02
+}
+],
+"civ": "Casada",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Albacete",
+"l": "Albacete",
+"y": 2003,
+"pc": 50.0,
+"h": "compra",
+"q": "Vivienda de 96 m²"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Albacete",
+"l": "Pozohondo",
+"y": 2005,
+"pc": 50.0,
+"h": "compra",
+"q": "Vivienda de 125 m²"
+}
+],
+"val": [
+{
+"d": "Acciones de BBVA",
+"v": 1681.58
+}
+],
+"otros": [
+{
+"d": "Plan de Nationale-Nederlanden",
+"v": 7800.0
+}
+],
+"veh": [
+{
+"d": "Citroën C8 (50 %)",
+"y": 2005
+},
+{
+"d": "Citroën C5 (50 %)",
+"y": 2019
+}
+],
+"pre": [],
+"dep": {
+"d": "Cuentas corrientes",
+"v": 23000.0
+},
+"irpf": 7438.08
+},
+"nt": "No se enlaza el documento porque deja ver un DNI. Está en la ficha oficial.",
+"m": {
+"dep": 23000.0,
+"inv": 9481.58,
+"deu": null,
+"inm": 2,
+"viv": 2,
+"veh": 2,
+"irpf": 7438.08
+}
+},
+{
+"f": "2021-07-22",
+"t": 1,
+"u": "https://www.cortesclm.es/index.php/portal-de-transparencia",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Cortes de Castilla-La Mancha",
+"v": 41347.88
+},
+{
+"k": "salario",
+"d": "Indemnización de diputada",
+"v": 16425.0
+},
+{
+"k": "dividendos",
+"d": "Acciones de BBVA",
+"v": 857.36
+}
+],
+"civ": "Casada",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Albacete",
+"l": "Albacete",
+"y": 2003,
+"pc": 50.0,
+"h": "compra",
+"q": "Vivienda de 96 m²"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Albacete",
+"l": "Pozohondo",
+"y": 2005,
+"pc": 50.0,
+"h": "compra",
+"q": "Vivienda de 125 m²"
+}
+],
+"val": [
+{
+"d": "Acciones de BBVA",
+"v": 1434.8
+}
+],
+"otros": [
+{
+"d": "Plan de Nationale-Nederlanden",
+"v": 7800.0
+}
+],
+"veh": [
+{
+"d": "Citroën C8 (50 %)",
+"y": 2005
+}
+],
+"pre": [],
+"dep": {
+"d": "Cuentas corrientes",
+"v": 25000.0
+},
+"irpf": 7080.92
+},
+"nt": "No se enlaza el documento porque deja ver un DNI. Está en la ficha oficial.",
+"m": {
+"dep": 25000.0,
+"inv": 9234.8,
+"deu": null,
+"inm": 2,
+"viv": 2,
+"veh": 1,
+"irpf": 7080.92
+}
+},
+{
+"f": "2022-07-22",
+"t": 1,
+"u": "https://www.cortesclm.es/index.php/portal-de-transparencia",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Cortes de Castilla-La Mancha",
+"v": 41347.88
+},
+{
+"k": "salario",
+"d": "Indemnización de diputada",
+"v": 16425.0
+},
+{
+"k": "dividendos",
+"d": "Acciones de BBVA",
+"v": 71.0
+}
+],
+"civ": "Casada",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Albacete",
+"l": "Albacete",
+"y": 2003,
+"pc": 50.0,
+"h": "compra",
+"q": "Vivienda de 96 m²"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Albacete",
+"l": "Pozohondo",
+"y": 2005,
+"pc": 50.0,
+"h": "compra",
+"q": "Vivienda de 125 m²"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Albacete",
+"l": "Albacete",
+"y": 2021,
+"pc": 50.0,
+"h": "compra"
+}
+],
+"val": [
+{
+"d": "Acciones de BBVA",
+"v": 1365.0
+}
+],
+"otros": [
+{
+"d": "Plan de Nationale-Nederlanden",
+"v": 3214.0
+}
+],
+"veh": [
+{
+"d": "Citroën C8 (50 %)",
+"y": 2005
+},
+{
+"d": "Citroën C5 (50 %)",
+"y": 2019
+}
+],
+"pre": [],
+"dep": {
+"d": "Cuentas corrientes",
+"v": 14000.0
+},
+"irpf": 7487.26
+},
+"nt": "No se enlaza el documento porque deja ver su DNI. Está en la ficha oficial.",
+"m": {
+"dep": 14000.0,
+"inv": 4579.0,
+"deu": null,
+"inm": 3,
+"viv": 2,
+"veh": 2,
+"irpf": 7487.26
+}
+},
+{
+"f": "2023-09-12",
+"ft": "Al acabar la legislatura en 2023",
+"t": 2,
+"u": "https://www.cortesclm.es/index.php/portal-de-transparencia",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Cortes de Castilla-La Mancha",
+"v": 42795.06
+},
+{
+"k": "salario",
+"d": "Indemnización de diputada",
+"v": 16425.0
+},
+{
+"k": "dividendos",
+"d": "Acciones de BBVA",
+"v": 92.05
+}
+],
+"civ": "Casada",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Albacete",
+"l": "Albacete",
+"y": 2003,
+"pc": 50.0,
+"h": "compra",
+"q": "Vivienda de 96 m²"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Albacete",
+"l": "Pozohondo",
+"y": 2005,
+"pc": 50.0,
+"h": "compra",
+"q": "Vivienda de 125 m²"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Albacete",
+"l": "Albacete",
+"y": 2021,
+"pc": 50.0,
+"h": "compra"
+}
+],
+"val": [
+{
+"d": "Acciones de BBVA",
+"v": 1365.0
+}
+],
+"otros": [
+{
+"d": "Plan de Nationale-Nederlanden",
+"v": 3214.0
+}
+],
+"veh": [
+{
+"d": "Citroën C8 (50 %)",
+"y": 2005
+},
+{
+"d": "Citroën C5",
+"y": 2019,
+"v": 32000.0
+}
+],
+"pre": [],
+"dep": {
+"d": "Cuentas corrientes",
+"v": 14000.0
+},
+"irpf": 8053.76
+},
+"nt": "No se enlaza el documento porque deja ver su DNI. Está en la ficha oficial.",
+"m": {
+"dep": 14000.0,
+"inv": 4579.0,
+"deu": null,
+"inm": 3,
+"viv": 2,
+"veh": 2,
+"irpf": 8053.76
+}
+},
+{
+"f": "2023-09-12",
+"ft": "Al tomar posesión en 2023",
+"t": 0,
+"u": "https://www.cortesclm.es/index.php/portal-de-transparencia",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Cortes de Castilla-La Mancha",
+"v": 42795.06
+},
+{
+"k": "salario",
+"d": "Indemnización de diputada",
+"v": 16425.0
+},
+{
+"k": "dividendos",
+"d": "Acciones de BBVA",
+"v": 92.05
+}
+],
+"civ": "Casada",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Albacete",
+"l": "Albacete",
+"y": 2003,
+"pc": 50.0,
+"h": "compra",
+"q": "Vivienda de 96 m²"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Albacete",
+"l": "Pozohondo",
+"y": 2005,
+"pc": 50.0,
+"h": "compra",
+"q": "Vivienda de 125 m²"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Albacete",
+"l": "Albacete",
+"y": 2021,
+"pc": 50.0,
+"h": "compra"
+},
+{
+"t": {
+"trastero": 1
+},
+"p": "Albacete",
+"l": "Albacete",
+"y": 2003,
+"pc": 50.0,
+"h": "compra"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Albacete",
+"l": "Albacete",
+"y": 2003,
+"pc": 50.0,
+"h": "compra"
+}
+],
+"val": [
+{
+"d": "Acciones de BBVA",
+"v": 1375.0
+}
+],
+"otros": [
+{
+"d": "Plan de Nationale-Nederlanden",
+"v": 3214.0
+}
+],
+"veh": [
+{
+"d": "Citroën C5",
+"y": 2019,
+"v": 32000.0
+}
+],
+"pre": [],
+"dep": {
+"d": "Cuentas en BBVA y Globalcaja",
+"v": 20000.0
+},
+"irpf": 8053.76
+},
+"nt": "No se enlaza el documento porque deja ver su DNI. Está en la ficha oficial.",
+"m": {
+"dep": 20000.0,
+"inv": 4589.0,
+"deu": null,
+"inm": 5,
+"viv": 2,
+"veh": 1,
+"irpf": 8053.76
+}
+},
+{
+"f": "2024-09-23",
+"t": 1,
+"u": "https://www.cortesclm.es/web2/paginas/transparencia/2024/2024_SanchezCerro.pdf",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Cortes de Castilla-La Mancha",
+"v": 43755.22
+},
+{
+"k": "salario",
+"d": "Indemnización de diputada",
+"v": 17548.6
+},
+{
+"k": "dividendos",
+"d": "Acciones",
+"v": 123.61
+}
+],
+"civ": "Casada",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Albacete",
+"l": "Albacete",
+"y": 2003,
+"pc": 50.0,
+"h": "compra",
+"q": "Vivienda de 96 m²"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Albacete",
+"l": "Pozohondo",
+"y": 2005,
+"pc": 50.0,
+"h": "compra",
+"q": "Vivienda de 125 m²"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Albacete",
+"l": "Albacete",
+"y": 2021,
+"pc": 50.0,
+"h": "compra"
+},
+{
+"t": {
+"trastero": 1
+},
+"p": "Albacete",
+"l": "Albacete",
+"y": 2003,
+"pc": 50.0,
+"h": "compra"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Albacete",
+"l": "Albacete",
+"y": 2003,
+"pc": 50.0,
+"h": "compra"
+}
+],
+"val": [
+{
+"d": "Acciones de BBVA",
+"v": 1375.0
+}
+],
+"otros": [
+{
+"d": "Plan de Nationale-Nederlanden",
+"v": 3214.0
+}
+],
+"veh": [
+{
+"d": "Citroën C5",
+"y": 2019,
+"v": 32000.0
+}
+],
+"pre": [],
+"dep": {
+"d": "Cuentas en BBVA y Globalcaja",
+"v": 20000.0
+},
+"irpf": 7642.18
+},
+"m": {
+"dep": 20000.0,
+"inv": 4589.0,
+"deu": null,
+"inm": 5,
+"viv": 2,
+"veh": 1,
+"irpf": 7642.18
+}
+},
+{
+"f": "2025-07-15",
+"t": 1,
+"u": "https://www.cortesclm.es/index.php/portal-de-transparencia",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Cortes de Castilla-La Mancha",
+"v": 45179.38
+},
+{
+"k": "salario",
+"d": "Indemnización de diputada",
+"v": 18757.0
+},
+{
+"k": "dividendos",
+"d": "Acciones",
+"v": 178.84
+}
+],
+"civ": "Casada",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Albacete",
+"l": "Albacete",
+"y": 2003,
+"pc": 50.0,
+"h": "compra",
+"q": "Vivienda de 96 m²"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Albacete",
+"l": "Pozohondo",
+"y": 2005,
+"pc": 50.0,
+"h": "compra",
+"q": "Vivienda de 125 m²"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Albacete",
+"l": "Albacete",
+"y": 2021,
+"pc": 50.0,
+"h": "compra"
+},
+{
+"t": {
+"trastero": 1
+},
+"p": "Albacete",
+"l": "Albacete",
+"y": 2003,
+"pc": 50.0,
+"h": "compra"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Albacete",
+"l": "Albacete",
+"y": 2003,
+"pc": 50.0,
+"h": "compra"
+}
+],
+"val": [
+{
+"d": "Acciones de BBVA",
+"v": 1375.0
+}
+],
+"otros": [
+{
+"d": "Plan de Nationale-Nederlanden",
+"v": 5014.0
+}
+],
+"veh": [
+{
+"d": "Citroën C5",
+"y": 2019,
+"v": 32000.0
+}
+],
+"pre": [],
+"dep": {
+"d": "Cuentas en BBVA y Globalcaja",
+"v": 21900.0
+},
+"irpf": 7643.8
+},
+"nt": "No se enlaza el documento porque deja ver su DNI. Está en la ficha oficial.",
+"m": {
+"dep": 21900.0,
+"inv": 6389.0,
+"deu": null,
+"inm": 5,
+"viv": 2,
+"veh": 1,
+"irpf": 7643.8
+}
+}
+],
+"clm/pablo-bellido-acevedo": [
+{
+"f": "2019-07-12",
+"t": 0,
+"u": "https://www.cortesclm.es/index.php/portal-de-transparencia",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Congreso de los Diputados",
+"v": 55639.08
+},
+{
+"k": "intereses",
+"d": "Intereses",
+"v": 60.41
+}
+],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Guadalajara",
+"l": "Azuqueca de Henares",
+"y": 2002,
+"pc": 50.0,
+"h": "compra",
+"q": "Dúplex de 75,75 m²"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Peugeot 208",
+"y": 2018,
+"v": 13300.0
+}
+],
+"pre": [
+{
+"d": "Hipoteca de Banco Santander (50 %)",
+"p": 14271.66
+}
+],
+"dep": {
+"d": "Cuentas bancarias",
+"v": 140332.0
+},
+"irpf": 12592.66
+},
+"nt": "No se enlaza el documento porque deja ver un DNI. Está en la ficha oficial.",
+"m": {
+"dep": 140332.0,
+"inv": null,
+"deu": 14271.66,
+"inm": 1,
+"viv": 1,
+"veh": 1,
+"irpf": 12592.66
+}
+},
+{
+"f": "2020-07-29",
+"t": 1,
+"u": "https://www.cortesclm.es/index.php/portal-de-transparencia",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Cortes de Castilla-La Mancha",
+"v": 38358.38
+},
+{
+"k": "salario",
+"d": "Congreso de los Diputados",
+"v": 21643.68
+},
+{
+"k": "salario",
+"d": "Indemnización de diputado",
+"v": 8006.94
+},
+{
+"k": "salario",
+"d": "Dietas del Congreso",
+"v": 5821.57
+},
+{
+"k": "intereses",
+"d": "Intereses",
+"v": 52.37
+}
+],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Guadalajara",
+"l": "Azuqueca de Henares",
+"y": 2002,
+"pc": 50.0,
+"h": "compra",
+"q": "Dúplex de 75,75 m²"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Peugeot 208",
+"y": 2018,
+"v": 13300.0
+}
+],
+"pre": [
+{
+"d": "Hipoteca de Banco Santander (50 %)",
+"p": 9605.53
+}
+],
+"dep": {
+"d": "Cuentas bancarias",
+"v": 178155.0
+},
+"irpf": 13885.54
+},
+"nt": "No se enlaza el documento porque deja ver un DNI. Está en la ficha oficial.",
+"m": {
+"dep": 178155.0,
+"inv": null,
+"deu": 9605.53,
+"inm": 1,
+"viv": 1,
+"veh": 1,
+"irpf": 13885.54
+}
+},
+{
+"f": "2021-07-26",
+"t": 1,
+"u": "https://www.cortesclm.es/index.php/portal-de-transparencia",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Cortes de Castilla-La Mancha",
+"v": 75177.9
+},
+{
+"k": "salario",
+"d": "Indemnización de diputado",
+"v": 16425.0
+}
+],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Guadalajara",
+"l": "Azuqueca de Henares",
+"y": 2002,
+"pc": 50.0,
+"h": "compra",
+"q": "Dúplex de 75,75 m²"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Peugeot 208",
+"y": 2018
+}
+],
+"pre": [
+{
+"d": "Hipoteca de Banco Santander (50 %)",
+"p": 6650.75
+}
+],
+"dep": {
+"d": "Cuentas bancarias",
+"v": 204085.0
+},
+"irpf": 19109.38
+},
+"nt": "No se enlaza el documento porque deja ver un DNI. Está en la ficha oficial.",
+"m": {
+"dep": 204085.0,
+"inv": null,
+"deu": 6650.75,
+"inm": 1,
+"viv": 1,
+"veh": 1,
+"irpf": 19109.38
+}
+},
+{
+"f": "2022-07-21",
+"t": 1,
+"u": "https://www.cortesclm.es/index.php/portal-de-transparencia",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Cortes de Castilla-La Mancha",
+"v": 75177.9
+},
+{
+"k": "salario",
+"d": "Indemnización de diputado",
+"v": 16425.0
+}
+],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Guadalajara",
+"l": "Azuqueca de Henares",
+"y": 2002,
+"pc": 50.0,
+"h": "compra",
+"q": "Dúplex de 75,75 m²"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Guadalajara",
+"l": "Azuqueca de Henares",
+"y": 2021,
+"pc": 50.0,
+"h": "compra",
+"q": "Casa de 197,52 m²"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Peugeot 208",
+"y": 2018
+}
+],
+"pre": [
+{
+"d": "Hipoteca de Banco Santander (50 %)",
+"p": 98246.28
+}
+],
+"dep": {
+"d": "Cuentas bancarias",
+"v": 88051.21
+},
+"irpf": 19604.44
+},
+"nt": "No se enlaza el documento porque deja ver un DNI. Está en la ficha oficial.",
+"m": {
+"dep": 88051.21,
+"inv": null,
+"deu": 98246.28,
+"inm": 2,
+"viv": 2,
+"veh": 1,
+"irpf": 19604.44
+}
+},
+{
+"f": "2023-07-20",
+"ft": "Al acabar la legislatura en 2023",
+"t": 2,
+"u": "https://www.cortesclm.es/web2/paginas/transparencia/2023/BellidoAcevedo_cese.pdf",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Cortes de Castilla-La Mancha",
+"v": 77809.06
+},
+{
+"k": "salario",
+"d": "Indemnización de diputado",
+"v": 16425.0
+}
+],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Guadalajara",
+"l": "Azuqueca de Henares",
+"y": 2021,
+"pc": 50.0,
+"h": "compra",
+"q": "Casa de 197 m²"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Peugeot 208",
+"y": 2018
+}
+],
+"pre": [
+{
+"d": "Hipoteca de Banco Santander (50 %)",
+"p": 94766.94
+}
+],
+"dep": {
+"d": "Cuenta familiar",
+"v": 121610.0
+},
+"irpf": 21268.94
+},
+"nt": "El dúplex de Azuqueca lo vendió en diciembre de 2022.",
+"m": {
+"dep": 121610.0,
+"inv": null,
+"deu": 94766.94,
+"inm": 1,
+"viv": 1,
+"veh": 1,
+"irpf": 21268.94
+}
+},
+{
+"f": "2023-07-20",
+"ft": "Al tomar posesión en 2023",
+"t": 0,
+"u": "https://www.cortesclm.es/web2/paginas/transparencia/2023/BellidoAcevedo_TP.pdf",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Cortes de Castilla-La Mancha",
+"v": 77809.06
+},
+{
+"k": "salario",
+"d": "Indemnización de diputado",
+"v": 16425.0
+}
+],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Guadalajara",
+"l": "Azuqueca de Henares",
+"y": 2021,
+"pc": 50.0,
+"h": "compra",
+"q": "Casa de 197 m²"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Peugeot 208",
+"y": 2018
+}
+],
+"pre": [
+{
+"d": "Hipoteca de Banco Santander (50 %)",
+"p": 94766.94
+}
+],
+"dep": {
+"d": "Cuenta familiar",
+"v": 121610.0
+},
+"irpf": 21268.94
+},
+"m": {
+"dep": 121610.0,
+"inv": null,
+"deu": 94766.94,
+"inm": 1,
+"viv": 1,
+"veh": 1,
+"irpf": 21268.94
+}
+},
+{
+"f": "2024-07-25",
+"t": 1,
+"u": "https://www.cortesclm.es/web2/paginas/transparencia/2024/2024_BellidoAcevedo.pdf",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Cortes de Castilla-La Mancha",
+"v": 80521.66
+},
+{
+"k": "salario",
+"d": "Indemnización de diputado",
+"v": 17548.6
+}
+],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Guadalajara",
+"l": "Azuqueca de Henares",
+"y": 2021,
+"pc": 50.0,
+"h": "compra",
+"q": "Casa de 197 m²"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Peugeot 208",
+"y": 2018
+}
+],
+"pre": [
+{
+"d": "Hipoteca de Banco Santander (50 %)",
+"p": 92305.91
+}
+],
+"dep": {
+"d": "Cuenta familiar",
+"v": 92737.0
+},
+"irpf": 21380.28
+},
+"m": {
+"dep": 92737.0,
+"inv": null,
+"deu": 92305.91,
+"inm": 1,
+"viv": 1,
+"veh": 1,
+"irpf": 21380.28
+}
+},
+{
+"f": "2025-07-10",
+"t": 1,
+"u": "https://www.cortesclm.es/web2/paginas/transparencia/2025/2025_BellidoAcevedo.pdf",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Cortes de Castilla-La Mancha",
+"v": 82153.72
+},
+{
+"k": "salario",
+"d": "Indemnización de diputado",
+"v": 18757.0
+}
+],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Guadalajara",
+"l": "Azuqueca de Henares",
+"y": 2021,
+"pc": 50.0,
+"h": "compra",
+"q": "Casa de 197 m²"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Peugeot 208",
+"y": 2018
+}
+],
+"pre": [
+{
+"d": "Hipoteca de Banco Santander (50 %)",
+"p": 89340.27
+}
+],
+"dep": {
+"d": "Cuenta familiar",
+"v": 671.0
+},
+"irpf": 22473.38
+},
+"m": {
+"dep": 671.0,
+"inv": null,
+"deu": 89340.27,
+"inm": 1,
+"viv": 1,
+"veh": 1,
+"irpf": 22473.38
+}
+}
+],
+"clm/juan-antonio-moreno-moya": [
+{
+"f": "2019-07-08",
+"t": 0,
+"u": "https://www.cortesclm.es/index.php/portal-de-transparencia",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Ayuntamiento de Hellín",
+"v": 17416.49
+},
+{
+"k": "intereses",
+"d": "Intereses",
+"v": 0.14
+},
+{
+"k": "otras",
+"d": "Alquiler",
+"v": 1620.0
+}
+],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"terreno": 1
+},
+"p": "Albacete",
+"l": "Hellín",
+"y": 1992,
+"pc": 16.66,
+"h": "herencia",
+"q": "Rústico de 1.100 m²",
+"s": "r"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Albacete",
+"l": "Hellín",
+"y": 2004,
+"pc": 50.0,
+"h": "compra",
+"q": "Vivienda de 64 m²"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Albacete",
+"l": "Hellín",
+"y": 2013,
+"pc": 50.0,
+"h": "compra",
+"q": "Vivienda de 149 m²"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Albacete",
+"l": "Hellín",
+"y": 2013,
+"pc": 50.0,
+"h": "compra"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Nissan Micra",
+"y": 2005
+},
+{
+"d": "Mercedes Clase E Classic",
+"y": 2004
+}
+],
+"pre": [
+{
+"d": "Préstamo hipotecario de Globalcaja",
+"p": 63108.53
+}
+],
+"dep": {
+"d": "Saldo en cuentas",
+"v": 318.57
+},
+"irpf": 1263.82
+},
+"nt": "No se enlaza el documento porque deja ver un DNI. Está en la ficha oficial.",
+"m": {
+"dep": 318.57,
+"inv": null,
+"deu": 63108.53,
+"inm": 4,
+"viv": 2,
+"veh": 2,
+"irpf": 1263.82
+}
+},
+{
+"f": "2020-07-23",
+"ft": "Julio de 2020",
+"t": 1,
+"u": "https://www.cortesclm.es/index.php/portal-de-transparencia",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Cortes de Castilla-La Mancha",
+"v": 15822.92
+},
+{
+"k": "salario",
+"d": "Indemnización de diputado",
+"v": 7540.9
+},
+{
+"k": "salario",
+"d": "Ayuntamiento de Hellín",
+"v": 8884.6
+},
+{
+"k": "otras",
+"d": "Alquiler",
+"v": 1620.0
+}
+],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"terreno": 1
+},
+"p": "Albacete",
+"l": "Hellín",
+"y": 1992,
+"pc": 16.66,
+"h": "herencia",
+"q": "Rústico de 1.100 m²",
+"s": "r"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Albacete",
+"l": "Hellín",
+"y": 2004,
+"pc": 50.0,
+"h": "compra",
+"q": "Vivienda de 64 m²"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Albacete",
+"l": "Hellín",
+"y": 2013,
+"pc": 50.0,
+"h": "compra",
+"q": "Vivienda de 149 m²"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Albacete",
+"l": "Hellín",
+"y": 2013,
+"pc": 50.0,
+"h": "compra"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Nissan Micra",
+"y": 2005
+},
+{
+"d": "Mercedes Clase E Classic",
+"y": 2004
+}
+],
+"pre": [
+{
+"d": "Préstamo hipotecario",
+"p": 60151.3
+}
+],
+"dep": {
+"d": "Saldo en cuentas",
+"v": 699.93
+},
+"irpf": 3261.46
+},
+"nt": "No se enlaza el documento porque deja ver un DNI. Está en la ficha oficial.",
+"m": {
+"dep": 699.93,
+"inv": null,
+"deu": 60151.3,
+"inm": 4,
+"viv": 2,
+"veh": 2,
+"irpf": 3261.46
+}
+},
+{
+"f": "2021-07-16",
+"t": 1,
+"u": "https://www.cortesclm.es/index.php/portal-de-transparencia",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Cortes de Castilla-La Mancha",
+"v": 37589.02
+},
+{
+"k": "salario",
+"d": "Indemnización de diputado",
+"v": 16425.0
+},
+{
+"k": "otras",
+"d": "Alquiler",
+"v": 1620.0
+}
+],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Albacete",
+"l": "Hellín",
+"y": 2004,
+"pc": 50.0,
+"h": "compra",
+"q": "Vivienda de 64 m²"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Albacete",
+"l": "Hellín",
+"y": 2013,
+"pc": 50.0,
+"h": "compra",
+"q": "Vivienda de 149 m²"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Albacete",
+"l": "Hellín",
+"y": 2013,
+"pc": 50.0,
+"h": "compra"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Nissan Micra",
+"y": 2005
+},
+{
+"d": "Mercedes Clase E Classic",
+"y": 2004
+}
+],
+"pre": [
+{
+"d": "Préstamo hipotecario",
+"p": 57098.93
+}
+],
+"dep": {
+"d": "Saldo en cuentas",
+"v": 2117.66
+},
+"irpf": 7893.36
+},
+"nt": "No se enlaza el documento porque deja ver un DNI. Está en la ficha oficial.",
+"m": {
+"dep": 2117.66,
+"inv": null,
+"deu": 57098.93,
+"inm": 3,
+"viv": 2,
+"veh": 2,
+"irpf": 7893.36
+}
+},
+{
+"f": "2022-07-18",
+"t": 1,
+"u": "https://www.cortesclm.es/index.php/portal-de-transparencia",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Cortes de Castilla-La Mancha",
+"v": 37589.02
+},
+{
+"k": "salario",
+"d": "Indemnización de diputado",
+"v": 16425.0
+},
+{
+"k": "otras",
+"d": "Alquiler",
+"v": 1620.0
+}
+],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Albacete",
+"l": "Hellín",
+"y": 2004,
+"pc": 50.0,
+"h": "compra",
+"q": "Vivienda de 64 m²"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Albacete",
+"l": "Hellín",
+"y": 2013,
+"pc": 50.0,
+"h": "compra",
+"q": "Vivienda de 149 m²"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Albacete",
+"l": "Hellín",
+"y": 2013,
+"pc": 50.0,
+"h": "compra"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Nissan Micra",
+"y": 2005
+}
+],
+"pre": [
+{
+"d": "Préstamo hipotecario de Globalcaja",
+"p": 54237.98
+}
+],
+"dep": {
+"d": "Saldo en cuentas",
+"v": 6779.12
+},
+"irpf": 7532.68
+},
+"nt": "No se enlaza el documento porque deja ver un DNI. Está en la ficha oficial.",
+"m": {
+"dep": 6779.12,
+"inv": null,
+"deu": 54237.98,
+"inm": 3,
+"viv": 2,
+"veh": 1,
+"irpf": 7532.68
+}
+},
+{
+"f": "2023-06-04",
+"ft": "Al acabar la legislatura en 2023",
+"t": 2,
+"u": "https://www.cortesclm.es/web2/paginas/transparencia/2023/MorenoMoya_cese.pdf",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Cortes de Castilla-La Mancha",
+"v": 38904.6
+},
+{
+"k": "salario",
+"d": "Indemnización de diputado",
+"v": 16425.0
+},
+{
+"k": "otras",
+"d": "Alquiler",
+"v": 1620.0
+}
+],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Albacete",
+"l": "Hellín",
+"y": 2004,
+"pc": 50.0,
+"h": "compra",
+"q": "Vivienda de 64 m²"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Albacete",
+"l": "Hellín",
+"y": 2013,
+"pc": 50.0,
+"h": "compra",
+"q": "Vivienda de 149 m²"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Albacete",
+"l": "Hellín",
+"y": 2013,
+"pc": 50.0,
+"h": "compra"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Nissan Micra",
+"y": 2005
+}
+],
+"pre": [],
+"dep": {
+"d": "Saldo en cuentas",
+"v": 6779.12
+},
+"irpf": 7971.98
+},
+"m": {
+"dep": 6779.12,
+"inv": null,
+"deu": null,
+"inm": 3,
+"viv": 2,
+"veh": 1,
+"irpf": 7971.98
+}
+},
+{
+"f": "2023-06-04",
+"ft": "Al tomar posesión en 2023",
+"t": 0,
+"u": "https://www.cortesclm.es/web2/paginas/transparencia/2023/MorenoMoya_TP.pdf",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Cortes de Castilla-La Mancha",
+"v": 38904.6
+},
+{
+"k": "salario",
+"d": "Indemnización de diputado",
+"v": 16425.0
+},
+{
+"k": "otras",
+"d": "Alquiler",
+"v": 1620.0
+}
+],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Albacete",
+"l": "Hellín",
+"y": 2004,
+"pc": 50.0,
+"h": "compra",
+"q": "Vivienda de 64 m²"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Albacete",
+"l": "Hellín",
+"y": 2013,
+"pc": 50.0,
+"h": "compra",
+"q": "Vivienda de 149 m²"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Albacete",
+"l": "Hellín",
+"y": 2013,
+"pc": 50.0,
+"h": "compra"
+}
+],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": {
+"d": "Saldo en cuenta",
+"v": 9103.72
+},
+"irpf": 7971.98
+},
+"m": {
+"dep": 9103.72,
+"inv": null,
+"deu": null,
+"inm": 3,
+"viv": 2,
+"veh": 0,
+"irpf": 7971.98
+}
+},
+{
+"f": "2024-07-04",
+"ft": "Julio de 2024",
+"t": 1,
+"u": "https://www.cortesclm.es/web2/paginas/transparencia/2024/2024_MorenoMoya.pdf",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Cortes de Castilla-La Mancha",
+"v": 42998.13
+},
+{
+"k": "salario",
+"d": "Indemnización de diputado",
+"v": 16436.93
+},
+{
+"k": "otras",
+"d": "Alquiler",
+"v": 1620.0
+}
+],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Albacete",
+"l": "Hellín",
+"y": 2004,
+"pc": 50.0,
+"h": "compra",
+"q": "Vivienda de 64 m²"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Albacete",
+"l": "Hellín",
+"y": 2013,
+"pc": 50.0,
+"h": "compra",
+"q": "Vivienda de 149 m²"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Albacete",
+"l": "Hellín",
+"y": 2013,
+"pc": 50.0,
+"h": "compra"
+}
+],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": {
+"d": "Saldo en cuenta",
+"v": 12324.75
+},
+"irpf": 9607.84
+},
+"m": {
+"dep": 12324.75,
+"inv": null,
+"deu": null,
+"inm": 3,
+"viv": 2,
+"veh": 0,
+"irpf": 9607.84
+}
+},
+{
+"f": "2025-07-10",
+"t": 1,
+"u": "https://www.cortesclm.es/index.php/portal-de-transparencia",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Cortes de Castilla-La Mancha",
+"v": 42469.75
+},
+{
+"k": "salario",
+"d": "Indemnización de diputado",
+"v": 18757.0
+},
+{
+"k": "otras",
+"d": "Alquiler",
+"v": 1620.0
+}
+],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Albacete",
+"l": "Hellín",
+"y": 2004,
+"pc": 50.0,
+"h": "compra",
+"q": "Vivienda de 64 m²"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Albacete",
+"l": "Hellín",
+"y": 2013,
+"pc": 50.0,
+"h": "compra",
+"q": "Vivienda de 149 m²"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Albacete",
+"l": "Hellín",
+"y": 2013,
+"pc": 50.0,
+"h": "compra"
+}
+],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": {
+"d": "Saldo en cuenta",
+"v": 18567.24
+},
+"irpf": 10361.62
+},
+"nt": "No se enlaza el documento porque deja ver un DNI. Está en la ficha oficial.",
+"m": {
+"dep": 18567.24,
+"inv": null,
+"deu": null,
+"inm": 3,
+"viv": 2,
+"veh": 0,
+"irpf": 10361.62
+}
+}
+],
+"clm/pablo-camacho-fernandez-medina": [
+{
+"f": "2019-07-22",
+"t": 0,
+"u": "https://www.cortesclm.es/web2/paginas/transparencia/2019/Camacho10l2019.pdf",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Ayuntamiento de Manzanares",
+"v": 36927.37
+}
+],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Ciudad Real",
+"l": "Manzanares",
+"y": 2016,
+"pc": 100.0,
+"h": "compra",
+"q": "Vivienda de 109 m²"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Nissan Pulsar",
+"y": 2016,
+"v": 14000.0
+}
+],
+"pre": [
+{
+"d": "Préstamo para la vivienda, de CaixaBank",
+"p": 64000.0
+}
+],
+"dep": {
+"d": "Cuenta en CaixaBank",
+"v": 28100.0
+},
+"irpf": 6818.16
+},
+"m": {
+"dep": 28100.0,
+"inv": null,
+"deu": 64000.0,
+"inm": 1,
+"viv": 1,
+"veh": 1,
+"irpf": 6818.16
+}
+},
+{
+"f": "2020-07-23",
+"t": 1,
+"u": "https://www.cortesclm.es/web2/paginas/transparencia/2020/Camacho10l2020.pdf",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Ayuntamiento de Manzanares",
+"v": 26342.07
+},
+{
+"k": "salario",
+"d": "Cortes de Castilla-La Mancha",
+"v": 17405.17
+},
+{
+"k": "salario",
+"d": "Indemnización de diputado",
+"v": 6907.18
+}
+],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Ciudad Real",
+"l": "Manzanares",
+"y": 2016,
+"pc": 100.0,
+"h": "compra",
+"q": "Vivienda de 109 m²"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Opel Mokka X",
+"y": 2019
+}
+],
+"pre": [
+{
+"d": "Préstamo para la vivienda, de CaixaBank",
+"p": 56789.5
+}
+],
+"dep": {
+"d": "Cuenta en CaixaBank",
+"v": 46300.0
+},
+"irpf": 6917.18
+},
+"m": {
+"dep": 46300.0,
+"inv": null,
+"deu": 56789.5,
+"inm": 1,
+"viv": 1,
+"veh": 1,
+"irpf": 6917.18
+}
+},
+{
+"f": "2021-07-28",
+"t": 1,
+"u": "https://www.cortesclm.es/web2/paginas/transparencia/2021/DeclaracionActividadesCamachoFernandez2021.pdf",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Cortes de Castilla-La Mancha",
+"v": 41812.88
+},
+{
+"k": "salario",
+"d": "Indemnización de diputado",
+"v": 16425.0
+},
+{
+"k": "salario",
+"d": "Ayuntamiento de Manzanares",
+"v": 12725.0
+}
+],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Ciudad Real",
+"l": "Manzanares",
+"y": 2016,
+"pc": 100.0,
+"h": "compra",
+"q": "Vivienda de 109 m²"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Opel Mokka X",
+"y": 2019
+}
+],
+"pre": [
+{
+"d": "Préstamo para la vivienda, de CaixaBank",
+"p": 54723.57
+}
+],
+"dep": {
+"d": "Cuenta en CaixaBank",
+"v": 86700.0
+},
+"irpf": 11547.38
+},
+"m": {
+"dep": 86700.0,
+"inv": null,
+"deu": 54723.57,
+"inm": 1,
+"viv": 1,
+"veh": 1,
+"irpf": 11547.38
+}
+},
+{
+"f": "2022-07-20",
+"t": 1,
+"u": "https://www.cortesclm.es/web2/paginas/transparencia/2022/Camacho2022.pdf",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Cortes de Castilla-La Mancha",
+"v": 41347.88
+},
+{
+"k": "salario",
+"d": "Indemnización de diputado",
+"v": 16425.0
+},
+{
+"k": "salario",
+"d": "Ayuntamiento de Manzanares",
+"v": 13235.0
+}
+],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Ciudad Real",
+"l": "Manzanares",
+"y": 2016,
+"pc": 100.0,
+"h": "compra",
+"q": "Vivienda de 109 m²"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Opel Mokka X",
+"y": 2019
+}
+],
+"pre": [
+{
+"d": "Préstamo para la vivienda, de CaixaBank",
+"p": 52607.72
+}
+],
+"dep": {
+"d": "Cuenta en CaixaBank",
+"v": 113000.0
+},
+"irpf": 12374.68
+},
+"m": {
+"dep": 113000.0,
+"inv": null,
+"deu": 52607.72,
+"inm": 1,
+"viv": 1,
+"veh": 1,
+"irpf": 12374.68
+}
+},
+{
+"f": "2023-06-14",
+"t": 2,
+"u": "https://www.cortesclm.es/web2/paginas/transparencia/2023/CamachoFernandezMedina_cese.pdf",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Cortes de Castilla-La Mancha",
+"v": 42795.06
+},
+{
+"k": "salario",
+"d": "Indemnización de diputado",
+"v": 16425.0
+},
+{
+"k": "salario",
+"d": "Ayuntamiento de Manzanares",
+"v": 12395.0
+}
+],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Ciudad Real",
+"l": "Manzanares",
+"y": 2016,
+"pc": 100.0,
+"h": "compra",
+"q": "Vivienda de 109 m²"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Opel Mokka X",
+"y": 2019
+}
+],
+"pre": [
+{
+"d": "Préstamo para la vivienda, de CaixaBank",
+"p": 50623.39
+}
+],
+"dep": {
+"d": "Cuenta en CaixaBank",
+"v": 135000.0
+},
+"irpf": 12672.44
+},
+"m": {
+"dep": 135000.0,
+"inv": null,
+"deu": 50623.39,
+"inm": 1,
+"viv": 1,
+"veh": 1,
+"irpf": 12672.44
+}
+},
+{
+"f": "2023-08-18",
+"t": 0,
+"u": "https://www.cortesclm.es/web2/paginas/transparencia/2023/CamachoFernandezMedina_TP.pdf",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Cortes de Castilla-La Mancha",
+"v": 42795.06
+},
+{
+"k": "salario",
+"d": "Indemnización de diputado",
+"v": 16425.0
+},
+{
+"k": "salario",
+"d": "Ayuntamiento de Manzanares",
+"v": 12395.0
+}
+],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Ciudad Real",
+"l": "Manzanares",
+"y": 2016,
+"pc": 100.0,
+"h": "compra",
+"q": "Vivienda de 109 m²"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Opel Mokka X",
+"y": 2019
+}
+],
+"pre": [
+{
+"d": "Préstamo para la vivienda, de CaixaBank",
+"p": 50257.0
+}
+],
+"dep": {
+"d": "Cuenta en CaixaBank",
+"v": 135000.0
+},
+"irpf": 12672.44
+},
+"m": {
+"dep": 135000.0,
+"inv": null,
+"deu": 50257.0,
+"inm": 1,
+"viv": 1,
+"veh": 1,
+"irpf": 12672.44
+}
+},
+{
+"f": "2024-07-23",
+"t": 1,
+"u": "https://www.cortesclm.es/web2/paginas/transparencia/2024/2024_CamachoFernandez-Medina.pdf",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Cortes de Castilla-La Mancha",
+"v": 37807.47
+},
+{
+"k": "salario",
+"d": "Indemnización de diputado",
+"v": 14941.13
+},
+{
+"k": "salario",
+"d": "Ayuntamiento de Manzanares",
+"v": 12260.61
+}
+],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Ciudad Real",
+"l": "Manzanares",
+"y": 2016,
+"pc": 100.0,
+"h": "compra",
+"q": "Vivienda de 109 m²"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Ford Kuga",
+"y": 2024
+}
+],
+"pre": [
+{
+"d": "Préstamo para la vivienda, de CaixaBank",
+"p": 48221.0
+}
+],
+"dep": {
+"d": "Cuenta en CaixaBank",
+"v": 138000.0
+},
+"irpf": 10422.88
+},
+"m": {
+"dep": 138000.0,
+"inv": null,
+"deu": 48221.0,
+"inm": 1,
+"viv": 1,
+"veh": 1,
+"irpf": 10422.88
+}
+},
+{
+"f": "2025-07-23",
+"t": 1,
+"u": "https://www.cortesclm.es/web2/paginas/transparencia/2025/2025_CamachoFernandez-Medina.pdf",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Cortes de Castilla-La Mancha",
+"v": 45494.66
+},
+{
+"k": "salario",
+"d": "Indemnización de diputado",
+"v": 18757.0
+}
+],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Ciudad Real",
+"l": "Manzanares",
+"y": 2016,
+"pc": 100.0,
+"h": "compra",
+"q": "Vivienda de 109 m²"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Ciudad Real",
+"l": "Manzanares",
+"y": 2025,
+"pc": 100.0,
+"h": "compra",
+"q": "Garaje cerrado de 17 m²"
+}
+],
+"val": [
+{
+"d": "Fondo de renta fija de CaixaBank",
+"v": 10000.0
+},
+{
+"d": "Depósito a plazo fijo de CaixaBank",
+"v": 65000.0
+}
+],
+"otros": [],
+"veh": [
+{
+"d": "Ford Kuga",
+"y": 2024
+}
+],
+"pre": [
+{
+"d": "Préstamo para la vivienda, de CaixaBank",
+"p": 45948.0
+}
+],
+"dep": {
+"d": "Cuenta en CaixaBank",
+"v": 80766.0
+},
+"irpf": 8226.6
+},
+"m": {
+"dep": 80766.0,
+"inv": 75000.0,
+"deu": 45948.0,
+"inm": 2,
+"viv": 1,
+"veh": 1,
+"irpf": 8226.6
+}
+}
+],
+"clm/antonio-sanchez-requena": [
+{
+"f": "2019-07-22",
+"t": 0,
+"u": "https://www.cortesclm.es/index.php/portal-de-transparencia",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Tex Athenea, S.L.",
+"v": 22613.83
+},
+{
+"k": "salario",
+"d": "Ayuntamiento de Caudete",
+"v": 2000.0
+},
+{
+"k": "intereses",
+"d": "Intereses de ING",
+"v": 3.11
+}
+],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Albacete",
+"l": "Caudete",
+"y": 2004,
+"pc": 100.0,
+"h": "compra",
+"q": "Piso de 104 m²"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Albacete",
+"l": "Caudete",
+"y": 2004,
+"pc": 100.0,
+"h": "compra"
+}
+],
+"val": [],
+"otros": [],
+"veh": [],
+"pre": [],
+"dep": {
+"d": "Cuentas bancarias",
+"v": 12000.0
+},
+"irpf": 2150.6
+},
+"nt": "No se enlaza el documento porque deja ver un DNI. Está en la ficha oficial.",
+"m": {
+"dep": 12000.0,
+"inv": null,
+"deu": null,
+"inm": 2,
+"viv": 1,
+"veh": 0,
+"irpf": 2150.6
+}
+},
+{
+"f": "2020-07-27",
+"t": 1,
+"u": "https://www.cortesclm.es/index.php/portal-de-transparencia",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Tex Athenea, S.L.",
+"v": 13604.23
+},
+{
+"k": "salario",
+"d": "Cortes de Castilla-La Mancha",
+"v": 17405.17
+},
+{
+"k": "salario",
+"d": "Indemnización de diputado",
+"v": 6907.83
+},
+{
+"k": "salario",
+"d": "Ayuntamiento de Caudete",
+"v": 1687.87
+},
+{
+"k": "intereses",
+"d": "Intereses de ING",
+"v": 0.84
+}
+],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Albacete",
+"l": "Caudete",
+"y": 2004,
+"pc": 100.0,
+"h": "compra",
+"q": "Piso de 104 m²"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Albacete",
+"l": "Caudete",
+"y": 2004,
+"pc": 100.0,
+"h": "compra"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Seat León",
+"y": 2017
+}
+],
+"pre": [],
+"dep": {
+"d": "Cuentas bancarias",
+"v": 19264.43
+},
+"irpf": 5083.96
+},
+"nt": "No se enlaza el documento porque deja ver un DNI. Está en la ficha oficial.",
+"m": {
+"dep": 19264.43,
+"inv": null,
+"deu": null,
+"inm": 2,
+"viv": 1,
+"veh": 1,
+"irpf": 5083.96
+}
+},
+{
+"f": "2021-07-22",
+"t": 1,
+"u": "https://www.cortesclm.es/index.php/portal-de-transparencia",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Cortes de Castilla-La Mancha",
+"v": 41347.88
+},
+{
+"k": "salario",
+"d": "Indemnización de diputado",
+"v": 16425.0
+},
+{
+"k": "salario",
+"d": "Ayuntamiento de Caudete",
+"v": 840.0
+},
+{
+"k": "intereses",
+"d": "Intereses de ING",
+"v": 2.46
+}
+],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Albacete",
+"l": "Caudete",
+"y": 2004,
+"pc": 100.0,
+"h": "compra",
+"q": "Piso de 104 m²"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Albacete",
+"l": "Caudete",
+"y": 2004,
+"pc": 100.0,
+"h": "compra"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Seat León",
+"y": 2017
+}
+],
+"pre": [],
+"dep": {
+"d": "Cuentas bancarias",
+"v": 41250.18
+},
+"irpf": 7319.54
+},
+"nt": "No se enlaza el documento porque deja ver un DNI. Está en la ficha oficial.",
+"m": {
+"dep": 41250.18,
+"inv": null,
+"deu": null,
+"inm": 2,
+"viv": 1,
+"veh": 1,
+"irpf": 7319.54
+}
+},
+{
+"f": "2022-07-21",
+"t": 1,
+"u": "https://www.cortesclm.es/index.php/portal-de-transparencia",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Cortes de Castilla-La Mancha",
+"v": 41347.88
+},
+{
+"k": "salario",
+"d": "Indemnización de diputado",
+"v": 16425.0
+},
+{
+"k": "salario",
+"d": "Ayuntamiento de Caudete",
+"v": 980.0
+},
+{
+"k": "intereses",
+"d": "Intereses de ING",
+"v": 4.67
+}
+],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Albacete",
+"l": "Caudete",
+"y": 2004,
+"pc": 100.0,
+"h": "compra",
+"q": "Piso de 104 m²"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Albacete",
+"l": "Caudete",
+"y": 2004,
+"pc": 100.0,
+"h": "compra"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Seat León",
+"y": 2017
+}
+],
+"pre": [],
+"dep": {
+"d": "Cuenta en ING",
+"v": 69147.62
+},
+"irpf": 8272.1
+},
+"nt": "No se enlaza el documento porque deja ver un DNI. Está en la ficha oficial.",
+"m": {
+"dep": 69147.62,
+"inv": null,
+"deu": null,
+"inm": 2,
+"viv": 1,
+"veh": 1,
+"irpf": 8272.1
+}
+},
+{
+"f": "2023-06-19",
+"t": 2,
+"u": "https://www.cortesclm.es/web2/paginas/transparencia/2023/SanchezRequena_cese.pdf",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Cortes de Castilla-La Mancha",
+"v": 42795.06
+},
+{
+"k": "salario",
+"d": "Indemnización de diputado",
+"v": 16425.0
+},
+{
+"k": "salario",
+"d": "Ayuntamiento de Caudete",
+"v": 1080.0
+},
+{
+"k": "intereses",
+"d": "Intereses de ING",
+"v": 5.28
+}
+],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Albacete",
+"l": "Caudete",
+"y": 2004,
+"pc": 100.0,
+"h": "compra",
+"q": "Piso de 104 m²"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Albacete",
+"l": "Caudete",
+"y": 2004,
+"pc": 100.0,
+"h": "compra"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Albacete",
+"l": "Caudete",
+"y": 2022,
+"pc": 50.0,
+"h": "compra",
+"q": "Vivienda de 229 m²"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Seat León",
+"y": 2017
+}
+],
+"pre": [
+{
+"d": "Hipoteca de ING",
+"p": 78000.04
+}
+],
+"dep": {
+"d": "Cuenta en ING",
+"v": 7395.15
+},
+"irpf": 8866.82
+},
+"m": {
+"dep": 7395.15,
+"inv": null,
+"deu": 78000.04,
+"inm": 3,
+"viv": 2,
+"veh": 1,
+"irpf": 8866.82
+}
+},
+{
+"f": "2023-08-17",
+"t": 0,
+"u": "https://www.cortesclm.es/web2/paginas/transparencia/2023/SanchezRequena_TP.pdf",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Cortes de Castilla-La Mancha",
+"v": 42795.06
+},
+{
+"k": "salario",
+"d": "Indemnización de diputado",
+"v": 16425.0
+},
+{
+"k": "salario",
+"d": "Ayuntamiento de Caudete",
+"v": 1080.0
+},
+{
+"k": "intereses",
+"d": "Intereses de ING",
+"v": 5.28
+}
+],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Albacete",
+"l": "Caudete",
+"y": 2004,
+"pc": 100.0,
+"h": "compra",
+"q": "Piso de 104 m²"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Albacete",
+"l": "Caudete",
+"y": 2004,
+"pc": 100.0,
+"h": "compra"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Albacete",
+"l": "Caudete",
+"y": 2022,
+"pc": 50.0,
+"h": "compra",
+"q": "Vivienda de 229 m²"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Seat León",
+"y": 2017
+}
+],
+"pre": [
+{
+"d": "Hipoteca de ING",
+"p": 78000.04
+}
+],
+"dep": {
+"d": "Cuenta en ING",
+"v": 7395.15
+},
+"irpf": 8866.82
+},
+"m": {
+"dep": 7395.15,
+"inv": null,
+"deu": 78000.04,
+"inm": 3,
+"viv": 2,
+"veh": 1,
+"irpf": 8866.82
+}
+},
+{
+"f": "2024-07-17",
+"t": 1,
+"u": "https://www.cortesclm.es/web2/paginas/transparencia/2024/2024_SanchezRequena.pdf",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Cortes de Castilla-La Mancha",
+"v": 37807.47
+},
+{
+"k": "salario",
+"d": "Indemnización de diputado",
+"v": 14941.13
+},
+{
+"k": "intereses",
+"d": "Intereses de ING",
+"v": 18.68
+}
+],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Albacete",
+"l": "Caudete",
+"y": 2022,
+"pc": 50.0,
+"h": "compra",
+"q": "Vivienda de 229 m²"
+}
+],
+"val": [
+{
+"d": "Fondo de ING",
+"v": 6217.97
+}
+],
+"otros": [],
+"veh": [
+{
+"d": "Citroën C5 Aircross",
+"y": 2023
+}
+],
+"pre": [],
+"dep": {
+"d": "Cuenta en ING",
+"v": 30580.35
+},
+"irpf": 6564.38
+},
+"nt": "El piso y el garaje de Caudete los vendió en octubre de 2023.",
+"m": {
+"dep": 30580.35,
+"inv": 6217.97,
+"deu": null,
+"inm": 1,
+"viv": 1,
+"veh": 1,
+"irpf": 6564.38
+}
+},
+{
+"f": "2025-07-28",
+"t": 1,
+"u": "https://www.cortesclm.es/web2/paginas/transparencia/2025/2025_SanchezRequena.pdf",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Cortes de Castilla-La Mancha",
+"v": 45494.66
+},
+{
+"k": "salario",
+"d": "Indemnización de diputado",
+"v": 18757.0
+}
+],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Albacete",
+"l": "Caudete",
+"y": 2022,
+"pc": 50.0,
+"h": "compra",
+"q": "Vivienda de 229 m²"
+}
+],
+"val": [
+{
+"d": "Fondo de ING",
+"v": 6464.2
+}
+],
+"otros": [],
+"veh": [
+{
+"d": "Citroën C5 Aircross",
+"y": 2023
+}
+],
+"pre": [],
+"dep": {
+"d": "Cuenta en ING",
+"v": 30798.46
+},
+"irpf": 7449.46
+},
+"m": {
+"dep": 30798.46,
+"inv": 6464.2,
+"deu": null,
+"inm": 1,
+"viv": 1,
+"veh": 1,
+"irpf": 7449.46
+}
+}
+],
+"congreso16/maria-jesus-merino-poyo": [
+{
+"f": "2019-07-22",
+"t": 0,
+"u": "https://www.cortesclm.es/index.php/portal-de-transparencia",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Fundación Apadrina un Árbol",
+"v": 30525.77
+},
+{
+"k": "otras",
+"d": "Apartamentos turísticos",
+"v": 2558.31
+},
+{
+"k": "dividendos",
+"d": "Dividendos",
+"v": 0.38
+},
+{
+"k": "intereses",
+"d": "Intereses",
+"v": 352.2
+}
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [
+{
+"d": "Seguro de ahorro de Ibercaja",
+"v": 30000.0
+}
+],
+"veh": [
+{
+"d": "Audi A3",
+"y": 2008
+}
+],
+"pre": [
+{
+"d": "Préstamo personal de CaixaBank",
+"p": 12537.0
+}
+],
+"dep": {
+"d": "Cuenta en Banco Santander",
+"v": 42126.0
+},
+"irpf": 3847.12
+},
+"nt": "No se enlaza el documento porque deja ver un DNI. Está en la ficha oficial.",
+"m": {
+"dep": 42126.0,
+"inv": 30000.0,
+"deu": 12537.0,
+"inm": 0,
+"viv": 0,
+"veh": 1,
+"irpf": 3847.12
+}
+},
+{
+"f": "2020-07-24",
+"t": 1,
+"u": "https://www.cortesclm.es/index.php/portal-de-transparencia",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Fundación Apadrina un Árbol",
+"v": 30525.77
+},
+{
+"k": "salario",
+"d": "Cortes de Castilla-La Mancha",
+"v": 17405.17
+},
+{
+"k": "salario",
+"d": "Indemnización de diputada",
+"v": 6907.83
+},
+{
+"k": "otras",
+"d": "Apartamentos turísticos",
+"v": 5184.88
+},
+{
+"k": "intereses",
+"d": "Intereses de Banco Santander",
+"v": 162.16
+}
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [
+{
+"d": "Seguro de ahorro de Ibercaja",
+"v": 30000.0
+}
+],
+"veh": [
+{
+"d": "Audi A3",
+"y": 2008
+}
+],
+"pre": [
+{
+"d": "Préstamo personal de CaixaBank",
+"p": 10687.0
+}
+],
+"dep": {
+"d": "Cuentas en Banco Santander",
+"v": 33777.61
+},
+"irpf": 6413.6
+},
+"nt": "No se enlaza el documento porque deja ver un DNI. Está en la ficha oficial.",
+"m": {
+"dep": 33777.61,
+"inv": 30000.0,
+"deu": 10687.0,
+"inm": 0,
+"viv": 0,
+"veh": 1,
+"irpf": 6413.6
+}
+},
+{
+"f": "2021-07-22",
+"t": 1,
+"u": "https://www.cortesclm.es/index.php/portal-de-transparencia",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Cortes de Castilla-La Mancha",
+"v": 41347.88
+},
+{
+"k": "salario",
+"d": "Indemnización de diputada",
+"v": 16425.0
+},
+{
+"k": "intereses",
+"d": "Intereses",
+"v": 15.0
+}
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [
+{
+"d": "Seguro de ahorro de Ibercaja",
+"v": 30000.0
+}
+],
+"veh": [
+{
+"d": "Audi A3",
+"y": 2008
+}
+],
+"pre": [
+{
+"d": "Préstamo hipotecario",
+"p": null
+}
+],
+"dep": {
+"d": "Cuenta en Banco Santander",
+"v": 87127.0
+},
+"irpf": 7200.68
+},
+"nt": "No se enlaza el documento porque deja ver un DNI. Está en la ficha oficial.",
+"m": {
+"dep": 87127.0,
+"inv": 30000.0,
+"deu": null,
+"inm": 0,
+"viv": 0,
+"veh": 1,
+"irpf": 7200.68
+}
+},
+{
+"f": "2022-07-07",
+"t": 1,
+"u": "https://www.cortesclm.es/index.php/portal-de-transparencia",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Cortes de Castilla-La Mancha",
+"v": 41347.88
+},
+{
+"k": "salario",
+"d": "Indemnización de diputada",
+"v": 16425.0
+}
+],
+"s": {
+"inm": [],
+"val": [],
+"otros": [
+{
+"d": "Seguro de ahorro de Ibercaja",
+"v": 30000.0
+}
+],
+"veh": [
+{
+"d": "Audi A3",
+"y": 2008
+}
+],
+"pre": [],
+"dep": {
+"d": "Cuenta en Banco Santander",
+"v": 85277.0
+},
+"irpf": 6685.54
+},
+"nt": "No se enlaza el documento porque deja ver un DNI. Está en la ficha oficial.",
+"m": {
+"dep": 85277.0,
+"inv": 30000.0,
+"deu": null,
+"inm": 0,
+"viv": 0,
+"veh": 1,
+"irpf": 6685.54
+}
+},
+{
+"f": "2023-06-14",
+"ft": "Al acabar la legislatura en 2023",
+"t": 2,
+"u": "https://www.cortesclm.es/web2/paginas/transparencia/2023/MerinoPoyo_cese.pdf",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Cortes de Castilla-La Mancha",
+"v": 42795.06
+},
+{
+"k": "salario",
+"d": "Indemnización de diputada",
+"v": 16425.0
+},
+{
+"k": "dividendos",
+"d": "Dividendos de Banco Santander",
+"v": 0.15
+},
+{
+"k": "intereses",
+"d": "Intereses de Ibercaja y de seguros de Santander",
+"v": 1418.09
+}
+],
+"civ": "Casada",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"local": 1
+},
+"p": "Guadalajara",
+"y": 2021,
+"pc": 100.0,
+"h": "compra",
+"q": "Local de 168 m²"
+}
+],
+"val": [
+{
+"d": "Fondo Ibercaja Renta Fija 2025",
+"v": 69385.16
+},
+{
+"d": "Fondo Ibercaja Megatrends",
+"v": 8227.69
+}
+],
+"otros": [],
+"veh": [
+{
+"d": "Audi A3",
+"y": 2008
+}
+],
+"pre": [],
+"dep": {
+"d": "Cuenta en Santander e Ibercaja",
+"v": 44830.5
+},
+"irpf": 8038.32
+},
+"m": {
+"dep": 44830.5,
+"inv": 77612.85,
+"deu": null,
+"inm": 1,
+"viv": 0,
+"veh": 1,
+"irpf": 8038.32
+}
+},
+{
+"f": "2023-07-14",
+"ft": "Al tomar posesión en 2023",
+"t": 0,
+"u": "https://www.cortesclm.es/web2/paginas/transparencia/2023/MerinoPoyo_TP.pdf",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Cortes de Castilla-La Mancha",
+"v": 42795.06
+},
+{
+"k": "salario",
+"d": "Indemnización de diputada",
+"v": 16425.0
+},
+{
+"k": "dividendos",
+"d": "Dividendos de Banco Santander",
+"v": 0.15
+},
+{
+"k": "intereses",
+"d": "Intereses de Ibercaja y de seguros de Santander",
+"v": 1418.09
+}
+],
+"civ": "Casada",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"local": 1
+},
+"p": "Guadalajara",
+"y": 2021,
+"pc": 100.0,
+"h": "compra",
+"q": "Local de 168 m²"
+}
+],
+"val": [
+{
+"d": "Fondo Ibercaja Renta Fija 2025",
+"v": 69385.16
+},
+{
+"d": "Fondo Ibercaja Megatrends",
+"v": 8227.69
+}
+],
+"otros": [],
+"veh": [
+{
+"d": "Audi A3",
+"y": 2008
+}
+],
+"pre": [],
+"dep": {
+"d": "Cuenta en Santander e Ibercaja",
+"v": 44830.5
+},
+"irpf": 8038.32
+},
+"m": {
+"dep": 44830.5,
+"inv": 77612.85,
+"deu": null,
+"inm": 1,
+"viv": 0,
+"veh": 1,
+"irpf": 8038.32
+}
+},
+{
+"f": "2024-07-19",
+"t": 1,
+"u": "https://www.cortesclm.es/web2/paginas/transparencia/2024/2024_MerinoPoyo.pdf",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Cortes de Castilla-La Mancha",
+"v": 40585.43
+},
+{
+"k": "salario",
+"d": "Indemnización de diputada",
+"v": 16436.93
+},
+{
+"k": "otras",
+"d": "Alquiler de un local",
+"v": 1200.0
+}
+],
+"civ": "Casada",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"local": 1
+},
+"p": "Guadalajara",
+"y": 2021,
+"pc": 100.0,
+"h": "compra",
+"q": "Local de 168 m²"
+}
+],
+"val": [
+{
+"d": "Fondo Ibercaja Renta Fija 2025",
+"v": 69385.16
+},
+{
+"d": "Fondo Ibercaja Megatrends",
+"v": 8227.69
+}
+],
+"otros": [
+{
+"d": "Seguro de vida y ahorro de Ibercaja",
+"v": 12025.32
+}
+],
+"veh": [
+{
+"d": "Audi A3",
+"y": 2008
+}
+],
+"pre": [],
+"dep": {
+"d": "Cuentas en Santander e Ibercaja",
+"v": 52635.72
+},
+"irpf": 6579.54
+},
+"m": {
+"dep": 52635.72,
+"inv": 89638.17,
+"deu": null,
+"inm": 1,
+"viv": 0,
+"veh": 1,
+"irpf": 6579.54
+}
+},
+{
+"f": "2025-07-24",
+"t": 1,
+"u": "https://www.cortesclm.es/web2/paginas/transparencia/2025/2025_MerinoPoyo.pdf",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Cortes de Castilla-La Mancha",
+"v": 45519.35
+},
+{
+"k": "salario",
+"d": "Indemnización de diputada",
+"v": 18757.0
+},
+{
+"k": "otras",
+"d": "Alquiler de un local",
+"v": 3600.0
+}
+],
+"civ": "Casada",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"local": 1
+},
+"p": "Guadalajara",
+"y": 2021,
+"pc": 100.0,
+"h": "compra",
+"q": "Local de 168 m²"
+}
+],
+"val": [
+{
+"d": "Fondo Ibercaja Renta Fija 2025",
+"v": 69385.16
+},
+{
+"d": "Fondo Ibercaja Megatrends",
+"v": 8227.69
+},
+{
+"d": "Fondos de inversión de Ibercaja",
+"v": 64766.27
+}
+],
+"otros": [
+{
+"d": "Seguro de vida y ahorro de Ibercaja",
+"v": 12957.1
+}
+],
+"veh": [
+{
+"d": "Audi A3",
+"y": 2008
+}
+],
+"pre": [],
+"dep": {
+"d": "Cuentas en Ibercaja, Santander y Caja Rural",
+"v": 114409.72
+},
+"irpf": 6981.03
+},
+"m": {
+"dep": 114409.72,
+"inv": 155336.22,
+"deu": null,
+"inm": 1,
+"viv": 0,
+"veh": 1,
+"irpf": 6981.03
+}
+},
+{
+"f": "2026-07-21",
+"t": 1,
+"u": "https://www.cortesclm.es/web2/paginas/transparencia/2026/2026_MerinoPoyo.pdf",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Cortes de Castilla-La Mancha",
+"v": 45621.66
+},
+{
+"k": "salario",
+"d": "Indemnización de diputada",
+"v": 18757.0
+},
+{
+"k": "otras",
+"d": "Asociación Red de Conjuntos Históricos",
+"v": 250.0
+},
+{
+"k": "intereses",
+"d": "Intereses de Eurocaja Rural",
+"v": 1232.85
+},
+{
+"k": "otras",
+"d": "Alquiler de un local",
+"v": 3600.0
+}
+],
+"civ": "Casada",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"local": 1
+},
+"p": "Guadalajara",
+"y": 2021,
+"pc": 100.0,
+"h": "compra",
+"q": "Local de 168 m²"
+}
+],
+"val": [
+{
+"d": "Alojamientos Sigüenza, S.L.",
+"v": 8000.0
+},
+{
+"d": "Fondo Ibercaja Renta Fija 2025",
+"v": 69385.16
+},
+{
+"d": "Fondo Ibercaja Megatrends",
+"v": 8227.69
+},
+{
+"d": "Fondos de inversión de Ibercaja",
+"v": 67635.95
+},
+{
+"d": "Fondos de inversión de Eurocaja Rural",
+"v": 72185.27
+}
+],
+"otros": [
+{
+"d": "Seguro de vida y ahorro de Ibercaja",
+"v": 1176.32
+}
+],
+"veh": [
+{
+"d": "Audi A3",
+"y": 2008
+}
+],
+"pre": [
+{
+"d": "Tarjeta de crédito de Banco Santander",
+"p": 1991.19
+}
+],
+"dep": {
+"d": "Cuentas en Ibercaja, Santander y Caja Rural",
+"v": 98639.11
+},
+"irpf": 8008.65
+},
+"m": {
+"dep": 98639.11,
+"inv": 226610.39,
+"deu": 1991.19,
+"inm": 1,
+"viv": 0,
+"veh": 1,
+"irpf": 8008.65
+}
+},
+{
+"f": "2019-06-11",
+"t": 0,
+"u": "https://siguenza.sedelectronica.es/preview-document/a6b7491e-2e0b-4ee9-b214-9e4d4674c615",
+"oi": "local",
+"o": "Ayuntamiento de Sigüenza",
+"oc": "Ayto. Sigüenza",
+"ren": [],
+"s": {
+"inm": [],
+"val": [],
+"otros": [
+{
+"d": "Seguros y planes de pensiones en Ibercaja",
+"v": 30000.0
+}
+],
+"veh": [
+{
+"d": "Audi A3",
+"y": 2008
+}
+],
+"pre": [
+{
+"d": "Préstamo de CaixaBank",
+"y": 2018,
+"c": 18000.0,
+"p": 15000.0
+}
+],
+"dep": {
+"d": "Ahorro en el Banco Santander",
+"v": 25000.0
+},
+"irpf": null
+},
+"m": {
+"dep": 25000.0,
+"inv": 30000.0,
+"deu": 15000.0,
+"inm": 0,
+"viv": 0,
+"veh": 1,
+"irpf": null
+}
+},
+{
+"f": "2023-06-14",
+"t": 0,
+"u": "https://siguenza.sedelectronica.es/preview-document/e6788bca-8600-4d30-bf50-8a6a6f923567",
+"oi": "local",
+"o": "Ayuntamiento de Sigüenza",
+"oc": "Ayto. Sigüenza",
+"ren": [
+{
+"k": "salario",
+"d": "Diputada en las Cortes de Castilla-La Mancha",
+"v": 39598.65
+},
+{
+"k": "dividendos",
+"d": "Banco Santander",
+"v": 0.15
+},
+{
+"k": "intereses",
+"d": "Ibercaja Vida y Santander Seguros",
+"v": 1418.09
+}
+],
+"civ": "Casado",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"local": 1
+},
+"p": "Guadalajara",
+"l": "Sigüenza",
+"y": 2021,
+"pc": 100.0,
+"h": "compra"
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Fondos de inversión en Ibercaja",
+"v": 77612.85
+}
+],
+"veh": [
+{
+"d": "Audi A3",
+"y": 2018,
+"v": 2500.0
+}
+],
+"pre": [],
+"dep": {
+"d": "Banco Santander e Ibercaja",
+"v": 44831.2
+},
+"irpf": 8038.32
+},
+"m": {
+"dep": 44831.2,
+"inv": 77612.85,
+"deu": null,
+"inm": 1,
+"viv": 0,
+"veh": 1,
+"irpf": 8038.32
+}
+},
+{
+"f": "2023-06-14",
+"t": 2,
+"u": "https://siguenza.sedelectronica.es/preview-document/8f5d0eb4-dca6-4fc0-ae14-c754b7f096f7",
+"oi": "local",
+"o": "Ayuntamiento de Sigüenza",
+"oc": "Ayto. Sigüenza",
+"ren": [
+{
+"k": "salario",
+"d": "Diputada en las Cortes de Castilla-La Mancha",
+"v": 39598.65
+},
+{
+"k": "dividendos",
+"d": "Banco Santander",
+"v": 0.15
+},
+{
+"k": "intereses",
+"d": "Ibercaja Vida y Santander Seguros",
+"v": 1418.09
+}
+],
+"civ": "Casado",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"local": 1
+},
+"p": "Guadalajara",
+"l": "Sigüenza",
+"y": 2021,
+"pc": 100.0,
+"h": "compra"
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Fondos de inversión en Ibercaja",
+"v": 77612.85
+}
+],
+"veh": [
+{
+"d": "Audi A3",
+"y": 2018,
+"v": 2500.0
+}
+],
+"pre": [],
+"dep": {
+"d": "Banco Santander e Ibercaja",
+"v": 44831.2
+},
+"irpf": 8038.32
+},
+"m": {
+"dep": 44831.2,
+"inv": 77612.85,
+"deu": null,
+"inm": 1,
+"viv": 0,
+"veh": 1,
+"irpf": 8038.32
+}
+}
+],
+"congreso16/itziar-asenjo-dominguez": [
+{
+"f": "2023-07-10",
+"t": 0,
+"u": "https://www.cortesclm.es/web2/paginas/transparencia/2023/AsenjoDominguez_TP.pdf",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Abogada en CEOE-Cepyme Guadalajara",
+"v": 31359.28
+},
+{
+"k": "salario",
+"d": "Diputación de Guadalajara",
+"v": 10100.59
+},
+{
+"k": "salario",
+"d": "Dietas del Ayuntamiento de Guadalajara",
+"v": 1170.0
+},
+{
+"k": "otras",
+"d": "Trabajo de abogada",
+"v": 2110.58
+}
+],
+"civ": "Casada",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Guadalajara",
+"l": "Guadalajara",
+"y": 2022,
+"pc": 50.0,
+"h": "compra",
+"q": "Vivienda de 165 m²"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Peugeot 5008",
+"y": 2014
+},
+{
+"d": "Fiat 500",
+"y": 2018
+}
+],
+"pre": [
+{
+"d": "Hipoteca de CaixaBank",
+"p": 145420.0
+},
+{
+"d": "Préstamo personal de Santander",
+"p": 36000.0
+}
+],
+"dep": {
+"d": "Cuentas en Santander y CaixaBank",
+"v": 33000.0
+},
+"irpf": 3642.77
+},
+"m": {
+"dep": 33000.0,
+"inv": null,
+"deu": 181420.0,
+"inm": 1,
+"viv": 1,
+"veh": 2,
+"irpf": 3642.77
+}
+},
+{
+"f": "2024-07-10",
+"ft": "Julio de 2024",
+"t": 1,
+"u": "https://www.cortesclm.es/web2/paginas/transparencia/2024/2024_AsenjoDominguez.pdf",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Cortes de Castilla-La Mancha",
+"v": 20244.71
+},
+{
+"k": "salario",
+"d": "Indemnización de diputada",
+"v": 9283.6
+},
+{
+"k": "salario",
+"d": "Abogada en CEOE-Cepyme Guadalajara",
+"v": 17092.06
+},
+{
+"k": "salario",
+"d": "Diputación de Guadalajara",
+"v": 4941.94
+},
+{
+"k": "salario",
+"d": "Ayuntamiento de Guadalajara",
+"v": 540.0
+},
+{
+"k": "otras",
+"d": "Trabajo de abogada",
+"v": 1136.0
+}
+],
+"civ": "Casada",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Guadalajara",
+"l": "Guadalajara",
+"y": 2022,
+"pc": 50.0,
+"h": "compra",
+"q": "Vivienda de 165 m²"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Peugeot 5008",
+"y": 2014
+},
+{
+"d": "Fiat 500",
+"y": 2018
+}
+],
+"pre": [
+{
+"d": "Hipoteca de CaixaBank",
+"p": 141199.56
+},
+{
+"d": "Préstamo personal de Santander",
+"p": 31853.67
+}
+],
+"dep": {
+"d": "Cuentas en Santander y CaixaBank",
+"v": 14000.0
+},
+"irpf": 8086.92
+},
+"m": {
+"dep": 14000.0,
+"inv": null,
+"deu": 173053.23,
+"inm": 1,
+"viv": 1,
+"veh": 2,
+"irpf": 8086.92
+}
+},
+{
+"f": "2025-07-10",
+"t": 1,
+"u": "https://www.cortesclm.es/index.php/portal-de-transparencia",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Cortes de Castilla-La Mancha",
+"v": 41218.78
+},
+{
+"k": "salario",
+"d": "Indemnización de diputada",
+"v": 18757.0
+}
+],
+"civ": "Casada",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Guadalajara",
+"l": "Guadalajara",
+"y": 2022,
+"pc": 50.0,
+"h": "compra",
+"q": "Vivienda de 165 m²"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Peugeot 5008",
+"y": 2014
+},
+{
+"d": "Fiat 500",
+"y": 2018
+}
+],
+"pre": [
+{
+"d": "Hipoteca de CaixaBank",
+"p": 136929.83
+},
+{
+"d": "Préstamo personal de Santander",
+"p": 24643.73
+}
+],
+"dep": {
+"d": "Cuentas en Santander y CaixaBank",
+"v": 14000.0
+},
+"irpf": 6320.26
+},
+"nt": "No se enlaza el documento porque deja ver un DNI. Está en la ficha oficial.",
+"m": {
+"dep": 14000.0,
+"inv": null,
+"deu": 161573.56,
+"inm": 1,
+"viv": 1,
+"veh": 2,
+"irpf": 6320.26
+}
+},
+{
+"f": "2026-07-15",
+"t": 1,
+"u": "https://www.cortesclm.es/web2/paginas/transparencia/2026/2026_AsenjoDominguez.pdf",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Cortes de Castilla-La Mancha",
+"v": 41474.16
+},
+{
+"k": "salario",
+"d": "Indemnización de diputada",
+"v": 18757.0
+}
+],
+"civ": "Casada",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Guadalajara",
+"l": "Guadalajara",
+"y": 2022,
+"pc": 50.0,
+"h": "compra",
+"q": "Vivienda de 165 m²"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Peugeot 5008",
+"y": 2014
+},
+{
+"d": "Fiat 500",
+"y": 2018
+}
+],
+"pre": [
+{
+"d": "Hipoteca de CaixaBank",
+"p": 132610.75
+},
+{
+"d": "Préstamo personal de Santander",
+"p": 19197.71
+}
+],
+"dep": {
+"d": "Cuentas en Santander y CaixaBank",
+"v": 14000.0
+},
+"irpf": 7616.98
+},
+"m": {
+"dep": 14000.0,
+"inv": null,
+"deu": 151808.46,
+"inm": 1,
+"viv": 1,
+"veh": 2,
+"irpf": 7616.98
+}
+},
+{
+"f": "2023-06-14",
+"t": 2,
+"u": "https://www.guadalajara.es/recursos/doc/portal/2019/06/14/declaracion-de-bienes-itziar-asenjo-dominguez-2023-06.pdf",
+"oi": "local",
+"o": "Ayuntamiento de Guadalajara",
+"oc": "Ayto. Guadalajara",
+"ren": [
+{
+"k": "salario",
+"d": "Retribuciones de trabajo",
+"v": 41459.87
+},
+{
+"k": "otras",
+"d": "Pensiones, becas, subvenciones e indemnizaciones",
+"v": 1170.0
+},
+{
+"k": "otras",
+"d": "Actividad profesional",
+"v": 2110.58
+}
+],
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Guadalajara",
+"y": 2022,
+"pc": 50.0,
+"h": "compra"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Peugeot 5008",
+"y": 2016,
+"v": 20840.0
+},
+{
+"d": "Fiat 500",
+"y": 2019,
+"v": 9000.0
+}
+],
+"pre": [
+{
+"d": "Préstamo del Banco Santander",
+"p": 30000.0
+},
+{
+"d": "Hipoteca de CaixaBank",
+"p": 290000.0
+}
+],
+"dep": {
+"d": "Banco Santander",
+"v": 33000.0
+},
+"irpf": 3642.77
+},
+"m": {
+"dep": 33000.0,
+"inv": null,
+"deu": 320000.0,
+"inm": 1,
+"viv": 1,
+"veh": 2,
+"irpf": 3642.77
+}
+}
+],
+"senado/antonio-martinez-gomez": [
+{
+"f": "2015-07-14",
+"t": 0,
+"u": "https://www.cortesclm.es/web2/paginas/transparencia/2015/DOCM2015_204.pdf%23page%3D67",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Ayuntamiento de Mahora",
+"v": 15698.14
+},
+{
+"k": "salario",
+"d": "Indemnización y asistencias de las Cortes",
+"v": 24550.02
+},
+{
+"k": "intereses",
+"d": "Intereses",
+"v": 30.53
+}
+],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Albacete",
+"l": "Mahora",
+"y": 1996,
+"pc": 100.0,
+"h": "compra",
+"q": "Vivienda de 103 m²"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Albacete",
+"l": "Mahora",
+"y": 2006,
+"pc": 100.0,
+"h": "compra",
+"q": "Vivienda de 69 m²"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Rover 200",
+"y": 1998
+},
+{
+"d": "Mercedes 220",
+"y": 2011
+}
+],
+"pre": [],
+"dep": {
+"d": "Cuentas bancarias",
+"v": 46489.0
+},
+"irpf": 2691.69
+},
+"m": {
+"dep": 46489.0,
+"inv": null,
+"deu": null,
+"inm": 2,
+"viv": 2,
+"veh": 2,
+"irpf": 2691.69
+}
+},
+{
+"f": "2016-07-26",
+"t": 1,
+"u": "https://www.cortesclm.es/web2/paginas/transparencia/2016/DOCM2016_209.pdf%23page%3D74",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Ayuntamiento de Mahora",
+"v": 18838.12
+},
+{
+"k": "salario",
+"d": "Cortes de Castilla-La Mancha",
+"v": 1613.97
+},
+{
+"k": "salario",
+"d": "Indemnización, asistencias y dietas de las Cortes",
+"v": 17780.35
+},
+{
+"k": "dividendos",
+"d": "Globalcaja",
+"v": 1.53
+},
+{
+"k": "intereses",
+"d": "Intereses",
+"v": 45.49
+}
+],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Albacete",
+"l": "Mahora",
+"y": 1996,
+"pc": 100.0,
+"h": "compra",
+"q": "Vivienda de 103 m²"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Albacete",
+"l": "Mahora",
+"y": 2006,
+"pc": 100.0,
+"h": "compra",
+"q": "Vivienda de 69 m²"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Rover 400",
+"y": 1998
+},
+{
+"d": "Mercedes 220 CDI",
+"y": 2011
+}
+],
+"pre": [],
+"dep": {
+"d": "Cuentas bancarias",
+"v": 57231.39
+},
+"irpf": 1672.53
+},
+"m": {
+"dep": 57231.39,
+"inv": null,
+"deu": null,
+"inm": 2,
+"viv": 2,
+"veh": 2,
+"irpf": 1672.53
+}
+},
+{
+"f": "2017-07-27",
+"t": 1,
+"u": "https://www.cortesclm.es/web2/paginas/transparencia/2017/2017_211.pdf%23page%3D65",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Cortes de Castilla-La Mancha",
+"v": 10734.79
+},
+{
+"k": "salario",
+"d": "Ayuntamiento de Mahora",
+"v": 13455.8
+},
+{
+"k": "salario",
+"d": "Indemnización y asistencias de las Cortes",
+"v": 17457.0
+},
+{
+"k": "dividendos",
+"d": "Globalcaja",
+"v": 1.53
+},
+{
+"k": "intereses",
+"d": "Intereses",
+"v": 55.1
+}
+],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Albacete",
+"l": "Mahora",
+"y": 1996,
+"pc": 100.0,
+"h": "compra",
+"q": "Vivienda de 103 m²"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Albacete",
+"l": "Mahora",
+"y": 2006,
+"pc": 100.0,
+"h": "compra",
+"q": "Vivienda de 69 m²"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Rover 400",
+"y": 1998
+},
+{
+"d": "Mercedes 220 CDI",
+"y": 2011
+}
+],
+"pre": [],
+"dep": {
+"d": "Cuentas bancarias",
+"v": 66432.0
+},
+"irpf": 2321.0
+},
+"m": {
+"dep": 66432.0,
+"inv": null,
+"deu": null,
+"inm": 2,
+"viv": 2,
+"veh": 2,
+"irpf": 2321.0
+}
+},
+{
+"f": "2018-07-20",
+"t": 1,
+"u": "https://www.cortesclm.es/web2/paginas/transparencia/2018/2018_Diputados.pdf%23page%3D65",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Cortes de Castilla-La Mancha",
+"v": 37131.64
+},
+{
+"k": "salario",
+"d": "Ayuntamiento de Mahora",
+"v": 240.0
+},
+{
+"k": "salario",
+"d": "Indemnización de diputado",
+"v": 13407.0
+},
+{
+"k": "dividendos",
+"d": "Globalcaja",
+"v": 1.53
+},
+{
+"k": "intereses",
+"d": "Intereses",
+"v": 77.35
+}
+],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Albacete",
+"l": "Mahora",
+"y": 1996,
+"pc": 100.0,
+"h": "compra",
+"q": "Vivienda de 103 m²"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Albacete",
+"l": "Mahora",
+"y": 2006,
+"pc": 100.0,
+"h": "compra",
+"q": "Vivienda de 69 m²"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Rover 400",
+"y": 1998
+},
+{
+"d": "Mercedes 220 CDI",
+"y": 2011
+}
+],
+"pre": [],
+"dep": {
+"d": "Cuentas bancarias",
+"v": 98274.48
+},
+"irpf": 6112.92
+},
+"m": {
+"dep": 98274.48,
+"inv": null,
+"deu": null,
+"inm": 2,
+"viv": 2,
+"veh": 2,
+"irpf": 6112.92
+}
+}
+],
+"senado/vicente-tirado-ochoa": [
+{
+"f": "2015-07-13",
+"t": 0,
+"u": "https://www.cortesclm.es/index.php/portal-de-transparencia",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Cortes de Castilla-La Mancha",
+"v": 69034.88
+},
+{
+"k": "salario",
+"d": "Indemnización de diputado",
+"v": 13371.26
+}
+],
+"civ": "Casado",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Toledo",
+"l": "Toledo",
+"y": 2001,
+"pc": 100.0,
+"h": "compra",
+"q": "Vivienda de 148,67 m²"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Toledo",
+"l": "Toledo",
+"y": 2001,
+"pc": 100.0,
+"h": "compra"
+}
+],
+"val": [],
+"otros": [
+{
+"d": "CCM Vida y Pensiones",
+"v": 4421.0
+},
+{
+"d": "Plan de pensiones de BBVA, del Congreso",
+"v": 5579.32
+},
+{
+"d": "Plan Universal de la Abogacía",
+"v": 28442.11
+}
+],
+"veh": [
+{
+"d": "BMW 316d",
+"y": 2013,
+"v": 24048.0
+}
+],
+"pre": [],
+"dep": {
+"d": "Cuenta en Banco CCM",
+"v": 9830.0
+},
+"irpf": 18527.31
+},
+"nt": "No se enlaza el documento porque deja ver un DNI. Está en la ficha oficial.",
+"m": {
+"dep": 9830.0,
+"inv": 38442.43,
+"deu": null,
+"inm": 2,
+"viv": 1,
+"veh": 1,
+"irpf": 18527.31
+}
+},
+{
+"f": "2016-07-20",
+"t": 1,
+"u": "https://www.cortesclm.es/index.php/portal-de-transparencia",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Cortes de Castilla-La Mancha",
+"v": 62348.64
+},
+{
+"k": "salario",
+"d": "Indemnización de diputado",
+"v": 12775.85
+}
+],
+"civ": "Casado",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Toledo",
+"l": "Toledo",
+"y": 2001,
+"pc": 100.0,
+"h": "compra",
+"q": "Vivienda de 148,67 m²"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Toledo",
+"l": "Toledo",
+"y": 2001,
+"pc": 100.0,
+"h": "compra"
+}
+],
+"val": [],
+"otros": [
+{
+"d": "CCM Vida y Pensiones",
+"v": 4421.0
+},
+{
+"d": "Plan de pensiones de BBVA, del Congreso",
+"v": 5579.0
+},
+{
+"d": "Plan Universal de la Abogacía",
+"v": 36151.52
+}
+],
+"veh": [
+{
+"d": "BMW 316d",
+"y": 2013
+},
+{
+"d": "Opel Astra",
+"y": 2003
+}
+],
+"pre": [
+{
+"d": "Préstamo para el BMW",
+"p": 15950.3
+}
+],
+"dep": {
+"d": "Cuenta en Banco CCM",
+"v": 7015.0
+},
+"irpf": 14372.44
+},
+"nt": "No se enlaza el documento porque deja ver un DNI. Está en la ficha oficial.",
+"m": {
+"dep": 7015.0,
+"inv": 46151.52,
+"deu": 15950.3,
+"inm": 2,
+"viv": 1,
+"veh": 2,
+"irpf": 14372.44
+}
+},
+{
+"f": "2017-07-27",
+"t": 1,
+"u": "https://www.cortesclm.es/index.php/portal-de-transparencia",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Cortes de Castilla-La Mancha",
+"v": 55034.12
+},
+{
+"k": "salario",
+"d": "Indemnización de diputado",
+"v": 13407.0
+}
+],
+"civ": "Casado",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Toledo",
+"l": "Toledo",
+"y": 2001,
+"pc": 100.0,
+"h": "compra",
+"q": "Vivienda de 148,67 m²"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Toledo",
+"l": "Toledo",
+"y": 2001,
+"pc": 100.0,
+"h": "compra"
+}
+],
+"val": [],
+"otros": [
+{
+"d": "CCM Vida y Pensiones",
+"v": 4421.0
+},
+{
+"d": "Plan de pensiones de BBVA, del Congreso",
+"v": 5579.0
+},
+{
+"d": "Plan Universal de la Abogacía",
+"v": 39655.26
+}
+],
+"veh": [
+{
+"d": "BMW 316d",
+"y": 2013
+}
+],
+"pre": [
+{
+"d": "Préstamo para el BMW",
+"p": 20114.81
+}
+],
+"dep": {
+"d": "Cuenta en Banco CCM",
+"v": 4748.0
+},
+"irpf": 11841.58
+},
+"nt": "No se enlaza el documento porque deja ver un DNI. Está en la ficha oficial.",
+"m": {
+"dep": 4748.0,
+"inv": 49655.26,
+"deu": 20114.81,
+"inm": 2,
+"viv": 1,
+"veh": 1,
+"irpf": 11841.58
+}
+},
+{
+"f": "2018-07-27",
+"t": 1,
+"u": "https://www.cortesclm.es/index.php/portal-de-transparencia",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Cortes de Castilla-La Mancha",
+"v": 53159.12
+},
+{
+"k": "salario",
+"d": "Indemnización de diputado",
+"v": 13407.0
+}
+],
+"civ": "Casado",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Toledo",
+"l": "Toledo",
+"y": 2001,
+"pc": 100.0,
+"h": "compra",
+"q": "Vivienda de 148,67 m²"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Toledo",
+"l": "Toledo",
+"y": 2001,
+"pc": 100.0,
+"h": "compra"
+}
+],
+"val": [],
+"otros": [
+{
+"d": "CCM Vida y Pensiones",
+"v": 4580.0
+},
+{
+"d": "Plan de pensiones de BBVA, del Congreso",
+"v": 5579.0
+},
+{
+"d": "Plan Universal de la Abogacía",
+"v": 43238.81
+}
+],
+"veh": [
+{
+"d": "BMW 316d",
+"y": 2013
+}
+],
+"pre": [
+{
+"d": "Préstamo para el BMW",
+"p": 20148.81
+}
+],
+"dep": {
+"d": "Cuenta en Banco CCM",
+"v": 2448.0
+},
+"irpf": 11095.0
+},
+"nt": "No se enlaza el documento porque deja ver un DNI. Está en la ficha oficial.",
+"m": {
+"dep": 2448.0,
+"inv": 53397.81,
+"deu": 20148.81,
+"inm": 2,
+"viv": 1,
+"veh": 1,
+"irpf": 11095.0
+}
+},
+{
+"f": "2019-05-22",
+"t": 2,
+"u": "https://www.cortesclm.es/index.php/portal-de-transparencia",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Cortes de Castilla-La Mancha",
+"v": 53159.12
+},
+{
+"k": "salario",
+"d": "Indemnización de diputado",
+"v": 13407.0
+}
+],
+"civ": "Casado",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Toledo",
+"l": "Toledo",
+"y": 2001,
+"pc": 100.0,
+"h": "compra",
+"q": "Vivienda de 148,67 m²"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Toledo",
+"l": "Toledo",
+"y": 2001,
+"pc": 100.0,
+"h": "compra"
+}
+],
+"val": [],
+"otros": [
+{
+"d": "CCM Vida y Pensiones",
+"v": 4334.04
+},
+{
+"d": "Plan de pensiones de BBVA, del Congreso",
+"v": 2114.52
+},
+{
+"d": "Plan Universal de la Abogacía",
+"v": 48243.96
+}
+],
+"veh": [
+{
+"d": "BMW 316d",
+"y": 2013
+}
+],
+"pre": [
+{
+"d": "Préstamo para el BMW",
+"p": 20148.81
+}
+],
+"dep": {
+"d": "Cuenta en Liberbank",
+"v": 1438.73
+},
+"irpf": 11355.38
+},
+"nt": "No se enlaza el documento porque deja ver un DNI. Está en la ficha oficial.",
+"m": {
+"dep": 1438.73,
+"inv": 54692.52,
+"deu": 20148.81,
+"inm": 2,
+"viv": 1,
+"veh": 1,
+"irpf": 11355.38
+}
+}
+],
+"congreso16/carlos-velazquez-romo": [
+{
+"f": "2012-02-28",
+"t": 0,
+"u": "https://www.cortesclm.es/web2/paginas/transparencia/2012/DOCM2012_053.pdf%23page%3D23",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Banco BBVA",
+"v": 33386.38
+},
+{
+"k": "salario",
+"d": "Diputación de Toledo",
+"v": 20808.8
+},
+{
+"k": "salario",
+"d": "Ayuntamiento de Seseña",
+"v": 15796.68
+},
+{
+"k": "dividendos",
+"d": "BBVA y Repsol",
+"v": 530.61
+},
+{
+"k": "intereses",
+"d": "Intereses de BBVA y Caja Navarra",
+"v": 467.35
+}
+],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Toledo",
+"l": "Toledo",
+"y": 2008,
+"pc": 100.0,
+"h": "compra",
+"q": "Piso de 43 m²"
+}
+],
+"val": [
+{
+"d": "Depósito a plazo fijo",
+"v": 12000.0
+},
+{
+"d": "Acciones de BBVA",
+"v": 8206.0
+},
+{
+"d": "Acciones de Ercros",
+"v": 70.0
+}
+],
+"otros": [],
+"veh": [
+{
+"d": "BMW 320d",
+"y": 2008,
+"v": 18000.0
+},
+{
+"d": "Moto Yamaha YZF-R6",
+"y": 2007,
+"v": 2500.0
+}
+],
+"pre": [
+{
+"d": "Préstamo de la vivienda, de BBVA",
+"p": 45000.0
+}
+],
+"dep": {
+"d": "Cuentas en varias entidades",
+"v": 50000.0
+},
+"irpf": null
+},
+"m": {
+"dep": 50000.0,
+"inv": 20276.0,
+"deu": 45000.0,
+"inm": 1,
+"viv": 1,
+"veh": 2,
+"irpf": null
+}
+},
+{
+"f": "2012-07-11",
+"t": 1,
+"u": "https://www.cortesclm.es/web2/paginas/transparencia/2012/DOCM2012_204.pdf%23page%3D157",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Banco BBVA",
+"v": 32739.44
+},
+{
+"k": "salario",
+"d": "Diputación de Toledo",
+"v": 20808.8
+},
+{
+"k": "salario",
+"d": "Ayuntamiento de Seseña",
+"v": 15796.68
+},
+{
+"k": "intereses",
+"d": "Intereses",
+"v": 1432.61
+}
+],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Toledo",
+"l": "Toledo",
+"y": 2008,
+"pc": 100.0,
+"h": "compra",
+"q": "Piso de 43 m²"
+}
+],
+"val": [
+{
+"d": "Depósito a plazo fijo",
+"v": 12000.0
+},
+{
+"d": "Acciones de BBVA",
+"v": 8206.0
+},
+{
+"d": "Acciones de Ercros",
+"v": 70.0
+}
+],
+"otros": [],
+"veh": [
+{
+"d": "BMW 320d",
+"y": 2008,
+"v": 18000.0
+},
+{
+"d": "Moto Yamaha YZF-R6",
+"y": 2007,
+"v": 2500.0
+}
+],
+"pre": [
+{
+"d": "Préstamo de la vivienda, de BBVA",
+"p": 45000.0
+}
+],
+"dep": {
+"d": "Cuentas en varias entidades",
+"v": 50000.0
+},
+"irpf": 18122.32
+},
+"m": {
+"dep": 50000.0,
+"inv": 20276.0,
+"deu": 45000.0,
+"inm": 1,
+"viv": 1,
+"veh": 2,
+"irpf": 18122.32
+}
+},
+{
+"f": "2013-07-23",
+"t": 1,
+"u": "https://www.cortesclm.es/web2/paginas/transparencia/2013/DOCM2013_201.pdf%23page%3D153",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Cortes de Castilla-La Mancha",
+"v": 37254.15
+},
+{
+"k": "salario",
+"d": "Indemnización de diputado",
+"v": 12697.39
+},
+{
+"k": "salario",
+"d": "Ayuntamiento de Seseña",
+"v": 3563.33
+},
+{
+"k": "salario",
+"d": "Diputación de Toledo",
+"v": 2302.83
+},
+{
+"k": "salario",
+"d": "Banco BBVA",
+"v": 800.01
+},
+{
+"k": "dividendos",
+"d": "BBVA",
+"v": 230.6
+},
+{
+"k": "intereses",
+"d": "Intereses",
+"v": 1553.98
+}
+],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Toledo",
+"l": "Toledo",
+"y": 2008,
+"pc": 100.0,
+"h": "compra",
+"q": "Piso de 43 m²"
+}
+],
+"val": [
+{
+"d": "Depósito a plazo fijo",
+"v": 76000.0
+},
+{
+"d": "Acciones de BBVA",
+"v": 8206.0
+},
+{
+"d": "Acciones de Ercros",
+"v": 70.0
+}
+],
+"otros": [],
+"veh": [
+{
+"d": "BMW 320d",
+"y": 2008,
+"v": 17000.0
+},
+{
+"d": "Moto Yamaha YZF-R6",
+"y": 2007,
+"v": 2000.0
+}
+],
+"pre": [
+{
+"d": "Préstamo de la vivienda, de BBVA",
+"p": 36000.0
+}
+],
+"dep": {
+"d": "Cuentas en varias entidades",
+"v": 22000.0
+},
+"irpf": 8710.41
+},
+"m": {
+"dep": 22000.0,
+"inv": 84276.0,
+"deu": 36000.0,
+"inm": 1,
+"viv": 1,
+"veh": 2,
+"irpf": 8710.41
+}
+},
+{
+"f": "2014-07-21",
+"t": 1,
+"u": "https://www.cortesclm.es/web2/paginas/transparencia/2014/docm2014_231_dip.pdf%23page%3D155",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Ayuntamiento de Seseña",
+"v": 40219.96
+},
+{
+"k": "salario",
+"d": "Indemnización y asistencias de las Cortes",
+"v": 22750.0
+},
+{
+"k": "salario",
+"d": "Banco BBVA",
+"v": 110.65
+},
+{
+"k": "dividendos",
+"d": "Acciones de BBVA",
+"v": 69.84
+},
+{
+"k": "intereses",
+"d": "Intereses",
+"v": 1951.52
+}
+],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Toledo",
+"l": "Toledo",
+"y": 2008,
+"pc": 100.0,
+"h": "compra",
+"q": "Piso de 43 m²"
+}
+],
+"val": [
+{
+"d": "Depósito a plazo fijo",
+"v": 80000.0
+},
+{
+"d": "Acciones de BBVA",
+"v": 11100.0
+},
+{
+"d": "Acciones de Ercros",
+"v": 43.0
+}
+],
+"otros": [],
+"veh": [
+{
+"d": "BMW 320d",
+"y": 2008,
+"v": 17000.0
+},
+{
+"d": "Moto Yamaha YZF-R6",
+"y": 2007,
+"v": 2000.0
+}
+],
+"pre": [
+{
+"d": "Préstamo de la vivienda, de BBVA",
+"p": 24000.0
+}
+],
+"dep": {
+"d": "Cuentas en varias entidades",
+"v": 24000.0
+},
+"irpf": 9616.84
+},
+"m": {
+"dep": 24000.0,
+"inv": 91143.0,
+"deu": 24000.0,
+"inm": 1,
+"viv": 1,
+"veh": 2,
+"irpf": 9616.84
+}
+},
+{
+"f": "2015-07-14",
+"t": 0,
+"u": "https://www.cortesclm.es/index.php/portal-de-transparencia",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Ayuntamiento de Seseña",
+"v": 39999.96
+},
+{
+"k": "salario",
+"d": "Indemnización y asistencias de las Cortes",
+"v": 23052.0
+},
+{
+"k": "dividendos",
+"d": "BBVA",
+"v": 99.28
+},
+{
+"k": "intereses",
+"d": "Intereses de BBVA y Caja Rural",
+"v": 1395.04
+}
+],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Toledo",
+"l": "Toledo",
+"y": 2008,
+"pc": 100.0,
+"h": "compra",
+"q": "Piso de 48 m²"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "BMW 320d",
+"y": 2008
+},
+{
+"d": "Moto Yamaha YZF-R6",
+"y": 2007
+}
+],
+"pre": [
+{
+"d": "Préstamo de la vivienda",
+"p": 19000.0
+}
+],
+"dep": {
+"d": "Varias cuentas",
+"v": 85000.0
+},
+"irpf": 9827.22
+},
+"nt": "No se enlaza el documento porque deja ver un DNI. Está en la ficha oficial.",
+"m": {
+"dep": 85000.0,
+"inv": null,
+"deu": 19000.0,
+"inm": 1,
+"viv": 1,
+"veh": 2,
+"irpf": 9827.22
+}
+},
+{
+"f": "2016-07-26",
+"ft": "Julio de 2016",
+"t": 1,
+"u": "https://www.cortesclm.es/index.php/portal-de-transparencia",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Ayuntamiento de Seseña",
+"v": 42111.08
+},
+{
+"k": "salario",
+"d": "Cortes de Castilla-La Mancha",
+"v": 1613.97
+},
+{
+"k": "salario",
+"d": "Indemnización y asistencias de las Cortes",
+"v": 17970.35
+},
+{
+"k": "dividendos",
+"d": "BBVA",
+"v": 102.48
+},
+{
+"k": "intereses",
+"d": "Intereses de BBVA y Caja Rural",
+"v": 624.57
+}
+],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Toledo",
+"l": "Toledo",
+"y": 2008,
+"pc": 100.0,
+"h": "compra",
+"q": "Piso de 48 m²"
+}
+],
+"val": [
+{
+"d": "Acciones en el mercado secundario",
+"v": 6500.0
+}
+],
+"otros": [
+{
+"d": "Plan de pensiones de empresa de BBVA",
+"v": 9800.0
+}
+],
+"veh": [],
+"pre": [
+{
+"d": "Préstamo de la vivienda",
+"p": 15000.0
+}
+],
+"dep": {
+"d": "Varias cuentas",
+"v": 93000.0
+},
+"irpf": 8806.1
+},
+"nt": "No se enlaza el documento porque deja ver un DNI. Está en la ficha oficial.",
+"m": {
+"dep": 93000.0,
+"inv": 16300.0,
+"deu": 15000.0,
+"inm": 1,
+"viv": 1,
+"veh": 0,
+"irpf": 8806.1
+}
+},
+{
+"f": "2017-07-27",
+"t": 1,
+"u": "https://www.cortesclm.es/index.php/portal-de-transparencia",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Ayuntamiento de Seseña",
+"v": 47999.98
+},
+{
+"k": "salario",
+"d": "Cortes de Castilla-La Mancha",
+"v": 1543.79
+},
+{
+"k": "salario",
+"d": "Indemnización y asistencias de las Cortes",
+"v": 18957.0
+},
+{
+"k": "salario",
+"d": "Mancomunidad de la Sagra Alta",
+"v": 320.0
+},
+{
+"k": "dividendos",
+"d": "Acciones",
+"v": 209.28
+},
+{
+"k": "intereses",
+"d": "Intereses",
+"v": 163.44
+}
+],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Toledo",
+"l": "Toledo",
+"y": 2008,
+"pc": 100.0,
+"h": "compra",
+"q": "Piso de 48 m²"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Toledo",
+"l": "Toledo",
+"y": 2016,
+"pc": 50.0,
+"h": "compra",
+"q": "Vivienda de 185 m²"
+}
+],
+"val": [
+{
+"d": "Acciones en el mercado secundario",
+"v": 6500.0
+}
+],
+"otros": [
+{
+"d": "Plan de pensiones de empresa de BBVA",
+"v": 10481.98
+}
+],
+"veh": [],
+"pre": [
+{
+"d": "Préstamo de la vivienda",
+"p": 6500.0
+},
+{
+"d": "Préstamo hipotecario",
+"p": 98000.0
+}
+],
+"dep": {
+"d": "Cuentas bancarias",
+"v": 25000.0
+},
+"irpf": 11410.88
+},
+"nt": "No se enlaza el documento porque deja ver un DNI. Está en la ficha oficial.",
+"m": {
+"dep": 25000.0,
+"inv": 16981.98,
+"deu": 104500.0,
+"inm": 2,
+"viv": 2,
+"veh": 0,
+"irpf": 11410.88
+}
+},
+{
+"f": "2018-07-25",
+"t": 1,
+"u": "https://www.cortesclm.es/index.php/portal-de-transparencia",
+"oi": "local",
+"o": "Cortes de Castilla-La Mancha",
+"oc": "Castilla-La Mancha",
+"ren": [
+{
+"k": "salario",
+"d": "Ayuntamiento de Seseña",
+"v": 48342.88
+},
+{
+"k": "salario",
+"d": "Indemnización y asistencias de las Cortes",
+"v": 19857.0
+},
+{
+"k": "dividendos",
+"d": "BBVA y Ercros",
+"v": 235.12
+},
+{
+"k": "intereses",
+"d": "Intereses",
+"v": 18.04
+}
+],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Toledo",
+"l": "Toledo",
+"y": 2008,
+"pc": 100.0,
+"h": "compra",
+"q": "Piso de 48 m²"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Toledo",
+"l": "Toledo",
+"y": 2016,
+"pc": 50.0,
+"h": "compra",
+"q": "Vivienda de 185 m²"
+}
+],
+"val": [
+{
+"d": "Acciones en el mercado secundario",
+"v": 7020.0
+}
+],
+"otros": [
+{
+"d": "Plan de pensiones de empresa de BBVA",
+"v": 11469.0
+}
+],
+"veh": [
+{
+"d": "Volvo XC60",
+"y": 2017
+}
+],
+"pre": [
+{
+"d": "Préstamo de la vivienda",
+"p": 2340.0
+},
+{
+"d": "Préstamo hipotecario",
+"p": 48950.0
+}
+],
+"dep": {
+"d": "Varias cuentas",
+"v": 32400.0
+},
+"irpf": 11066.0
+},
+"nt": "No se enlaza el documento porque deja ver un DNI. Está en la ficha oficial.",
+"m": {
+"dep": 32400.0,
+"inv": 18489.0,
+"deu": 51290.0,
+"inm": 2,
+"viv": 2,
+"veh": 1,
+"irpf": 11066.0
+}
+},
+{
+"f": "2023-06-14",
+"t": 0,
+"u": "https://www.toledo.es/wp-content/uploads/declarabienes/2023-junio/Corporaci%C3%B3n%20entrante/PP.%20Rgtro.%20Intereses.%20Bienes%20Patrimoniales.%20Carlos%20Vel%C3%A1zquez%20Romo.pdf",
+"oi": "local",
+"o": "Ayuntamiento de Toledo",
+"oc": "Ayto. Toledo",
+"ren": [],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Toledo",
+"y": 2007,
+"pc": 100.0,
+"h": "compra"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Toledo",
+"y": 2016,
+"pc": 50.0,
+"h": "compra"
+},
+{
+"t": {
+"local": 1
+},
+"p": "Toledo",
+"y": 2020,
+"pc": 25.0,
+"h": "compra"
+}
+],
+"val": [
+{
+"d": "Acciones en el mercado secundario",
+"v": 14000.0
+}
+],
+"otros": [
+{
+"d": "Plan de empleo (BBVA)",
+"v": 14600.0
+}
+],
+"veh": [],
+"pre": [
+{
+"d": "Préstamo hipotecario",
+"p": 69000.0
+}
+],
+"dep": {
+"d": "Varias cuentas",
+"v": 35000.0
+},
+"irpf": 6856.58
+},
+"m": {
+"dep": 35000.0,
+"inv": 28600.0,
+"deu": 69000.0,
+"inm": 3,
+"viv": 2,
+"veh": 0,
+"irpf": 6856.58
 }
 }
 ],
@@ -69713,162 +82268,6 @@
 }
 }
 ],
-"congreso16/carlos-velazquez-romo": [
-{
-"f": "2023-06-14",
-"t": 0,
-"u": "https://www.toledo.es/wp-content/uploads/declarabienes/2023-junio/Corporaci%C3%B3n%20entrante/PP.%20Rgtro.%20Intereses.%20Bienes%20Patrimoniales.%20Carlos%20Vel%C3%A1zquez%20Romo.pdf",
-"oi": "local",
-"o": "Ayuntamiento de Toledo",
-"oc": "Ayto. Toledo",
-"ren": [],
-"civ": "Casado",
-"reg": "Gananciales",
-"s": {
-"inm": [
-{
-"t": {
-"vivienda": 1
-},
-"p": "Toledo",
-"y": 2007,
-"pc": 100.0,
-"h": "compra"
-},
-{
-"t": {
-"vivienda": 1
-},
-"p": "Toledo",
-"y": 2016,
-"pc": 50.0,
-"h": "compra"
-},
-{
-"t": {
-"local": 1
-},
-"p": "Toledo",
-"y": 2020,
-"pc": 25.0,
-"h": "compra"
-}
-],
-"val": [
-{
-"d": "Acciones en el mercado secundario",
-"v": 14000.0
-}
-],
-"otros": [
-{
-"d": "Plan de empleo (BBVA)",
-"v": 14600.0
-}
-],
-"veh": [],
-"pre": [
-{
-"d": "Préstamo hipotecario",
-"p": 69000.0
-}
-],
-"dep": {
-"d": "Varias cuentas",
-"v": 35000.0
-},
-"irpf": 6856.58
-},
-"m": {
-"dep": 35000.0,
-"inv": 28600.0,
-"deu": 69000.0,
-"inm": 3,
-"viv": 2,
-"veh": 0,
-"irpf": 6856.58
-}
-}
-],
-"congreso16/itziar-asenjo-dominguez": [
-{
-"f": "2023-06-14",
-"t": 2,
-"u": "https://www.guadalajara.es/recursos/doc/portal/2019/06/14/declaracion-de-bienes-itziar-asenjo-dominguez-2023-06.pdf",
-"oi": "local",
-"o": "Ayuntamiento de Guadalajara",
-"oc": "Ayto. Guadalajara",
-"ren": [
-{
-"k": "salario",
-"d": "Retribuciones de trabajo",
-"v": 41459.87
-},
-{
-"k": "otras",
-"d": "Pensiones, becas, subvenciones e indemnizaciones",
-"v": 1170.0
-},
-{
-"k": "otras",
-"d": "Actividad profesional",
-"v": 2110.58
-}
-],
-"reg": "Separación de bienes",
-"s": {
-"inm": [
-{
-"t": {
-"vivienda": 1
-},
-"p": "Guadalajara",
-"y": 2022,
-"pc": 50.0,
-"h": "compra"
-}
-],
-"val": [],
-"otros": [],
-"veh": [
-{
-"d": "Peugeot 5008",
-"y": 2016,
-"v": 20840.0
-},
-{
-"d": "Fiat 500",
-"y": 2019,
-"v": 9000.0
-}
-],
-"pre": [
-{
-"d": "Préstamo del Banco Santander",
-"p": 30000.0
-},
-{
-"d": "Hipoteca de CaixaBank",
-"p": 290000.0
-}
-],
-"dep": {
-"d": "Banco Santander",
-"v": 33000.0
-},
-"irpf": 3642.77
-},
-"m": {
-"dep": 33000.0,
-"inv": null,
-"deu": 320000.0,
-"inm": 1,
-"viv": 1,
-"veh": 2,
-"irpf": 3642.77
-}
-}
-],
 "congreso16/mariola-aranda-garcia": [
 {
 "f": "2023-06-12",
@@ -70738,195 +83137,6 @@
 "viv": 0,
 "veh": 1,
 "irpf": null
-}
-}
-],
-"congreso16/maria-jesus-merino-poyo": [
-{
-"f": "2019-06-11",
-"t": 0,
-"u": "https://siguenza.sedelectronica.es/preview-document/a6b7491e-2e0b-4ee9-b214-9e4d4674c615",
-"oi": "local",
-"o": "Ayuntamiento de Sigüenza",
-"oc": "Ayto. Sigüenza",
-"ren": [],
-"s": {
-"inm": [],
-"val": [],
-"otros": [
-{
-"d": "Seguros y planes de pensiones en Ibercaja",
-"v": 30000.0
-}
-],
-"veh": [
-{
-"d": "Audi A3",
-"y": 2008
-}
-],
-"pre": [
-{
-"d": "Préstamo de CaixaBank",
-"y": 2018,
-"c": 18000.0,
-"p": 15000.0
-}
-],
-"dep": {
-"d": "Ahorro en el Banco Santander",
-"v": 25000.0
-},
-"irpf": null
-},
-"m": {
-"dep": 25000.0,
-"inv": 30000.0,
-"deu": 15000.0,
-"inm": 0,
-"viv": 0,
-"veh": 1,
-"irpf": null
-}
-},
-{
-"f": "2023-06-14",
-"t": 0,
-"u": "https://siguenza.sedelectronica.es/preview-document/e6788bca-8600-4d30-bf50-8a6a6f923567",
-"oi": "local",
-"o": "Ayuntamiento de Sigüenza",
-"oc": "Ayto. Sigüenza",
-"ren": [
-{
-"k": "salario",
-"d": "Diputada en las Cortes de Castilla-La Mancha",
-"v": 39598.65
-},
-{
-"k": "dividendos",
-"d": "Banco Santander",
-"v": 0.15
-},
-{
-"k": "intereses",
-"d": "Ibercaja Vida y Santander Seguros",
-"v": 1418.09
-}
-],
-"civ": "Casado",
-"reg": "Separación de bienes",
-"s": {
-"inm": [
-{
-"t": {
-"local": 1
-},
-"p": "Guadalajara",
-"l": "Sigüenza",
-"y": 2021,
-"pc": 100.0,
-"h": "compra"
-}
-],
-"val": [],
-"otros": [
-{
-"d": "Fondos de inversión en Ibercaja",
-"v": 77612.85
-}
-],
-"veh": [
-{
-"d": "Audi A3",
-"y": 2018,
-"v": 2500.0
-}
-],
-"pre": [],
-"dep": {
-"d": "Banco Santander e Ibercaja",
-"v": 44831.2
-},
-"irpf": 8038.32
-},
-"m": {
-"dep": 44831.2,
-"inv": 77612.85,
-"deu": null,
-"inm": 1,
-"viv": 0,
-"veh": 1,
-"irpf": 8038.32
-}
-},
-{
-"f": "2023-06-14",
-"t": 2,
-"u": "https://siguenza.sedelectronica.es/preview-document/8f5d0eb4-dca6-4fc0-ae14-c754b7f096f7",
-"oi": "local",
-"o": "Ayuntamiento de Sigüenza",
-"oc": "Ayto. Sigüenza",
-"ren": [
-{
-"k": "salario",
-"d": "Diputada en las Cortes de Castilla-La Mancha",
-"v": 39598.65
-},
-{
-"k": "dividendos",
-"d": "Banco Santander",
-"v": 0.15
-},
-{
-"k": "intereses",
-"d": "Ibercaja Vida y Santander Seguros",
-"v": 1418.09
-}
-],
-"civ": "Casado",
-"reg": "Separación de bienes",
-"s": {
-"inm": [
-{
-"t": {
-"local": 1
-},
-"p": "Guadalajara",
-"l": "Sigüenza",
-"y": 2021,
-"pc": 100.0,
-"h": "compra"
-}
-],
-"val": [],
-"otros": [
-{
-"d": "Fondos de inversión en Ibercaja",
-"v": 77612.85
-}
-],
-"veh": [
-{
-"d": "Audi A3",
-"y": 2018,
-"v": 2500.0
-}
-],
-"pre": [],
-"dep": {
-"d": "Banco Santander e Ibercaja",
-"v": 44831.2
-},
-"irpf": 8038.32
-},
-"m": {
-"dep": 44831.2,
-"inv": 77612.85,
-"deu": null,
-"inm": 1,
-"viv": 0,
-"veh": 1,
-"irpf": 8038.32
 }
 }
 ],
