@@ -40,7 +40,7 @@ P Hipoteca;;;155333.36
 P Préstamo personal sin intereses;;;55000
 N El buscador oficial no deja enlazar el documento: hay que escribir en él su nombre y apellidos.
 @clm/emiliano-garcia-page-sanchez
-#2022-07-21|1|-|Casado|Gananciales|24728.84
+#2022-07-21|1|https://www.cortesclm.es/web2/paginas/transparencia/2022/GarciaPage2022.pdf|Casado|Gananciales|24728.84
 R s Junta de Castilla-La Mancha=83531.14
 R s Indemnización de diputado=16425
 R i Intereses de ING, Liberbank y Globalcaja=16.17
@@ -54,7 +54,6 @@ O Plan de pensiones ligado al S&P 500=213848.44
 V 2002;Volkswagen Polo;400
 V 2020;Mercedes C 220;47000
 P Hipoteca de Globalcaja;;;93812.74
-N El buscador oficial no deja enlazar el documento: hay que escribir en él su nombre y apellidos.
 #2023-07-19|0|-|Casado|Gananciales|26380.80
 =
 -RCAOVP
@@ -68,7 +67,7 @@ V 2002;Volkswagen Polo;400
 V 2020;Mercedes C 220;45000
 P Hipoteca de Globalcaja;;;85480.15
 N El buscador oficial no deja enlazar el documento: hay que escribir en él su nombre y apellidos.
-#2024-07-18|1|-|Casado|Gananciales|27217.60
+#2024-07-18|1|https://www.cortesclm.es/web2/paginas/transparencia/2024/2024_Garcia-Page.pdf|Casado|Gananciales|27217.60
 =
 -RCAOVP
 R s Junta de Castilla-La Mancha=89048.40
@@ -80,8 +79,7 @@ O Plan de pensiones ligado al S&P 500=239751.35
 V 2002;Volkswagen Polo;400
 V 2020;Mercedes C 220;43500
 P Hipoteca de Globalcaja;;;77818.36
-N El buscador oficial no deja enlazar el documento: hay que escribir en él su nombre y apellidos.
-#2025-07-24|1|-|Casado|Gananciales|28420.46
+#2025-07-24|1|https://www.cortesclm.es/web2/paginas/transparencia/2025/2025_Garcia-Page.pdf|Casado|Gananciales|28420.46
 =
 -RCAOVP
 R s Junta de Castilla-La Mancha=91702.66
@@ -93,9 +91,8 @@ O Plan de pensiones ligado al S&P 500=281404.17
 V 2002;Volkswagen Polo;400
 V 2020;Mercedes C 220;41000
 P Hipoteca de Globalcaja;;;66480.44
-N El buscador oficial no deja enlazar el documento: hay que escribir en él su nombre y apellidos.
 @clm/jose-luis-martinez-guijarro
-#2022-07-17|1|-|Casado|Gananciales|16305.24
+#2022-07-17|1|https://www.cortesclm.es/web2/paginas/transparencia/2022/MartinezGuijarro2022.pdf|Casado|Gananciales|16305.24
 R s Junta de Castilla-La Mancha=79354.38
 R s Indemnización de diputado=16425
 R d Acciones de Santander=74.16
@@ -115,8 +112,7 @@ V 2020;Range Rover Sport;29016
 V 2021;Ford Fiesta;1030
 P Préstamo hipotecario de Bankinter;;;146369.64
 P Préstamo del coche;;;14904.64
-N El buscador oficial no deja enlazar el documento: hay que escribir en él su nombre y apellidos.
-#2023-07-15|0|-|Casado|Gananciales|18017.48
+#2023-07-15|0|https://www.cortesclm.es/web2/paginas/transparencia/2023/MartinezGuijarro_TP.pdf|Casado|Gananciales|18017.48
 R s Junta de Castilla-La Mancha=82131.84
 R s Indemnización de diputado=16425
 R d Acciones de Santander=168.82
@@ -134,8 +130,7 @@ O Planes de pensiones de Bankinter y Santander=210894.16
 V 2020;Range Rover Sport;29016
 V 2021;Ford Fiesta;1030
 P Préstamo hipotecario de Bankinter;;;150282.63
-N El buscador oficial no deja enlazar el documento: hay que escribir en él su nombre y apellidos.
-#2024-07-05|1|-|Casado|Gananciales|17868.20
+#2024-07-05|1|https://www.cortesclm.es/web2/paginas/transparencia/2024/2024_Mart%C3%ADnezGuijarro.pdf|Casado|Gananciales|17868.20
 =
 -RCAOVP
 R s Junta de Castilla-La Mancha=85595.84
@@ -154,8 +149,7 @@ V 2020;Range Rover Sport;17736
 V 2023;Seat Arona;14472
 P Préstamo hipotecario de Bankinter;;;136462.19
 P Préstamo del coche;;;17416.42
-N El buscador oficial no deja enlazar el documento: hay que escribir en él su nombre y apellidos.
-#2025-07-13|1|-|Casado|Gananciales|18023.17
+#2025-07-13|1|https://www.cortesclm.es/web2/paginas/transparencia/2025/2025_Mart%C3%ADnezGuijarro.pdf|Casado|Gananciales|18023.17
 =
 -RCAOVP
 R s Junta de Castilla-La Mancha=87117.24
@@ -173,7 +167,6 @@ V 2023;Seat Arona;8388.80
 P Préstamo hipotecario de Bankinter;;;125748.42
 P Préstamo del coche;;;11119.82
 P Préstamo de consumo de Bankinter;;;3880.68
-N El buscador oficial no deja enlazar el documento: hay que escribir en él su nombre y apellidos.
 @clm/alvaro-toconar-calleja
 #2022-07-22|1|-|||14586.44
 R s Junta de Castilla-La Mancha=59793.06
@@ -210,7 +203,7 @@ V 2019;Volkswagen Golf;8326
 P Hipoteca de Eurocaja Rural;;;77434.97
 N El buscador oficial no deja enlazar el documento: hay que escribir en él su nombre y apellidos.
 @clm/jose-manuel-caballero-serrano
-#2023-07-18|0|-|||20734.46
+#2023-07-18|0|https://www.cortesclm.es/web2/paginas/transparencia/2023/CaballeroSerrano_TP.pdf|||20734.46
 R s Diputación de Ciudad Real=68620.58
 R o Alquileres=39800
 I r;Ciudad Real:Ciudad Real;1994;100;compra;;Parcela urbana de 1.001 m²
@@ -221,8 +214,7 @@ I v;Madrid:Madrid;2015;100;compra;;Inmueble de 103 m²
 I v;Ciudad Real:Ciudad Real;2017;100;compra;;Piso de 114 m²
 I v+g+t;Ciudad Real:Ciudad Real;2023;100;compra;;Apartamento de 61 m² con garaje y trastero
 C Cuentas en tres bancos=36832.60
-N El buscador oficial no deja enlazar el documento: hay que escribir en él su nombre y apellidos.
-#2024-07-19|1|-|||26519.28
+#2024-07-19|1|https://www.cortesclm.es/web2/paginas/transparencia/2024/2024_CaballeroSerrano.pdf|||26519.28
 =
 -RC
 R s Diputación de Ciudad Real, Cortes y Junta de Castilla-La Mancha=76074.08
@@ -230,8 +222,7 @@ R s Indemnización de diputado=9283.60
 R i Intereses=12.59
 R o Alquileres=46750.85
 C Cuentas en tres bancos=70000
-N El buscador oficial no deja enlazar el documento: hay que escribir en él su nombre y apellidos.
-#2025-07-22|1|-|||28381.82
+#2025-07-22|1|https://www.cortesclm.es/web2/paginas/transparencia/2025/2025_CaballeroSerrano.pdf|||28381.82
 =
 -RC
 R s Junta de Castilla-La Mancha=86896.06
@@ -241,7 +232,6 @@ R o Alquileres=43567
 C Cuentas en tres bancos=94413.53
 A 4 acciones de Santander=18.04
 A 1 acción de Eurocaja Rural=70.10
-N El buscador oficial no deja enlazar el documento: hay que escribir en él su nombre y apellidos.
 @clm/silvia-fernandez-garcia
 #2023-08-03|0|-|Casada|Gananciales|8469.44
 R s Ayuntamiento de Seseña=45000.06

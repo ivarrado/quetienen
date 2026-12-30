@@ -4,11 +4,11 @@
 #2026-07-21|0|https://www.cortesclm.es/web2/paginas/transparencia/2026/2026_AbengozarCastillo.pdf|||13373.66
 R s Cortes de Castilla-La Mancha=62211.24
 R s Indemnización de diputada=18757
-I l;Ciudad Real:Alcázar de San Juan;2007;50;compra;;Local industrial de 52 m²
 C Dinero en cuentas=45000
 O ~Seguro de vida=50000
 V 2017;Mercedes GLA
 P Préstamo de BBVA;;;37236.77
+N En la lista sigue saliendo la mitad de un local industrial en Alcázar de San Juan, pero en 2025 avisó de que lo había vendido en octubre de 2024. Aquí no cuenta.
 @tania-maria-andicoberry-esparcia
 #2026-07-15|0|https://www.cortesclm.es/web2/paginas/transparencia/2026/2026_AndicoberryEsparcia.pdf|Casada|Separación de bienes|15448.16
 R s Cortes de Castilla-La Mancha=62211.24
@@ -296,7 +296,7 @@ P Préstamo hipotecario de Bankinter;;;114668.62
 #2026-07-07|0|https://www.cortesclm.es/web2/paginas/transparencia/2026/2026_MerinoChacon.pdf|Casada|Gananciales|8426.04
 R s Cortes de Castilla-La Mancha=12877.44
 R s Indemnización de diputada=18757
-R o Prestaciones de la Seguridad Social y de una mutua=27947.77
+R o Prestaciones públicas y de una mutua=27947.77
 R i Intereses=971.91
 I v;Madrid:;1994;100;compra;;Vivienda de 24 m²
 I v;Ciudad Real:Ciudad Real;2003;50;compra
