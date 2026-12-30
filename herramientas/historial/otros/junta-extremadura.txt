@@ -1,0 +1,377 @@
+// Declaraciones de altos cargos de la Junta de Extremadura que hoy son diputados. La declaración financiera de cada año trae también los bienes de la pareja: solo se recoge lo del cargo público y no se enlaza el PDF.
+=Junta de Extremadura|Gob. de Extremadura|https://www.juntaex.es/documents/77055/6586790/|https://www.juntaex.es/transparencia/buen-gobierno/declaraciones-de-cargos-publicos
+@extremadura/abel-bautista-moran
+#2023-07-21|0|https://www.juntaex.es/documents/77055/6586790/P03T2023-A1TP-01CG-BautistaMoran.pdf/723ec619-ee98-eef7-fee8-f8e35d6f1c6f|Casado|Separación de bienes
+R s Asamblea de Extremadura y Partido Popular=62748.98
+I v;Badajoz:;2020;50;autoconstrucción;;Finca urbana de 406 m²;;152114.50
+C Cuentas en Banco Santander y Openbank=32000
+O ~Seguros de vida=187500
+V 2012;Audi A4;9920
+P Su mitad de la hipoteca de Banco Santander;;;86817.87
+P Préstamo personal familiar;;;45000
+#2024-04-10~Ejercicio 2023|1|-|Casado|Separación de bienes
+=
+-RIVP
+I v;Badajoz:;2020;50;autoconstrucción;;305 m², obra nueva;;152114.50
+V 2012;Audi A4;6000
+P Su mitad de la hipoteca de Banco Santander;;;84212.31
+P Préstamo personal;;;45000
+N No se enlaza el documento porque incluye también los bienes de su pareja. Está en la página oficial.
+#2025-04-16~Ejercicio 2024|1|-|Casado|Separación de bienes
+=
+-CVP
+C Cuentas en Banco Santander y Openbank=38000
+P Su mitad de la hipoteca de Banco Santander;;;79718.68
+P Préstamo personal;;;43000
+N Vendió su coche por 9.000 €.
+N No se enlaza el documento porque incluye también los bienes de su pareja. Está en la página oficial.
+#2026-03-27~Ejercicio 2025|1|-|Casado|Separación de bienes
+=
+-COP
+C Cuentas en Banco Santander y Openbank=48000
+O ~Seguro de vida=60000
+P Su mitad de la hipoteca de la vivienda habitual;;;75190
+P Préstamo personal familiar;;;43000
+N No se enlaza el documento porque incluye también los bienes de su pareja. Está en la página oficial.
+#2026-04-30|0|https://www.juntaex.es/documents/77055/6586790/2T2026_M1.1CG_Bautista_Mor%C3%A1n.pdf/3e91e7b3-d005-e079-3000-63e684d1e836|Casado|Separación de bienes
+=
+-CP
+R s Rendimiento neto del trabajo=73207.27
+R i Rendimiento neto de valores=10.16
+C Cuentas en Banco Santander y Openbank=52000
+P Su mitad de la hipoteca de la vivienda habitual;;;73673.84
+P Préstamo personal familiar;;;42000
+@extremadura/domingo-jesus-exposito-rubio
+#2023-08-26|0|https://www.juntaex.es/documents/77055/6586790/P03T2023-A1TP-02AC-ExpositoRubio.pdf/e27ae6e3-f590-a51c-4129-bdb4af20377d|Casado|Separación de bienes
+R s Trabajo=50082.04
+R o Renta vitalicia de la Mutualidad de la Abogacía=5446.56
+I t*2;Cáceres:;1993;50;compra;;6 m² cada uno;;4381.46
+I v;Cáceres:;2016;25;herencia;nuda propiedad;140 m²;;59395.79
+I l;Cáceres:;2018;100;compra;;60 m²;;8736.29
+C Cuentas en BBVA y Banco Sabadell=21248.21
+A Mutualidad de la Abogacía=175000
+O Plan de pensiones de la Administración=1742
+O ~Seguros de vida o planes en BBVA=290585.26
+V ;Moto Honda PCX 125;336
+V ;Chrysler Grand Voyager;4490
+V ;Honda Civic;1720
+P Dos préstamos personales de BBVA;;;27233.24
+N Los 290.585 € de BBVA van en «seguros de vida y planes de pensiones» sin decir cuáles son, así que no se suman.
+#2026-01-30~Al cesar, publicada en enero de 2026|2|https://www.juntaex.es/documents/77055/6586790/P04T2025-A3CS-02AC-ExpositoRubio.pdf/403a74b5-318f-4956-8e47-c5aab52e3bff|Casado|Separación de bienes
+=
+-RCAOVP
+R s Trabajo=73437.30
+R o Renta vitalicia de la Mutualidad de la Abogacía=5156.76
+C Cuentas en BBVA y Banco Sabadell=11476.36
+A Mutualidad de la Abogacía=175000
+O Plan de pensiones de la Administración=2054.52
+O ~Seguros de vida o planes en BBVA=357761.47
+V ;Moto Honda PCX 125;263.50
+V ;Honda Civic;1640
+V ;Tesla Model Y;43400
+P Dos préstamos personales de BBVA;;;20330.04
+P Préstamo personal de Banco Santander;;;47129.44
+N Los 357.761 € de BBVA van en «seguros de vida y planes de pensiones» sin decir cuáles son, así que no se suman.
+@extremadura/maria-isabel-gil-rosina
+#2021-12-03|1|https://www.juntaex.es/documents/77055/6586790/P03T2022-A2MD-01CG-GilRosi%C3%B1a.pdf/8a912324-2c65-a35c-c10e-53568e5c58cb|Casada|Separación de bienes
+*
+N Solo comunica un cambio: que había terminado la obra de su vivienda nueva, de 423 m².
+#2022-03-17~Ejercicio 2021|1|-|Casada|Separación de bienes
+I v;Badajoz:;;100;compra;;Vivienda unifamiliar de 120 m²;;76472.01
+I r;Badajoz:;2019;100;compra;;Parcela urbana de 423 m²;;60559.59
+C Cuentas en BBVA, Ibercaja y Caja Rural=32300
+V ;BMW Serie 1;4700
+P Hipoteca de Banco Santander;;;85307
+P Hipoteca de Caja Rural de Extremadura;;;223000
+N No se enlaza el documento porque incluye también los bienes de su pareja. Está en la página oficial.
+#2022-10-17|1|https://www.juntaex.es/documents/77055/6586790/P04T2022-A2MD-01CG-GilRosi%C3%B1a.pdf/e97f163c-e2a4-72aa-4e0d-6689478adc3d|Casada|Separación de bienes
+=
+-ICP
+I v;Badajoz:;2019;100;compra;;Vivienda unifamiliar de 423 m²
+C Cuentas en BBVA y Caja Rural=53800
+P Hipoteca de Caja Rural de Extremadura;;;217500
+N Comunica la venta de su otra vivienda por 155.000 €, el dinero que tenía y la hipoteca que le quedaba. Lo demás se mantiene de la declaración anterior.
+#2023-03-02~Ejercicio 2022|1|-|Casada|Separación de bienes
+=
+-C
+C Cuentas en BBVA y Caja Rural=56600
+N No se enlaza el documento porque incluye también los bienes de su pareja. Está en la página oficial.
+#2023-07-21|2|https://www.juntaex.es/documents/77055/6586790/P03T2023-A3CS-01CG-GilRosi%C3%B1a.pdf/0d4cdb06-7c90-de3e-6855-496979dc0fa6|Casada|Separación de bienes
+=
+-CP
+R s Rendimiento neto del trabajo=69229.72
+R o Rendimientos de inmuebles=480.62
+C Cuentas en BBVA y Caja Rural=57900
+P Hipoteca de Caja Rural de Extremadura;;;214000
+@extremadura/juan-jose-garcia-garcia
+#2026-04-30|0|https://www.juntaex.es/documents/77055/6586790/2T2026_M1.1CG_Garc%C3%ADa_Garc%C3%ADa.pdf/ee4fab5e-51fe-220a-5de3-f2c15daed969|Casado|Gananciales
+R s Trabajo=71609.47
+I v;Badajoz:;2007;50;compra;;90 m²;;57144.13
+C Cuentas en Banco Sabadell y Santander (50 %)=71249.65
+O ~Seguro de vida de la hipoteca=90000
+V 2022;Mercedes-Benz GLB (50 %);24640
+V 2008;Toyota Avensis (50 %);2240
+P Hipoteca de la vivienda (50 %);;;127165.40
+@extremadura/julio-cesar-rodriguez-gonzalez
+#2023-06-19|2|https://www.juntaex.es/documents/77055/6586790/P01T2024-A3CS-05PE-RodriguezGonzalez.pdf/4482ceb6-719a-a104-1b46-885881d15675|Casado|Gananciales
+R s Junta de Extremadura=38700
+C Cuenta en Caja Rural de Extremadura=4000
+O ~Seguro de vida de Santalucía=
+@extremadura/manuel-martin-castizo
+#2023-07-21|0|https://www.juntaex.es/documents/77055/6586790/P03T2023-A1TP-01CG-MartinCastizo.pdf/6c71b8a3-f637-96ee-6718-bc582e126afc|Casado|Gananciales
+R s Intromac=59948.43
+R d Telefónica y Atresmedia=73.19
+I r;Cáceres:;2001;50;compra;;;r;54367.60
+I o;Badajoz:;2009;4.76;herencia;;Finca urbana de 167 m²;;93055.42
+C Cuenta en Banco Santander=29040.85
+A Acciones de Telefónica y Atresmedia=1750.99
+V 2014;Mercedes-Benz GLA;4826
+P Hipoteca de Banco Santander;;;26658.19
+P Otra hipoteca de Banco Santander;;;4832.50
+#2024-04-10~Ejercicio 2023|1|-|Casado|Gananciales
+=
+-RICAP
+I r;Cáceres:;2001;50;compra;;;r;54470.38
+I o;Badajoz:;2009;4.76;herencia;;Finca urbana de 167 m²;;93055.42
+C Su parte propia de la cuenta en Banco Santander=17179.04
+A Acciones de Telefónica y Atresmedia, parte propia=1817.64
+P Hipoteca de Banco Santander, parte propia;;;11471
+P Otra hipoteca de Banco Santander, parte propia;;;3780.87
+N No se enlaza el documento porque incluye también los bienes de su pareja. Está en la página oficial.
+#2025-04-16~Ejercicio 2024|1|-|Casado|Gananciales
+=
+-CAP
+C Cuenta propia en Banco Santander=33294.91
+P Hipoteca de Banco Santander, parte propia;;;8040.44
+P Préstamo personal de Banco Santander, propio;;;1565.07
+N No se enlaza el documento porque incluye también los bienes de su pareja. Está en la página oficial.
+#2026-03-27~Ejercicio 2025|1|-|Casado|Gananciales
+=
+-CVP
+C Cuenta propia en Banco Santander=34969.13
+V 2014;Mercedes-Benz GLA;4186
+P Hipoteca de Banco Santander, parte propia;;;3757.54
+N No se enlaza el documento porque incluye también los bienes de su pareja. Está en la página oficial.
+#2026-04-30|2|https://www.juntaex.es/documents/77055/6586790/2T2026_M2.1CG_MartinCastizo.pdf/01b75869-f989-00e7-de97-1d4b06b11de2|Casado|Gananciales
+=
+-ICP
+R s Junta de Extremadura e Intromac=90068.91
+I r;Cáceres:;2001;50;compra;;;r;53530.40
+I o;Badajoz:;2009;4.76;herencia;;Finca urbana de 167 m²;;93055.42
+C Cuenta en Banco Santander=40212.12
+P Hipoteca de Banco Santander;;;5485.42
+@extremadura/manuel-mejias-tapia
+#2023-08-04|2|-|Casado|Gananciales
+R s Junta de Extremadura=68282.51
+R o Alquiler de fincas=1974.68
+I v;Badajoz:;2000;100;autoconstrucción;;119 m²
+I r*3;Badajoz:;;100;compra;;4,57 hectáreas en total;r
+I r*6;Badajoz:;;50;compra;;4,82 hectáreas en total;r
+C Cuentas en CaixaBank y Banco Santander=26843
+A Fondo en CaixaBank, con letras del Tesoro=390788.78
+A Fondos y valores en Banco Santander, con letras del Tesoro=79265
+O Seguros de ahorro=3293.99
+O Plan de pensiones o seguro de CaixaBank=4044.26
+V ;Volkswagen Passat
+V ;Toyota
+P Préstamos personales de CaixaBank;;;118800
+N No se enlaza el documento porque deja ver las matrículas de sus coches. Está en la página oficial.
+@extremadura/margarita-nunez-sanchez
+#2023-10-03|0|-|Casada|Gananciales
+R s Servicio Extremeño de Salud=28011.55
+C Cuenta en Caja Rural de Extremadura=3500
+O Seguro de ahorro de Generali=5200
+O ~Seguro de vida de Generali=
+V ;Volkswagen Polo;2000
+V ;Volvo XC60;30000
+V ;Toyota Land Cruiser;20000
+N No se enlaza el documento porque da datos personales de su familia. Está en la página oficial.
+@extremadura/maria-curiel-munoz
+#2023-08-01|2|https://www.juntaex.es/documents/77055/6586790/P03T2023-A3CS-02AC-CurielMu%C3%B1oz.pdf/49ea9c90-b46c-189e-6a8f-5a02c001974d
+R s Junta de Extremadura=52000
+R o Alquiler de una vivienda=4800
+I v;Cáceres:;;100;compra;;Vivienda unifamiliar de 140 m²
+C Cuenta en Unicaja=30000
+O ~Seguros de vida de Allianz y Caser=270000
+V ;Audi A4;20000
+V ;Audi A4;2000
+P Hipoteca de Unicaja;;;140000
+@extremadura/maria-guardiola-martin
+#2023-07-15|0|https://www.juntaex.es/documents/77055/6586790/P03T2023-A1TP-01CG-GuardiolaMartin.pdf/2b49e98c-00d3-abcb-c6e0-fa08c96abee2|Casada|Gananciales
+R s Junta de Extremadura y Partido Popular=70989.42
+I v;Cáceres:;;50;compra;;Piso de 90 m²;;42653.27
+I t;Cáceres:;;50;compra;;30 m²;;4911.41
+I v;Cáceres:;2022;50;compra;;Piso de 138 m², obra nueva;;92722.61
+I g*2;Cáceres:;2022;50;compra;;14 y 13 m²;;15213.82
+I t;Cáceres:;2022;50;compra;;10 m²;;3042.72
+C Su parte propia de la cuenta en BBVA=37385.46
+O ~Seguro de vida=127500
+V ;Audi A4 (50 %);3230
+V ;Volvo XC40 (50 %);18816
+P Hipoteca de BBVA (50 %);;;54000
+P Hipoteca de BBVA (50 %);;;375000
+#2024-04-10~Ejercicio 2023|1|-|Casada|Gananciales
+=
+-R
+N No se enlaza el documento porque incluye también los bienes de su pareja. Está en la página oficial.
+#2025-02-25|1|https://www.juntaex.es/documents/77055/6586790/P02T2025-A2MD-01CG-GuardiolaMartin.pdf/f7f06cc6-8f1a-8292-2924-a1fd3482f946|Casada|Gananciales
+*
+N Solo comunica un cambio: en febrero de 2025 vendió su mitad de un piso, un trastero y dos plazas de garaje, y canceló una hipoteca de BBVA.
+#2025-04-16~Ejercicio 2024|1|-|Casada|Gananciales
+I v;Cáceres:;;50;compra;;Piso de 90 m²;;42653.27
+I t;Cáceres:;;50;compra;;30 m²;;4911.41
+I v;Cáceres:;2022;50;compra;;Piso de 138 m², obra nueva;;92722.61
+I g*2;Cáceres:;2022;50;compra;;14 y 13 m²;;15213.82
+I t;Cáceres:;2022;50;compra;;10 m²;;3042.72
+C Su parte propia de las cuentas en BBVA=30000
+O ~Seguro de vida=127500
+V ;Volvo XC40 (50 %);18816
+P Hipoteca de BBVA (50 %);;;31300
+P Hipoteca de BBVA (50 %);;;361200
+N No se enlaza el documento porque incluye también los bienes de su pareja. Está en la página oficial.
+#2026-03-27~Ejercicio 2025|1|-|Casada|Gananciales
+I v;Cáceres:;2022;50;compra;;Piso de 138 m², obra nueva;;92722.61
+I g*2;Cáceres:;2022;50;compra;;14 y 13 m²;;15213.82
+I t;Cáceres:;2022;50;compra;;10 m²;;3042.72
+C Su parte propia de las cuentas en BBVA=31300
+O ~Seguro de vida=132600
+V ;Volvo XC40 (50 %);11764
+P Hipoteca de BBVA (50 %);;;239280
+N No se enlaza el documento porque incluye también los bienes de su pareja. Está en la página oficial.
+#2026-04-23|0|https://www.juntaex.es/documents/77055/6586790/2T2026_M1.1CG_Guardiola_Mart%C3%ADn.pdf/b8b9e390-e1eb-a483-99d4-72e784ccae36|Casada|Gananciales
+=
+-CVP
+R s Junta de Extremadura=94164.45
+R o Alquiler=37.35
+R i BBVA=477.28
+C Su parte propia de las cuentas en BBVA=44300
+V ;Volvo XC40 (50 %);10812
+P Hipoteca de BBVA (50 %);;;237500
+@extremadura/maria-mercedes-vaquera-mosquero
+#2023-07-21|0|https://www.juntaex.es/documents/77055/6586790/P03T2023-A1TP-01CG-VaqueraMosquero.pdf/63233f85-18c3-9544-b29b-2c042d3e5574|Casada|Separación de bienes
+R s Universidad de Extremadura=58886.42
+R s Consejo Económico y Social de Extremadura=13948.86
+I v;Badajoz:;2001;75;autoconstrucción;;Vivienda habitual de 300 m²;;141176.66
+I v;Badajoz:;2000;25;herencia;;250 m²;;60383.08
+I v;Badajoz:;2017;100;compra;;110 m²;;54352.66
+C Cuentas en Caja Rural de Extremadura=23446.34
+A Depósito a plazo en Caja Rural de Extremadura=50000
+V ;Volvo S60;18000
+P Cinco hipotecas de Caja Rural de Extremadura;;;122513.95
+#2024-04-10~Ejercicio 2023|1|-|Casada|Separación de bienes
+=
+-RCAP
+C Cuenta en Caja Rural de Extremadura=51628.05
+A Participación en Caja Rural de Extremadura=60.11
+P Cinco hipotecas de Caja Rural de Extremadura, su parte;;;116705.72
+N No se enlaza el documento porque incluye también los bienes de su pareja. Está en la página oficial.
+#2025-04-16~Ejercicio 2024|1|-|Casada|Separación de bienes
+=
+-P
+P Cinco hipotecas de Caja Rural de Extremadura, su parte;;;105884.72
+N No se enlaza el documento porque incluye también los bienes de su pareja. Está en la página oficial.
+#2026-03-27~Ejercicio 2025|1|-|Casada|Separación de bienes
+=
+-CAVP
+C Cuenta en Caja Rural de Extremadura=26845.68
+O ~Seguro de vida de Mapfre=132600
+V ;Volvo S60;15000
+P Tres hipotecas de Caja Rural de Extremadura, su parte;;;75584.60
+P Dos préstamos personales de Caja Rural de Extremadura, su parte;;;4579.35
+N No se enlaza el documento porque incluye también los bienes de su pareja. Está en la página oficial.
+#2026-04-30|2|https://www.juntaex.es/documents/77055/6586790/3T2026_M3.01CG_VaqueraMosquero.pdf/4038d34a-2af9-0671-711e-d867d40c8895|Casada|Separación de bienes
+=
+-CP
+R s Junta de Extremadura=86165.22
+C Cuentas corrientes=10879.06
+A Participación en Caja Rural de Extremadura=60.11
+P Tres hipotecas de Caja Rural de Extremadura;;;80702.30
+P Dos préstamos personales de Caja Rural de Extremadura;;;8266.55
+@extremadura/miguel-angel-nieto-duran
+#2023-08-04|0|https://www.juntaex.es/documents/77055/6586790/P03T2023-A1TP-05PE-NietoDuran.pdf/8dc374b7-d708-2ec1-55b0-9c3f95ad66e8|Casado|Gananciales
+R s Trabajo=36450.46
+I v;Badajoz:;2012;50;compra;;269 m²;;40691.56
+I r;Badajoz:;2018;50;donación;;0,31 hectáreas;r;16189.83
+O Seguro de vida o plan de CaixaBank=4100
+V ;Volkswagen Passat;2821
+V ;BMW X3;3920
+P Hipoteca de CaixaBank;;;113000
+P Dos préstamos personales de CaixaBank;;;11700
+#2026-04-30|2|https://www.juntaex.es/documents/77055/6586790/2T2026_M2.4PE_NietoDuran.pdf/762c295b-2981-86b9-e3e5-5843b1a3a339|Casado|Gananciales
+=
+-ROVP
+R s Trabajo=46000
+O Seguro de vida o plan de BBVA=5800
+V ;Peugeot 5008;20000
+V ;BMW X3;2500
+P Hipoteca de BBVA;;;113000
+P Dos préstamos personales de BBVA;;;48000
+@extremadura/maria-victoria-bazaga-gazapo
+#2023-07-21|0|https://www.juntaex.es/documents/77055/6586790/P03T2023-A1TP-01CG-BazagaGazapo.pdf/41daa4c1-1733-7633-0338-58074ff400f3|Casada|Separación de bienes
+R s Trabajo, rendimiento neto=10187.06
+R o Actividades profesionales=167.67
+I v;Cáceres:;2005;100;compra;;133 m²;;58581.67
+I v*2;Cáceres:;2012;20;herencia;;72 m² cada uno;;57162.29
+I v;Cáceres:;2012;20;herencia;;80 m²;;25273.87
+I g+t;Cáceres:;2005;100;compra;;21 m²;;15000
+I r*6;Cáceres:;2012;20;herencia;;Seis solares de entre 150 y 300 m²;;97597.17
+I l;Cáceres:;2012;20;herencia;;189 m²;;98000
+I l*2;Cáceres:;2023;80;compra;;80 y 30 m²;;62856
+I r;Cáceres:;2004;100;compra;;Olivar de 2,94 hectáreas;r
+I r;Cáceres:;2001;50;compra;;Finca con hotel, 3.000 m²;r;425000
+I r;Cáceres:;2001;50;compra;;Finca de 3.000 m²;r;12000
+A Plan de pensiones de renta variable de Bankinter=57654.46
+A Plan de pensiones de Caja Rural=17806.80
+O ~Seguros de vida=45500.61
+P Préstamo de Bankinter;;;38645.17
+#2024-01-30~Publicada en enero de 2024|1|-|Casada|Separación de bienes
+*
+N Comunica un cambio que no afecta a sus bienes. No se enlaza el documento porque da datos de un familiar; está en la página oficial.
+#2024-04-10~Ejercicio 2023|1|-|Casada|Separación de bienes
+I v;Cáceres:;2005;100;compra;;133 m²;;58581.67
+I v*2;Cáceres:;2012;20;herencia;;72 m² cada uno;;57162.29
+I v;Cáceres:;2012;20;herencia;;80 m²;;25273.87
+I r*4;Cáceres:;2012;20;herencia;;Cuatro solares de entre 150 y 300 m²;;72580.51
+C Cuentas en Caja Rural, Bankinter y Bancaja=11203.90
+A Plan de pensiones de renta variable de Bankinter=62577
+A Plan de pensiones de Caja Rural=19201.96
+O ~Seguros de vida=45051.61
+P Préstamo personal de Bankinter;;;37601.19
+N No se enlaza el documento porque incluye también los bienes de su pareja. Está en la página oficial.
+#2025-04-16~Ejercicio 2024|1|-|Casada|Separación de bienes
+I v;Cáceres:;2005;100;compra;;133 m²;;58581.67
+I v*2;Cáceres:;2012;20;herencia;;72 m² cada uno;;57162.29
+I v;Cáceres:;2012;20;herencia;;80 m²;;25273.87
+I g+t;Cáceres:;2005;100;compra;;21 m²;;15000
+I r*6;Cáceres:;2012;20;herencia;;Seis solares de entre 150 y 300 m²;;97597.17
+I l;Cáceres:;2012;20;herencia;;189 m²;;98000
+I l*2;Cáceres:;2023;80;compra;;80 y 30 m²;;62856
+I r;Cáceres:;2004;100;compra;;Olivar de 2,94 hectáreas;r
+I r;Cáceres:;2001;50;compra;;Finca con hotel, 3.000 m²;r;425000
+I r;Cáceres:;2001;50;compra;;Finca de 3.000 m²;r;12000
+C Cuentas en Bankinter, Caja Rural y Abanca=15640.74
+A Plan de pensiones de renta variable de Bankinter=70522
+A Plan de pensiones de Caja Rural=21492.80
+O ~Seguros de vida=45051.61
+P Préstamo personal de Bankinter;;;33544.95
+N No se enlaza el documento porque incluye también los bienes de su pareja. Está en la página oficial.
+#2026-03-27~Ejercicio 2025|1|-|Casada|Separación de bienes
+=
+-CAOP
+O ~Seguro de vida de Bankinter=30051.61
+C Cuentas en Bankinter, Caja Rural y Abanca=7044.02
+A Plan de pensiones de renta variable de Bankinter=73815
+A Plan de pensiones de Caja Rural=23994.30
+P Préstamo personal de Bankinter;;;33288.50
+N No se enlaza el documento porque incluye también los bienes de su pareja. Está en la página oficial.
+@extremadura/oscar-arturo-fernandez-calle
+#2026-04-30|0|https://www.juntaex.es/documents/77055/6586790/2T2026_M1.1CG_Fern%C3%A1ndez_Calle.pdf/7b0392c2-24ed-8009-b50b-ae5f3591cd40|Casado|Gananciales
+R s Asamblea de Extremadura=67324.81
+I v;Cáceres:;2008;50;compra;;Vivienda unifamiliar de 200 m²;;69255.60
+I v;Cáceres:;2012;100;compra;;Casa de 300 m²;;43916.08
+C Cuenta en Caja Rural de Extremadura=25800
+V 1972;Seat 600;6000
+V 1976;Mercedes 450 SEL;15000
+V 1975;Rolls-Royce Silver Shadow;20000
+V ;Volkswagen Passat;10000
+N Declara también que participa en Calle Simón Miguel, S.L., dedicada al comercio, sin decir cuánto vale.

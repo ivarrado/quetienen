@@ -33,7 +33,7 @@ V 2018;BMW Serie 1
 I v;Badajoz:;2020;50;autoconstrucción;;305 m², obra nueva;;157114
 C Cuenta corriente=48000
 O ~Seguro de la hipoteca=60000
-P Hipoteca de la vivienda habitual (50 %);;;75190
+P Su mitad de la hipoteca de la vivienda habitual;;;75190
 P Préstamo personal familiar;;;43000
 @maria-victoria-bazaga-gazapo
 #2026-01-12|0|434.pdf|Casado|Separación de bienes|
@@ -43,10 +43,10 @@ I v;Cáceres:Trujillo;2012;20;herencia;;80 m²;;25273.87
 I g+t;Cáceres:;2005;100;compra;;21 m²;;15000
 I r*6;Cáceres:;2012;20;herencia;;Seis solares de entre 150 y 300 m²;;97597.19
 I l;Cáceres:;2012;20;herencia;;189 m²;;98000
-I l*2;Cáceres:;2023;100;compra;;;;
+I l*2;Cáceres:;2023;80;compra;;80 y 30 m²;;61856
 I r;Cáceres:;2004;100;compra;;Olivar de 2,94 hectáreas;r;8000
 I r;Cáceres:Casar de Cáceres;2001;50;compra;;Finca con hotel, 3.000 m²;r;425000
-I r;Cáceres:Casar de Cáceres;2001;50;compra;;Finca de 3.000 m²;r;
+I r;Cáceres:Casar de Cáceres;2001;50;compra;;Finca de 3.000 m²;r;12000
 C Saldo medio en cuentas=5747.56
 O ~Seguro de vida en Bankinter=30050.61
 A Plan de pensiones de renta variable de Bankinter=73815
@@ -301,8 +301,8 @@ V ;Barco Gobbi 315 SC
 V ;Moto Harley-Davidson Heritage
 @manuel-martin-castizo
 #2026-05-06|0|466.pdf|Casado|Gananciales|
-I o;:;2009;4.76;herencia;;Finca urbana;;
-I r;:;2001;50;compra;;;r;
+I o;Badajoz:;2009;4.76;herencia;;Finca urbana de 167 m²;;93055.42
+I r;Cáceres:;2001;50;compra;;;r;53530.40
 C Saldo medio en cuentas=40000
 V ;Mercedes-Benz GLA 200 CDI
 P Hipoteca de Banco Santander;;;5485.42
@@ -371,8 +371,8 @@ P Hipoteca de Banca Pueyo;;;20000
 P Hipoteca de Caja Almendralejo (50 %);;;105000
 @miguel-angel-nieto-duran
 #2026-05-06~mayo de 2026|0|465.pdf|Casado|Gananciales|
-I v;Badajoz:;2012;50;compra;;;;
-I r;Badajoz:;2018;50;donación;;;r;
+I v;Badajoz:;2012;50;compra;;269 m²;;40691.56
+I r;Badajoz:;2018;50;donación;;0,31 hectáreas;r;16189.83
 C Saldo medio en cuentas=6000
 V ;Peugeot 5008
 P Hipoteca de BBVA;;;113000

@@ -90061,6 +90061,3419 @@
 }
 }
 ],
+"extremadura/abel-bautista-moran": [
+{
+"f": "2023-07-21",
+"t": 0,
+"u": "https://www.juntaex.es/documents/77055/6586790/P03T2023-A1TP-01CG-BautistaMoran.pdf/723ec619-ee98-eef7-fee8-f8e35d6f1c6f",
+"oi": "local",
+"o": "Junta de Extremadura",
+"oc": "Gob. de Extremadura",
+"ren": [
+{
+"k": "salario",
+"d": "Asamblea de Extremadura y Partido Popular",
+"v": 62748.98
+}
+],
+"civ": "Casado",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Badajoz",
+"y": 2020,
+"pc": 50.0,
+"h": "autoconstrucción",
+"q": "Finca urbana de 406 m²",
+"vc": 152114.5
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Seguros de vida",
+"v": 187500.0,
+"n": "seguro"
+}
+],
+"veh": [
+{
+"d": "Audi A4",
+"y": 2012,
+"v": 9920.0
+}
+],
+"pre": [
+{
+"d": "Su mitad de la hipoteca de Banco Santander",
+"p": 86817.87
+},
+{
+"d": "Préstamo personal familiar",
+"p": 45000.0
+}
+],
+"dep": {
+"d": "Cuentas en Banco Santander y Openbank",
+"v": 32000.0
+},
+"irpf": null
+},
+"m": {
+"dep": 32000.0,
+"inv": null,
+"deu": 131817.87,
+"inm": 1,
+"viv": 1,
+"veh": 1,
+"irpf": null
+}
+},
+{
+"f": "2024-04-10",
+"ft": "Ejercicio 2023",
+"t": 1,
+"u": "https://www.juntaex.es/transparencia/buen-gobierno/declaraciones-de-cargos-publicos",
+"oi": "local",
+"o": "Junta de Extremadura",
+"oc": "Gob. de Extremadura",
+"ren": [],
+"civ": "Casado",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Badajoz",
+"y": 2020,
+"pc": 50.0,
+"h": "autoconstrucción",
+"q": "305 m², obra nueva",
+"vc": 152114.5
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Seguros de vida",
+"v": 187500.0,
+"n": "seguro"
+}
+],
+"veh": [
+{
+"d": "Audi A4",
+"y": 2012,
+"v": 6000.0
+}
+],
+"pre": [
+{
+"d": "Su mitad de la hipoteca de Banco Santander",
+"p": 84212.31
+},
+{
+"d": "Préstamo personal",
+"p": 45000.0
+}
+],
+"dep": {
+"d": "Cuentas en Banco Santander y Openbank",
+"v": 32000.0
+},
+"irpf": null
+},
+"nt": "No se enlaza el documento porque incluye también los bienes de su pareja. Está en la página oficial.",
+"m": {
+"dep": 32000.0,
+"inv": null,
+"deu": 129212.31,
+"inm": 1,
+"viv": 1,
+"veh": 1,
+"irpf": null
+}
+},
+{
+"f": "2025-04-16",
+"ft": "Ejercicio 2024",
+"t": 1,
+"u": "https://www.juntaex.es/transparencia/buen-gobierno/declaraciones-de-cargos-publicos",
+"oi": "local",
+"o": "Junta de Extremadura",
+"oc": "Gob. de Extremadura",
+"ren": [],
+"civ": "Casado",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Badajoz",
+"y": 2020,
+"pc": 50.0,
+"h": "autoconstrucción",
+"q": "305 m², obra nueva",
+"vc": 152114.5
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Seguros de vida",
+"v": 187500.0,
+"n": "seguro"
+}
+],
+"veh": [],
+"pre": [
+{
+"d": "Su mitad de la hipoteca de Banco Santander",
+"p": 79718.68
+},
+{
+"d": "Préstamo personal",
+"p": 43000.0
+}
+],
+"dep": {
+"d": "Cuentas en Banco Santander y Openbank",
+"v": 38000.0
+},
+"irpf": null
+},
+"nt": "No se enlaza el documento porque incluye también los bienes de su pareja. Está en la página oficial.",
+"m": {
+"dep": 38000.0,
+"inv": null,
+"deu": 122718.68,
+"inm": 1,
+"viv": 1,
+"veh": 0,
+"irpf": null
+}
+},
+{
+"f": "2026-03-27",
+"ft": "Ejercicio 2025",
+"t": 1,
+"u": "https://www.juntaex.es/transparencia/buen-gobierno/declaraciones-de-cargos-publicos",
+"oi": "local",
+"o": "Junta de Extremadura",
+"oc": "Gob. de Extremadura",
+"ren": [],
+"civ": "Casado",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Badajoz",
+"y": 2020,
+"pc": 50.0,
+"h": "autoconstrucción",
+"q": "305 m², obra nueva",
+"vc": 152114.5
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Seguro de vida",
+"v": 60000.0,
+"n": "seguro"
+}
+],
+"veh": [],
+"pre": [
+{
+"d": "Su mitad de la hipoteca de la vivienda habitual",
+"p": 75190.0
+},
+{
+"d": "Préstamo personal familiar",
+"p": 43000.0
+}
+],
+"dep": {
+"d": "Cuentas en Banco Santander y Openbank",
+"v": 48000.0
+},
+"irpf": null
+},
+"nt": "No se enlaza el documento porque incluye también los bienes de su pareja. Está en la página oficial.",
+"m": {
+"dep": 48000.0,
+"inv": null,
+"deu": 118190.0,
+"inm": 1,
+"viv": 1,
+"veh": 0,
+"irpf": null
+}
+},
+{
+"f": "2026-04-30",
+"t": 0,
+"u": "https://www.juntaex.es/documents/77055/6586790/2T2026_M1.1CG_Bautista_Mor%C3%A1n.pdf/3e91e7b3-d005-e079-3000-63e684d1e836",
+"oi": "local",
+"o": "Junta de Extremadura",
+"oc": "Gob. de Extremadura",
+"ren": [
+{
+"k": "salario",
+"d": "Rendimiento neto del trabajo",
+"v": 73207.27
+},
+{
+"k": "intereses",
+"d": "Rendimiento neto de valores",
+"v": 10.16
+}
+],
+"civ": "Casado",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Badajoz",
+"y": 2020,
+"pc": 50.0,
+"h": "autoconstrucción",
+"q": "305 m², obra nueva",
+"vc": 152114.5
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Seguro de vida",
+"v": 60000.0,
+"n": "seguro"
+}
+],
+"veh": [],
+"pre": [
+{
+"d": "Su mitad de la hipoteca de la vivienda habitual",
+"p": 73673.84
+},
+{
+"d": "Préstamo personal familiar",
+"p": 42000.0
+}
+],
+"dep": {
+"d": "Cuentas en Banco Santander y Openbank",
+"v": 52000.0
+},
+"irpf": null
+},
+"m": {
+"dep": 52000.0,
+"inv": null,
+"deu": 115673.84,
+"inm": 1,
+"viv": 1,
+"veh": 0,
+"irpf": null
+}
+}
+],
+"extremadura/domingo-jesus-exposito-rubio": [
+{
+"f": "2023-08-26",
+"t": 0,
+"u": "https://www.juntaex.es/documents/77055/6586790/P03T2023-A1TP-02AC-ExpositoRubio.pdf/e27ae6e3-f590-a51c-4129-bdb4af20377d",
+"oi": "local",
+"o": "Junta de Extremadura",
+"oc": "Gob. de Extremadura",
+"ren": [
+{
+"k": "salario",
+"d": "Trabajo",
+"v": 50082.04
+},
+{
+"k": "otras",
+"d": "Renta vitalicia de la Mutualidad de la Abogacía",
+"v": 5446.56
+}
+],
+"civ": "Casado",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"trastero": 2
+},
+"p": "Cáceres",
+"y": 1993,
+"pc": 50.0,
+"h": "compra",
+"q": "6 m² cada uno",
+"vc": 4381.46
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Cáceres",
+"y": 2016,
+"pc": 25.0,
+"h": "herencia",
+"d": "nuda propiedad",
+"q": "140 m²",
+"vc": 59395.79
+},
+{
+"t": {
+"local": 1
+},
+"p": "Cáceres",
+"y": 2018,
+"pc": 100.0,
+"h": "compra",
+"q": "60 m²",
+"vc": 8736.29
+}
+],
+"val": [
+{
+"d": "Mutualidad de la Abogacía",
+"v": 175000.0
+}
+],
+"otros": [
+{
+"d": "Plan de pensiones de la Administración",
+"v": 1742.0
+},
+{
+"d": "Seguros de vida o planes en BBVA",
+"v": 290585.26,
+"n": "seguro"
+}
+],
+"veh": [
+{
+"d": "Moto Honda PCX 125",
+"v": 336.0
+},
+{
+"d": "Chrysler Grand Voyager",
+"v": 4490.0
+},
+{
+"d": "Honda Civic",
+"v": 1720.0
+}
+],
+"pre": [
+{
+"d": "Dos préstamos personales de BBVA",
+"p": 27233.24
+}
+],
+"dep": {
+"d": "Cuentas en BBVA y Banco Sabadell",
+"v": 21248.21
+},
+"irpf": null
+},
+"nt": "Los 290.585 € de BBVA van en «seguros de vida y planes de pensiones» sin decir cuáles son, así que no se suman.",
+"m": {
+"dep": 21248.21,
+"inv": 176742.0,
+"deu": 27233.24,
+"inm": 4,
+"viv": 1,
+"veh": 3,
+"irpf": null
+}
+},
+{
+"f": "2026-01-30",
+"ft": "Al cesar, publicada en enero de 2026",
+"t": 2,
+"u": "https://www.juntaex.es/documents/77055/6586790/P04T2025-A3CS-02AC-ExpositoRubio.pdf/403a74b5-318f-4956-8e47-c5aab52e3bff",
+"oi": "local",
+"o": "Junta de Extremadura",
+"oc": "Gob. de Extremadura",
+"ren": [
+{
+"k": "salario",
+"d": "Trabajo",
+"v": 73437.3
+},
+{
+"k": "otras",
+"d": "Renta vitalicia de la Mutualidad de la Abogacía",
+"v": 5156.76
+}
+],
+"civ": "Casado",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"trastero": 2
+},
+"p": "Cáceres",
+"y": 1993,
+"pc": 50.0,
+"h": "compra",
+"q": "6 m² cada uno",
+"vc": 4381.46
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Cáceres",
+"y": 2016,
+"pc": 25.0,
+"h": "herencia",
+"d": "nuda propiedad",
+"q": "140 m²",
+"vc": 59395.79
+},
+{
+"t": {
+"local": 1
+},
+"p": "Cáceres",
+"y": 2018,
+"pc": 100.0,
+"h": "compra",
+"q": "60 m²",
+"vc": 8736.29
+}
+],
+"val": [
+{
+"d": "Mutualidad de la Abogacía",
+"v": 175000.0
+}
+],
+"otros": [
+{
+"d": "Plan de pensiones de la Administración",
+"v": 2054.52
+},
+{
+"d": "Seguros de vida o planes en BBVA",
+"v": 357761.47,
+"n": "seguro"
+}
+],
+"veh": [
+{
+"d": "Moto Honda PCX 125",
+"v": 263.5
+},
+{
+"d": "Honda Civic",
+"v": 1640.0
+},
+{
+"d": "Tesla Model Y",
+"v": 43400.0
+}
+],
+"pre": [
+{
+"d": "Dos préstamos personales de BBVA",
+"p": 20330.04
+},
+{
+"d": "Préstamo personal de Banco Santander",
+"p": 47129.44
+}
+],
+"dep": {
+"d": "Cuentas en BBVA y Banco Sabadell",
+"v": 11476.36
+},
+"irpf": null
+},
+"nt": "Los 357.761 € de BBVA van en «seguros de vida y planes de pensiones» sin decir cuáles son, así que no se suman.",
+"m": {
+"dep": 11476.36,
+"inv": 177054.52,
+"deu": 67459.48,
+"inm": 4,
+"viv": 1,
+"veh": 3,
+"irpf": null
+}
+}
+],
+"extremadura/maria-isabel-gil-rosina": [
+{
+"f": "2021-12-03",
+"t": 1,
+"u": "https://www.juntaex.es/documents/77055/6586790/P03T2022-A2MD-01CG-GilRosi%C3%B1a.pdf/8a912324-2c65-a35c-c10e-53568e5c58cb",
+"oi": "local",
+"o": "Junta de Extremadura",
+"oc": "Gob. de Extremadura",
+"ren": [],
+"civ": "Casada",
+"reg": "Separación de bienes",
+"no": "",
+"nt": "Solo comunica un cambio: que había terminado la obra de su vivienda nueva, de 423 m²."
+},
+{
+"f": "2022-03-17",
+"ft": "Ejercicio 2021",
+"t": 1,
+"u": "https://www.juntaex.es/transparencia/buen-gobierno/declaraciones-de-cargos-publicos",
+"oi": "local",
+"o": "Junta de Extremadura",
+"oc": "Gob. de Extremadura",
+"ren": [],
+"civ": "Casada",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Badajoz",
+"pc": 100.0,
+"h": "compra",
+"q": "Vivienda unifamiliar de 120 m²",
+"vc": 76472.01
+},
+{
+"t": {
+"terreno": 1
+},
+"p": "Badajoz",
+"y": 2019,
+"pc": 100.0,
+"h": "compra",
+"q": "Parcela urbana de 423 m²",
+"vc": 60559.59
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "BMW Serie 1",
+"v": 4700.0
+}
+],
+"pre": [
+{
+"d": "Hipoteca de Banco Santander",
+"p": 85307.0
+},
+{
+"d": "Hipoteca de Caja Rural de Extremadura",
+"p": 223000.0
+}
+],
+"dep": {
+"d": "Cuentas en BBVA, Ibercaja y Caja Rural",
+"v": 32300.0
+},
+"irpf": null
+},
+"nt": "No se enlaza el documento porque incluye también los bienes de su pareja. Está en la página oficial.",
+"m": {
+"dep": 32300.0,
+"inv": null,
+"deu": 308307.0,
+"inm": 2,
+"viv": 1,
+"veh": 1,
+"irpf": null
+}
+},
+{
+"f": "2022-10-17",
+"t": 1,
+"u": "https://www.juntaex.es/documents/77055/6586790/P04T2022-A2MD-01CG-GilRosi%C3%B1a.pdf/e97f163c-e2a4-72aa-4e0d-6689478adc3d",
+"oi": "local",
+"o": "Junta de Extremadura",
+"oc": "Gob. de Extremadura",
+"ren": [],
+"civ": "Casada",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Badajoz",
+"y": 2019,
+"pc": 100.0,
+"h": "compra",
+"q": "Vivienda unifamiliar de 423 m²"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "BMW Serie 1",
+"v": 4700.0
+}
+],
+"pre": [
+{
+"d": "Hipoteca de Caja Rural de Extremadura",
+"p": 217500.0
+}
+],
+"dep": {
+"d": "Cuentas en BBVA y Caja Rural",
+"v": 53800.0
+},
+"irpf": null
+},
+"nt": "Comunica la venta de su otra vivienda por 155.000 €, el dinero que tenía y la hipoteca que le quedaba. Lo demás se mantiene de la declaración anterior.",
+"m": {
+"dep": 53800.0,
+"inv": null,
+"deu": 217500.0,
+"inm": 1,
+"viv": 1,
+"veh": 1,
+"irpf": null
+}
+},
+{
+"f": "2023-03-02",
+"ft": "Ejercicio 2022",
+"t": 1,
+"u": "https://www.juntaex.es/transparencia/buen-gobierno/declaraciones-de-cargos-publicos",
+"oi": "local",
+"o": "Junta de Extremadura",
+"oc": "Gob. de Extremadura",
+"ren": [],
+"civ": "Casada",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Badajoz",
+"y": 2019,
+"pc": 100.0,
+"h": "compra",
+"q": "Vivienda unifamiliar de 423 m²"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "BMW Serie 1",
+"v": 4700.0
+}
+],
+"pre": [
+{
+"d": "Hipoteca de Caja Rural de Extremadura",
+"p": 217500.0
+}
+],
+"dep": {
+"d": "Cuentas en BBVA y Caja Rural",
+"v": 56600.0
+},
+"irpf": null
+},
+"nt": "No se enlaza el documento porque incluye también los bienes de su pareja. Está en la página oficial.",
+"m": {
+"dep": 56600.0,
+"inv": null,
+"deu": 217500.0,
+"inm": 1,
+"viv": 1,
+"veh": 1,
+"irpf": null
+}
+},
+{
+"f": "2023-07-21",
+"t": 2,
+"u": "https://www.juntaex.es/documents/77055/6586790/P03T2023-A3CS-01CG-GilRosi%C3%B1a.pdf/0d4cdb06-7c90-de3e-6855-496979dc0fa6",
+"oi": "local",
+"o": "Junta de Extremadura",
+"oc": "Gob. de Extremadura",
+"ren": [
+{
+"k": "salario",
+"d": "Rendimiento neto del trabajo",
+"v": 69229.72
+},
+{
+"k": "otras",
+"d": "Rendimientos de inmuebles",
+"v": 480.62
+}
+],
+"civ": "Casada",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Badajoz",
+"y": 2019,
+"pc": 100.0,
+"h": "compra",
+"q": "Vivienda unifamiliar de 423 m²"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "BMW Serie 1",
+"v": 4700.0
+}
+],
+"pre": [
+{
+"d": "Hipoteca de Caja Rural de Extremadura",
+"p": 214000.0
+}
+],
+"dep": {
+"d": "Cuentas en BBVA y Caja Rural",
+"v": 57900.0
+},
+"irpf": null
+},
+"m": {
+"dep": 57900.0,
+"inv": null,
+"deu": 214000.0,
+"inm": 1,
+"viv": 1,
+"veh": 1,
+"irpf": null
+}
+}
+],
+"extremadura/juan-jose-garcia-garcia": [
+{
+"f": "2026-04-30",
+"t": 0,
+"u": "https://www.juntaex.es/documents/77055/6586790/2T2026_M1.1CG_Garc%C3%ADa_Garc%C3%ADa.pdf/ee4fab5e-51fe-220a-5de3-f2c15daed969",
+"oi": "local",
+"o": "Junta de Extremadura",
+"oc": "Gob. de Extremadura",
+"ren": [
+{
+"k": "salario",
+"d": "Trabajo",
+"v": 71609.47
+}
+],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Badajoz",
+"y": 2007,
+"pc": 50.0,
+"h": "compra",
+"q": "90 m²",
+"vc": 57144.13
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Seguro de vida de la hipoteca",
+"v": 90000.0,
+"n": "seguro"
+}
+],
+"veh": [
+{
+"d": "Mercedes-Benz GLB (50 %)",
+"y": 2022,
+"v": 24640.0
+},
+{
+"d": "Toyota Avensis (50 %)",
+"y": 2008,
+"v": 2240.0
+}
+],
+"pre": [
+{
+"d": "Hipoteca de la vivienda (50 %)",
+"p": 127165.4
+}
+],
+"dep": {
+"d": "Cuentas en Banco Sabadell y Santander (50 %)",
+"v": 71249.65
+},
+"irpf": null
+},
+"m": {
+"dep": 71249.65,
+"inv": null,
+"deu": 127165.4,
+"inm": 1,
+"viv": 1,
+"veh": 2,
+"irpf": null
+}
+}
+],
+"extremadura/julio-cesar-rodriguez-gonzalez": [
+{
+"f": "2023-06-19",
+"t": 2,
+"u": "https://www.juntaex.es/documents/77055/6586790/P01T2024-A3CS-05PE-RodriguezGonzalez.pdf/4482ceb6-719a-a104-1b46-885881d15675",
+"oi": "local",
+"o": "Junta de Extremadura",
+"oc": "Gob. de Extremadura",
+"ren": [
+{
+"k": "salario",
+"d": "Junta de Extremadura",
+"v": 38700.0
+}
+],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [],
+"val": [],
+"otros": [
+{
+"d": "Seguro de vida de Santalucía",
+"n": "seguro"
+}
+],
+"veh": [],
+"pre": [],
+"dep": {
+"d": "Cuenta en Caja Rural de Extremadura",
+"v": 4000.0
+},
+"irpf": null
+},
+"m": {
+"dep": 4000.0,
+"inv": null,
+"deu": null,
+"inm": 0,
+"viv": 0,
+"veh": 0,
+"irpf": null
+}
+}
+],
+"extremadura/manuel-martin-castizo": [
+{
+"f": "2023-07-21",
+"t": 0,
+"u": "https://www.juntaex.es/documents/77055/6586790/P03T2023-A1TP-01CG-MartinCastizo.pdf/6c71b8a3-f637-96ee-6718-bc582e126afc",
+"oi": "local",
+"o": "Junta de Extremadura",
+"oc": "Gob. de Extremadura",
+"ren": [
+{
+"k": "salario",
+"d": "Intromac",
+"v": 59948.43
+},
+{
+"k": "dividendos",
+"d": "Telefónica y Atresmedia",
+"v": 73.19
+}
+],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"terreno": 1
+},
+"p": "Cáceres",
+"y": 2001,
+"pc": 50.0,
+"h": "compra",
+"s": "r",
+"vc": 54367.6
+},
+{
+"t": {
+"otro": 1
+},
+"p": "Badajoz",
+"y": 2009,
+"pc": 4.76,
+"h": "herencia",
+"q": "Finca urbana de 167 m²",
+"vc": 93055.42
+}
+],
+"val": [
+{
+"d": "Acciones de Telefónica y Atresmedia",
+"v": 1750.99
+}
+],
+"otros": [],
+"veh": [
+{
+"d": "Mercedes-Benz GLA",
+"y": 2014,
+"v": 4826.0
+}
+],
+"pre": [
+{
+"d": "Hipoteca de Banco Santander",
+"p": 26658.19
+},
+{
+"d": "Otra hipoteca de Banco Santander",
+"p": 4832.5
+}
+],
+"dep": {
+"d": "Cuenta en Banco Santander",
+"v": 29040.85
+},
+"irpf": null
+},
+"m": {
+"dep": 29040.85,
+"inv": 1750.99,
+"deu": 31490.69,
+"inm": 2,
+"viv": 0,
+"veh": 1,
+"irpf": null
+}
+},
+{
+"f": "2024-04-10",
+"ft": "Ejercicio 2023",
+"t": 1,
+"u": "https://www.juntaex.es/transparencia/buen-gobierno/declaraciones-de-cargos-publicos",
+"oi": "local",
+"o": "Junta de Extremadura",
+"oc": "Gob. de Extremadura",
+"ren": [],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"terreno": 1
+},
+"p": "Cáceres",
+"y": 2001,
+"pc": 50.0,
+"h": "compra",
+"s": "r",
+"vc": 54470.38
+},
+{
+"t": {
+"otro": 1
+},
+"p": "Badajoz",
+"y": 2009,
+"pc": 4.76,
+"h": "herencia",
+"q": "Finca urbana de 167 m²",
+"vc": 93055.42
+}
+],
+"val": [
+{
+"d": "Acciones de Telefónica y Atresmedia, parte propia",
+"v": 1817.64
+}
+],
+"otros": [],
+"veh": [
+{
+"d": "Mercedes-Benz GLA",
+"y": 2014,
+"v": 4826.0
+}
+],
+"pre": [
+{
+"d": "Hipoteca de Banco Santander, parte propia",
+"p": 11471.0
+},
+{
+"d": "Otra hipoteca de Banco Santander, parte propia",
+"p": 3780.87
+}
+],
+"dep": {
+"d": "Su parte propia de la cuenta en Banco Santander",
+"v": 17179.04
+},
+"irpf": null
+},
+"nt": "No se enlaza el documento porque incluye también los bienes de su pareja. Está en la página oficial.",
+"m": {
+"dep": 17179.04,
+"inv": 1817.64,
+"deu": 15251.87,
+"inm": 2,
+"viv": 0,
+"veh": 1,
+"irpf": null
+}
+},
+{
+"f": "2025-04-16",
+"ft": "Ejercicio 2024",
+"t": 1,
+"u": "https://www.juntaex.es/transparencia/buen-gobierno/declaraciones-de-cargos-publicos",
+"oi": "local",
+"o": "Junta de Extremadura",
+"oc": "Gob. de Extremadura",
+"ren": [],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"terreno": 1
+},
+"p": "Cáceres",
+"y": 2001,
+"pc": 50.0,
+"h": "compra",
+"s": "r",
+"vc": 54470.38
+},
+{
+"t": {
+"otro": 1
+},
+"p": "Badajoz",
+"y": 2009,
+"pc": 4.76,
+"h": "herencia",
+"q": "Finca urbana de 167 m²",
+"vc": 93055.42
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Mercedes-Benz GLA",
+"y": 2014,
+"v": 4826.0
+}
+],
+"pre": [
+{
+"d": "Hipoteca de Banco Santander, parte propia",
+"p": 8040.44
+},
+{
+"d": "Préstamo personal de Banco Santander, propio",
+"p": 1565.07
+}
+],
+"dep": {
+"d": "Cuenta propia en Banco Santander",
+"v": 33294.91
+},
+"irpf": null
+},
+"nt": "No se enlaza el documento porque incluye también los bienes de su pareja. Está en la página oficial.",
+"m": {
+"dep": 33294.91,
+"inv": null,
+"deu": 9605.51,
+"inm": 2,
+"viv": 0,
+"veh": 1,
+"irpf": null
+}
+},
+{
+"f": "2026-03-27",
+"ft": "Ejercicio 2025",
+"t": 1,
+"u": "https://www.juntaex.es/transparencia/buen-gobierno/declaraciones-de-cargos-publicos",
+"oi": "local",
+"o": "Junta de Extremadura",
+"oc": "Gob. de Extremadura",
+"ren": [],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"terreno": 1
+},
+"p": "Cáceres",
+"y": 2001,
+"pc": 50.0,
+"h": "compra",
+"s": "r",
+"vc": 54470.38
+},
+{
+"t": {
+"otro": 1
+},
+"p": "Badajoz",
+"y": 2009,
+"pc": 4.76,
+"h": "herencia",
+"q": "Finca urbana de 167 m²",
+"vc": 93055.42
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Mercedes-Benz GLA",
+"y": 2014,
+"v": 4186.0
+}
+],
+"pre": [
+{
+"d": "Hipoteca de Banco Santander, parte propia",
+"p": 3757.54
+}
+],
+"dep": {
+"d": "Cuenta propia en Banco Santander",
+"v": 34969.13
+},
+"irpf": null
+},
+"nt": "No se enlaza el documento porque incluye también los bienes de su pareja. Está en la página oficial.",
+"m": {
+"dep": 34969.13,
+"inv": null,
+"deu": 3757.54,
+"inm": 2,
+"viv": 0,
+"veh": 1,
+"irpf": null
+}
+},
+{
+"f": "2026-04-30",
+"t": 2,
+"u": "https://www.juntaex.es/documents/77055/6586790/2T2026_M2.1CG_MartinCastizo.pdf/01b75869-f989-00e7-de97-1d4b06b11de2",
+"oi": "local",
+"o": "Junta de Extremadura",
+"oc": "Gob. de Extremadura",
+"ren": [
+{
+"k": "salario",
+"d": "Junta de Extremadura e Intromac",
+"v": 90068.91
+}
+],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"terreno": 1
+},
+"p": "Cáceres",
+"y": 2001,
+"pc": 50.0,
+"h": "compra",
+"s": "r",
+"vc": 53530.4
+},
+{
+"t": {
+"otro": 1
+},
+"p": "Badajoz",
+"y": 2009,
+"pc": 4.76,
+"h": "herencia",
+"q": "Finca urbana de 167 m²",
+"vc": 93055.42
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Mercedes-Benz GLA",
+"y": 2014,
+"v": 4186.0
+}
+],
+"pre": [
+{
+"d": "Hipoteca de Banco Santander",
+"p": 5485.42
+}
+],
+"dep": {
+"d": "Cuenta en Banco Santander",
+"v": 40212.12
+},
+"irpf": null
+},
+"m": {
+"dep": 40212.12,
+"inv": null,
+"deu": 5485.42,
+"inm": 2,
+"viv": 0,
+"veh": 1,
+"irpf": null
+}
+}
+],
+"extremadura/manuel-mejias-tapia": [
+{
+"f": "2023-08-04",
+"t": 2,
+"u": "https://www.juntaex.es/transparencia/buen-gobierno/declaraciones-de-cargos-publicos",
+"oi": "local",
+"o": "Junta de Extremadura",
+"oc": "Gob. de Extremadura",
+"ren": [
+{
+"k": "salario",
+"d": "Junta de Extremadura",
+"v": 68282.51
+},
+{
+"k": "otras",
+"d": "Alquiler de fincas",
+"v": 1974.68
+}
+],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Badajoz",
+"y": 2000,
+"pc": 100.0,
+"h": "autoconstrucción",
+"q": "119 m²"
+},
+{
+"t": {
+"terreno": 3
+},
+"p": "Badajoz",
+"pc": 100.0,
+"h": "compra",
+"q": "4,57 hectáreas en total",
+"s": "r"
+},
+{
+"t": {
+"terreno": 6
+},
+"p": "Badajoz",
+"pc": 50.0,
+"h": "compra",
+"q": "4,82 hectáreas en total",
+"s": "r"
+}
+],
+"val": [
+{
+"d": "Fondo en CaixaBank, con letras del Tesoro",
+"v": 390788.78
+},
+{
+"d": "Fondos y valores en Banco Santander, con letras del Tesoro",
+"v": 79265.0
+}
+],
+"otros": [
+{
+"d": "Seguros de ahorro",
+"v": 3293.99
+},
+{
+"d": "Plan de pensiones o seguro de CaixaBank",
+"v": 4044.26
+}
+],
+"veh": [
+{
+"d": "Volkswagen Passat"
+},
+{
+"d": "Toyota"
+}
+],
+"pre": [
+{
+"d": "Préstamos personales de CaixaBank",
+"p": 118800.0
+}
+],
+"dep": {
+"d": "Cuentas en CaixaBank y Banco Santander",
+"v": 26843.0
+},
+"irpf": null
+},
+"nt": "No se enlaza el documento porque deja ver las matrículas de sus coches. Está en la página oficial.",
+"m": {
+"dep": 26843.0,
+"inv": 477392.03,
+"deu": 118800.0,
+"inm": 10,
+"viv": 1,
+"veh": 2,
+"irpf": null
+}
+}
+],
+"extremadura/margarita-nunez-sanchez": [
+{
+"f": "2023-10-03",
+"t": 0,
+"u": "https://www.juntaex.es/transparencia/buen-gobierno/declaraciones-de-cargos-publicos",
+"oi": "local",
+"o": "Junta de Extremadura",
+"oc": "Gob. de Extremadura",
+"ren": [
+{
+"k": "salario",
+"d": "Servicio Extremeño de Salud",
+"v": 28011.55
+}
+],
+"civ": "Casada",
+"reg": "Gananciales",
+"s": {
+"inm": [],
+"val": [],
+"otros": [
+{
+"d": "Seguro de ahorro de Generali",
+"v": 5200.0
+},
+{
+"d": "Seguro de vida de Generali",
+"n": "seguro"
+}
+],
+"veh": [
+{
+"d": "Volkswagen Polo",
+"v": 2000.0
+},
+{
+"d": "Volvo XC60",
+"v": 30000.0
+},
+{
+"d": "Toyota Land Cruiser",
+"v": 20000.0
+}
+],
+"pre": [],
+"dep": {
+"d": "Cuenta en Caja Rural de Extremadura",
+"v": 3500.0
+},
+"irpf": null
+},
+"nt": "No se enlaza el documento porque da datos personales de su familia. Está en la página oficial.",
+"m": {
+"dep": 3500.0,
+"inv": 5200.0,
+"deu": null,
+"inm": 0,
+"viv": 0,
+"veh": 3,
+"irpf": null
+}
+}
+],
+"extremadura/maria-curiel-munoz": [
+{
+"f": "2023-08-01",
+"t": 2,
+"u": "https://www.juntaex.es/documents/77055/6586790/P03T2023-A3CS-02AC-CurielMu%C3%B1oz.pdf/49ea9c90-b46c-189e-6a8f-5a02c001974d",
+"oi": "local",
+"o": "Junta de Extremadura",
+"oc": "Gob. de Extremadura",
+"ren": [
+{
+"k": "salario",
+"d": "Junta de Extremadura",
+"v": 52000.0
+},
+{
+"k": "otras",
+"d": "Alquiler de una vivienda",
+"v": 4800.0
+}
+],
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Cáceres",
+"pc": 100.0,
+"h": "compra",
+"q": "Vivienda unifamiliar de 140 m²"
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Seguros de vida de Allianz y Caser",
+"v": 270000.0,
+"n": "seguro"
+}
+],
+"veh": [
+{
+"d": "Audi A4",
+"v": 20000.0
+},
+{
+"d": "Audi A4",
+"v": 2000.0
+}
+],
+"pre": [
+{
+"d": "Hipoteca de Unicaja",
+"p": 140000.0
+}
+],
+"dep": {
+"d": "Cuenta en Unicaja",
+"v": 30000.0
+},
+"irpf": null
+},
+"m": {
+"dep": 30000.0,
+"inv": null,
+"deu": 140000.0,
+"inm": 1,
+"viv": 1,
+"veh": 2,
+"irpf": null
+}
+}
+],
+"extremadura/maria-guardiola-martin": [
+{
+"f": "2023-07-15",
+"t": 0,
+"u": "https://www.juntaex.es/documents/77055/6586790/P03T2023-A1TP-01CG-GuardiolaMartin.pdf/2b49e98c-00d3-abcb-c6e0-fa08c96abee2",
+"oi": "local",
+"o": "Junta de Extremadura",
+"oc": "Gob. de Extremadura",
+"ren": [
+{
+"k": "salario",
+"d": "Junta de Extremadura y Partido Popular",
+"v": 70989.42
+}
+],
+"civ": "Casada",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Cáceres",
+"pc": 50.0,
+"h": "compra",
+"q": "Piso de 90 m²",
+"vc": 42653.27
+},
+{
+"t": {
+"trastero": 1
+},
+"p": "Cáceres",
+"pc": 50.0,
+"h": "compra",
+"q": "30 m²",
+"vc": 4911.41
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Cáceres",
+"y": 2022,
+"pc": 50.0,
+"h": "compra",
+"q": "Piso de 138 m², obra nueva",
+"vc": 92722.61
+},
+{
+"t": {
+"garaje": 2
+},
+"p": "Cáceres",
+"y": 2022,
+"pc": 50.0,
+"h": "compra",
+"q": "14 y 13 m²",
+"vc": 15213.82
+},
+{
+"t": {
+"trastero": 1
+},
+"p": "Cáceres",
+"y": 2022,
+"pc": 50.0,
+"h": "compra",
+"q": "10 m²",
+"vc": 3042.72
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Seguro de vida",
+"v": 127500.0,
+"n": "seguro"
+}
+],
+"veh": [
+{
+"d": "Audi A4 (50 %)",
+"v": 3230.0
+},
+{
+"d": "Volvo XC40 (50 %)",
+"v": 18816.0
+}
+],
+"pre": [
+{
+"d": "Hipoteca de BBVA (50 %)",
+"p": 54000.0
+},
+{
+"d": "Hipoteca de BBVA (50 %)",
+"p": 375000.0
+}
+],
+"dep": {
+"d": "Su parte propia de la cuenta en BBVA",
+"v": 37385.46
+},
+"irpf": null
+},
+"m": {
+"dep": 37385.46,
+"inv": null,
+"deu": 429000.0,
+"inm": 6,
+"viv": 2,
+"veh": 2,
+"irpf": null
+}
+},
+{
+"f": "2024-04-10",
+"ft": "Ejercicio 2023",
+"t": 1,
+"u": "https://www.juntaex.es/transparencia/buen-gobierno/declaraciones-de-cargos-publicos",
+"oi": "local",
+"o": "Junta de Extremadura",
+"oc": "Gob. de Extremadura",
+"ren": [],
+"civ": "Casada",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Cáceres",
+"pc": 50.0,
+"h": "compra",
+"q": "Piso de 90 m²",
+"vc": 42653.27
+},
+{
+"t": {
+"trastero": 1
+},
+"p": "Cáceres",
+"pc": 50.0,
+"h": "compra",
+"q": "30 m²",
+"vc": 4911.41
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Cáceres",
+"y": 2022,
+"pc": 50.0,
+"h": "compra",
+"q": "Piso de 138 m², obra nueva",
+"vc": 92722.61
+},
+{
+"t": {
+"garaje": 2
+},
+"p": "Cáceres",
+"y": 2022,
+"pc": 50.0,
+"h": "compra",
+"q": "14 y 13 m²",
+"vc": 15213.82
+},
+{
+"t": {
+"trastero": 1
+},
+"p": "Cáceres",
+"y": 2022,
+"pc": 50.0,
+"h": "compra",
+"q": "10 m²",
+"vc": 3042.72
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Seguro de vida",
+"v": 127500.0,
+"n": "seguro"
+}
+],
+"veh": [
+{
+"d": "Audi A4 (50 %)",
+"v": 3230.0
+},
+{
+"d": "Volvo XC40 (50 %)",
+"v": 18816.0
+}
+],
+"pre": [
+{
+"d": "Hipoteca de BBVA (50 %)",
+"p": 54000.0
+},
+{
+"d": "Hipoteca de BBVA (50 %)",
+"p": 375000.0
+}
+],
+"dep": {
+"d": "Su parte propia de la cuenta en BBVA",
+"v": 37385.46
+},
+"irpf": null
+},
+"nt": "No se enlaza el documento porque incluye también los bienes de su pareja. Está en la página oficial.",
+"m": {
+"dep": 37385.46,
+"inv": null,
+"deu": 429000.0,
+"inm": 6,
+"viv": 2,
+"veh": 2,
+"irpf": null
+}
+},
+{
+"f": "2025-02-25",
+"t": 1,
+"u": "https://www.juntaex.es/documents/77055/6586790/P02T2025-A2MD-01CG-GuardiolaMartin.pdf/f7f06cc6-8f1a-8292-2924-a1fd3482f946",
+"oi": "local",
+"o": "Junta de Extremadura",
+"oc": "Gob. de Extremadura",
+"ren": [],
+"civ": "Casada",
+"reg": "Gananciales",
+"no": "",
+"nt": "Solo comunica un cambio: en febrero de 2025 vendió su mitad de un piso, un trastero y dos plazas de garaje, y canceló una hipoteca de BBVA."
+},
+{
+"f": "2025-04-16",
+"ft": "Ejercicio 2024",
+"t": 1,
+"u": "https://www.juntaex.es/transparencia/buen-gobierno/declaraciones-de-cargos-publicos",
+"oi": "local",
+"o": "Junta de Extremadura",
+"oc": "Gob. de Extremadura",
+"ren": [],
+"civ": "Casada",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Cáceres",
+"pc": 50.0,
+"h": "compra",
+"q": "Piso de 90 m²",
+"vc": 42653.27
+},
+{
+"t": {
+"trastero": 1
+},
+"p": "Cáceres",
+"pc": 50.0,
+"h": "compra",
+"q": "30 m²",
+"vc": 4911.41
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Cáceres",
+"y": 2022,
+"pc": 50.0,
+"h": "compra",
+"q": "Piso de 138 m², obra nueva",
+"vc": 92722.61
+},
+{
+"t": {
+"garaje": 2
+},
+"p": "Cáceres",
+"y": 2022,
+"pc": 50.0,
+"h": "compra",
+"q": "14 y 13 m²",
+"vc": 15213.82
+},
+{
+"t": {
+"trastero": 1
+},
+"p": "Cáceres",
+"y": 2022,
+"pc": 50.0,
+"h": "compra",
+"q": "10 m²",
+"vc": 3042.72
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Seguro de vida",
+"v": 127500.0,
+"n": "seguro"
+}
+],
+"veh": [
+{
+"d": "Volvo XC40 (50 %)",
+"v": 18816.0
+}
+],
+"pre": [
+{
+"d": "Hipoteca de BBVA (50 %)",
+"p": 31300.0
+},
+{
+"d": "Hipoteca de BBVA (50 %)",
+"p": 361200.0
+}
+],
+"dep": {
+"d": "Su parte propia de las cuentas en BBVA",
+"v": 30000.0
+},
+"irpf": null
+},
+"nt": "No se enlaza el documento porque incluye también los bienes de su pareja. Está en la página oficial.",
+"m": {
+"dep": 30000.0,
+"inv": null,
+"deu": 392500.0,
+"inm": 6,
+"viv": 2,
+"veh": 1,
+"irpf": null
+}
+},
+{
+"f": "2026-03-27",
+"ft": "Ejercicio 2025",
+"t": 1,
+"u": "https://www.juntaex.es/transparencia/buen-gobierno/declaraciones-de-cargos-publicos",
+"oi": "local",
+"o": "Junta de Extremadura",
+"oc": "Gob. de Extremadura",
+"ren": [],
+"civ": "Casada",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Cáceres",
+"y": 2022,
+"pc": 50.0,
+"h": "compra",
+"q": "Piso de 138 m², obra nueva",
+"vc": 92722.61
+},
+{
+"t": {
+"garaje": 2
+},
+"p": "Cáceres",
+"y": 2022,
+"pc": 50.0,
+"h": "compra",
+"q": "14 y 13 m²",
+"vc": 15213.82
+},
+{
+"t": {
+"trastero": 1
+},
+"p": "Cáceres",
+"y": 2022,
+"pc": 50.0,
+"h": "compra",
+"q": "10 m²",
+"vc": 3042.72
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Seguro de vida",
+"v": 132600.0,
+"n": "seguro"
+}
+],
+"veh": [
+{
+"d": "Volvo XC40 (50 %)",
+"v": 11764.0
+}
+],
+"pre": [
+{
+"d": "Hipoteca de BBVA (50 %)",
+"p": 239280.0
+}
+],
+"dep": {
+"d": "Su parte propia de las cuentas en BBVA",
+"v": 31300.0
+},
+"irpf": null
+},
+"nt": "No se enlaza el documento porque incluye también los bienes de su pareja. Está en la página oficial.",
+"m": {
+"dep": 31300.0,
+"inv": null,
+"deu": 239280.0,
+"inm": 4,
+"viv": 1,
+"veh": 1,
+"irpf": null
+}
+},
+{
+"f": "2026-04-23",
+"t": 0,
+"u": "https://www.juntaex.es/documents/77055/6586790/2T2026_M1.1CG_Guardiola_Mart%C3%ADn.pdf/b8b9e390-e1eb-a483-99d4-72e784ccae36",
+"oi": "local",
+"o": "Junta de Extremadura",
+"oc": "Gob. de Extremadura",
+"ren": [
+{
+"k": "salario",
+"d": "Junta de Extremadura",
+"v": 94164.45
+},
+{
+"k": "otras",
+"d": "Alquiler",
+"v": 37.35
+},
+{
+"k": "intereses",
+"d": "BBVA",
+"v": 477.28
+}
+],
+"civ": "Casada",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Cáceres",
+"y": 2022,
+"pc": 50.0,
+"h": "compra",
+"q": "Piso de 138 m², obra nueva",
+"vc": 92722.61
+},
+{
+"t": {
+"garaje": 2
+},
+"p": "Cáceres",
+"y": 2022,
+"pc": 50.0,
+"h": "compra",
+"q": "14 y 13 m²",
+"vc": 15213.82
+},
+{
+"t": {
+"trastero": 1
+},
+"p": "Cáceres",
+"y": 2022,
+"pc": 50.0,
+"h": "compra",
+"q": "10 m²",
+"vc": 3042.72
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Seguro de vida",
+"v": 132600.0,
+"n": "seguro"
+}
+],
+"veh": [
+{
+"d": "Volvo XC40 (50 %)",
+"v": 10812.0
+}
+],
+"pre": [
+{
+"d": "Hipoteca de BBVA (50 %)",
+"p": 237500.0
+}
+],
+"dep": {
+"d": "Su parte propia de las cuentas en BBVA",
+"v": 44300.0
+},
+"irpf": null
+},
+"m": {
+"dep": 44300.0,
+"inv": null,
+"deu": 237500.0,
+"inm": 4,
+"viv": 1,
+"veh": 1,
+"irpf": null
+}
+}
+],
+"extremadura/maria-mercedes-vaquera-mosquero": [
+{
+"f": "2023-07-21",
+"t": 0,
+"u": "https://www.juntaex.es/documents/77055/6586790/P03T2023-A1TP-01CG-VaqueraMosquero.pdf/63233f85-18c3-9544-b29b-2c042d3e5574",
+"oi": "local",
+"o": "Junta de Extremadura",
+"oc": "Gob. de Extremadura",
+"ren": [
+{
+"k": "salario",
+"d": "Universidad de Extremadura",
+"v": 58886.42
+},
+{
+"k": "salario",
+"d": "Consejo Económico y Social de Extremadura",
+"v": 13948.86
+}
+],
+"civ": "Casada",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Badajoz",
+"y": 2001,
+"pc": 75.0,
+"h": "autoconstrucción",
+"q": "Vivienda habitual de 300 m²",
+"vc": 141176.66
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Badajoz",
+"y": 2000,
+"pc": 25.0,
+"h": "herencia",
+"q": "250 m²",
+"vc": 60383.08
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Badajoz",
+"y": 2017,
+"pc": 100.0,
+"h": "compra",
+"q": "110 m²",
+"vc": 54352.66
+}
+],
+"val": [
+{
+"d": "Depósito a plazo en Caja Rural de Extremadura",
+"v": 50000.0
+}
+],
+"otros": [],
+"veh": [
+{
+"d": "Volvo S60",
+"v": 18000.0
+}
+],
+"pre": [
+{
+"d": "Cinco hipotecas de Caja Rural de Extremadura",
+"p": 122513.95
+}
+],
+"dep": {
+"d": "Cuentas en Caja Rural de Extremadura",
+"v": 23446.34
+},
+"irpf": null
+},
+"m": {
+"dep": 23446.34,
+"inv": 50000.0,
+"deu": 122513.95,
+"inm": 3,
+"viv": 3,
+"veh": 1,
+"irpf": null
+}
+},
+{
+"f": "2024-04-10",
+"ft": "Ejercicio 2023",
+"t": 1,
+"u": "https://www.juntaex.es/transparencia/buen-gobierno/declaraciones-de-cargos-publicos",
+"oi": "local",
+"o": "Junta de Extremadura",
+"oc": "Gob. de Extremadura",
+"ren": [],
+"civ": "Casada",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Badajoz",
+"y": 2001,
+"pc": 75.0,
+"h": "autoconstrucción",
+"q": "Vivienda habitual de 300 m²",
+"vc": 141176.66
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Badajoz",
+"y": 2000,
+"pc": 25.0,
+"h": "herencia",
+"q": "250 m²",
+"vc": 60383.08
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Badajoz",
+"y": 2017,
+"pc": 100.0,
+"h": "compra",
+"q": "110 m²",
+"vc": 54352.66
+}
+],
+"val": [
+{
+"d": "Participación en Caja Rural de Extremadura",
+"v": 60.11
+}
+],
+"otros": [],
+"veh": [
+{
+"d": "Volvo S60",
+"v": 18000.0
+}
+],
+"pre": [
+{
+"d": "Cinco hipotecas de Caja Rural de Extremadura, su parte",
+"p": 116705.72
+}
+],
+"dep": {
+"d": "Cuenta en Caja Rural de Extremadura",
+"v": 51628.05
+},
+"irpf": null
+},
+"nt": "No se enlaza el documento porque incluye también los bienes de su pareja. Está en la página oficial.",
+"m": {
+"dep": 51628.05,
+"inv": 60.11,
+"deu": 116705.72,
+"inm": 3,
+"viv": 3,
+"veh": 1,
+"irpf": null
+}
+},
+{
+"f": "2025-04-16",
+"ft": "Ejercicio 2024",
+"t": 1,
+"u": "https://www.juntaex.es/transparencia/buen-gobierno/declaraciones-de-cargos-publicos",
+"oi": "local",
+"o": "Junta de Extremadura",
+"oc": "Gob. de Extremadura",
+"ren": [],
+"civ": "Casada",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Badajoz",
+"y": 2001,
+"pc": 75.0,
+"h": "autoconstrucción",
+"q": "Vivienda habitual de 300 m²",
+"vc": 141176.66
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Badajoz",
+"y": 2000,
+"pc": 25.0,
+"h": "herencia",
+"q": "250 m²",
+"vc": 60383.08
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Badajoz",
+"y": 2017,
+"pc": 100.0,
+"h": "compra",
+"q": "110 m²",
+"vc": 54352.66
+}
+],
+"val": [
+{
+"d": "Participación en Caja Rural de Extremadura",
+"v": 60.11
+}
+],
+"otros": [],
+"veh": [
+{
+"d": "Volvo S60",
+"v": 18000.0
+}
+],
+"pre": [
+{
+"d": "Cinco hipotecas de Caja Rural de Extremadura, su parte",
+"p": 105884.72
+}
+],
+"dep": {
+"d": "Cuenta en Caja Rural de Extremadura",
+"v": 51628.05
+},
+"irpf": null
+},
+"nt": "No se enlaza el documento porque incluye también los bienes de su pareja. Está en la página oficial.",
+"m": {
+"dep": 51628.05,
+"inv": 60.11,
+"deu": 105884.72,
+"inm": 3,
+"viv": 3,
+"veh": 1,
+"irpf": null
+}
+},
+{
+"f": "2026-03-27",
+"ft": "Ejercicio 2025",
+"t": 1,
+"u": "https://www.juntaex.es/transparencia/buen-gobierno/declaraciones-de-cargos-publicos",
+"oi": "local",
+"o": "Junta de Extremadura",
+"oc": "Gob. de Extremadura",
+"ren": [],
+"civ": "Casada",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Badajoz",
+"y": 2001,
+"pc": 75.0,
+"h": "autoconstrucción",
+"q": "Vivienda habitual de 300 m²",
+"vc": 141176.66
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Badajoz",
+"y": 2000,
+"pc": 25.0,
+"h": "herencia",
+"q": "250 m²",
+"vc": 60383.08
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Badajoz",
+"y": 2017,
+"pc": 100.0,
+"h": "compra",
+"q": "110 m²",
+"vc": 54352.66
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Seguro de vida de Mapfre",
+"v": 132600.0,
+"n": "seguro"
+}
+],
+"veh": [
+{
+"d": "Volvo S60",
+"v": 15000.0
+}
+],
+"pre": [
+{
+"d": "Tres hipotecas de Caja Rural de Extremadura, su parte",
+"p": 75584.6
+},
+{
+"d": "Dos préstamos personales de Caja Rural de Extremadura, su parte",
+"p": 4579.35
+}
+],
+"dep": {
+"d": "Cuenta en Caja Rural de Extremadura",
+"v": 26845.68
+},
+"irpf": null
+},
+"nt": "No se enlaza el documento porque incluye también los bienes de su pareja. Está en la página oficial.",
+"m": {
+"dep": 26845.68,
+"inv": null,
+"deu": 80163.95,
+"inm": 3,
+"viv": 3,
+"veh": 1,
+"irpf": null
+}
+},
+{
+"f": "2026-04-30",
+"t": 2,
+"u": "https://www.juntaex.es/documents/77055/6586790/3T2026_M3.01CG_VaqueraMosquero.pdf/4038d34a-2af9-0671-711e-d867d40c8895",
+"oi": "local",
+"o": "Junta de Extremadura",
+"oc": "Gob. de Extremadura",
+"ren": [
+{
+"k": "salario",
+"d": "Junta de Extremadura",
+"v": 86165.22
+}
+],
+"civ": "Casada",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Badajoz",
+"y": 2001,
+"pc": 75.0,
+"h": "autoconstrucción",
+"q": "Vivienda habitual de 300 m²",
+"vc": 141176.66
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Badajoz",
+"y": 2000,
+"pc": 25.0,
+"h": "herencia",
+"q": "250 m²",
+"vc": 60383.08
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Badajoz",
+"y": 2017,
+"pc": 100.0,
+"h": "compra",
+"q": "110 m²",
+"vc": 54352.66
+}
+],
+"val": [
+{
+"d": "Participación en Caja Rural de Extremadura",
+"v": 60.11
+}
+],
+"otros": [
+{
+"d": "Seguro de vida de Mapfre",
+"v": 132600.0,
+"n": "seguro"
+}
+],
+"veh": [
+{
+"d": "Volvo S60",
+"v": 15000.0
+}
+],
+"pre": [
+{
+"d": "Tres hipotecas de Caja Rural de Extremadura",
+"p": 80702.3
+},
+{
+"d": "Dos préstamos personales de Caja Rural de Extremadura",
+"p": 8266.55
+}
+],
+"dep": {
+"d": "Cuentas corrientes",
+"v": 10879.06
+},
+"irpf": null
+},
+"m": {
+"dep": 10879.06,
+"inv": 60.11,
+"deu": 88968.85,
+"inm": 3,
+"viv": 3,
+"veh": 1,
+"irpf": null
+}
+}
+],
+"extremadura/miguel-angel-nieto-duran": [
+{
+"f": "2023-08-04",
+"t": 0,
+"u": "https://www.juntaex.es/documents/77055/6586790/P03T2023-A1TP-05PE-NietoDuran.pdf/8dc374b7-d708-2ec1-55b0-9c3f95ad66e8",
+"oi": "local",
+"o": "Junta de Extremadura",
+"oc": "Gob. de Extremadura",
+"ren": [
+{
+"k": "salario",
+"d": "Trabajo",
+"v": 36450.46
+}
+],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Badajoz",
+"y": 2012,
+"pc": 50.0,
+"h": "compra",
+"q": "269 m²",
+"vc": 40691.56
+},
+{
+"t": {
+"terreno": 1
+},
+"p": "Badajoz",
+"y": 2018,
+"pc": 50.0,
+"h": "donación",
+"q": "0,31 hectáreas",
+"s": "r",
+"vc": 16189.83
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Seguro de vida o plan de CaixaBank",
+"v": 4100.0
+}
+],
+"veh": [
+{
+"d": "Volkswagen Passat",
+"v": 2821.0
+},
+{
+"d": "BMW X3",
+"v": 3920.0
+}
+],
+"pre": [
+{
+"d": "Hipoteca de CaixaBank",
+"p": 113000.0
+},
+{
+"d": "Dos préstamos personales de CaixaBank",
+"p": 11700.0
+}
+],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": 4100.0,
+"deu": 124700.0,
+"inm": 2,
+"viv": 1,
+"veh": 2,
+"irpf": null
+}
+},
+{
+"f": "2026-04-30",
+"t": 2,
+"u": "https://www.juntaex.es/documents/77055/6586790/2T2026_M2.4PE_NietoDuran.pdf/762c295b-2981-86b9-e3e5-5843b1a3a339",
+"oi": "local",
+"o": "Junta de Extremadura",
+"oc": "Gob. de Extremadura",
+"ren": [
+{
+"k": "salario",
+"d": "Trabajo",
+"v": 46000.0
+}
+],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Badajoz",
+"y": 2012,
+"pc": 50.0,
+"h": "compra",
+"q": "269 m²",
+"vc": 40691.56
+},
+{
+"t": {
+"terreno": 1
+},
+"p": "Badajoz",
+"y": 2018,
+"pc": 50.0,
+"h": "donación",
+"q": "0,31 hectáreas",
+"s": "r",
+"vc": 16189.83
+}
+],
+"val": [],
+"otros": [
+{
+"d": "Seguro de vida o plan de BBVA",
+"v": 5800.0
+}
+],
+"veh": [
+{
+"d": "Peugeot 5008",
+"v": 20000.0
+},
+{
+"d": "BMW X3",
+"v": 2500.0
+}
+],
+"pre": [
+{
+"d": "Hipoteca de BBVA",
+"p": 113000.0
+},
+{
+"d": "Dos préstamos personales de BBVA",
+"p": 48000.0
+}
+],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": 5800.0,
+"deu": 161000.0,
+"inm": 2,
+"viv": 1,
+"veh": 2,
+"irpf": null
+}
+}
+],
+"extremadura/maria-victoria-bazaga-gazapo": [
+{
+"f": "2023-07-21",
+"t": 0,
+"u": "https://www.juntaex.es/documents/77055/6586790/P03T2023-A1TP-01CG-BazagaGazapo.pdf/41daa4c1-1733-7633-0338-58074ff400f3",
+"oi": "local",
+"o": "Junta de Extremadura",
+"oc": "Gob. de Extremadura",
+"ren": [
+{
+"k": "salario",
+"d": "Trabajo, rendimiento neto",
+"v": 10187.06
+},
+{
+"k": "otras",
+"d": "Actividades profesionales",
+"v": 167.67
+}
+],
+"civ": "Casada",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Cáceres",
+"y": 2005,
+"pc": 100.0,
+"h": "compra",
+"q": "133 m²",
+"vc": 58581.67
+},
+{
+"t": {
+"vivienda": 2
+},
+"p": "Cáceres",
+"y": 2012,
+"pc": 20.0,
+"h": "herencia",
+"q": "72 m² cada uno",
+"vc": 57162.29
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Cáceres",
+"y": 2012,
+"pc": 20.0,
+"h": "herencia",
+"q": "80 m²",
+"vc": 25273.87
+},
+{
+"t": {
+"garaje": 1,
+"trastero": 1
+},
+"p": "Cáceres",
+"y": 2005,
+"pc": 100.0,
+"h": "compra",
+"q": "21 m²",
+"vc": 15000.0
+},
+{
+"t": {
+"terreno": 6
+},
+"p": "Cáceres",
+"y": 2012,
+"pc": 20.0,
+"h": "herencia",
+"q": "Seis solares de entre 150 y 300 m²",
+"vc": 97597.17
+},
+{
+"t": {
+"local": 1
+},
+"p": "Cáceres",
+"y": 2012,
+"pc": 20.0,
+"h": "herencia",
+"q": "189 m²",
+"vc": 98000.0
+},
+{
+"t": {
+"local": 2
+},
+"p": "Cáceres",
+"y": 2023,
+"pc": 80.0,
+"h": "compra",
+"q": "80 y 30 m²",
+"vc": 62856.0
+},
+{
+"t": {
+"terreno": 1
+},
+"p": "Cáceres",
+"y": 2004,
+"pc": 100.0,
+"h": "compra",
+"q": "Olivar de 2,94 hectáreas",
+"s": "r"
+},
+{
+"t": {
+"terreno": 1
+},
+"p": "Cáceres",
+"y": 2001,
+"pc": 50.0,
+"h": "compra",
+"q": "Finca con hotel, 3.000 m²",
+"s": "r",
+"vc": 425000.0
+},
+{
+"t": {
+"terreno": 1
+},
+"p": "Cáceres",
+"y": 2001,
+"pc": 50.0,
+"h": "compra",
+"q": "Finca de 3.000 m²",
+"s": "r",
+"vc": 12000.0
+}
+],
+"val": [
+{
+"d": "Plan de pensiones de renta variable de Bankinter",
+"v": 57654.46
+},
+{
+"d": "Plan de pensiones de Caja Rural",
+"v": 17806.8
+}
+],
+"otros": [
+{
+"d": "Seguros de vida",
+"v": 45500.61,
+"n": "seguro"
+}
+],
+"veh": [],
+"pre": [
+{
+"d": "Préstamo de Bankinter",
+"p": 38645.17
+}
+],
+"dep": null,
+"irpf": null
+},
+"m": {
+"dep": null,
+"inv": 75461.26,
+"deu": 38645.17,
+"inm": 18,
+"viv": 4,
+"veh": 0,
+"irpf": null
+}
+},
+{
+"f": "2024-01-30",
+"ft": "Publicada en enero de 2024",
+"t": 1,
+"u": "https://www.juntaex.es/transparencia/buen-gobierno/declaraciones-de-cargos-publicos",
+"oi": "local",
+"o": "Junta de Extremadura",
+"oc": "Gob. de Extremadura",
+"ren": [],
+"civ": "Casada",
+"reg": "Separación de bienes",
+"no": "",
+"nt": "Comunica un cambio que no afecta a sus bienes. No se enlaza el documento porque da datos de un familiar; está en la página oficial."
+},
+{
+"f": "2024-04-10",
+"ft": "Ejercicio 2023",
+"t": 1,
+"u": "https://www.juntaex.es/transparencia/buen-gobierno/declaraciones-de-cargos-publicos",
+"oi": "local",
+"o": "Junta de Extremadura",
+"oc": "Gob. de Extremadura",
+"ren": [],
+"civ": "Casada",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Cáceres",
+"y": 2005,
+"pc": 100.0,
+"h": "compra",
+"q": "133 m²",
+"vc": 58581.67
+},
+{
+"t": {
+"vivienda": 2
+},
+"p": "Cáceres",
+"y": 2012,
+"pc": 20.0,
+"h": "herencia",
+"q": "72 m² cada uno",
+"vc": 57162.29
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Cáceres",
+"y": 2012,
+"pc": 20.0,
+"h": "herencia",
+"q": "80 m²",
+"vc": 25273.87
+},
+{
+"t": {
+"terreno": 4
+},
+"p": "Cáceres",
+"y": 2012,
+"pc": 20.0,
+"h": "herencia",
+"q": "Cuatro solares de entre 150 y 300 m²",
+"vc": 72580.51
+}
+],
+"val": [
+{
+"d": "Plan de pensiones de renta variable de Bankinter",
+"v": 62577.0
+},
+{
+"d": "Plan de pensiones de Caja Rural",
+"v": 19201.96
+}
+],
+"otros": [
+{
+"d": "Seguros de vida",
+"v": 45051.61,
+"n": "seguro"
+}
+],
+"veh": [],
+"pre": [
+{
+"d": "Préstamo personal de Bankinter",
+"p": 37601.19
+}
+],
+"dep": {
+"d": "Cuentas en Caja Rural, Bankinter y Bancaja",
+"v": 11203.9
+},
+"irpf": null
+},
+"nt": "No se enlaza el documento porque incluye también los bienes de su pareja. Está en la página oficial.",
+"m": {
+"dep": 11203.9,
+"inv": 81778.96,
+"deu": 37601.19,
+"inm": 8,
+"viv": 4,
+"veh": 0,
+"irpf": null
+}
+},
+{
+"f": "2025-04-16",
+"ft": "Ejercicio 2024",
+"t": 1,
+"u": "https://www.juntaex.es/transparencia/buen-gobierno/declaraciones-de-cargos-publicos",
+"oi": "local",
+"o": "Junta de Extremadura",
+"oc": "Gob. de Extremadura",
+"ren": [],
+"civ": "Casada",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Cáceres",
+"y": 2005,
+"pc": 100.0,
+"h": "compra",
+"q": "133 m²",
+"vc": 58581.67
+},
+{
+"t": {
+"vivienda": 2
+},
+"p": "Cáceres",
+"y": 2012,
+"pc": 20.0,
+"h": "herencia",
+"q": "72 m² cada uno",
+"vc": 57162.29
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Cáceres",
+"y": 2012,
+"pc": 20.0,
+"h": "herencia",
+"q": "80 m²",
+"vc": 25273.87
+},
+{
+"t": {
+"garaje": 1,
+"trastero": 1
+},
+"p": "Cáceres",
+"y": 2005,
+"pc": 100.0,
+"h": "compra",
+"q": "21 m²",
+"vc": 15000.0
+},
+{
+"t": {
+"terreno": 6
+},
+"p": "Cáceres",
+"y": 2012,
+"pc": 20.0,
+"h": "herencia",
+"q": "Seis solares de entre 150 y 300 m²",
+"vc": 97597.17
+},
+{
+"t": {
+"local": 1
+},
+"p": "Cáceres",
+"y": 2012,
+"pc": 20.0,
+"h": "herencia",
+"q": "189 m²",
+"vc": 98000.0
+},
+{
+"t": {
+"local": 2
+},
+"p": "Cáceres",
+"y": 2023,
+"pc": 80.0,
+"h": "compra",
+"q": "80 y 30 m²",
+"vc": 62856.0
+},
+{
+"t": {
+"terreno": 1
+},
+"p": "Cáceres",
+"y": 2004,
+"pc": 100.0,
+"h": "compra",
+"q": "Olivar de 2,94 hectáreas",
+"s": "r"
+},
+{
+"t": {
+"terreno": 1
+},
+"p": "Cáceres",
+"y": 2001,
+"pc": 50.0,
+"h": "compra",
+"q": "Finca con hotel, 3.000 m²",
+"s": "r",
+"vc": 425000.0
+},
+{
+"t": {
+"terreno": 1
+},
+"p": "Cáceres",
+"y": 2001,
+"pc": 50.0,
+"h": "compra",
+"q": "Finca de 3.000 m²",
+"s": "r",
+"vc": 12000.0
+}
+],
+"val": [
+{
+"d": "Plan de pensiones de renta variable de Bankinter",
+"v": 70522.0
+},
+{
+"d": "Plan de pensiones de Caja Rural",
+"v": 21492.8
+}
+],
+"otros": [
+{
+"d": "Seguros de vida",
+"v": 45051.61,
+"n": "seguro"
+}
+],
+"veh": [],
+"pre": [
+{
+"d": "Préstamo personal de Bankinter",
+"p": 33544.95
+}
+],
+"dep": {
+"d": "Cuentas en Bankinter, Caja Rural y Abanca",
+"v": 15640.74
+},
+"irpf": null
+},
+"nt": "No se enlaza el documento porque incluye también los bienes de su pareja. Está en la página oficial.",
+"m": {
+"dep": 15640.74,
+"inv": 92014.8,
+"deu": 33544.95,
+"inm": 18,
+"viv": 4,
+"veh": 0,
+"irpf": null
+}
+},
+{
+"f": "2026-03-27",
+"ft": "Ejercicio 2025",
+"t": 1,
+"u": "https://www.juntaex.es/transparencia/buen-gobierno/declaraciones-de-cargos-publicos",
+"oi": "local",
+"o": "Junta de Extremadura",
+"oc": "Gob. de Extremadura",
+"ren": [],
+"civ": "Casada",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Cáceres",
+"y": 2005,
+"pc": 100.0,
+"h": "compra",
+"q": "133 m²",
+"vc": 58581.67
+},
+{
+"t": {
+"vivienda": 2
+},
+"p": "Cáceres",
+"y": 2012,
+"pc": 20.0,
+"h": "herencia",
+"q": "72 m² cada uno",
+"vc": 57162.29
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Cáceres",
+"y": 2012,
+"pc": 20.0,
+"h": "herencia",
+"q": "80 m²",
+"vc": 25273.87
+},
+{
+"t": {
+"garaje": 1,
+"trastero": 1
+},
+"p": "Cáceres",
+"y": 2005,
+"pc": 100.0,
+"h": "compra",
+"q": "21 m²",
+"vc": 15000.0
+},
+{
+"t": {
+"terreno": 6
+},
+"p": "Cáceres",
+"y": 2012,
+"pc": 20.0,
+"h": "herencia",
+"q": "Seis solares de entre 150 y 300 m²",
+"vc": 97597.17
+},
+{
+"t": {
+"local": 1
+},
+"p": "Cáceres",
+"y": 2012,
+"pc": 20.0,
+"h": "herencia",
+"q": "189 m²",
+"vc": 98000.0
+},
+{
+"t": {
+"local": 2
+},
+"p": "Cáceres",
+"y": 2023,
+"pc": 80.0,
+"h": "compra",
+"q": "80 y 30 m²",
+"vc": 62856.0
+},
+{
+"t": {
+"terreno": 1
+},
+"p": "Cáceres",
+"y": 2004,
+"pc": 100.0,
+"h": "compra",
+"q": "Olivar de 2,94 hectáreas",
+"s": "r"
+},
+{
+"t": {
+"terreno": 1
+},
+"p": "Cáceres",
+"y": 2001,
+"pc": 50.0,
+"h": "compra",
+"q": "Finca con hotel, 3.000 m²",
+"s": "r",
+"vc": 425000.0
+},
+{
+"t": {
+"terreno": 1
+},
+"p": "Cáceres",
+"y": 2001,
+"pc": 50.0,
+"h": "compra",
+"q": "Finca de 3.000 m²",
+"s": "r",
+"vc": 12000.0
+}
+],
+"val": [
+{
+"d": "Plan de pensiones de renta variable de Bankinter",
+"v": 73815.0
+},
+{
+"d": "Plan de pensiones de Caja Rural",
+"v": 23994.3
+}
+],
+"otros": [
+{
+"d": "Seguro de vida de Bankinter",
+"v": 30051.61,
+"n": "seguro"
+}
+],
+"veh": [],
+"pre": [
+{
+"d": "Préstamo personal de Bankinter",
+"p": 33288.5
+}
+],
+"dep": {
+"d": "Cuentas en Bankinter, Caja Rural y Abanca",
+"v": 7044.02
+},
+"irpf": null
+},
+"nt": "No se enlaza el documento porque incluye también los bienes de su pareja. Está en la página oficial.",
+"m": {
+"dep": 7044.02,
+"inv": 97809.3,
+"deu": 33288.5,
+"inm": 18,
+"viv": 4,
+"veh": 0,
+"irpf": null
+}
+}
+],
+"extremadura/oscar-arturo-fernandez-calle": [
+{
+"f": "2026-04-30",
+"t": 0,
+"u": "https://www.juntaex.es/documents/77055/6586790/2T2026_M1.1CG_Fern%C3%A1ndez_Calle.pdf/7b0392c2-24ed-8009-b50b-ae5f3591cd40",
+"oi": "local",
+"o": "Junta de Extremadura",
+"oc": "Gob. de Extremadura",
+"ren": [
+{
+"k": "salario",
+"d": "Asamblea de Extremadura",
+"v": 67324.81
+}
+],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Cáceres",
+"y": 2008,
+"pc": 50.0,
+"h": "compra",
+"q": "Vivienda unifamiliar de 200 m²",
+"vc": 69255.6
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Cáceres",
+"y": 2012,
+"pc": 100.0,
+"h": "compra",
+"q": "Casa de 300 m²",
+"vc": 43916.08
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Seat 600",
+"y": 1972,
+"v": 6000.0
+},
+{
+"d": "Mercedes 450 SEL",
+"y": 1976,
+"v": 15000.0
+},
+{
+"d": "Rolls-Royce Silver Shadow",
+"y": 1975,
+"v": 20000.0
+},
+{
+"d": "Volkswagen Passat",
+"v": 10000.0
+}
+],
+"pre": [],
+"dep": {
+"d": "Cuenta en Caja Rural de Extremadura",
+"v": 25800.0
+},
+"irpf": null
+},
+"nt": "Declara también que participa en Calle Simón Miguel, S.L., dedicada al comercio, sin decir cuánto vale.",
+"m": {
+"dep": 25800.0,
+"inv": null,
+"deu": null,
+"inm": 2,
+"viv": 2,
+"veh": 4,
+"irpf": null
+}
+}
+],
 "congreso16/mariola-aranda-garcia": [
 {
 "f": "2023-06-12",
