@@ -1,4 +1,4 @@
-=Junta General del Principado de Asturias, XII legislatura|Asturias|https://www.jgpa.es
+=Junta General del Principado de Asturias|Asturias|https://www.jgpa.es
 @rafael-alonso-alonso
 #2023-06-23|0|https://www.jgpa.es/diputados-y-diputadas?p_p_id=jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&p_r_p_2113237475_diputadoId=31663&_jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k_display=diputado|||0
 R o Subsidio para mayores de 52 años de 2022=5558.52
@@ -8,3 +8,592 @@ C Cuentas bancarias y su mitad de la cuenta de ahorro=71300.50
 A Plan Universal de la Abogacía=135654.67
 V 2009;Ford Focus (50 %, en gananciales)
 N La declaración se presentó el 23 de junio de 2023. Las cuentas son del 12 de junio y el plan de la Abogacía, de diciembre de 2022. El documento está en el registro de intereses de su ficha, dentro del archivo de la XII legislatura.
+@alba-alvarez-nunez
+#2023-06-23|0|https://www.jgpa.es/diputados-y-diputadas?p_p_id=jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&p_r_p_2113237475_diputadoId=31914&_jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k_display=diputado|||19045.21
+I v;Asturias:Vegadeo;2017;;compra;;Apartamento en planta baja, 52 m²
+C Cuenta corriente y cuenta de ahorro=7836.28
+V 2014;Citroën ZX
+V 2021;Lexus UX 250h
+P Préstamo hipotecario, Caja Rural de Asturias;2017;46650;36242.02
+P Compra de un automóvil, Toyota Kreditbank;2021;24043.95;20390.11
+N El documento está en el registro de intereses de su ficha, dentro del archivo de la XII legislatura.
+#2025-01-09|1|https://www.jgpa.es/diputados-y-diputadas?p_p_id=jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&p_r_p_2113237475_diputadoId=31914&_jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k_display=diputado|||
+=
+-VPI
+I v;Asturias:Vegadeo;2017;;compra;;Apartamento en planta baja, 52 m²
+I v;Asturias:Oviedo;2023;;compra;;Estudio bajo cubierta, 32 m²
+V 2021;Lexus UX 250h
+P Préstamo hipotecario, Caja Rural de Asturias;2017;46650;34283.10
+P Compra de un automóvil, Toyota Kreditbank;2021;24043.95;17117.31
+P Préstamo para comprar una vivienda;2023;36000;32761.78
+P Préstamo entre particulares;2023;45000;40000
+N El documento está en el registro de intereses de su ficha, dentro del archivo de la XII legislatura.
+@sara-concepcion-alvarez-rouco
+#2023-06-23|0|https://www.jgpa.es/diputados-y-diputadas?p_p_id=jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&p_r_p_2113237475_diputadoId=31805&_jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k_display=diputado|||10541.32
+C Cuentas corrientes (saldo medio)=9500
+A Álvarez Rouco y Asociados, S.L.=6200
+A Masjardinería, S.L.=1502.53
+N El documento está en el registro de intereses de su ficha, dentro del archivo de la XII legislatura.
+@adrian-barbon-rodriguez
+#2023-06-23|0|https://www.jgpa.es/diputados-y-diputadas?p_p_id=jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&p_r_p_2113237475_diputadoId=31999&_jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k_display=diputado|||18648.95
+R s Presidente del Principado de Asturias=71548.06
+I v;Asturias:Laviana;2016;;compra
+I r*2;Asturias:San Martín del Rey Aurelio;2016;;compra;;;r
+C Cuenta de ahorro=46302.53
+P Hipoteca, Unicaja;2016;40000;21838.47
+N El documento está en el registro de intereses de su ficha, dentro del archivo de la XII legislatura.
+#2025-02-07|1|https://www.jgpa.es/diputados-y-diputadas?p_p_id=jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&p_r_p_2113237475_diputadoId=31999&_jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k_display=diputado|||
+=
+I r;Asturias:Laviana;2024;100;compra;;Finca de 529 m²;r
+N El documento está en el registro de intereses de su ficha, dentro del archivo de la XII legislatura.
+@jacinto-brana-santos
+#2023-09-25|0|https://www.jgpa.es/diputados-y-diputadas?p_p_id=jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&p_r_p_2113237475_diputadoId=31811&_jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k_display=diputado|||0
+R s Salario=16545
+I v;Asturias:Gijón;2004;50;autoconstrucción;;Casa unifamiliar
+C Cuenta nómina (50 %)=1304
+A 33,33 % de Pensar Consulting, sociedad laboral=24255
+O Plan de pensiones=2407.65
+O Seguro de ahorro=1853.27
+P Préstamo con garantía hipotecaria (50 %);2021;200000;185243.67
+N El documento está en el registro de intereses de su ficha, dentro del archivo de la XII legislatura.
+@sandra-maria-camino-rodriguez
+#2023-06-23|0|https://www.jgpa.es/diputados-y-diputadas?p_p_id=jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&p_r_p_2113237475_diputadoId=31682&_jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k_display=diputado||Separación de bienes|7797
+R s Inversiones Turísticas del Oriente, S.L.=29667
+I v;Asturias:Oviedo;2003;50
+C Cuenta corriente en Laboral Kutxa, a 1 de junio de 2023=3499.38
+V 2008;Audi A6 Avant 3.0 TDI
+V 2016;Audi A1 S line
+P Préstamo hipotecario de Abanca (50 %);2006;167000;67992.63
+P Préstamo hipotecario de Abanca (50 %);2009;69000;40071.35
+N El documento está en el registro de intereses de su ficha, dentro del archivo de la XII legislatura.
+@delia-campomanes-isidoro
+#2023-06-23|0|https://www.jgpa.es/diputados-y-diputadas?p_p_id=jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&p_r_p_2113237475_diputadoId=31982&_jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k_display=diputado|||6538.83
+R s Concejala del Ayuntamiento de Mieres=38017.64
+I v;Asturias:;2018;50;compra;;Piso de 60 m²
+C Cuenta corriente y libreta de ahorro=18658.14
+V 2008;Renault Mégane Scénic 1.6
+P Hipoteca a tipo fijo, Unicaja;2018;59000;52784.11
+N El documento está en el registro de intereses de su ficha, dentro del archivo de la XII legislatura.
+@maria-dolores-carcedo-garcia
+#2023-06-23|0|https://www.jgpa.es/diputados-y-diputadas?p_p_id=jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&p_r_p_2113237475_diputadoId=31998&_jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k_display=diputado|||20772.89
+R i Intereses y rendimientos de depósitos a plazo=54.31
+I v;Asturias:;2000;50;compra
+I v+g;Asturias:;2021;50;compra
+I v*2;Asturias:;2011;10;herencia;nuda propiedad;Dos apartamentos
+I g;Asturias:;2011;10;herencia;nuda propiedad
+I v;Asturias:;2011;10;herencia;nuda propiedad
+I v;Asturias:;2011;20;herencia;nuda propiedad
+I r*2;Asturias:;2011;20;herencia;nuda propiedad;;r
+I v+r;Asturias:;2011;10;herencia;nuda propiedad;Finca y casa;r
+C Cuentas corrientes=36042.45
+A Aportación a Caja Rural=671
+O Fondo de pensiones=15878.26
+V 2021;BMW X2 xDrive20d (50 %)
+P Préstamo hipotecario;2000;96161.94;32013.66
+N El documento está en el registro de intereses de su ficha, dentro del archivo de la XII legislatura.
+@gonzalo-centeno-martin
+#2023-06-26|0|https://www.jgpa.es/diputados-y-diputadas?p_p_id=jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&p_r_p_2113237475_diputadoId=31856&_jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k_display=diputado|||17000
+R s Funcionario de la Agencia Tributaria (aproximado)=72000
+R i Fondos de inversión (aproximado)=50
+R o Docencia (aproximado)=12000
+I v+g;Asturias:Oviedo;2005;;compra
+V 2020;Mercedes C 220
+P Préstamo hipotecario;2005;190000;90000
+N Deja en blanco el apartado de las cuentas bancarias. El documento está en el registro de intereses de su ficha, dentro del archivo de la XII legislatura.
+@manuel-cifuentes-corujo
+#2023-06-23|0|https://www.jgpa.es/diputados-y-diputadas?p_p_id=jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&p_r_p_2113237475_diputadoId=31819&_jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k_display=diputado||Gananciales|15445.07
+I v+t;Asturias:;2006;;compra;gananciales
+I g;Asturias:;2006;;compra;gananciales
+C Cuentas corrientes=12345
+V 2019;Nissan X-Trail
+V 2015;Moto Honda Silver Wing
+V 2021;Fiat 500
+P Préstamo hipotecario de Unicaja;2006;240000;72300
+N El documento está en el registro de intereses de su ficha, dentro del archivo de la XII legislatura.
+@juan-manuel-cofino-gonzalez
+#2023-06-23|0|https://www.jgpa.es/diputados-y-diputadas?p_p_id=jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&p_r_p_2113237475_diputadoId=31751&_jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k_display=diputado||Gananciales|17898.36
+R s Vicepresidente y consejero del Gobierno del Principado de Asturias=71548.06
+I v;Asturias:;2006;;compra;gananciales;Vivienda unifamiliar
+I v;Asturias:;2021;;compra;gananciales
+C Cuentas corrientes en Unicaja y Sabadell=36841.83
+A Fondo de pensiones=71110.88
+A Fondo de inversión=55500.47
+A Fondo de inversión=89560.41
+A Fondo de inversión=71840.42
+P Préstamo hipotecario (Unicaja);2021;190000;166778.13
+P Préstamo ordinario (Unicaja);2022;20000;16712.57
+N El documento está en el registro de intereses de su ficha, dentro del archivo de la XII legislatura.
+@jose-luis-costillas-gutierrez
+#2023-06-23|0|https://www.jgpa.es/diputados-y-diputadas?p_p_id=jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&p_r_p_2113237475_diputadoId=31680&_jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k_display=diputado|||11979.60
+R s Sueldo de concejal del Ayuntamiento de Oviedo=53458
+I v+g+t;Asturias:Oviedo;2005;50;compra
+I v+g+t;Asturias:Oviedo;2018;50;compra
+C Cuenta bancaria=36592
+A 100 acciones de Línea Directa=84
+A 99 acciones de Abertis=1817
+A 221 acciones de BBVA=1448
+A 100 acciones de Bankinter=566
+A 416 acciones de Banco Santander=1362
+A 75 acciones de Ferrovial=2158
+A 588 acciones de Iberdrola=6788
+A 117 acciones de Repsol=1562
+A 648 acciones de Telefónica=2491
+O Fondo de inversión=8147
+O Plan de pensiones=24914
+O Plan de pensiones=13915
+V 2021;Vehículo
+P Hipoteca de Caja Laboral;2018;158537;130453.93
+N El documento está en el registro de intereses de su ficha, dentro del archivo de la XII legislatura.
+@jose-agustin-cuervas-mons-garcia-braga
+#2023-06-23|0|https://www.jgpa.es/diputados-y-diputadas?p_p_id=jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&p_r_p_2113237475_diputadoId=31665&_jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k_display=diputado|||2943.88
+R s Retribución del despacho=36000
+R s Turno de oficio de 2022=1726.45
+I v+g*2+t;Asturias:;2002;50;compra;;Vivienda habitual, dos plazas de garaje y trastero
+I v+g;Lugo:;2015;;herencia
+I r;Cantabria:;2015;;herencia;;Varias fincas rústicas
+C Cuentas en Unicaja y BBVA=2500
+A Acciones de BBVA=784
+A Mutualidad de la Abogacía=12136.51
+O Obras pictóricas y joyas=10000
+V 2018;Toyota Avensis
+V 2008;Opel Zafira
+V 1996;Embarcación de recreo (50 %)
+P Préstamo hipotecario (50 %);2007;128645.51;46270.16
+P Préstamo hipotecario (50 %);2015;40000;19287.71
+P Préstamo (50 %);2021;15500;12617.11
+P Préstamo;2023;10000;9449.48
+N El documento está en el registro de intereses de su ficha, dentro del archivo de la XII legislatura.
+@pedro-de-rueda-gallardo
+#2023-10-18|0|https://www.jgpa.es/diputados-y-diputadas?p_p_id=jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&p_r_p_2113237475_diputadoId=31821&_jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k_display=diputado|||4633.08
+R s Rendimientos del trabajo=36265.44
+R o Actividad económica como abogado (ingresos)=14800
+I v;Asturias:;2010;36.82;compra
+I g;Asturias:;2010;50;compra
+I v;Asturias:;2017;50;herencia
+C Cuentas bancarias=2356.28
+A Desarrollo y Gestión de Solares De Rueda, S.L. (100 %, heredada)=
+A Pedram Investment and Projects, S.L. (25 %)=
+V 2021;BMW Serie 2
+P Préstamo hipotecario (50 %);2010;222404.56;134685.22
+P Préstamo personal;2017;64425;19588.34
+N No dice cuánto valen sus dos empresas. El documento está en el registro de intereses de su ficha, dentro del archivo de la XII legislatura.
+@jose-manuel-felgueres-abad
+#2023-06-23|0|https://www.jgpa.es/diputados-y-diputadas?p_p_id=jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&p_r_p_2113237475_diputadoId=31809&_jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k_display=diputado||Gananciales|20251.75
+I v;Asturias:Villaviciosa;2021;;donación
+I v;Asturias:Villaviciosa;2005;;donación;;Apartamentos, gestionados por Rodiles Rural, S.L.
+I v;Asturias:Villaviciosa;2017;25;herencia;nuda propiedad
+I r;Asturias:;2017;50;herencia;;Fincas de una herencia;r
+I r*7;Asturias:;2021;;herencia;;Siete fincas rústicas;r
+I r;Asturias:;2021;;donación;;;r
+C Cuentas corrientes=50000
+A 95 % de Rodiles Rural, S.L. (gananciales)=2885.70
+A 5 % de Rodiles Rural, S.L. (privativo)=114.30
+V 1992;Moto Yamaha EXUP 1000
+V 2019;BMW 420
+N El documento está en el registro de intereses de su ficha, dentro del archivo de la XII legislatura.
+@susana-fernandez-arias
+#2023-06-23|0|https://www.jgpa.es/diputados-y-diputadas?p_p_id=jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&p_r_p_2113237475_diputadoId=31903&_jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k_display=diputado||Gananciales|2686.27
+R s Retribuciones y honorarios de actividades profesionales=35183.30
+R d Dividendos de acciones=2826.98
+R i Intereses de cuentas=0.02
+I v;Asturias:;2007;50;compra;gananciales
+C Efectivo en cuentas=5000
+A 990 acciones de Enagás=18000
+A 2.308 acciones de BBVA=15000
+A 479 acciones de Ferrovial=14000
+A 1.044 acciones de Iberdrola=12000
+A 841 acciones de Banco Santander=2500
+A 300 acciones de Telefónica=1200
+A Aportaciones a la Mutualidad de la Abogacía=40000
+V 2017;Renault Mégane
+P Hipoteca de la vivienda habitual;2007;312000;198000
+N El documento está en el registro de intereses de su ficha, dentro del archivo de la XII legislatura.
+@maria-celia-fernandez-fernandez
+#2023-06-23|0|https://www.jgpa.es/diputados-y-diputadas?p_p_id=jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&p_r_p_2113237475_diputadoId=31891&_jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k_display=diputado|||25226.55
+I v;Asturias:;2009;;compra
+C Cuentas corrientes=15000
+V 2018;Hyundai Santa Fe
+V 2009;Peugeot 207
+P Hipoteca de la vivienda;2009;78000;26668.93
+N El documento está en el registro de intereses de su ficha, dentro del archivo de la XII legislatura.
+@lidia-fernandez-fernandez
+#2023-06-23|0|https://www.jgpa.es/diputados-y-diputadas?p_p_id=jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&p_r_p_2113237475_diputadoId=31949&_jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k_display=diputado|||16737.21
+C Cuentas corrientes=10200
+V 2014;Kia Carens
+P Préstamo personal;2023;8000;7388
+N El documento está en el registro de intereses de su ficha, dentro del archivo de la XII legislatura.
+@luis-ramon-fernandez-huerga
+#2023-06-23|0|https://www.jgpa.es/diputados-y-diputadas?p_p_id=jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&p_r_p_2113237475_diputadoId=31904&_jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k_display=diputado|||15223.93
+I v;Asturias:Avilés;2008;50;compra
+I v;Asturias:Avilés;2021;50;compra
+C Cuenta corriente=3000
+V 2007;Opel Astra
+P Crédito hipotecario;2021;151000;120000
+N El documento está en el registro de intereses de su ficha, dentro del archivo de la XII legislatura.
+@maria-del-pilar-fernandez-pardo
+#2023-06-23|0|https://www.jgpa.es/diputados-y-diputadas?p_p_id=jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&p_r_p_2113237475_diputadoId=31907&_jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k_display=diputado||Gananciales|0
+R s Autónoma colaboradora de un familiar, a tiempo parcial=5492.80
+I v;Asturias:;1994;;compra;gananciales
+I g;Asturias:;1994;;compra;gananciales
+I t;Asturias:;1994;;compra;gananciales
+I v;Asturias:;2013;;compra;gananciales;;r
+C Cuentas corrientes=37000
+A Acciones de IMQ (50 %, gananciales)=43093.80
+V 2016;Coche
+N El documento está en el registro de intereses de su ficha, dentro del archivo de la XII legislatura.
+#2025-09-02|1|https://www.jgpa.es/diputados-y-diputadas?p_p_id=jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&p_r_p_2113237475_diputadoId=31907&_jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k_display=diputado|||
+=
+-V
+V 2025;Vehículo
+N El documento está en el registro de intereses de su ficha, dentro del archivo de la XII legislatura.
+@ricardo-fernandez-rodriguez
+#2023-08-17|0|https://www.jgpa.es/diputados-y-diputadas?p_p_id=jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&p_r_p_2113237475_diputadoId=31806&_jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k_display=diputado|||9271.57
+R s Ayuntamiento de Oviedo=45999.94
+R o Alquiler de una vivienda=5876.36
+I v;Asturias:;1999;100;compra
+I g;Asturias:;2004;100;;usufructo
+I v;Asturias:;2019;100;herencia
+I v;Asturias:;2019;100;herencia
+I v;Asturias:;2018;50;herencia;nuda propiedad
+I g;Asturias:;2018;50;herencia;nuda propiedad
+I v;Asturias:;2018;50;herencia;nuda propiedad
+C Cuentas corrientes=31069.37
+A 50 % de La Belette Servicios Jurídicos, S.L.=2000
+O Mutualidad de la Abogacía, plan profesional=69253.40
+O Mutualidad de la Abogacía, PPA=18515.36
+O Mutualidad de la Abogacía, plan flexible=1568.73
+V 2008;Honda Jazz
+P Préstamo personal de BBVA;2020;21466.03;4688.96
+N El documento está en el registro de intereses de su ficha, dentro del archivo de la XII legislatura.
+@maria-esther-freile-fernandez
+#2023-06-23|0|https://www.jgpa.es/diputados-y-diputadas?p_p_id=jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&p_r_p_2113237475_diputadoId=31943&_jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k_display=diputado|||16957.59
+I v;Asturias:;1998;50
+I v;Asturias:;2016;25;herencia;nuda propiedad
+I g+l;Asturias:;2016;25;herencia;nuda propiedad
+C Cuenta y depósito en Caja Rural, a 7 de junio de 2023=121120.38
+V 2019;Dacia Logan MCV
+N El documento está en el registro de intereses de su ficha, dentro del archivo de la XII legislatura.
+#2024-09-20|1|https://www.jgpa.es/diputados-y-diputadas?p_p_id=jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&p_r_p_2113237475_diputadoId=31943&_jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k_display=diputado|||
+=
+V 2024;Kia Sportage
+N El documento está en el registro de intereses de su ficha, dentro del archivo de la XII legislatura.
+@maria-gloria-garcia-fernandez
+#2023-06-23|0|https://www.jgpa.es/diputados-y-diputadas?p_p_id=jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&p_r_p_2113237475_diputadoId=31854&_jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k_display=diputado|||18281.60
+C Cuenta corriente=6692.85
+N El documento está en el registro de intereses de su ficha, dentro del archivo de la XII legislatura.
+@jose-ramon-garcia-gonzalez
+#2023-06-23|0|https://www.jgpa.es/diputados-y-diputadas?p_p_id=jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&p_r_p_2113237475_diputadoId=31823&_jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k_display=diputado|||0
+R s Salarios=9192.95
+I v;Asturias:;2007;50;compra
+I v;León:;2016;100;herencia;;Vivienda unifamiliar
+C Dos cuentas corrientes=5600
+V 2018;Mazda 5 de 2008
+P Préstamo hipotecario;2007;160000;106554.55
+N El documento está en el registro de intereses de su ficha, dentro del archivo de la XII legislatura.
+#2025-01-14|1|https://www.jgpa.es/diputados-y-diputadas?p_p_id=jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&p_r_p_2113237475_diputadoId=31823&_jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k_display=diputado|||
+=
+-V
+V 2024;Dacia Duster
+P Financiación del vehículo;2024;25000;22727
+N El documento está en el registro de intereses de su ficha, dentro del archivo de la XII legislatura.
+@ana-isabel-gonzalez-cachero
+#2023-06-23|0|https://www.jgpa.es/diputados-y-diputadas?p_p_id=jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&p_r_p_2113237475_diputadoId=31858&_jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k_display=diputado|||14245.75
+I v;Asturias:;2015;;herencia
+C Cuenta corriente=165440.01
+V 2019;Renault Captur
+N El documento está en el registro de intereses de su ficha, dentro del archivo de la XII legislatura.
+@nuria-gonzalez-nuevo-vazquez
+#2024-02-22|0|https://www.jgpa.es/diputados-y-diputadas?p_p_id=jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&p_r_p_2113237475_diputadoId=31993&_jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k_display=diputado||Gananciales|1623.91
+R s Nómina de funcionaria y dietas de concejala=23782.92
+R i Intereses en cuenta=2.99
+I v+g*2;Asturias:;2006;;compra;gananciales
+I g;Asturias:;2018;;compra;gananciales
+C Dos cuentas corrientes=4695.10
+A Administradora única de una sociedad sin actividad=0
+V 2009;Furgoneta Volkswagen Transporter
+V 2023;Autocaravana Fiat
+V 2004;Opel Astra
+V 2000;Opel Vectra
+P Préstamo personal;2023;15000;13500
+P Préstamo hipotecario;2007;172000;125798.33
+N El documento está en el registro de intereses de su ficha, dentro del archivo de la XII legislatura.
+@javier-gonzalez-vegas
+#2023-06-23|0|https://www.jgpa.es/diputados-y-diputadas?p_p_id=jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&p_r_p_2113237475_diputadoId=31952&_jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k_display=diputado|||-1396.89
+R s Ayuntamiento de Madrid, vocal vecina de la Junta Municipal de Centro en 2022=4072.46
+R o Derechos de autor, Sociedad General de Autores=79.23
+R o Derechos de intérprete, Artistas Intérpretes y Ejecutantes=143.88
+C Cuenta corriente=1230.02
+N El documento está en el registro de intereses de su ficha, dentro del archivo de la XII legislatura.
+@javier-jove-sandoval
+#2023-06-23|0|https://www.jgpa.es/diputados-y-diputadas?p_p_id=jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&p_r_p_2113237475_diputadoId=31660&_jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k_display=diputado|||19027
+R s Rendimientos del trabajo=65043
+R o Arrendamientos=9468
+I l;Valladolid:;2000;100;donación
+I v;Asturias:Oviedo;2005;65.52;compra
+I g;Asturias:Oviedo;2000;100;compra
+I l*7;Valladolid:;2014;12.19;herencia;nuda propiedad
+C Cuentas corrientes y depósito=106237
+O Fondos de inversión=137586
+O Planes de pensiones=100871
+V 2017;Renault Grand Scénic
+P Crédito a la excelencia;2020;24000;24000
+N El documento está en el registro de intereses de su ficha, dentro del archivo de la XII legislatura.
+@jimena-llamedo-gonzalez
+#2023-06-23|0|https://www.jgpa.es/diputados-y-diputadas?p_p_id=jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&p_r_p_2113237475_diputadoId=31945&_jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k_display=diputado|||16690.59
+R d Dividendos del 5 % de Turismo Rural Asturias, C.B.=482.81
+R d Dividendos de 136 títulos de Banco Sabadell=6.80
+R d Dividendos de 301 títulos de Ence=82.47
+R d Dividendos de 40 títulos de Banco Santander=4.39
+I v;Asturias:Oviedo;2010;50;compra
+I v;Asturias:Arriondas;2016;50;compra
+I r;Asturias:Parres;2020;50;compra;;Finca urbana
+C Cuentas en La Caixa e ING (100 %)=61879.36
+A Cuentas en La Caixa y Caja Rural (50 %)=20193.25
+V 2021;BMW 530d de 2010
+P Vivienda, La Caixa (50 %);2010;135000;57603
+P Vivienda, La Caixa (50 %);2016;40000;24054.01
+N El documento está en el registro de intereses de su ficha, dentro del archivo de la XII legislatura.
+@carolina-lopez-fernandez
+#2023-06-23|0|https://www.jgpa.es/diputados-y-diputadas?p_p_id=jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&p_r_p_2113237475_diputadoId=31689&_jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k_display=diputado|||0
+R s Trabajo por cuenta propia y ajena, y concejal del Ayuntamiento de Tineo=8899.66
+R o Alquiler de una vivienda=3261.87
+I v;Asturias:Oviedo;2016;100;compra
+I v;Asturias:Oviedo;2021;90;compra
+C Cuenta corriente en Caja Rural de Asturias=2336.92
+P Préstamo hipotecario de una vivienda;2016;72604.49;57717.44
+P Préstamo hipotecario de una vivienda;2021;172000;166859.22
+N El documento está en el registro de intereses de su ficha, dentro del archivo de la XII legislatura.
+@noelia-macias-mariano
+#2023-06-23|0|https://www.jgpa.es/diputados-y-diputadas?p_p_id=jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&p_r_p_2113237475_diputadoId=32003&_jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k_display=diputado|||14859.92
+C Cuenta corriente=20592.45
+O Plan de previsión de la Mutualidad de la Abogacía=8900.14
+V 2017;Nissan Juke
+N El documento está en el registro de intereses de su ficha, dentro del archivo de la XII legislatura.
+@marcelino-marcos-lindez
+#2023-06-23|0|https://www.jgpa.es/diputados-y-diputadas?p_p_id=jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&p_r_p_2113237475_diputadoId=31675&_jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k_display=diputado|||16461.26
+R o Alquiler de una nave=5400
+I v+g+t;Asturias:;2002;50;compra;nuda propiedad
+I g;Asturias:;2007;100;compra
+I v;Asturias:;2023;;herencia;;Vivienda unifamiliar con anejos
+C Cuentas de ahorro=83385.86
+V 2012;Ford Focus
+P Préstamo hipotecario (CaixaBank);2004;182000;47296.25
+N El documento está en el registro de intereses de su ficha, dentro del archivo de la XII legislatura.
+@salvador-mendez-mendez
+#2023-06-26|0|https://www.jgpa.es/diputados-y-diputadas?p_p_id=jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&p_r_p_2113237475_diputadoId=31882&_jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k_display=diputado|||20631.38
+R s Pensión de jubilación=40069.54
+R i Intereses y rendimientos de fondos y pólizas=2935.10
+R o Alquiler de un local comercial=3676.68
+R o Alquiler de una oficina=1579.86
+R o Alquiler de un garaje=270
+R o Alquiler de una vivienda=1838.34
+I v;Murcia:;2000;50;compra
+I g;Asturias:;1993;50;compra
+I v;Asturias:;1992;;donación
+I g*5;Asturias:;2003;50;compra
+I l;Asturias:;1996;50;compra
+I l;Asturias:;1996;50;compra;;Oficinas
+I v;Asturias:;2003;50;compra;;;r
+I v;Asturias:;2016;;herencia;;En comunidad de bienes;r
+I r;Asturias:;2016;;herencia;;En comunidad de bienes;r
+I v;Lugo:;1989;50;compra;;;r
+I r*2;Lugo:;1989;50;compra;;;r
+C Cuentas corrientes=45165.69
+A Fondo de inversión=2999.61
+A Póliza=65542.21
+V 2020;Mercedes GLA 250 e
+N El documento está en el registro de intereses de su ficha, dentro del archivo de la XII legislatura.
+#2024-04-26|1|https://www.jgpa.es/diputados-y-diputadas?p_p_id=jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&p_r_p_2113237475_diputadoId=31882&_jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k_display=diputado|||
+=
+I r*2;Asturias:Coaña;2024;50;compra;gananciales;Dos fincas rústicas;r;86000
+N El documento está en el registro de intereses de su ficha, dentro del archivo de la XII legislatura.
+@angel-ricardo-morales-fuentecilla
+#2023-06-23|0|https://www.jgpa.es/diputados-y-diputadas?p_p_id=jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&p_r_p_2113237475_diputadoId=31978&_jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k_display=diputado||Gananciales|18352.55
+R d Dividendos de varias empresas cotizadas=4612.21
+R i Cuentas corrientes, Santander y BBVA=47.18
+R o Rentas de inmuebles=892.07
+I v;Asturias:;1993;;compra;gananciales
+I v;Asturias:;2015;;herencia
+C Cuenta corriente ganancial y cuenta corriente privativa=12501.31
+A 7.134 acciones de Banco Santander=22864.47
+A 1.047 acciones de Red Eléctrica=16940.46
+A 909 acciones de Enagás=16684.69
+A 2.377 acciones de BBVA=15402.96
+A 1.350 acciones de Telefónica=5259.60
+A 371 acciones de Acerinox=3711.85
+A 642 acciones de INTL=8.98
+A 1.590 acciones de Iberdrola (privativas)=18332.70
+V 2015;Renault Clio
+V 2022;Peugeot 3008
+P Financiación del Peugeot 3008;2022;32120.55;30131.26
+N El documento está en el registro de intereses de su ficha, dentro del archivo de la XII legislatura.
+#2023-10-18|1|https://www.jgpa.es/diputados-y-diputadas?p_p_id=jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&p_r_p_2113237475_diputadoId=31978&_jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k_display=diputado|||
+=
+-C
+C Cuenta corriente ganancial=184000
+P Préstamo hipotecario para rehabilitar una vivienda, Banco Santander;2023;180000;180000
+N El documento está en el registro de intereses de su ficha, dentro del archivo de la XII legislatura.
+#2025-12-04|1|https://www.jgpa.es/diputados-y-diputadas?p_p_id=jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&p_r_p_2113237475_diputadoId=31978&_jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k_display=diputado|||
+=
+-CAP
+C Cuenta corriente ganancial y cuenta corriente privativa=4243.61
+A 6.049 acciones de Banco Santander=55910.91
+A 1.450 acciones de Iberdrola (privativas)=26368.25
+P Financiación del Peugeot 3008 (pagada);2022;32120.55;0
+P Crédito al consumo, Banco Santander;2025;18250;17129.61
+P Crédito al consumo, Banco Santander;2025;21000;21000
+P Crédito hipotecario para rehabilitar una vivienda, Banco Santander;2023;180000;161633.31
+N El documento está en el registro de intereses de su ficha, dentro del archivo de la XII legislatura.
+@beatriz-polledo-enriquez
+#2023-06-23|0|https://www.jgpa.es/diputados-y-diputadas?p_p_id=jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&p_r_p_2113237475_diputadoId=31947&_jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k_display=diputado||Gananciales|17015.10
+R d Dividendos de sociedades cotizadas=537.82
+R o Venta de participaciones en una sociedad cotizada=4267.70
+I v;Asturias:;2010;50;compra;gananciales
+C Dos cuentas corrientes=15428.37
+A 802 acciones de Telefónica=2939.33
+A 1.043 acciones de Banco Santander=3342.83
+A 1.000 acciones de IAG=1939.50
+A Una participación en Proyase, Asesoramiento Integral, S.L. (valor de compra)=6
+V 2021;Audi Q2
+P Préstamo hipotecario de la vivienda habitual (Caja Rural de Asturias);2010;192000;107535.35
+N Ha pagado además 30.000 euros a cuenta para comprar una vivienda. El documento está en el registro de intereses de su ficha, dentro del archivo de la XII legislatura.
+#2025-07-23|1|https://www.jgpa.es/diputados-y-diputadas?p_p_id=jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&p_r_p_2113237475_diputadoId=31947&_jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k_display=diputado|||
+=
+I v;Asturias:Pola de Siero;2024;50;compra;gananciales
+P Préstamo hipotecario, Caja Rural de Asturias;2024;60000;57000
+N La modificación solo habla de la vivienda y el préstamo nuevos; lo demás es lo de 2023. El documento está en el registro de intereses de su ficha, dentro del archivo de la XII legislatura.
+@ana-isabel-puerto-prado
+#2023-06-23|0|https://www.jgpa.es/diputados-y-diputadas?p_p_id=jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&p_r_p_2113237475_diputadoId=31814&_jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k_display=diputado|||50558
+R s Ingresos por actividad profesional=7950
+R i Intereses=278
+R o Alquiler de un inmueble=3740
+I v;Asturias:;2000;50;compra
+I v;Asturias:;2023;50;compra
+I l;Asturias:;2000;50;compra
+C Cuentas bancarias (saldo medio)=65000
+A 2 % de FIT, S.L. (valor nominal)=45000
+A Acciones de Telefónica, a 12 de junio de 2023=2343.26
+O Fondos de pensiones=27565
+V 2006;Jeep Cherokee
+P Préstamo entre familiares para comprar una vivienda;2023;85000;83000
+N El IRPF es de una declaración conjunta. El documento está en el registro de intereses de su ficha, dentro del archivo de la XII legislatura.
+@adrian-pumares-suarez
+#2023-06-23|0|https://www.jgpa.es/diputados-y-diputadas?p_p_id=jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&p_r_p_2113237475_diputadoId=31933&_jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k_display=diputado|||20531.76
+R d Dividendos de Caja Rural=5.21
+R o Cupón de bonos convertibles=200
+C Cuentas corrientes en Caja Rural y Openbank=6230
+A Bonos convertibles de The Good Math Lab=10000
+A Participaciones de Azvalor Internacional=10158.32
+A Participaciones de R4 Numantia Patrimonio Global=232.90
+A Participaciones de Comgest Growth Europe Opportunities=536.67
+A Participaciones de Fidelity Global Dividend=699.75
+A Participaciones de Morgan Stanley Global Opportunity=791.13
+A Participaciones de GQG Partners Emerging Markets Equity=1246.56
+A Acciones de Caja Rural=61
+V 2016;Peugeot 308
+P Préstamo;2016;17681.70;1400.34
+N El documento está en el registro de intereses de su ficha, dentro del archivo de la XII legislatura.
+@alvaro-queipo-somoano
+#2023-06-23|0|https://www.jgpa.es/diputados-y-diputadas?p_p_id=jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&p_r_p_2113237475_diputadoId=31915&_jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k_display=diputado|||17347.70
+R d Dividendos de la aportación a Caja Rural=71.07
+C Cuentas corrientes y de ahorro=4879.52
+A Acciones de Repsol=81.42
+A Aportación al capital de Caja Rural de Asturias=1098
+O Fondo de pensiones=4183.18
+V 2022;BMW 318d
+V 2020;Moto Honda FES 125
+P Préstamo personal (Caja Rural de Asturias);2019;9052.19;2435.17
+P Préstamo personal (Caja Rural de Asturias);2022;11543.02;9826.75
+P Préstamo personal (BMW Bank);2022;30649.98;22087.15
+N El documento está en el registro de intereses de su ficha, dentro del archivo de la XII legislatura.
+#2025-04-04|1|https://www.jgpa.es/diputados-y-diputadas?p_p_id=jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&p_r_p_2113237475_diputadoId=31915&_jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k_display=diputado|||
+=
+-V
+V 2020;Moto Honda FES 125
+V 2025;BMW
+N El documento está en el registro de intereses de su ficha, dentro del archivo de la XII legislatura.
+@monica-ronderos-garcia
+#2023-06-23|0|https://www.jgpa.es/diputados-y-diputadas?p_p_id=jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&p_r_p_2113237475_diputadoId=31929&_jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k_display=diputado|||11718.53
+R o Alquiler de un apartamento desde agosto de 2022 (530 euros al mes)=2650
+I v+t+g;Asturias:Langreo;2007;;compra
+I v;Asturias:Oviedo;2020;;compra;;Apartamento
+C Cuentas corrientes en Unicaja=3998.68
+O Plan de ahorro Maxiplan PIAS, Santalucía=5721.24
+O Plan de pensiones, Montepío de la Minería=1850
+V 2004;Citroën Picasso
+P Préstamo hipotecario Unicaja;2007;100000;29415.75
+P Préstamo hipotecario Unicaja;2020;54000;46813.17
+P Préstamo personal Unicaja;2020;24000;17872.46
+N El documento está en el registro de intereses de su ficha, dentro del archivo de la XII legislatura.
+#2024-03-06|1|https://www.jgpa.es/diputados-y-diputadas?p_p_id=jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&p_r_p_2113237475_diputadoId=31929&_jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k_display=diputado|||
+=
+-V
+V 2024;Citroën C3
+N El documento está en el registro de intereses de su ficha, dentro del archivo de la XII legislatura.
+@andres-david-ruiz-riestra
+#2023-06-23|0|https://www.jgpa.es/diputados-y-diputadas?p_p_id=jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&p_r_p_2113237475_diputadoId=31955&_jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k_display=diputado|||2045.98
+R s Retribuciones salariales de 2022=18567.31
+C Saldo en cuentas corrientes=2815
+V 2023;Nissan Qashqai J11
+P Préstamo del vehículo, RCI Banque;2023;17400;17400
+N El documento está en el registro de intereses de su ficha, dentro del archivo de la XII legislatura.
+@salome-sanchez-hernandez
+#2026-01-30|0|https://www.jgpa.es/diputados-y-diputadas?p_p_id=jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&p_r_p_2113237475_diputadoId=31950&_jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k_display=diputado|||3601.11
+R s Trabajo en una asesoría (2025)=23581.32
+R s Dietas del Ayuntamiento de Tapia de Casariego (2025)=780
+R d Dividendos de Caja Rural de Asturias=2.75
+I v+t;Asturias:Tapia de Casariego;2002;100;compra
+C Cuenta corriente en Banco Sabadell=1962.08
+V 2022;Renault Clio E-Tech Hybrid
+P Préstamo personal, Banco Sabadell (100 %);2024;4000;3354.79
+P Financiación del vehículo, RCI Banque (100 %);2022;21762;11861.41
+P Préstamo de Caja Rural de Asturias (33 %);2024;70143.58;50513.51
+N El documento está en el registro de intereses de su ficha, dentro del archivo de la XII legislatura.
+@rene-suarez-fernandez
+#2023-06-23|0|https://www.jgpa.es/diputados-y-diputadas?p_p_id=jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&p_r_p_2113237475_diputadoId=31684&_jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k_display=diputado|||14354.90
+R d Dividendos=61
+R i Rendimiento de cuentas bancarias=21.86
+I v;Asturias:Morcín;2009;50;autoconstrucción;;Vivienda unifamiliar
+I r;Asturias:Morcín;2006;50;compra;;Parcela de núcleo rural;r
+C Cuentas bancarias y planes de ahorro=29894.82
+V 2016;Volkswagen Golf 2.0 TDI
+P Hipoteca de la vivienda habitual (su mitad);2009;270000;83187.33
+N El documento está en el registro de intereses de su ficha, dentro del archivo de la XII legislatura.
+@covadonga-tome-nestal
+#2023-06-23|0|https://www.jgpa.es/diputados-y-diputadas?p_p_id=jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&p_r_p_2113237475_diputadoId=31940&_jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k_display=diputado||Gananciales|28114.95
+R s Médica del Hospital del Oriente de Asturias (sueldo neto de 2022)=89912.72
+I v;Asturias:Gijón;2022;;compra;gananciales
+I v;Asturias:Cangas de Onís;2021;;compra;gananciales
+I r;Asturias:Parres;2019;;compra;gananciales;Solar
+I g;Asturias:Cangas de Onís;2021;;compra;gananciales
+C Su mitad de las cuentas corrientes (parte propia)=40756
+V 2023;Citroën C4 Cactus
+P Hipoteca del Banco Santander (50 %);2022;100000;94308.58
+N El documento está en el registro de intereses de su ficha, dentro del archivo de la XII legislatura.
+@luis-miguel-venta-cueli
+#2023-06-23|0|https://www.jgpa.es/diputados-y-diputadas?p_p_id=jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&p_r_p_2113237475_diputadoId=31979&_jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k_display=diputado|||17289.08
+R s Jefe de servicio en el Principado de Asturias=69789.12
+I r;Asturias:;2020;50;compra;;Finca de manzanos;r
+I r;Asturias:;1986;100;compra;;Finca de eucaliptos;r
+C Cuentas=3930.86
+N El documento está en el registro de intereses de su ficha, dentro del archivo de la XII legislatura.
+@ovidio-zapico-gonzalez
+#2023-06-23|0|https://www.jgpa.es/diputados-y-diputadas?p_p_id=jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&p_r_p_2113237475_diputadoId=31926&_jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k_display=diputado|||20221.45
+R i Dividendos de Caja Rural=14.41
+I v;Asturias:;2003;50;compra
+I l;Asturias:;2003;8.33;compra;;Almacén
+I v;Asturias:;2020;50;compra
+I l;Asturias:;;;compra;;Local comercial de Alba Turismo Rural, S.L.;s
+C Cuentas corrientes en Caja Rural y Unicaja (50 %)=109315.87
+A Aportaciones a Caja Rural (50 %)=61
+A Participaciones de Alba Turismo Rural, S.L. (50 %)=3005.06
+P Vivienda, Unicaja (50 %);2003;31173;3478.40
+N El documento está en el registro de intereses de su ficha, dentro del archivo de la XII legislatura.
+#2023-08-08|1|https://www.jgpa.es/diputados-y-diputadas?p_p_id=jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&p_r_p_2113237475_diputadoId=31926&_jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k_display=diputado|||
+=
+V 2023;Audi 80 de 1993
+N El documento está en el registro de intereses de su ficha, dentro del archivo de la XII legislatura.
+#2023-10-17|1|https://www.jgpa.es/diputados-y-diputadas?p_p_id=jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&p_r_p_2113237475_diputadoId=31926&_jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k_display=diputado|||
+=
+V 2023;Citroën C4 de 2019
+N El documento está en el registro de intereses de su ficha, dentro del archivo de la XII legislatura.
