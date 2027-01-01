@@ -9,6 +9,18 @@ A Plan Universal de la Abogacía=135654.67
 V 2009;Ford Focus (50 %, en gananciales)
 N La declaración se presentó el 23 de junio de 2023. Las cuentas son del 12 de junio y el plan de la Abogacía, de diciembre de 2022. El documento está en el registro de intereses de su ficha, dentro del archivo de la XII legislatura.
 @alba-alvarez-nunez
+#2019-06-20|0|https://www.jgpa.es/diputados-y-diputadas?p_p_id=jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&p_r_p_2113237475_diputadoId=31914&_jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k_display=diputado|||4586.95
+R s Salarios=22814.31
+R s Asistencia a plenos y comisiones del Ayuntamiento de Vegadeo=3345
+R d Dividendos de Caja Rural de Asturias=33.86
+I v;Asturias:Vegadeo;2017;;compra;;Apartamento en planta baja, 52 m²
+C Cuenta corriente y cuenta de ahorro en Caja Rural de Asturias=2300
+V 2013;Renault Mégane
+V 2014;Citroën ZX
+P Compra de automóvil, Caja Rural de Asturias;2013;14041.79;964.82
+P Compra o construcción de vivienda, Caja Rural de Asturias;2017;9399.44;7638.19
+P Hipoteca de la vivienda, Caja Rural de Asturias;2017;46650;43190.28
+N El documento está en el registro de intereses de su ficha, dentro del archivo de la XI legislatura.
 #2023-06-23|0|https://www.jgpa.es/diputados-y-diputadas?p_p_id=jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&p_r_p_2113237475_diputadoId=31914&_jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k_display=diputado|||19045.21
 I v;Asturias:Vegadeo;2017;;compra;;Apartamento en planta baja, 52 m²
 C Cuenta corriente y cuenta de ahorro=7836.28
@@ -766,6 +778,18 @@ P Financiación del vehículo, RCI Banque (100 %);2022;21762;11861.41
 P Préstamo de Caja Rural de Asturias (33 %);2024;70143.58;50513.51
 N El documento está en el registro de intereses de su ficha, dentro del archivo de la XII legislatura.
 @rene-suarez-fernandez
+#2019-06-20|0|https://www.jgpa.es/diputados-y-diputadas?p_p_id=jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&p_r_p_2113237475_diputadoId=31684&_jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k_display=diputado||Gananciales|10467.20
+R s Nómina (ingresos netos anuales)=36006.74
+R d Dividendos por aportaciones al capital social de una entidad=86.14
+R i Rendimiento de cuentas bancarias=18.35
+I v;Asturias:Morcín;2009;50;autoconstrucción;gananciales;Vivienda unifamiliar
+I r;Asturias:Morcín;2006;50;compra;gananciales;Parcela en núcleo rural;r
+C Cuentas bancarias=12286.64
+O Planes de ahorro=5804.28
+V 2016;Volkswagen Golf 2.0 TDI
+P Hipoteca de la vivienda habitual (50 %);2009;270000;202840.56
+P Préstamo para reparar un inmueble (50 %);2013;9000;3324.80
+N El documento está en el registro de intereses de su ficha, dentro del archivo de la XI legislatura.
 #2023-06-23|0|https://www.jgpa.es/diputados-y-diputadas?p_p_id=jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&p_r_p_2113237475_diputadoId=31684&_jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k_display=diputado|||14354.90
 R d Dividendos=61
 R i Rendimiento de cuentas bancarias=21.86
