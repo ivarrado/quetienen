@@ -1,0 +1,1151 @@
+=Senado|Senado|https://www.senado.es/legis{}/publicaciones/pdf/senado/bocg/BOCG_D_|https://www.senado.es
+@aragon/antonio-romero-santolaria
+#2016-01-07|0|11_7_183|Casado|Gananciales|12860.78
+I r;Huesca:;1990;;compra;gananciales
+C Saldo en cuentas bancarias=4040.31
+A 50 % de Rodiexca, S.L.=
+A 25 % de Producciones Agrarias Romero, S.L.=
+O Fondo de pensiones en diferentes entidades=19390.17
+P Hipotecario (IBERCAJA);2008;156000;112095.95
+#2016-07-06|0|12_4_103|Casado|Gananciales|12598.64
+I r;Huesca:;1990;;compra;gananciales
+C Saldo en cuentas bancarias=2585.55
+A 50 % de Rodiexca, S.L.=
+A 25 % de Producciones Agrarias Romero, S.L.=
+O Fondo de pensiones en diferentes entidades=19390.17
+P Hipotecario (IBERCAJA);2008;156000;107637.32
+@baleares/jordi-lopez-ravanals
+#2019-11-26|0|14_6_241|Soltero||36316.76
+R s Retribuciones dinerarias=103626.79
+R o Alquileres=2404.9
+I v;Baleares:;2007;100;compra
+I v;Baleares:;2002;100;compra
+I v;Baleares:;2002;33.33;compra
+I g;Barcelona:;2008;100;compra
+I g;Baleares:;2012;100;compra
+I v;Barcelona:;2004;100;compra
+I l;Baleares:Mahón;2004;33.33;compra
+I r;Baleares:Sant Lluís;1999;100;compra
+I r;Baleares:Mahón;2015;50;compra
+C Suma de cuentas corrientes y fondos de inversión=246163.6
+A Ravanals de Ramón, S.L.; Desayuno Incluido, S.L. y Miranda 1869, S.L.=
+V 2019;Citroën Mehari
+V 2017;Honda SH 300
+V 2018;Fiat 500
+V 2006;Barco Sessa Key Largo 25
+V 2019;Honda SH 125
+V 2019;Citroën 2CV
+V 2017;Honda SH 300
+V 2018;Nissan Juke
+P Préstamo para la adquisición de un piso;2006;113700;52652.37
+P Préstamo hipotecario (le corresponde el 33,33 %);2006;126260;81201.5
+P Hipoteca de una casa en Baleares;2019;200000;198424.44
+P Hipoteca de un piso en Barcelona;2004;348600;185163.37
+P Préstamo adquisición vehículo;2018;10801.05;7718.2
+N No dice cuánto valen sus tres empresas. En el documento las cuentas aparecen como «246.163,5965».
+@ceuta/yolanda-merelo-palomares
+#2023-06-12|2|14_510_4273|Separada||9035.94
+R i Fondo de inversión Quality Inver.Conservadora. FI=81.01
+R o Plan de Pensiones de la Admón. Gral. del Estado=50.43
+R o Plan de jubilación 2025 PPI=123
+I g;Ceuta:;2003;;compra
+I v;Ceuta:;1996;;compra
+C Cuentas bancarias=76301.91
+V 2011;Mini Cooper Cabrio A
+P Préstamo hipotecario;1996;71820.95;20901.31
+@congreso16/angel-luis-gonzalez-munoz
+#2023-08-09|0|15_5_203|Casado|Gananciales|19997.31
+R s Gastos representación por desempeño orgánico en el PP=10800
+I v;Málaga:Antequera;2016;16.66;herencia;nuda propiedad
+I g;Málaga:Antequera;2016;16.66;herencia;nuda propiedad
+I r;Málaga:Antequera;2016;;herencia;nuda propiedad;;r
+C Cuentas corrientes y planes de pensiones en Unicaja=95332.25
+V 2018;Volvo XC60
+V 2009;Moto Piaggio 125
+P Préstamo hipotecario Unicaja;2009;300000;69497.14
+P Préstamo hipotecario Unicaja;2019;90000;78995.91
+P Préstamo hipotecario Unicaja;2022;114000;95683.99
+P Préstamo personal Unicaja;2021;25000;20722.57
+P Préstamo personal Unicaja;2022;7000;5794.55
+@congreso16/eva-granados-galiano
+#2023-06-12|1|14_510_4272|Casada|Separación de bienes|20008.13
+R s Rendimiento neto del trabajo (IRPF 2022)=450
+R i Intereses (IRPF 2022)=128.08
+I g+t+v;Barcelona:;2004;;compra
+I v;Barcelona:;2022;50;herencia
+C Cuentas corrientes y depósito de ahorro=236897.58
+O Fondos inversión=93602.55
+O Planes de pensión=25534.73
+V 2020;Seat Mii Eléctrico
+P Préstamo hipotecario;2004;118815.33;1594.53
+#2023-07-24|0|15_3_30|Casada|Separación de bienes|20008.13
+=
+@congreso16/fernando-martinez-maillo-toribio
+#2019-05-09|0|13_4_114|Casado|Gananciales|6022.3
+R s Grupo Popular en el Congreso (julio a diciembre de 2018)=18200
+R s Partido Popular (enero a julio de 2018)=13218.15
+I g+v;Madrid:;2003;;compra
+I g*2+v;Zamora:;2005;;compra
+I g*2+v;Zamora:;2009;;compra
+I v;Madrid:Pozuelo de Alarcón;2016;50;compra;gananciales
+I v;Zamora:;2017;25;herencia
+I v;Alicante:;2017;25;herencia
+C Depósito en cuenta corriente=3000
+P Compra de vivienda en Zamora, Unicaja;2009;195000;25991.21
+P Compraventa de vivienda;2016;440000;405334.19
+P Préstamo personal del Banco Santander (50 %);2016;90000;18916
+#2019-11-21|0|14_6_164|Casado|Gananciales|2769.13
+I g+v;Madrid:;2003;;compra
+I g*2+v;Zamora:;2005;;compra
+I g*2+v;Zamora:;2009;;compra
+I v;Madrid:Pozuelo de Alarcón;2016;50;compra;gananciales
+I v;Zamora:;2017;25;herencia;nuda propiedad
+C Depósito en cuenta corriente=40000
+P Compra de vivienda en Zamora, Unicaja;2009;195000;22000
+P Compraventa de vivienda;2016;440000;397000
+P Préstamo personal del Banco Santander (50 %);2016;90000;18916
+#2023-08-11|0|15_5_178|Casado|Separación de bienes|9448.25
+R s Enseñanza en universidad y centros privados=5378.2
+R s Abogacía=6500
+I g+v;Madrid:;2003;;compra
+I g*2+v;Zamora:;2005;;compra
+I g*2+v;Zamora:;2009;;compra
+I v;Madrid:Pozuelo de Alarcon;2016;50;compra;gananciales
+I v;Zamora:;2017;25;herencia;nuda propiedad
+I g+v;Alicante:;2021;;herencia
+C Cuenta corriente=10000
+V 2023;Kia Sportage, en renting
+P Compraventa de vivienda, Banco Santander;2016;440000;364000
+P Compraventa de un apartamento en Alicante, Unicaja;2021;130000;120000
+P Préstamo personal Unicaja;2021;60000;56000
+@congreso16/luis-santamaria-ruiz
+#2023-08-08|0|15_6_523|Casado|Gananciales|18000
+I v;Valencia:;2002;50;compra
+I g*2+t;Valencia:;2002;50;compra
+C Cuentas bancarias (ahorro y corriente)=2500
+V 2020;Jeep Renegade, en renting
+V 2008;BMW K 1200 R
+V 1966;Lambretta 125
+P Préstamo Hipotecario Cajamar;2002;250000;112000
+@congreso16/maria-jose-garcia-pelayo-jurado
+#2023-08-08|0|15_6_524|Casada|Separación de bienes|12054.73
+I v;Cádiz:;2011;;compra
+C Cuenta corriente=17000
+V 2005;Volkswagen Golf
+P Préstamo Hipotecario BBVA;2011;294000;203930.48
+@cyl/francisco-diaz-munoz
+#2019-10-16|2|13_33_478|Soltero||0
+R s Prestación por desempleo (inicial)=549
+C Cuenta ahorro 123 banco Santander=1539
+A 2 títulos banco Santander=8.18
+V 2018;Renault Mégane gris
+#2019-11-19|0|14_6_61|Soltero||0
+C Cuentas de ahorro=8500.31
+A 2 títulos banco Santander=7.15
+V 2018;Renault Mégane gris
+#2023-07-25|0|15_4_62|Soltero||14016.45
+C Cuentas de ahorro=78544.14
+A Fondo CaixaBank Tendencias=9148.13
+A Plan CaixaBank Tendencias=9312.08
+A PIAS Santa Lucía=6000
+V 2023;Peugeot 408
+P Stellantis Finance;2023;7465;7465
+@cyl/maria-del-carmen-iglesias-parra
+#2016-01-05|0|11_7_162|Casada||
+I v;Ávila:;2005;50;compra
+I l;Ávila:;2006;33.33;compra
+I t;Ávila:;2005;50;compra
+C Cuentas corrientes=1944.74
+V 2008;Volkswagen
+P Hipoteca del Banco Santander;2006;48000;38111.26
+P Préstamo pymes;2013;2000;1096.09
+P Préstamo hipotecario del Banco Santander;2005;22000;10058.22
+#2016-07-06|0|12_4_105|Casada||
+=
+@europa/rosa-serrano-sierra
+#2019-05-13|0|13_4_171|Casada||
+R s Nómina=1683.71
+R s Nómina=617.65
+I v;Huesca:;1992;50;compra
+I v;Huesca:;1992;50;compra
+I v;Huesca:;1992;50;compra
+C Cuenta corriente=35000
+O ~Seguro vida=75391.61
+V 2005;Volkswagen Passat TDI
+N Las nóminas que pone son las de un mes.
+#2019-11-22|0|14_6_197|Casada||2970
+R s Nómina=695
+R s Nómina=1740
+I v;Huesca:;1992;50;compra
+I g;Huesca:;1992;50;compra
+I t;Huesca:;1992;50;compra
+C Cuenta corriente=22000
+V 2005;Volkswagen Passat TDI
+V 2019;Hyundai i20
+N Las nóminas que pone son las de un mes.
+#2023-08-07|0|15_6_479|Casada|Gananciales|28977.45
+R s Administración pública=90495.22
+R i Rendimientos en fondos propios=118860
+I g+v;Huesca:;1990;;compra;gananciales
+C Depósito en cuenta corriente=52000
+V 2019;Vehículo
+V 2022;Vehículo
+@galicia/miguel-angel-viso-dieguez
+#2019-05-08|0|13_4_61|Casado|Gananciales|13844.8
+R s Antigüedad en la Consejería de Medio Rural, Xunta de Galicia=2078.79
+R o Venta de uva de la denominación de origen Ribeiro=378.97
+I g+v;Ourense:;2005;;compra
+C Cuenta ahorro=47500
+V 2003;Moto Yamaha 600
+V 2012;Mercedes Clase C 207 CDI
+V 2015;Moto BMW 800 GT
+P Préstamo hipotecario de Bankia;2005;121320;50618.12
+#2019-11-21|0|14_6_151|Casado|Gananciales|13844.8
+R s Antigüedad en la Consejería de Medio Rural, Xunta de Galicia=2078.79
+R o Venta de uva de la denominación de origen Ribeiro=378.97
+I g+v;Ourense:;2005;;compra
+C Cuenta ahorro=53500
+V 2003;Moto Yamaha 600
+V 2012;Mercedes Clase C 207 CDI
+V 2015;Moto BMW 800 GT
+P Préstamo hipotecario de Bankia;2005;121320;47717.11
+@galicia/miguel-fidalgo-iglesias
+#2015-12-29|0|11_7_67|Casado|Gananciales|19614.99
+R s Rendimientos brutos del trabajo=54559.04
+R d Rendimientos en régimen de atribución de rentas=13547.8
+R i Rendimientos de capital mobiliario=104.66
+I v;Pontevedra:;2013;50;compra;gananciales
+I v;Pontevedra:;2011;100;compra
+I v;Pontevedra:;;25;compra
+I g;Pontevedra:;;25;compra
+I v;Pontevedra:;;12.5;herencia;nuda propiedad
+I v;Pontevedra:;;12.5;herencia;nuda propiedad
+I l;Pontevedra:;;25;herencia;;De una comunidad de bienes con locales e inmuebles;s
+C Plan de pensiones y cuentas corrientes=19000
+A Acciones de BBVA, Telefónica, Iberdrola, Mapfre y Fersa=50000
+V 2014;Moto Suzuki Burgman
+P Crédito hipotecario BBVA;2011;428618.96;359583.16
+P Préstamo personal;2011;17500;17500
+#2016-07-18|0|12_4_281|Casado|Gananciales|18660.66
+R s Rendimientos del trabajo=56318.43
+R d Rendimientos en régimen de atribución de rentas=14731.99
+R i Rendimientos de capital mobiliario=1094.49
+I v;Pontevedra:;2013;50;compra;gananciales
+I v;Pontevedra:;2011;100;compra
+I v;Pontevedra:;;25;compra
+I g;Pontevedra:;;25;compra
+I v;Pontevedra:;;12.5;herencia;nuda propiedad
+I v;Pontevedra:;;12.5;herencia;nuda propiedad
+I l;Pontevedra:;;25;herencia;;De una comunidad de bienes con locales e inmuebles;s
+C Plan de pensiones y cuentas corrientes=21000
+A Acciones de BBVA, Telefónica, Iberdrola, Mapfre y Fersa=40000
+V 2014;Moto Suzuki Burgman
+P Crédito hipotecario BBVA;2011;428618.96;348498.96
+P Préstamo personal;2011;17500;17500
+#2019-05-16|0|13_4_252|Casado|Gananciales|19357.85
+R s Rendimientos del trabajo=12401.22
+R d Rendimientos en régimen de atribución de rentas=7394.3
+R i Rendimientos de capital mobiliario=1410.53
+I v;Pontevedra:;2011;100;compra
+I v;Pontevedra:;;25;compra
+I g;Pontevedra:;;25;compra
+I v;Pontevedra:;;25;herencia;nuda propiedad
+I v;Pontevedra:;;25;herencia;nuda propiedad
+I l;Pontevedra:;;25;herencia;;De una comunidad de bienes con locales e inmuebles;s
+C Plan de pensiones y cuentas corrientes=50000
+A Acciones de BBVA, Telefónica, Iberdrola, Mapfre y Fersa=34000
+V 2014;Moto Suzuki Burgman
+P Crédito hipotecario BBVA;2017;199416.17;173403.94
+@galicia/paula-prado-del-rio
+#2016-01-07|0|11_7_213|Casada||11314.22
+R s Percepciones como Diputada del parlamento de Galicia=48135
+I v;A Coruña:;2000;50;compra;gananciales
+I g;A Coruña:;2004;50;compra;gananciales
+C Cuentas bancarias=24624.86
+A 6 acciones del Obradoiro CAB (la mitad, ganancial)=1000
+A 269 acciones de CaixaBank (la mitad, ganancial)=823.95
+O Plan de pensiones=1272.34
+O Plan de ahorro futuro=1200
+V 2006;Peugeot 407
+V 2007;Barco Pacific Craft 550 Open
+V 2010;Seat Alhambra
+P Préstamo hipotecario;2000;90000;18304.56
+#2016-07-12|0|12_4_143|Casada||11352.05
+R s Diputada Parlamento de Galicia=48135
+R o Alquiler anual de una plaza de garaje (50 % ganancial)=840
+I v;A Coruña:;2000;50;compra;gananciales
+I g;A Coruña:;2004;50;compra;gananciales
+C Saldo en varias cuentas corrientes y de ahorro=32547.77
+A 6 acciones del Obradoiro CAB (la mitad, ganancial)=1000
+A 273 acciones de CaixaBank (la mitad, ganancial)=559.1
+O Plan de pensiones=2053.71
+O Plan de ahorro futuro=1700
+V 2007;Barco Pacific Craft 550 Open
+V 2010;Seat Alhambra
+V 2016;Toyota RAV4 Hybrid
+P Préstamo hipotecario;2000;90000;16580.49
+@larioja/mar-cotelo-balmaseda
+#2026-10-20|2|15_477_4009|Casada|Separación de bienes|12974.6
+R s Dietas y asignaciones para viajes, Parlamento de La Rioja=9391.82
+I v;La Rioja:;2001;;compra
+I l;La Rioja:;2000;;compra
+C Libretas de ahorro y planes de ahorro=196210.42
+O Plan de pensiones en Cajamar=78720.22
+O Plan de jubilación mutualidad de abogados=6461.62
+V 2025;Jaecoo 7 híbrido enchufable
+N Avala además una deuda de 13.918,65 euros en Caja Rural de Aragón.
+@larioja/maria-teresa-antonanzas-garro
+#2015-12-30|0|11_7_85|Soltera||15648.77
+R s Comunidad Autónoma de La Rioja=58326.48
+R s Ayuntamiento de Calahorra=3303.36
+I v;La Rioja:;2011;;compra
+I t;La Rioja:;2011;;compra
+I g;La Rioja:;2011;;compra
+C Cuenta corriente=4462.51
+V 2003;Mini Cooper
+V 1998;Moto Suzuki AY 50
+P Préstamo hipotecario para vivienda, trastero y garaje;2011;175000;105224.87
+#2016-07-06|0|12_4_96|Soltera||15648.77
+R s Comunidad Autónoma de La Rioja=58326.48
+R s Ayuntamiento de Calahorra=3303.36
+I v;La Rioja:;2011;;compra
+I t;La Rioja:;2011;;compra
+I g;La Rioja:;2011;;compra
+C Cuenta corriente=4318.65
+V 2003;Mini Cooper
+V 1998;Moto Suzuki AY 50
+P Préstamo hipotecario para vivienda, trastero y garaje;2011;175000;97158.41
+@madrid/alfonso-carlos-serrano-sanchez-capuchino
+#2023-07-25|0|15_4_61|Casado|Gananciales|31614.23
+R s Asamblea de Madrid=67848.11
+I v;Madrid:;2013;50;compra;gananciales
+I v;Madrid:;2011;33;herencia
+C 2 cuentas corrientes compartidas=29933.54
+V 2021;Peugeot 5008 de segunda mano
+P Préstamo hipotecario Caja Rural Castilla-La Mancha;2013;250000;197965.52
+@madrid/carla-delgado-gomez
+#2023-07-24|0|15_3_29|Soltera||4402.86
+R s Rendimiento de actividades económicas como autónoma=14704.73
+R s Rendimientos de trabajo=2465.54
+R d Dos acciones de la Comunidad de agua «La Paloma», heredadas=908.54
+R i Santander=7.44
+R o Diez acciones de la Comunidad de agua «El Valle», heredadas=171.21
+R o Artistas Intérpretes, Sociedad de Gestión (AISGE)=26.94
+I v;Madrid:;1980;;compra
+C Cuenta corriente=20200
+#2026-10-09|2|15_474_3925|Soltera||28523.53
+R s Rendimiento de actividades económicas como autónoma=14704.73
+R s Rendimientos de trabajo=2465.54
+R d Dos acciones de la Comunidad de agua «La Paloma», heredadas=908.54
+R i Santander=7.44
+R o Diez acciones de la Comunidad de agua «El Valle», heredadas=171.21
+R o Artistas Intérpretes, Sociedad de Gestión (AISGE)=26.94
+I v;Madrid:;1980;;compra
+C Cuenta corriente=98760
+@madrid/enrique-ruiz-escudero
+#2023-07-24|0|15_3_18|Casado|Gananciales|29584.99
+R s Consejeria de Sanidad Comunidad de Madrid=95430.76
+I v;Madrid:;2015;;compra;gananciales
+I v;Sevilla:;2009;;compra;gananciales
+C Cuenta Corriente BBVA=5500
+V 2020;Mini Cooper
+P Préstamo hipotecario BBVA;2015;630000;303466.28
+P Préstamo hipotecario Kutxabank;2009;148000;87344.03
+P Préstamo de BMW Bank;2020;30164.84;19507
+#2023-09-06|1|15_10_577|Casado|Gananciales|29584.99
+R s Consejeria de Sanidad Comunidad de Madrid=95430.76
+R o Otras rentas=3068.5
+I v;Madrid:;2015;;compra;gananciales
+I v;Sevilla:;2009;;compra;gananciales
+C Cuenta Corriente BBVA=5500
+V 2020;Mini Cooper
+P Préstamo hipotecario BBVA;2015;630000;303466.28
+P Préstamo hipotecario Kutxabank;2009;148000;87344.03
+P Préstamo de BMW Bank;2020;30164.84;19507
+@madrid/juan-lobato-gandarias
+#2023-07-24|0|15_3_24|Casado|Gananciales|6929.45
+R s Retribución diputado Asamblea Madrid=53260.46
+R i Intereses ING=50
+I v;Madrid:;;;compra;gananciales
+C Cuentas corrientes=300
+O Fondo de pensiones ING=3576
+O Microcrédito al PSOE=1000
+V 2023;MG4
+V 2021;Toyota RAV4
+P Hipoteca ING;2017;163000;114293.22
+#2026-09-10|1|15_466_3851|Casado|Gananciales|25980
+R s Retribución diputado Asamblea Madrid=15423.55
+R i Intereses ING=50
+R o Colaboraciones=12500
+R o Trienios AEAT=2500
+I v;Madrid:;;;compra;gananciales
+C Cuentas corrientes=14000
+O Fondo de pensiones ING=11134
+V 2023;MG4
+V 2026;Ebro S800
+P Hipoteca ING;2017;163000;88164.75
+@madrid/maria-del-mar-blanco-garrido
+#2023-07-24|0|15_3_25|Casada|Gananciales|12459.16
+R s Diputada Asamblea de Madrid=51462.88
+R o Alquiler de vivienda Madrid=3360
+I v;Madrid:;2005;;compra;gananciales
+I g*2;Madrid:;2005;;compra;gananciales
+I v;Madrid:;2022;33.33;herencia
+I v;Álava:Vitoria - Gasteiz;2022;33.33;herencia
+I v;Alicante:;2022;33.33;herencia
+I g;Alicante:;2022;33.33;herencia
+I v;Ourense:;2022;33.33;herencia;;;r
+I r;Ourense:;2022;33.33;herencia;;;r
+C Cuentas bancarias, algunas compartidas=20000
+O Fondo de inversión=65000
+V 2021;Mini Cooper
+P Préstamo hipotecario vivienda;2003;75800;30462.19
+P Préstamo hipotecario de vivienda;2005;190000;85691.17
+@madrid/maria-yolanda-ibarrola-de-la-fuente
+#2023-07-24|0|15_3_23|Casada|Separación de bienes|30243
+R s Viceconsejera de Justicia y Víctimas=97277
+I v;Madrid:;1994;50;compra
+I g;Madrid:;1994;50;compra
+I g;Madrid:;2008;50;compra
+I t;Madrid:;2001;50;compra
+I v;Baleares:;2001;17;compra
+C Cuentas corrientes en BBVA y CaixaBank=20620
+A 1.503 participaciones de Lactato, S.L.=74210
+A 910 acciones de Centro Muladhara, S.A.=116023
+V 2004;Embarcación
+V 2019;Vehículo
+@madrid/miriam-bravo-sanchez
+#2023-07-24|0|15_3_26|Casada|Gananciales|11481.28
+R s Retribuciones Asamblea de Madrid=47190.59
+I v;Madrid:Fuenlabrada;1997;;compra;gananciales
+I r;Ciudad Real:Los Cortijos;;;compra;gananciales;;r
+C Cuentas bancarias, algunas compartidas al 50 %, plan de ahorro y plan de pensiones (parte propia)=26919.7
+V 2014;Vehículo
+V 2023;Vehículo
+#2026-10-17|2|15_477_3983|Casada|Gananciales|23976.74
+R s Retribuciones Senado de España=88658.08
+R i Cuenta remunerada=122.15
+I v;Madrid:Fuenlabrada;1997;;compra;gananciales
+I r;Ciudad Real:Los Cortijos;;;compra;gananciales;;r
+C Cuentas bancarias, algunas compartidas al 50 %, plan de ahorro y plan de pensiones (parte propia)=37517
+V 2014;Vehículo
+V 2023;Vehículo
+@madrid/tomas-pedro-burgos-beteta
+#2015-12-29|0|11_7_46|Viudo||39025.05
+R s Grupo Parlamentario Popular=29825.76
+I g*2+t+v;Madrid:;1993;;compra
+I v;Palencia:;1982;25;compra
+I g*2+t+v;Madrid:;2015;;herencia;;;s
+C Dos cuentas corrientes en entidades bancarias=55052.7
+A 776 participaciones en «Taller del Stand»=45000
+A 622 títulos IAG (24.12.2015)=4982.22
+O Plan de previsión y jubilación=97001.44
+V 2012;Volvo XC 60
+P Crédito BBVA;2012;20000;5723.11
+#2016-07-05|0|12_4_54|Viudo||37069.34
+R s Grupo Parlamentario Popular=7887.04
+I g*2+t+v;Madrid:;1993;;compra
+I v;Palencia:;1982;25;compra
+I g*2+t+v;Madrid:;2015;;herencia;;;s
+C Dos cuentas corrientes en entidades bancarias=69638.88
+A 776 participaciones en «Taller del Stand»=45000
+A 622 títulos IAG (30.12.2015)=2761.68
+O Plan de previsión y jubilación=100177.36
+V 2012;Volvo XC 60
+P Crédito BBVA;2012;20000;1539
+@senado/agustin-almodobar-barcelo
+#2015-12-30|0|11_7_84|Casado|Gananciales|13733.5
+R i Banco Santander=227.64
+R o Alquiler vivienda=4800
+I v;Alicante:La Nucia;2006;;compra
+I v;Alicante:Finestrat;2004;;compra
+C Depósito a plazo en Bancaja y saldos en cuentas=6000
+A Acciones Bankia=68.46
+A Acciones banco Santander=2389.59
+V 2011;Jeep
+P Hipoteca banco Santander;2006;440000;348293
+#2016-07-05|0|12_4_68|Casado|Gananciales|13733.5
+=
+#2023-08-02|0|15_4_112|Divorciado||15386.01
+I v;Alicante:La Nucia;2006;;compra
+C Cuentas corrientes=4200
+A Acciones Banco Santander=2426
+V 2011;Jeep
+V 2019;Motocicleta Yamaha
+P Hipotecario;2006;440000;224524
+#2026-10-13|2|15_475_3941|Divorciado||15386.01
+I v;Alicante:La Nucia;2006;;compra
+C Cuentas corrientes=4200
+A Acciones Banco Santander=2426
+V 2019;Motocicleta Yamaha
+P Hipotecario;2006;440000;178202
+@senado/alberto-fabra-part
+#2015-12-30|0|11_7_68|Divorciado||
+I v;Teruel:;2000;;compra
+I v;Castellón:;2008;50;compra
+I g;Castellón:;;;;usufructo;Plaza de garaje en concesión
+C Cuentas bancarias=40000
+V 2015;Mini Countryman
+V 2015;Moto SYM GTS 125
+P Préstamo hipotecario al 50 %;2008;367377;239000
+#2016-06-30|0|12_4_22|Divorciado||12136.27
+R s Presidente de la Generalitat Valenciana (hasta el 22 de julio)=42545.68
+I v;Teruel:;2000;;compra
+I v;Castellón:;2008;50;compra
+I g;Castellón:;;;;usufructo;Plaza de garaje en concesión
+C Cuenta corriente y fondos=51000
+V 2015;Mini Countryman
+V 2015;Moto SYM GTS 125
+P Préstamo hipotecario vivienda al 50 %;2008;367377;224644
+#2019-09-30|2|13_29_439|Divorciado||12641.03
+I v;Teruel:;2000;;compra
+I v;Castellón:;2008;50;compra
+I g;Castellón:;;;;usufructo;Plaza de garaje en concesión
+C Cuenta corriente y fondos=61098.82
+V 2015;Mini Countryman
+V 2015;Moto SYM GTS 125
+V 2017;Vespa 50
+V 2019;Citroën C3 Aircross
+P Préstamo hipotecario vivienda al 50 %;2008;367377;159813.63
+P Préstamo personal;2019;13000;12168.22
+#2019-11-13|0|14_6_28|Divorciado||12641.03
+I v;Teruel:;2000;;compra
+I v;Castellón:;2008;50;compra
+I g;Castellón:;;;;usufructo;Plaza de garaje en concesión
+C Cuenta corriente y fondos=61098.82
+V 2015;Mini Countryman
+V 2015;Moto SYM GTS 125
+V 2017;Vespa 50
+V 2019;Citroën C3 Aircross
+P Préstamo hipotecario vivienda al 50 %;2008;367377;158098
+P Préstamo personal;2019;13000;11959
+@senado/alfonso-carlos-serrano-sanchez-capuchino
+#2023-07-25|0|15_4_61|Casado|Gananciales|31614.23
+R s Asamblea de Madrid=67848.11
+I v;Madrid:;2013;50;compra;gananciales
+I v;Madrid:;2011;33;herencia
+C 2 cuentas corrientes compartidas=29933.54
+V 2021;Peugeot 5008 de segunda mano
+P Préstamo hipotecario Caja Rural Castilla-La Mancha;2013;250000;197965.52
+@senado/alicia-garcia-rodriguez
+#2023-08-03|0|15_6_252|Casada|Gananciales|14565.69
+I g+v;Ávila:;2003;;compra;gananciales
+I t;Ávila:;2005;;compra;gananciales
+I r;Ávila:Hoyos del Espino;2007;;compra;gananciales
+I g*2+t+v;Valladolid:;2020;;compra;gananciales
+C Cuenta corriente ahorro e inversión=41000
+V 2021;Mini Cooper D Countryman
+V 2021;Volkswagen Golf Plus 1.9 TDI
+V 2003;Volvo V70 D5
+P Hipoteca vivienda;2003;214300;21915
+P Préstamo hipotecario;2020;241000;203051
+@senado/antonio-gutierrez-limones
+#2019-05-13|0|13_4_172|Casado|Separación de bienes|10765
+I v;Sevilla:;1995;;compra
+C Cuenta corriente y depósitos=22134
+A Microcrédito al PSOE=1000
+O Plan de pensiones (productos de previsión)=89934
+V 2005;Audi A4
+#2019-11-20|0|14_6_137|Casado|Separación de bienes|10350.66
+=
+@senado/antonio-roman-jasanada
+#2019-05-08|0|13_4_77|Casado|Gananciales|23022.5
+R s Ayuntamiento de Guadalajara (incluida la antigüedad en el SESCAM)=49832.83
+R s SESCAM (atrasos)=328.74
+R s Patronato de Cultura del Ayuntamiento de Guadalajara=44.1
+R i Rendimientos de cuentas corrientes y del capital mobiliario=225.97
+R o Actividad profesional médica (ingresos netos)=19047.26
+I v;Guadalajara:;2002;50;;gananciales
+I v;Guadalajara:Chiloeches;2004;7.14;herencia
+I v;Guadalajara:;2004;7.14;herencia
+I r;Guadalajara:Cabanillas del Campo;2016;100;herencia;;Terreno rústico de 1.380 m²;r
+C Cuentas corrientes=78256.5
+A Fondos de inversión=10070.7
+O Planes de pensiones=77470.81
+O Plan de previsión social de las Cortes Generales=5651.6
+V 2003;Audi A6 Avant
+V 2010;Opel Antara
+V 2019;Moto Suzuki Burgman 125 de 2005
+#2019-11-20|0|14_6_127|Casado|Gananciales|23022.5
+R s Ayuntamiento de Guadalajara (incluida la antigüedad en el SESCAM)=49832.83
+R s SESCAM (atrasos)=328.74
+R s Patronato de Cultura del Ayuntamiento de Guadalajara=44.1
+R i Rendimientos de cuentas corrientes y del capital mobiliario=225.97
+R o Actividad profesional médica (ingresos netos)=19047.26
+I v;Guadalajara:;2002;50;;gananciales
+I v;Guadalajara:Chiloeches;2004;7.14;herencia
+I v;Guadalajara:;2004;7.14;herencia
+I r;Guadalajara:Cabanillas del Campo;2016;100;herencia;;Terreno rústico de 1.380 m²;r
+C Cuentas corrientes=78256.5
+A Fondos de inversión=10070.7
+O Planes de pensiones=77470.81
+O Plan de previsión social de las Cortes Generales=5651.6
+V 2003;Audi A6 Avant
+V 2010;Opel Antara
+V 2019;Moto Suzuki Burgman 125 de 2005
+V 2019;Motocicleta BMW C 650 GT
+@senado/bienvenido-de-arriba-sanchez
+#2019-05-13|0|13_4_146|Casado|Gananciales|13576.66
+I v;Salamanca:;2000;;compra
+C Plan de ahorro y cuatro cuentas corrientes en dos entidades=64136.78
+V 2009;Nissan Qashqai
+V 2018;BMW 325 GT
+P Financiación vehículo;2018;21601.98;17700.79
+#2019-10-21|2|13_33_459|Casado|Gananciales|14003.95
+I v;Salamanca:;2000;;compra
+I v;Salamanca:;2019;;compra
+I g;Salamanca:;2019;;compra;gananciales
+C Plan de ahorro y tres cuentas corrientes=19311.59
+V 2009;Nissan Qashqai
+V 2018;BMW 325 GT
+P Financiación vehículo;2018;21601.98;13668.89
+P Préstamo hipotecario;2019;243000;243000
+#2019-11-26|0|14_6_246|Casado|Gananciales|14003.95
+I v;Salamanca:;2000;;compra
+I v;Salamanca:;2019;;compra
+I g;Salamanca:;2019;;compra;gananciales
+C Plan de ahorro y tres cuentas corrientes=16338.17
+V 2009;Nissan Qashqai
+V 2018;BMW 325 GT
+P Financiación vehículo;2018;21601.98;13318.17
+P Préstamo hipotecario;2019;243000;241619.58
+#2023-06-19|2|14_510_4306|Casado|Gananciales|15805.1
+I v;Salamanca:;2000;;compra
+I v;Salamanca:;2019;;compra
+I g;Salamanca:;2019;;compra;gananciales
+I v;Salamanca:;2020;;herencia;nuda propiedad
+C Cuatro cuentas corrientes y un seguro de ahorro=77367.82
+V 2009;Nissan Qashqai
+V 2018;BMW 325 GT
+P Préstamo hipotecario;2019;243000;210633.78
+#2023-08-08|0|15_6_531|Casado|Gananciales|15805.1
+I v;Salamanca:;2000;;compra
+I v;Salamanca:;2019;;compra
+I g;Salamanca:;2019;;compra;gananciales
+I v;Salamanca:;2020;;herencia;nuda propiedad
+C Cuatro cuentas corrientes y un seguro de ahorro=82754.98
+V 2009;Nissan Qashqai
+V 2018;BMW 325 GT
+P Préstamo hipotecario;2019;243000;209236.75
+#2026-10-18|2|15_477_3999|Casado|Gananciales|17446.19
+I v;Salamanca:;2000;;compra
+I v;Salamanca:;2019;;compra
+I g;Salamanca:;2019;;compra;gananciales
+I v;Salamanca:;2020;;herencia;nuda propiedad
+C Cuatro cuentas corrientes y un fondo de inversión=89433.91
+V 2009;Nissan Qashqai
+V 2024;Volkswagen Tiguan
+P Préstamo hipotecario;2019;243000;182009.31
+@senado/carla-delgado-gomez
+#2023-07-24|0|15_3_29|Soltera||4402.86
+R s Rendimiento de actividades económicas como autónoma=14704.73
+R s Rendimientos de trabajo=2465.54
+R d Dos acciones de la Comunidad de agua «La Paloma», heredadas=908.54
+R i Santander=7.44
+R o Diez acciones de la Comunidad de agua «El Valle», heredadas=171.21
+R o Artistas Intérpretes, Sociedad de Gestión (AISGE)=26.94
+I v;Madrid:;1980;;compra
+C Cuenta corriente=20200
+#2026-10-09|2|15_474_3925|Soltera||28523.53
+R s Rendimiento de actividades económicas como autónoma=14704.73
+R s Rendimientos de trabajo=2465.54
+R d Dos acciones de la Comunidad de agua «La Paloma», heredadas=908.54
+R i Santander=7.44
+R o Diez acciones de la Comunidad de agua «El Valle», heredadas=171.21
+R o Artistas Intérpretes, Sociedad de Gestión (AISGE)=26.94
+I v;Madrid:;1980;;compra
+C Cuenta corriente=98760
+@senado/cesar-alejandro-mogo-zaro
+#2019-05-09|0|13_4_103|Casado|Gananciales|13793.57
+R s Salario=78306.78
+R d BBVA=344.72
+R i BBVA=23.68
+I v;Lugo:;2008;12.5;compra
+C Cuentas corrientes y a plazo=88217
+A Acciones de Telefónica=3617.33
+A Cartera asesorada y gestionada=255605.5
+A Microcrédito PSOE=1000
+A Acciones de BBVA=848.42
+V 2005;Volkswagen Golf
+#2019-11-19|0|14_6_59|Casado|Gananciales|22536.54
+R s Salario=78306.78
+R d BBVA=341.5
+R i BBVA=23.68
+I v;Lugo:;2008;12.5;compra
+C Cuentas corrientes y a plazo=80841
+A Cartera asesorada y gestionada=277992.5
+A Microcrédito PSOE=1008.43
+V 2005;Volkswagen Golf
+#2023-08-08|0|15_6_513|Casado|Gananciales|20504.53
+R i Rendimientos CC=190.81
+I v;Lugo:;2008;12.5;compra
+C Cuentas corrientes=53628.68
+A Cartera asesorada y gestionada=299581.47
+A Microcrédito PSOE=1500
+A Bonos=106698.29
+N Pone también un piso, dos coches y un préstamo que son solo de su cónyuge; aquí no se cuentan.
+@senado/enrique-ruiz-escudero
+#2023-07-24|0|15_3_18|Casado|Gananciales|29584.99
+R s Consejeria de Sanidad Comunidad de Madrid=95430.76
+I v;Madrid:;2015;;compra;gananciales
+I v;Sevilla:;2009;;compra;gananciales
+C Cuenta Corriente BBVA=5500
+V 2020;Mini Cooper
+P Préstamo hipotecario BBVA;2015;630000;303466.28
+P Préstamo hipotecario Kutxabank;2009;148000;87344.03
+P Préstamo de BMW Bank;2020;30164.84;19507
+#2023-09-06|1|15_10_577|Casado|Gananciales|29584.99
+R s Consejeria de Sanidad Comunidad de Madrid=95430.76
+R o Otras rentas=3068.5
+I v;Madrid:;2015;;compra;gananciales
+I v;Sevilla:;2009;;compra;gananciales
+C Cuenta Corriente BBVA=5500
+V 2020;Mini Cooper
+P Préstamo hipotecario BBVA;2015;630000;303466.28
+P Préstamo hipotecario Kutxabank;2009;148000;87344.03
+P Préstamo de BMW Bank;2020;30164.84;19507
+@senado/francisco-martin-bernabe-perez
+#2019-05-07|0|13_4_39|Casado|Conquistas|14544.87
+R s Retribuciones como delegado del gobierno=11000
+R d Rendimientos inmobiliarios de Bernabé Abogados, C.B.=5705.16
+I v;Murcia:La Unión;2001;;autoconstrucción;gananciales
+I l;Murcia:La Unión;2002;50;compra;gananciales
+C Dos depósitos a plazo fijo y cuatro cuentas corrientes=38000
+A 50 % de Bernabé Abogados, S.L.=1500
+A 25 % de José Carlos Pérez Sánchez, S.L.=750
+A 12,5 % de Gestoría Administrativa La Unión, S.L.=375
+A 12,5 % de Longitud de Onda, S.L.=375
+V 2014;Audi A8 L de 2005
+P Préstamo hipotecario de Bankia sobre la vivienda;2001;120000;43402.34
+P Préstamo hipotecario de Cajamar sobre el local comercial;2002;140000;35836.75
+#2019-11-25|0|14_6_223|Casado|Gananciales|16554.08
+R s Retribuciones dinerarias=68717.05
+R d Rendimientos inmobiliarios atribuidos=5737.99
+I v;Murcia:La Unión;2001;100;autoconstrucción;gananciales
+I l;Murcia:La Unión;2002;50;compra;gananciales
+C Dos depósitos a plazo fijo y cuatro cuentas corrientes=31000
+A 50 % de Bernabé Abogados, S.L.=1500
+A 25 % de José Carlos Pérez Sánchez, S.L.=750
+A 12,5 % de Gestoría Administrativa La Unión, S.L.=375
+A 12,5 % de Longitud de Onda, S.L.=375
+V 2014;Audi A8 L de 2005
+P Préstamo hipotecario de Bankia sobre la vivienda;2001;120000;39000
+P Préstamo hipotecario de Cajamar sobre el local comercial;2002;140000;31000
+#2023-08-04|0|15_6_401|Casado|Gananciales|15252.89
+R d Rendimientos inmobiliarios atribuidos=1140
+I v;Murcia:La Unión;2001;100;autoconstrucción;gananciales
+I l;Murcia:La Unión;2002;50;compra;gananciales
+I v;Murcia:Murcia;2020;100;compra;gananciales;Apartamento de 49 m²
+C Depósito a plazo fijo y cuentas corrientes en CaixaBank=29000
+A 50 % de Bernabé Abogados, S.L.=1500
+A 25 % de José Carlos Pérez Sánchez, S.L.=750
+A 12,5 % de Gestoría Administrativa La Unión, S.L.=375
+A 12,5 % de Longitud de Onda, S.L.=375
+V 2014;Audi A8 L de 2005
+V 2022;Renault Espace de 2018
+P Préstamo hipotecario de Bankia sobre la vivienda;2001;120000;9262.35
+P Préstamo hipotecario de CaixaBank, apartamento en Murcia;2020;52500;46948.62
+@senado/gerardo-camps-devesa
+#2023-08-03|0|-|Casado|Gananciales|18252.96
+R s Asesoría y gestión jurídica, financiera y empresarial=17819.67
+R i Intereses de cuentas corrientes=31.43
+R o Rendimientos de capital inmobiliario=57030.46
+I g+v;Valencia:;1999;;compra;gananciales
+I v*8;Alicante:Benidorm;1989;50;donación;nuda propiedad
+I l*9;Alicante:Benidorm;1989;16.66;donación;nuda propiedad
+I l*9;Alicante:Benidorm;2020;33.33;donación
+C 3 cuentas corrientes en diferentes entidades bancarias=5438.11
+O Plan de pensiones=93345.31
+O ~Seguro de vida=3004.81
+V 2005;Volvo XC90
+V 2005;Mercedes A 200 CDI
+V 2017;Moto Suzuki UH 125
+V 2019;Smart Fortwo Coupé MHD
+P Préstamo hipotecario en la entidad CaixaBank;1999;122934;37619
+N El documento nombra a una persona que no tiene cargo público, así que el enlace lleva a la página del Senado.
+@senado/javier-ignacio-maroto-aranzabal
+#2019-11-22|0|14_6_206|Casado|Separación de bienes|31502.14
+R o Conferencias, mesas redondas, etc.=250
+R o Partido Popular=48000
+I v;Álava:Vitoria;2004;50;compra
+I v;Madrid:;2017;50;compra
+C Cuentas en Bankia y Kutxabank (parte propia)=62407
+O Entidad de Previsión Social Voluntaria de Kutxabank=6000
+P Préstamo hipotecario de la vivienda de Vitoria (le corresponde el 66 %);2004;250000;114679.6
+P Préstamo hipotecario de la vivienda de Madrid (le corresponde el 50 %);2017;566000;293111.57
+#2023-07-24|0|-|Casado|Separación de bienes|45275.75
+R s Grupo parlamentario popular=23076.84
+R i Intereses=121.65
+I v;Segovia:Sotosalbos;2020;50;compra
+I v;Madrid:;2017;50;compra
+C Dos cuentas corrientes y un fondo de inversión (50 %)=51669
+O Entidad de Previsión Social Voluntaria de Kutxabank=19673
+V 2021;Mitsubishi Montero
+P Préstamo hipotecario de la vivienda de Madrid (le corresponde el 50 %);2017;566000;263002.12
+N El documento muestra una matrícula, así que el enlace lleva a la página del Senado.
+#2023-08-21|1|15_3_22|Casado|Separación de bienes|47633.59
+R s Grupo parlamentario popular=24810.22
+R i Intereses=82.34
+I v;Segovia:Sotosalbos;2020;50;compra
+I v;Madrid:;2017;50;compra
+C Dos cuentas corrientes y un fondo de inversión (50 %)=61230
+O Entidad de Previsión Social Voluntaria de Kutxabank=19673
+V 2021;Mitsubishi Montero
+P Préstamo hipotecario de la vivienda de Madrid (le corresponde el 50 %);2017;566000;168287
+@senado/jose-angel-alonso-perez
+#2019-05-07|0|13_4_49|Soltero||297.26
+R s Ayuntamiento de Villalón de Campos=13238.82
+R d Dividendos Banco Santander, Teléfonica y Endesa=765.01
+R i CaixaBank y Santander=13.92
+R o Transmisiones de derechos de suscripción=33.57
+C Cuentas corrientes=1615.04
+A 122 acciones de Quabit Inmobiliaria=155.92
+A 530 acciones de Endesa=11999.2
+A 1.335 acciones de Iberdrola=10856.22
+A 904 acciones de Telefónica=6611.86
+A 126 acciones de Banco Santander=546.97
+A 2.000 acciones de Banco Santander=8740
+N Los ingresos son los de 2017.
+#2023-08-09|0|15_5_201|Soltero||16247.37
+R d Dividendos de acciones de sociedades cotizadas=1860
+R i Intereses de cuentas=249.61
+C Cuentas corrientes=9000
+A Deuda pública=33000
+A Acciones de sociedades cotizadas=70000
+O Fondos de inversión=59840
+V 2022;Volkswagen
+#2026-10-06|1|15_472_3918|Soltero||16374.2
+I v;Madrid:;2024;;compra
+I v;Valladolid:;2026;;compra
+C Cuentas corrientes=11000
+V 2022;Volkswagen
+P Préstamo hipotecario vivienda;2024;320000;291944
+P Préstamo familiar;2026;40000;40000
+P Préstamo hipotecario vivienda;2026;130000;129154
+@senado/jose-maria-barrios-tejero
+#2019-11-19|0|14_6_86|Casado|Gananciales|14290.82
+I g+v;Zamora:;1987;;donación
+I g+l;Zamora:;1993;;compra
+I v;Zamora:;1997;;compra
+I v;Alicante:;2003;;compra
+I g;Alicante:;2009;;compra
+C Cuentas en Banco Santander y Caja Rural de Zamora=29367.71
+V 2002;Seat 600 de 1972
+V 2008;BMW 318 iS de 1990
+V 2006;BMW X3 de 2007
+V 2018;Velero Beneteau First 25.7 de 2007
+V 2002;Dodge 3700 GT de 1978
+V 2002;Volkswagen Escarabajo 1302 de 1972
+V 2008;BMW 735 i de 2001
+V 2008;Audi A2 de 2001
+V 2006;Moto BMW K 1200 LT de 1999
+V 2006;Moto BMW C1 de 2000
+P Hipoteca Caja Rural de Zamora;2003;60000;25854.03
+P Préstamo Caja Rural de Zamora;2018;18000;14469.1
+#2023-08-02|0|15_4_142|Casado|Gananciales|21821.99
+R o Alquileres=5400
+I g+v;Zamora:;1987;;donación
+I g+l;Zamora:;1993;;compra
+I v;Zamora:;1997;;compra
+I v;Alicante:;2003;;compra
+I g;Alicante:;2009;;compra
+C Cuentas en Banco Santander y Caja Rural de Zamora=92414.79
+V 2002;Seat 600 de 1972
+V 2008;BMW 318 iS de 1990
+V 2006;BMW X3 de 2007
+V 2018;Velero Beneteau First 25.7 de 2007
+V 2002;Dodge 3700 GT de 1978
+V 2002;Volkswagen Escarabajo 1302 de 1972
+V 2008;BMW 735 i de 2001
+V 2008;Audi A2 de 2001
+V 2006;Moto BMW K 1200 LT de 1999
+V 2006;Moto BMW C1 de 2000
+V 2023;Audi A8 de 2013
+P Hipoteca Caja Rural de Zamora;2003;60000;15646.83
+#2026-11-05|2|15_481_4037|Casado|Gananciales|18370.76
+R o Alquileres=1575
+I g+v;Zamora:;1987;;donación
+I g+l;Zamora:;1993;;compra
+I v;Zamora:;1997;;compra
+I v;Alicante:;2003;;compra
+I g;Alicante:;2009;;compra
+I g+v;Zamora:;2024;;herencia
+I r;Zamora:;2024;;herencia;;Finca rústica de secano de 2 hectáreas;r
+I r;Zamora:;2024;;herencia;;Finca rústica de secano de 1 hectárea;r
+C Cuentas en Banco Santander y Caja Rural de Zamora=80484.73
+V 2002;Seat 600 de 1972
+V 2008;BMW 318 iS de 1990
+V 2006;BMW X3 de 2007
+V 2002;Dodge 3700 GT de 1978
+V 2002;Volkswagen Escarabajo 1302 de 1972
+V 2008;BMW 735 i de 2001
+V 2008;Audi A2 de 2001
+V 2006;Moto BMW K 1200 LT de 1999
+V 2006;Moto BMW C1 de 2000
+V 2023;Audi A8 de 2013
+V ;Velero Hanse 315 de 2006
+P Hipoteca Caja Rural de Zamora;2003;60000;6393.55
+@senado/juan-jose-matari-saez
+#2023-08-09|0|15_5_213|Casado|Gananciales|14234.48
+R o Previsión social=21049.58
+I g+v;Madrid:;1991;50;compra
+I g+v;Almería:;2002;50;compra
+C Cuenta corriente BBVA=57000
+V 2016;Volkswagen Passat
+V 2018;Volkswagen Golf
+@senado/juan-lobato-gandarias
+#2023-07-24|0|15_3_24|Casado|Gananciales|6929.45
+R s Retribución diputado Asamblea Madrid=53260.46
+R i Intereses ING=50
+I v;Madrid:;;;compra;gananciales
+C Cuentas corrientes=300
+O Fondo de pensiones ING=3576
+O Microcrédito al PSOE=1000
+V 2023;MG4
+V 2021;Toyota RAV4
+P Hipoteca ING;2017;163000;114293.22
+#2026-09-10|1|15_466_3851|Casado|Gananciales|25980
+R s Retribución diputado Asamblea Madrid=15423.55
+R i Intereses ING=50
+R o Colaboraciones=12500
+R o Trienios AEAT=2500
+I v;Madrid:;;;compra;gananciales
+C Cuentas corrientes=14000
+O Fondo de pensiones ING=11134
+V 2023;MG4
+V 2026;Ebro S800
+P Hipoteca ING;2017;163000;88164.75
+@senado/mar-cotelo-balmaseda
+#2026-10-20|2|15_477_4009|Casada|Separación de bienes|12974.6
+R s Dietas y asignaciones para viajes, Parlamento de La Rioja=9391.82
+I v;La Rioja:;2001;;compra
+I l;La Rioja:;2000;;compra
+C Libretas de ahorro y planes de ahorro=196210.42
+O Plan de pensiones en Cajamar=78720.22
+O Plan de jubilación mutualidad de abogados=6461.62
+V 2025;Jaecoo 7 híbrido enchufable
+N Avala además una deuda de 13.918,65 euros en Caja Rural de Aragón.
+@senado/maria-del-carmen-silva-rego
+#2023-08-07|0|15_7_494|Casada|Gananciales|28821.81
+R s Salario concejala ayuntamiento de Vigo=65054.3
+I v;Pontevedra:Vigo;1990;50;compra
+I v;Barcelona:Barcelona;2006;50;compra;usufructo
+C Cuenta corriente=8873
+#2026-10-09|2|15_474_3923|Casada|Gananciales|28821.81
+I v;Pontevedra:Vigo;1990;50;compra
+C Cuenta corriente=8873
+@senado/maria-jesus-bonilla-dominguez
+#2023-08-08|0|15_6_521|Divorciada||16040.36
+R s Asesora parlamentaria del Grupo Popular en el Congreso=60762.22
+R d Dividendos y demás rendimientos por la participación en fondos propios de entidades=1291.24
+R i Intereses de cuentas, depósitos y de activos financieros en general=3.75
+R o Arrendamiento neto local de negocio=3200
+I v;Madrid:;1995;25;compra
+I v;Madrid:;2003;25
+I v;Madrid:;2009;;compra
+I l;Cuenca:Tarancón;1994;50;compra
+C Cuentas corrientes=14437
+A Acciones con cotización=25671.53
+O Plan de pensiones Mutualidad de la Abogacía=18546.66
+O Plan de pensiones Congreso=
+V 2020;Audi A4
+P Préstamo Crédito adquisición de vivienda;2009;360000;208863.31
+#2026-10-26|2|15_478_4026|Divorciada||15649.77
+R d Dividendos y demás rendimientos por la participación en fondos propios de entidades=1291.24
+R i Intereses de cuentas, depósitos y de activos financieros en general=3.75
+I v;Madrid:;1995;25;compra
+I v;Madrid:;2003;25
+I v;Madrid:;2009;;compra
+I l;Cuenca:Tarancón;1994;50;compra
+C Cuentas corrientes=17629.73
+A Acciones con cotización=63248.52
+A 600 participaciones del Instituto de Liderazgo Político, S.L.=600
+O Plan de pensiones Mutualidad de la Abogacía=17277.63
+O Plan de pensiones Congreso=2397.89
+V 2020;Audi A4
+P Préstamo Crédito adquisición de vivienda;2009;360000;175697.46
+@senado/maria-mar-blanco-garrido
+#2023-07-24|0|15_3_25|Casada|Gananciales|12459.16
+R s Diputada Asamblea de Madrid=51462.88
+R o Alquiler de vivienda Madrid=3360
+I v;Madrid:;2005;;compra;gananciales
+I g*2;Madrid:;2005;;compra;gananciales
+I v;Madrid:;2022;33.33;herencia
+I v;Álava:Vitoria - Gasteiz;2022;33.33;herencia
+I v;Alicante:;2022;33.33;herencia
+I g;Alicante:;2022;33.33;herencia
+I v;Ourense:;2022;33.33;herencia;;;r
+I r;Ourense:;2022;33.33;herencia;;;r
+C Cuentas bancarias, algunas compartidas=20000
+O Fondo de inversión=65000
+V 2021;Mini Cooper
+P Préstamo hipotecario vivienda;2003;75800;30462.19
+P Préstamo hipotecario de vivienda;2005;190000;85691.17
+@senado/maria-pilar-alia-aguado
+#2019-11-22|0|14_6_203|Casada||31260.94
+R s Universidad de Castilla-La Mancha (Profesora Asociada)=4565.82
+R s Actividad Profesional Economista=88022.32
+R d Dividendos de acciones cotizadas, de Setep Toledo, S.L. y de Abaco Consultores y Asesores Tributarios, S.L.=34649.64
+R i Intereses en cuentas corrientes e imposiciones=52.36
+R o Ventas acciones cotizadas=71.13
+I g+t+v;Toledo:;1996;50;compra
+I g;Toledo:;2001;;compra;gananciales
+I v;Toledo:;2015;;donación;nuda propiedad
+I g;Toledo:;2019;;compra;gananciales
+C Cuentas corrientes y depósitos=72590.45
+A Fondos Inversión (19/11/2019)=43634.34
+A Acciones y ETF cotizados (19/11/2019)=3958.23
+A Acciones de Setep Toledo, S.L.=117360.88
+A Acciones de Abaco Consultores y Asesores Tributarios, S.L.=1588.63
+O Plan de Pensiones=22998.72
+V 2009;Nissan Qashqai
+V 2013;BMW x1
+V 2018;Mini Countryman, de Abaco Consultores y Asesores Tributarios, S.L.
+P Avales Liberbank;2017;70200;60000
+#2023-07-03|2|14_514_4344|Casada||44091.8
+R s Universidad de Castilla-La Mancha (Profesora Asociada)=4920.2
+R s Actividad Profesional Economista=56659.56
+R d Dividendos de acciones cotizadas y de Setep Toledo, S.L.=5925.77
+I g;Toledo:;2001;;compra;gananciales
+I v;Toledo:;2015;;donación;nuda propiedad
+I g;Toledo:;2019;;compra;gananciales
+I l;Toledo:;2022;;compra;gananciales
+I g+t+v;Toledo:;2021;;compra;gananciales
+C Cuentas corrientes en diversas entidades (31/12/2022)=59949.74
+A Fondos Inversión (27/06/2023)=29417.8
+A Acciones de Setep Toledo, S.L.=117360.88
+A Acciones de Abaco Consultores y Asesores Tributarios, S.L.=1588.63
+O Plan de Pensiones=23598.72
+V 2009;Nissan Qashqai
+V 2018;Mini Countryman, de Abaco Consultores y Asesores Tributarios, S.L.
+V 2023;Jeep Cherokee, de Setep Toledo, S.L.
+P Avales Liberbank;2017;70200;24000
+P Préstamo Hipotecario Unicaja;2022;100000;91864.21
+@senado/maria-yolanda-ibarrola-de-la-fuente
+#2023-07-24|0|15_3_23|Casada|Separación de bienes|30243
+R s Viceconsejera de Justicia y Víctimas=97277
+I v;Madrid:;1994;50;compra
+I g;Madrid:;1994;50;compra
+I g;Madrid:;2008;50;compra
+I t;Madrid:;2001;50;compra
+I v;Baleares:;2001;17;compra
+C Cuentas corrientes en BBVA y CaixaBank=20620
+A 1.503 participaciones de Lactato, S.L.=74210
+A 910 acciones de Centro Muladhara, S.A.=116023
+V 2004;Embarcación
+V 2019;Vehículo
+@senado/miguel-angel-castellon-rubio
+#2023-08-04|0|15_6_431|Casado|Separación de bienes|14277.4
+R o Alquiler anual de una vivienda y un garaje=4500
+I v;Almería:;2008;50;compra
+I g;Almería:;2008;50;compra
+I v;Almería:;2019;50;compra
+C Cuenta Corriente=19983
+A Acciones Banco Santander=14.6
+V 2007;Volkswagen Golf
+V 2014;Audi A4
+V 2018;Moto Yamaha 125
+P Hipoteca. Banco Santander;2008;145000;80300
+P Hipoteca. Unicaja Banco;2019;152000;135000
+#2026-10-14|2|15_475_3955|Casado|Separación de bienes|16476.34
+R o Venta de un piso y una plaza de garaje (27 de junio de 2025)=139000
+R o Alquiler de una vivienda y un garaje, hasta su venta el 27 de junio de 2025=3150
+I v;Almería:;2019;50;compra
+C Cuenta Corriente=37000
+A Acciones Banco Santander=24
+A Cuenta de Valores=45000
+V 2007;Volkswagen Golf
+V 2014;Audi A4
+V 2018;Moto Yamaha 125
+P Hipoteca. Unicaja Banco;2019;152000;121000
+@senado/miguel-angel-jerez-juan
+#2023-08-09|0|15_5_197|Casado|Separación de bienes|25244.19
+R i Intereses en cuentas corrientes=0.01
+R o Rendimientos de capital inmobiliario=26778.85
+I l;Baleares:Santa Eulària des Riu;1993;100;herencia;;Local destinado a restaurante
+I v;Baleares:Santa Eulària des Riu;2009;50;compra
+I g+t;Baleares:Santa Eulària des Riu;2009;50;compra
+I v;Baleares:Santa Eulària des Riu;2021;100;herencia
+I v;Baleares:Santa Eulària des Riu;2021;100;herencia;;Piso en construcción
+I v;Extranjero:París;2022;100;herencia
+I v;Baleares:Santa Eulària des Riu;1993;100;herencia;;Vivienda en una parcela rústica;r
+I r;Baleares:Santa Eulària des Riu;2021;87.5;herencia;;Tierra de regadío;s
+I r;Baleares:Santa Eulària des Riu;2021;87.5;herencia;;Tierra de cultivo;s
+I v+r;Baleares:Santa Eulària des Riu;2021;87.5;herencia;;Parcela rústica con una vivienda por reconstruir;s
+C Depósitos en cuenta corriente o ahorro=20218.14
+A Participaciones en Miguel Ángel Jerez, S.L.=27330.92
+A Participaciones en Braibant, S.L.=17953.48
+O Plan de pensiones Duero Equilibrio=5191.47
+O Plan de previsión social de la Mutualidad de la Abogacía=38540.28
+O Plan Axa Ahorro Ticket=4555.55
+V 2009;Audi A4 Avant 2.0
+V 2004;Barco Quicksilver Walkaround 5.50
+P Préstamo personal;2022;230000;218000
+P Préstamo hipotecario de Unicaja Banco, vivienda habitual (50 %);2013;99500;55385.99
+@senado/miriam-bravo-sanchez
+#2023-07-24|0|15_3_26|Casada|Gananciales|11481.28
+R s Retribuciones Asamblea de Madrid=47190.59
+I v;Madrid:Fuenlabrada;1997;;compra;gananciales
+I r;Ciudad Real:Los Cortijos;;;compra;gananciales;;r
+C Cuentas bancarias, algunas compartidas al 50 %, plan de ahorro y plan de pensiones (parte propia)=26919.7
+V 2014;Vehículo
+V 2023;Vehículo
+#2026-10-17|2|15_477_3983|Casada|Gananciales|23976.74
+R s Retribuciones Senado de España=88658.08
+R i Cuenta remunerada=122.15
+I v;Madrid:Fuenlabrada;1997;;compra;gananciales
+I r;Ciudad Real:Los Cortijos;;;compra;gananciales;;r
+C Cuentas bancarias, algunas compartidas al 50 %, plan de ahorro y plan de pensiones (parte propia)=37517
+V 2014;Vehículo
+V 2023;Vehículo
+@senado/pilar-milagros-rojo-noguera
+#2019-11-27|0|14_6_267|Casada|Separación de bienes|19548.27
+R s Trienios=5228.37
+R o Arrendamiento de vivienda=3777.39
+I v;Pontevedra:;1998;;compra
+I v;Madrid:;2006;50;compra
+C Cuentas corrientes y plan de pensiones (a 31 de diciembre de 2018)=53708.2
+P Préstamo Hipotecario B Santander;2006;205000;152255.04
+P Préstamo Hipotecario ABANCA;2016;100000;88143.75
+P Préstamo Hipotecario B. Sabadell;2018;109466.7;102504.36
+#2023-08-08|0|15_6_530|Casada|Separación de bienes|19307.63
+R s Trienios=6769.57
+R o Arrendamiento de vivienda=4096.18
+R o Ganancia patrimonial venta inmueble=1961.15
+I v;Pontevedra:;1998;;compra
+C Cuentas corrientes (31-07-2023)=45944.13
+A 1.043 acciones de Banco Santander=3846.58
+A 5.000 acciones de Banco Sabadell=5650
+O Plan Pensiones (31-12-2022)=24810.98
+P Préstamo Hipotecario ABANCA;2016;100000;67484.8
+P Préstamo Hipotecario B. Sabadell;2018;109466.7;53361.42
+P Préstamo hipotecario B. Sabadell;2022;80925.6;80925.6
+@senado/rosa-maria-romero-sanchez
+#2023-08-11|0|15_5_152|Casada|Gananciales|16000.3
+I v;Ciudad Real:;2005;50;compra;gananciales
+C Cuentas corrientes=60000
+O Plan de pensiones=18000
+V 2022;Mini COUNTRYMAN
+P Préstamo familiar;2005;400000;84664.07
+P Préstamo hipotecario de una vivienda, Banco Sabadell (50 %);2007;170000;42879.28
+@senado/susana-camarero-benitez
+#2016-01-11|0|11_7_259|Casada||37445.28
+I v;Valencia:Puzol;2010;;compra;gananciales
+I v;Valencia:Chiva;2009;;compra;gananciales
+C Cuentas corrientes=47623.1
+V 2011;Mercedes clase a-160 CV
+P Préstamo hipotecario BBVA;2010;400000;278402.88
+#2016-07-13|0|12_4_173|Casada||38113.79
+R s Secretaria de Estado de Servicios Sociales e Igualdad=108630
+I v;Valencia:Puzol;2010;;compra;gananciales
+I v;Valencia:Chiva;2009;;compra;gananciales
+C Cuentas corrientes=66292.59
+V 2011;Mercedes clase a-160 CV
+P Préstamo hipotecario BBVA;2010;400000;273929.24
+@senado/vicente-tirado-ochoa
+#2023-08-01|0|15_4_73|Casado|Separación de bienes|17227.86
+I v;Toledo:;2001;;compra
+C Cuenta corriente=33044.48
+O Plan de pensiones mutualidad de abogados=71000
+O Plan de pensiones Unicaja=4500
+O Plan de pensiones BBVA=3500
