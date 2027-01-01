@@ -112208,6 +112208,96 @@
 "veh": 3,
 "irpf": 7380.0
 }
+},
+{
+"f": "2016-01-27",
+"t": 1,
+"u": "https://www.senado.es/legis11/publicaciones/pdf/senado/bocg/BOCG_D_11_10_327.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "salario",
+"d": "Ayuntamiento de Lalín, Diputación de Pontevedra, FEGAMP y Patronato Cultural de Lalín",
+"v": 78420.02
+},
+{
+"k": "intereses",
+"d": "Intereses varias cuentas",
+"v": 784.06
+}
+],
+"civ": "Casado",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Pontevedra",
+"y": 1996,
+"h": "autoconstrucción"
+},
+{
+"t": {
+"vivienda": 1,
+"terreno": 1
+},
+"p": "Pontevedra",
+"y": 1993,
+"h": "compra",
+"q": "Finca donde está la vivienda: un tercio es suelo de núcleo rural y el resto, rústico",
+"s": "r"
+}
+],
+"val": [
+{
+"d": "Acciones de Bankia, S.A.",
+"v": 16.67
+}
+],
+"otros": [
+{
+"d": "Plan de pensiones (aportaciones hechas)",
+"v": 94016.2
+},
+{
+"d": "Seguro PPA (aportaciones hechas)",
+"v": 23706.51
+},
+{
+"d": "Seguro de vida combinado (primas pagadas)",
+"v": 39152.55
+}
+],
+"veh": [
+{
+"d": "Audi A6 (de segunda mano, matriculado en 2000)",
+"y": 2004
+},
+{
+"d": "Moto Harley-Davidson Hugger 883",
+"y": 1992
+}
+],
+"pre": [],
+"dep": {
+"d": "Depósitos a plazo, cuentas corrientes y fondos de inversión en varias entidades",
+"v": 98653.35
+},
+"irpf": 22644.61
+},
+"m": {
+"dep": 98653.35,
+"inv": 156891.93,
+"deu": null,
+"inm": 3,
+"viv": 2,
+"veh": 2,
+"irpf": 22644.61
+}
 }
 ],
 "senado/jose-fernandez-blanco": [
@@ -112875,6 +112965,75 @@
 "dep": 148599.64,
 "inv": 54203.1,
 "deu": 12200.0,
+"inm": 2,
+"viv": 1,
+"veh": 3,
+"irpf": 11688.29
+}
+},
+{
+"f": "2016-01-27",
+"t": 1,
+"u": "https://www.senado.es/legis11/publicaciones/pdf/senado/bocg/BOCG_D_11_10_313.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "salario",
+"d": "Trienios Funcionario Junta de Castilla y León",
+"v": 1960.0
+}
+],
+"civ": "Casado",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Zamora",
+"l": "Puebla de Sanabria",
+"y": 1995
+},
+{
+"t": {
+"terreno": 1
+},
+"p": "Zamora",
+"l": "Puebla de Sanabria",
+"h": "herencia",
+"s": "r"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Toyota Land Cruiser",
+"y": 2008
+},
+{
+"d": "Peugeot 407",
+"y": 2004
+},
+{
+"d": "Toyota Auris",
+"y": 2015
+}
+],
+"pre": [],
+"dep": {
+"d": "Cuenta corriente Caja España, Caja Duero",
+"v": 60000.0
+},
+"irpf": 11688.29
+},
+"m": {
+"dep": 60000.0,
+"inv": null,
+"deu": null,
 "inm": 2,
 "viv": 1,
 "veh": 3,
@@ -121768,6 +121927,69 @@
 "veh": 3,
 "irpf": 15682.89
 }
+},
+{
+"f": "2016-01-27",
+"t": 1,
+"u": "https://www.senado.es/legis11/publicaciones/pdf/senado/bocg/BOCG_D_11_10_326.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "salario",
+"d": "Fundación Nuestra Señora de los Dolores",
+"v": 9152.56
+},
+{
+"k": "salario",
+"d": "Ayuntamiento de Cisneros, dietas y desplazamientos",
+"v": 2596.32
+}
+],
+"civ": "Casada",
+"reg": "Gananciales",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Palencia",
+"l": "Cisneros",
+"y": 1997,
+"h": "compra",
+"d": "gananciales"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Citroën C5",
+"y": 2006
+},
+{
+"d": "Dacia Dokker",
+"y": 2013
+}
+],
+"pre": [],
+"dep": {
+"d": "Cuenta corriente",
+"v": 4500.0
+},
+"irpf": 51.92
+},
+"m": {
+"dep": 4500.0,
+"inv": null,
+"deu": null,
+"inm": 1,
+"viv": 1,
+"veh": 2,
+"irpf": 51.92
+}
 }
 ],
 "senado/rosa-maria-sanchez-gandara": [
@@ -126522,6 +126744,104 @@
 "veh": 2,
 "irpf": 30243.0
 }
+},
+{
+"f": "2026-10-19",
+"t": 2,
+"u": "https://www.senado.es/legis15/publicaciones/pdf/senado/bocg/BOCG_D_15_477_3982.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "salario",
+"d": "Senadora por Madrid, diputada autonómica",
+"v": 95246.92
+},
+{
+"k": "intereses",
+"d": "Ganancias patrimoniales",
+"v": 758.72
+}
+],
+"civ": "Casada",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Madrid",
+"y": 1994,
+"pc": 50.0,
+"h": "compra"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Madrid",
+"y": 1994,
+"pc": 50.0,
+"h": "compra"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Madrid",
+"y": 2008,
+"pc": 50.0,
+"h": "compra"
+},
+{
+"t": {
+"trastero": 1
+},
+"p": "Madrid",
+"y": 2001,
+"pc": 50.0,
+"h": "compra"
+}
+],
+"val": [
+{
+"d": "1.503 participaciones de Lactato, S.L.",
+"v": 74210.0
+},
+{
+"d": "910 acciones de Centro Muladhara, S.A.",
+"v": 116023.0
+}
+],
+"otros": [],
+"veh": [
+{
+"d": "Embarcación",
+"y": 2004
+},
+{
+"d": "Vehículo",
+"y": 2019
+}
+],
+"pre": [],
+"dep": {
+"d": "Cuentas corrientes en BBVA y CaixaBank",
+"v": 35261.97
+},
+"irpf": 30463.59
+},
+"m": {
+"dep": 35261.97,
+"inv": 190233.0,
+"deu": null,
+"inm": 4,
+"viv": 1,
+"veh": 2,
+"irpf": 30463.59
+}
 }
 ],
 "madrid/miriam-bravo-sanchez": [
@@ -127471,6 +127791,86 @@
 "veh": 4,
 "irpf": 12641.03
 }
+},
+{
+"f": "2016-01-21",
+"t": 1,
+"u": "https://www.senado.es/legis11/publicaciones/pdf/senado/bocg/BOCG_D_11_8_292.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "salario",
+"d": "Presidente de la Generalitat Valenciana",
+"v": 72640.62
+}
+],
+"civ": "Divorciado",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Teruel",
+"l": "Puertomingalvo",
+"y": 2000,
+"h": "compra"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Castellón",
+"y": 2008,
+"pc": 50.0,
+"h": "compra"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Castellón",
+"d": "usufructo",
+"q": "Plaza de garaje en concesión"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Mini Countryman",
+"y": 2015
+},
+{
+"d": "Moto SYM GTS 125",
+"y": 2015
+}
+],
+"pre": [
+{
+"d": "Préstamo hipotecario al 50 %",
+"y": 2008,
+"c": 367377.0,
+"p": 232254.0
+}
+],
+"dep": {
+"d": "Cuenta corriente y fondos",
+"v": 40000.0
+},
+"irpf": 19322.1
+},
+"m": {
+"dep": 40000.0,
+"inv": null,
+"deu": 232254.0,
+"inm": 3,
+"viv": 2,
+"veh": 2,
+"irpf": 19322.1
+}
 }
 ],
 "senado/alfonso-carlos-serrano-sanchez-capuchino": [
@@ -127757,6 +128157,111 @@
 "viv": 1,
 "veh": 1,
 "irpf": 10350.66
+}
+},
+{
+"f": "2023-08-02",
+"t": 0,
+"u": "https://www.senado.es/legis15/publicaciones/pdf/senado/bocg/BOCG_D_15_4_86.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [],
+"civ": "Divorciado",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Sevilla",
+"y": 1995,
+"h": "compra"
+}
+],
+"val": [
+{
+"d": "Microcrédito al PSOE",
+"v": 1000.0
+}
+],
+"otros": [
+{
+"d": "Plan de pensiones (productos de previsión)",
+"v": 110768.29
+}
+],
+"veh": [
+{
+"d": "Audi A4",
+"y": 2005
+}
+],
+"pre": [],
+"dep": {
+"d": "Cuenta corriente y depósitos",
+"v": 28031.0
+},
+"irpf": 7622.51
+},
+"m": {
+"dep": 28031.0,
+"inv": 111768.29,
+"deu": null,
+"inm": 1,
+"viv": 1,
+"veh": 1,
+"irpf": 7622.51
+}
+},
+{
+"f": "2026-11-06",
+"t": 2,
+"u": "https://www.senado.es/legis15/publicaciones/pdf/senado/bocg/BOCG_D_15_481_4034.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [],
+"civ": "Divorciado",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Sevilla",
+"y": 1995,
+"h": "compra"
+}
+],
+"val": [
+{
+"d": "Microcrédito al PSOE",
+"v": 1000.0
+}
+],
+"otros": [
+{
+"d": "Plan de pensiones (productos de previsión)",
+"v": 152453.0
+}
+],
+"veh": [],
+"pre": [],
+"dep": {
+"d": "Cuenta corriente y depósitos",
+"v": 31552.0
+},
+"irpf": 7675.02
+},
+"m": {
+"dep": 31552.0,
+"inv": 153453.0,
+"deu": null,
+"inm": 1,
+"viv": 1,
+"veh": 0,
+"irpf": 7675.02
 }
 }
 ],
@@ -130966,6 +131471,104 @@
 "veh": 2,
 "irpf": 30243.0
 }
+},
+{
+"f": "2026-10-19",
+"t": 2,
+"u": "https://www.senado.es/legis15/publicaciones/pdf/senado/bocg/BOCG_D_15_477_3982.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "salario",
+"d": "Senadora por Madrid, diputada autonómica",
+"v": 95246.92
+},
+{
+"k": "intereses",
+"d": "Ganancias patrimoniales",
+"v": 758.72
+}
+],
+"civ": "Casada",
+"reg": "Separación de bienes",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Madrid",
+"y": 1994,
+"pc": 50.0,
+"h": "compra"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Madrid",
+"y": 1994,
+"pc": 50.0,
+"h": "compra"
+},
+{
+"t": {
+"garaje": 1
+},
+"p": "Madrid",
+"y": 2008,
+"pc": 50.0,
+"h": "compra"
+},
+{
+"t": {
+"trastero": 1
+},
+"p": "Madrid",
+"y": 2001,
+"pc": 50.0,
+"h": "compra"
+}
+],
+"val": [
+{
+"d": "1.503 participaciones de Lactato, S.L.",
+"v": 74210.0
+},
+{
+"d": "910 acciones de Centro Muladhara, S.A.",
+"v": 116023.0
+}
+],
+"otros": [],
+"veh": [
+{
+"d": "Embarcación",
+"y": 2004
+},
+{
+"d": "Vehículo",
+"y": 2019
+}
+],
+"pre": [],
+"dep": {
+"d": "Cuentas corrientes en BBVA y CaixaBank",
+"v": 35261.97
+},
+"irpf": 30463.59
+},
+"m": {
+"dep": 35261.97,
+"inv": 190233.0,
+"deu": null,
+"inm": 4,
+"viv": 1,
+"veh": 2,
+"irpf": 30463.59
+}
 }
 ],
 "senado/miguel-angel-jerez-juan": [
@@ -131550,6 +132153,232 @@
 "viv": 1,
 "veh": 1,
 "irpf": 16000.3
+}
+}
+],
+"senado/angel-pelayo-gordillo-moreno": [
+{
+"f": "2023-07-28",
+"t": 0,
+"u": "https://www.senado.es/legis15/publicaciones/pdf/senado/bocg/BOCG_D_15_4_69.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "salario",
+"d": "Nómina de empresa",
+"v": 13998.72
+},
+{
+"k": "salario",
+"d": "Ayuntamiento de Mérida",
+"v": 6007.61
+},
+{
+"k": "dividendos",
+"d": "Rendimientos de inmuebles alquilados por comunidades de bienes",
+"v": 5285.65
+},
+{
+"k": "otras",
+"d": "Rentas de inmuebles alquilados",
+"v": 6704.36
+},
+{
+"k": "otras",
+"d": "Rendimientos agrícolas",
+"v": 904.65
+}
+],
+"civ": "Soltero",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Badajoz",
+"y": 1995,
+"h": "donación"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Badajoz",
+"y": 1995,
+"h": "donación"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Badajoz",
+"y": 1991,
+"h": "donación"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Badajoz",
+"y": 2015,
+"h": "donación"
+},
+{
+"t": {
+"local": 1
+},
+"p": "Badajoz",
+"y": 2015,
+"h": "donación"
+},
+{
+"t": {
+"local": 1
+},
+"p": "Badajoz",
+"y": 2015,
+"h": "donación"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Colección de coches clásicos",
+"y": 2015
+}
+],
+"pre": [],
+"dep": {
+"d": "Tres cuentas corrientes en diferentes entidades bancarias (saldo medio)",
+"v": 48866.03
+},
+"irpf": 6014.94
+},
+"m": {
+"dep": 48866.03,
+"inv": null,
+"deu": null,
+"inm": 6,
+"viv": 4,
+"veh": 1,
+"irpf": 6014.94
+}
+}
+],
+"extremadura/angel-pelayo-gordillo-moreno": [
+{
+"f": "2023-07-28",
+"t": 0,
+"u": "https://www.senado.es/legis15/publicaciones/pdf/senado/bocg/BOCG_D_15_4_69.PDF",
+"oi": "local",
+"o": "Senado",
+"oc": "Senado",
+"ren": [
+{
+"k": "salario",
+"d": "Nómina de empresa",
+"v": 13998.72
+},
+{
+"k": "salario",
+"d": "Ayuntamiento de Mérida",
+"v": 6007.61
+},
+{
+"k": "dividendos",
+"d": "Rendimientos de inmuebles alquilados por comunidades de bienes",
+"v": 5285.65
+},
+{
+"k": "otras",
+"d": "Rentas de inmuebles alquilados",
+"v": 6704.36
+},
+{
+"k": "otras",
+"d": "Rendimientos agrícolas",
+"v": 904.65
+}
+],
+"civ": "Soltero",
+"s": {
+"inm": [
+{
+"t": {
+"vivienda": 1
+},
+"p": "Badajoz",
+"y": 1995,
+"h": "donación"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Badajoz",
+"y": 1995,
+"h": "donación"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Badajoz",
+"y": 1991,
+"h": "donación"
+},
+{
+"t": {
+"vivienda": 1
+},
+"p": "Badajoz",
+"y": 2015,
+"h": "donación"
+},
+{
+"t": {
+"local": 1
+},
+"p": "Badajoz",
+"y": 2015,
+"h": "donación"
+},
+{
+"t": {
+"local": 1
+},
+"p": "Badajoz",
+"y": 2015,
+"h": "donación"
+}
+],
+"val": [],
+"otros": [],
+"veh": [
+{
+"d": "Colección de coches clásicos",
+"y": 2015
+}
+],
+"pre": [],
+"dep": {
+"d": "Tres cuentas corrientes en diferentes entidades bancarias (saldo medio)",
+"v": 48866.03
+},
+"irpf": 6014.94
+},
+"m": {
+"dep": 48866.03,
+"inv": null,
+"deu": null,
+"inm": 6,
+"viv": 4,
+"veh": 1,
+"irpf": 6014.94
 }
 }
 ],

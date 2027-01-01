@@ -1,0 +1,110 @@
+// Las que solo están escaneadas o que la web del Senado no servía el primer día
+=Senado|Senado|https://www.senado.es/legis{}/publicaciones/pdf/senado/bocg/BOCG_D_|https://www.senado.es
+@senado/jose-crespo-iglesias
+#2016-01-27|1|11_10_327|Casado|Separación de bienes|22644.61
+R s Ayuntamiento de Lalín, Diputación de Pontevedra, FEGAMP y Patronato Cultural de Lalín=78420.02
+R i Intereses varias cuentas=784.06
+I v;Pontevedra:;1996;;autoconstrucción
+I v+r;Pontevedra:;1993;;compra;;Finca donde está la vivienda: un tercio es suelo de núcleo rural y el resto, rústico;r
+C Depósitos a plazo, cuentas corrientes y fondos de inversión en varias entidades=98653.35
+A Acciones de Bankia, S.A.=16.67
+O Plan de pensiones (aportaciones hechas)=94016.20
+O Seguro PPA (aportaciones hechas)=23706.51
+O Seguro de vida combinado (primas pagadas)=39152.55
+V 2004;Audi A6 (de segunda mano, matriculado en 2000)
+V 1992;Moto Harley-Davidson Hugger 883
+@senado/jose-fernandez-blanco
+#2016-01-27|1|11_10_313|Casado|Gananciales|11688.29
+R s Trienios Funcionario Junta de Castilla y León=1960
+I v;Zamora:Puebla de Sanabria;1995
+I r;Zamora:Puebla de Sanabria;;;herencia;;;r
+C Cuenta corriente Caja España, Caja Duero=60000
+V 2008;Toyota Land Cruiser
+V 2004;Peugeot 407
+V 2015;Toyota Auris
+@senado/rosa-maria-aldea-gomez
+#2016-01-27|1|11_10_326|Casada|Gananciales|51.92
+R s Fundación Nuestra Señora de los Dolores=9152.56
+R s Ayuntamiento de Cisneros, dietas y desplazamientos=2596.32
+I v;Palencia:Cisneros;1997;;compra;gananciales
+C Cuenta corriente=4500
+V 2006;Citroën C5
+V 2013;Dacia Dokker
+@senado/alberto-fabra-part
+#2016-01-21|1|11_8_292|Divorciado||19322.10
+R s Presidente de la Generalitat Valenciana=72640.62
+I v;Teruel:Puertomingalvo;2000;;compra
+I v;Castellón:;2008;50;compra
+I g;Castellón:;;;;usufructo;Plaza de garaje en concesión
+C Cuenta corriente y fondos=40000
+V 2015;Mini Countryman
+V 2015;Moto SYM GTS 125
+P Préstamo hipotecario al 50 %;2008;367377;232254
+@senado/angel-pelayo-gordillo-moreno
+#2023-07-28|0|15_4_69|Soltero||6014.94
+R s Nómina de empresa=13998.72
+R s Ayuntamiento de Mérida=6007.61
+R d Rendimientos de inmuebles alquilados por comunidades de bienes=5285.65
+R o Rentas de inmuebles alquilados=6704.36
+R o Rendimientos agrícolas=904.65
+I v;Badajoz:;1995;;donación
+I v;Badajoz:;1995;;donación
+I v;Badajoz:;1991;;donación
+I v;Badajoz:;2015;;donación
+I l;Badajoz:;2015;;donación
+I l;Badajoz:;2015;;donación
+C Tres cuentas corrientes en diferentes entidades bancarias (saldo medio)=48866.03
+V 2015;Colección de coches clásicos
+@extremadura/angel-pelayo-gordillo-moreno
+#2023-07-28|0|15_4_69|Soltero||6014.94
+R s Nómina de empresa=13998.72
+R s Ayuntamiento de Mérida=6007.61
+R d Rendimientos de inmuebles alquilados por comunidades de bienes=5285.65
+R o Rentas de inmuebles alquilados=6704.36
+R o Rendimientos agrícolas=904.65
+I v;Badajoz:;1995;;donación
+I v;Badajoz:;1995;;donación
+I v;Badajoz:;1991;;donación
+I v;Badajoz:;2015;;donación
+I l;Badajoz:;2015;;donación
+I l;Badajoz:;2015;;donación
+C Tres cuentas corrientes en diferentes entidades bancarias (saldo medio)=48866.03
+V 2015;Colección de coches clásicos
+@senado/maria-yolanda-ibarrola-de-la-fuente
+#2026-10-19|2|15_477_3982|Casada|Separación de bienes|30463.59
+R s Senadora por Madrid, diputada autonómica=95246.92
+R i Ganancias patrimoniales=758.72
+I v;Madrid:;1994;50;compra
+I g;Madrid:;1994;50;compra
+I g;Madrid:;2008;50;compra
+I t;Madrid:;2001;50;compra
+C Cuentas corrientes en BBVA y CaixaBank=35261.97
+A 1.503 participaciones de Lactato, S.L.=74210
+A 910 acciones de Centro Muladhara, S.A.=116023
+V 2004;Embarcación
+V 2019;Vehículo
+@madrid/maria-yolanda-ibarrola-de-la-fuente
+#2026-10-19|2|15_477_3982|Casada|Separación de bienes|30463.59
+R s Senadora por Madrid, diputada autonómica=95246.92
+R i Ganancias patrimoniales=758.72
+I v;Madrid:;1994;50;compra
+I g;Madrid:;1994;50;compra
+I g;Madrid:;2008;50;compra
+I t;Madrid:;2001;50;compra
+C Cuentas corrientes en BBVA y CaixaBank=35261.97
+A 1.503 participaciones de Lactato, S.L.=74210
+A 910 acciones de Centro Muladhara, S.A.=116023
+V 2004;Embarcación
+V 2019;Vehículo
+@senado/antonio-gutierrez-limones
+#2023-08-02|0|15_4_86|Divorciado||7622.51
+I v;Sevilla:;1995;;compra
+C Cuenta corriente y depósitos=28031
+A Microcrédito al PSOE=1000
+O Plan de pensiones (productos de previsión)=110768.29
+V 2005;Audi A4
+#2026-11-06|2|15_481_4034|Divorciado||7675.02
+I v;Sevilla:;1995;;compra
+C Cuenta corriente y depósitos=31552
+A Microcrédito al PSOE=1000
+O Plan de pensiones (productos de previsión)=152453
